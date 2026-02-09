@@ -1,0 +1,3 @@
+build/default/production/_ext/463587378/TM74HC595_ANGLAS.p1:  \
+../../LIBRERIA/TM74HC595_ANGLAS.c  \
+../../LIBRERIA/TM74HC595_ANGLAS.h 

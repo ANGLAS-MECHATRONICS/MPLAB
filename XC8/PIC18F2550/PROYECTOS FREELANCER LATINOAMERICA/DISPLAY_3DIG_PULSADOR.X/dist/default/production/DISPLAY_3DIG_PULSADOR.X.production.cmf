@@ -1,0 +1,489 @@
+%CMF
+# %PSECTS Section
+# For each object file, details of its psects are enumerated here.
+# The begining of the section is indicated by %PSECTS.  The first
+# line indicates the name of the first object file, e.g.
+#    $foo.obj
+# Each line that follows describes a psect in that object file, until
+# the next object file.  The lines that describe a psect have the
+# format:
+#    <psect name> <class name> <space> <link address> <load addresses> <length> <delta>
+# All addresses and the length are given in unqualified hexadecimal
+# in delta units.  Any other numeric values are decimal.
+%PSECTS
+$C:\Users\PC\AppData\Local\Temp\s7l8.o
+reset_vec CODE 0 0 0 3 2
+end_init CODE 0 E E 3 2
+config CONFIG 4 2007 2007 2 2
+$dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+cinit CODE 0 11 11 E 2
+text1 CODE 0 E3 E3 A8 2
+text2 CODE 0 25B 25B 5B 2
+text3 CODE 0 18B 18B 69 2
+text4 CODE 0 30F 30F 47 2
+text5 CODE 0 1F 1F C4 2
+text6 CODE 0 2B6 2B6 59 2
+text7 CODE 0 1F4 1F4 67 2
+text8 CODE 0 356 356 47 2
+maintext CODE 0 39D 39D 2A 2
+cstackCOMMON COMMON 1 70 70 E 1
+cstackBANK0 BANK0 1 20 20 D 1
+intentry CODE 0 4 4 A 2
+bssBANK0 BANK0 1 2D 2D 8 1
+config CONFIG 4 2007 2007 2 2
+# %UNUSED Section
+# This section enumerates the unused ranges of each CLASS. Each entry
+# is described on a single line as follows:
+#    <class name> <range> <delta>
+# Addresses given in the range are in hexadecimal and units of delta.
+%UNUSED
+RAM 35-6F 1
+RAM A0-EF 1
+RAM 110-16F 1
+RAM 190-1EF 1
+BANK0 35-6F 1
+BANK1 A0-EF 1
+BANK2 110-16F 1
+BANK3 190-1EF 1
+CONST 3-3 2
+CONST 3C7-1FFF 2
+ENTRY 3-3 2
+ENTRY 3C7-1FFF 2
+IDLOC 2000-2003 2
+STACK 110-16F 1
+CODE 3-3 2
+CODE 3C7-1FFF 2
+SFR0 0-1F 1
+SFR1 80-9F 1
+SFR2 100-10F 1
+SFR3 180-18F 1
+EEDATA 2100-21FF 2
+STRCODE 3-3 2
+STRCODE 3C7-1FFF 2
+STRING 3-3 2
+STRING 3C7-1FFF 2
+# %LINETAB Section
+# This section enumerates the file/line to address mappings.
+# The beginning of the section is indicated by %LINETAB.
+# The first line indicates the name of the first object file, e.g.
+#   $foo.obj
+# Each line that follows describes a single mapping until the next
+# object file.  Mappings have the following format:
+#    <address> <psect name> <class name> ><line number>:<file name>
+# The address is absolute and given given in unqualified hex 
+# in delta units of the psect. All mappings within an object file
+# are in ascending order of addresses.
+# All other numeric values are in decimal.
+%LINETAB
+$dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+11 cinit CODE >459:C:\Users\PC\AppData\Local\Temp\s7l8.s
+11 cinit CODE >462:C:\Users\PC\AppData\Local\Temp\s7l8.s
+11 cinit CODE >482:C:\Users\PC\AppData\Local\Temp\s7l8.s
+12 cinit CODE >483:C:\Users\PC\AppData\Local\Temp\s7l8.s
+13 cinit CODE >484:C:\Users\PC\AppData\Local\Temp\s7l8.s
+14 cinit CODE >485:C:\Users\PC\AppData\Local\Temp\s7l8.s
+15 cinit CODE >486:C:\Users\PC\AppData\Local\Temp\s7l8.s
+16 cinit CODE >487:C:\Users\PC\AppData\Local\Temp\s7l8.s
+17 cinit CODE >488:C:\Users\PC\AppData\Local\Temp\s7l8.s
+18 cinit CODE >489:C:\Users\PC\AppData\Local\Temp\s7l8.s
+19 cinit CODE >490:C:\Users\PC\AppData\Local\Temp\s7l8.s
+1A cinit CODE >491:C:\Users\PC\AppData\Local\Temp\s7l8.s
+1B cinit CODE >497:C:\Users\PC\AppData\Local\Temp\s7l8.s
+1B cinit CODE >499:C:\Users\PC\AppData\Local\Temp\s7l8.s
+1C cinit CODE >500:C:\Users\PC\AppData\Local\Temp\s7l8.s
+4 intentry CODE >101:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+356 text8 CODE >40:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+356 text8 CODE >42:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+359 text8 CODE >43:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+35A text8 CODE >45:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+35C text8 CODE >46:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+35F text8 CODE >47:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+362 text8 CODE >48:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+365 text8 CODE >49:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+368 text8 CODE >50:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+36B text8 CODE >51:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+36E text8 CODE >52:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+371 text8 CODE >53:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+374 text8 CODE >54:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+377 text8 CODE >55:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+39C text8 CODE >56:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+1F4 text7 CODE >5:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1F4 text7 CODE >13:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1F5 text7 CODE >14:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1F9 text7 CODE >15:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1FE text7 CODE >16:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+200 text7 CODE >18:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+204 text7 CODE >19:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+209 text7 CODE >20:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+20D text7 CODE >22:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+20F text7 CODE >23:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+215 text7 CODE >24:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+217 text7 CODE >25:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+218 text7 CODE >26:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+21F text7 CODE >27:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+223 text7 CODE >25:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+227 text7 CODE >30:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+22E text7 CODE >31:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+238 text7 CODE >32:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+23E text7 CODE >33:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+23F text7 CODE >35:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+246 text7 CODE >36:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+24C text7 CODE >38:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+251 text7 CODE >39:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+256 text7 CODE >40:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+25A text7 CODE >41:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+2B6 text6 CODE >5:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2B6 text6 CODE >12:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2B7 text6 CODE >13:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2BB text6 CODE >14:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2C0 text6 CODE >15:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2C2 text6 CODE >17:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2C6 text6 CODE >18:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2CB text6 CODE >19:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2D1 text6 CODE >20:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2D3 text6 CODE >21:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2D4 text6 CODE >22:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2DB text6 CODE >23:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2DF text6 CODE >21:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2E3 text6 CODE >26:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2ED text6 CODE >27:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2F3 text6 CODE >28:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2FA text6 CODE >29:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+300 text6 CODE >31:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+305 text6 CODE >32:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+30A text6 CODE >33:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+30E text6 CODE >34:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+1F text5 CODE >101:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+1F text5 CODE >102:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+25 text5 CODE >103:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+2E text5 CODE >104:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+35 text5 CODE >106:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+48 text5 CODE >107:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+5B text5 CODE >108:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+6E text5 CODE >109:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+81 text5 CODE >110:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+8A text5 CODE >111:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+95 text5 CODE >112:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+99 text5 CODE >113:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+A2 text5 CODE >114:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+AD text5 CODE >115:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+B1 text5 CODE >116:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+BA text5 CODE >117:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+C5 text5 CODE >118:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+C9 text5 CODE >119:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+D2 text5 CODE >105:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+D8 text5 CODE >122:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+D8 text5 CODE >123:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+D9 text5 CODE >124:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+DA text5 CODE >125:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+30F text4 CODE >40:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+30F text4 CODE >42:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+312 text4 CODE >43:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+313 text4 CODE >45:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+315 text4 CODE >46:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+318 text4 CODE >47:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+31B text4 CODE >48:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+31E text4 CODE >49:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+321 text4 CODE >50:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+324 text4 CODE >51:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+327 text4 CODE >52:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+32A text4 CODE >53:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+32D text4 CODE >54:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+330 text4 CODE >55:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+355 text4 CODE >56:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+18B text3 CODE >5:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+18B text3 CODE >13:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+18E text3 CODE >14:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+192 text3 CODE >15:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+197 text3 CODE >16:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+199 text3 CODE >18:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+19D text3 CODE >19:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1A2 text3 CODE >20:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1A6 text3 CODE >22:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1A8 text3 CODE >23:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1AE text3 CODE >24:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1B0 text3 CODE >25:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1B1 text3 CODE >26:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1B8 text3 CODE >27:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1BC text3 CODE >25:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1C0 text3 CODE >30:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1C7 text3 CODE >31:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1D1 text3 CODE >32:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1D7 text3 CODE >33:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1D8 text3 CODE >35:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1DF text3 CODE >36:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1E5 text3 CODE >38:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1EA text3 CODE >39:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1EF text3 CODE >40:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+1F3 text3 CODE >41:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awdiv.c
+25B text2 CODE >5:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+25B text2 CODE >12:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+25E text2 CODE >13:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+262 text2 CODE >14:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+267 text2 CODE >15:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+269 text2 CODE >17:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+26D text2 CODE >18:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+272 text2 CODE >19:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+278 text2 CODE >20:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+27A text2 CODE >21:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+27B text2 CODE >22:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+282 text2 CODE >23:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+286 text2 CODE >21:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+28A text2 CODE >26:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+294 text2 CODE >27:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+29A text2 CODE >28:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2A1 text2 CODE >29:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2A7 text2 CODE >31:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2AC text2 CODE >32:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2B1 text2 CODE >33:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+2B5 text2 CODE >34:C:\Program Files\Microchip\xc8\v2.31\pic\sources\c90\common\awmod.c
+E3 text1 CODE >58:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+E3 text1 CODE >60:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+F8 text1 CODE >61:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+10B text1 CODE >62:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+11E text1 CODE >63:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+131 text1 CODE >64:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+13C text1 CODE >65:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+147 text1 CODE >66:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+14B text1 CODE >67:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+156 text1 CODE >68:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+161 text1 CODE >69:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+165 text1 CODE >70:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+170 text1 CODE >71:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+17B text1 CODE >72:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+17F text1 CODE >73:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+18A text1 CODE >74:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+39D maintext CODE >77:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+39D maintext CODE >79:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+3A0 maintext CODE >80:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+3A1 maintext CODE >81:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+3A5 maintext CODE >82:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+3A6 maintext CODE >83:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+3A7 maintext CODE >85:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+3AA maintext CODE >86:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+3AB maintext CODE >87:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+3AC maintext CODE >89:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+3AE maintext CODE >93:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+3B2 maintext CODE >94:E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\DISPLAY_3DIG_PULSADOR.X\main.c
+# %SYMTAB Section
+# An enumeration of all symbols in the program.
+# The beginning of the section is indicated by %SYMTAB.
+# Each line describes a single symbol as follows:
+#    <label> <value> [-]<load-adj> <class> <space> <psect> <file-name>
+# The value and load-adj are both in unqualified hexadecimal.
+# All other numeric values are in decimal.  The load-adj is the
+# quantity one needs to add to the symbol value in order to obtain the load
+# address of the symbol.  This value may be signed. If the symbol
+# was defined in a psect then <psect> will be "-". File-name
+# is the name of the object file in which the symbol was defined.
+%SYMTAB
+_C 2F 0 BANK0 1 bssBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_D 31 0 BANK0 1 bssBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_U 33 0 BANK0 1 bssBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+___latbits 2 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+___awdiv@counter 25 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Hspace_0 3C7 0 ABS 0 - -
+__Hspace_1 7E 0 ABS 0 - -
+__Hspace_2 0 0 ABS 0 - -
+__Hspace_3 0 0 ABS 0 - -
+__Hspace_4 4010 0 ABS 0 - -
+__Heeprom_data 0 0 EEDATA 3 eeprom_data -
+i1___awdiv@dividend 72 0 COMMON 1 cstackCOMMON dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Hstrings 0 0 ABS 0 strings -
+___sp 0 0 STACK 2 stack C:\Users\PC\AppData\Local\Temp\s7l8.o
+_main 73A 0 CODE 0 maintext dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+btemp 7E 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+start 1C 0 CODE 0 init C:\Users\PC\AppData\Local\Temp\s7l8.o
+__size_of___awdiv 0 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__size_of___awmod 0 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__size_of_main 0 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Hpowerup 0 0 CODE 0 powerup -
+___awmod@sign 26 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+intlevel0 0 0 ENTRY 0 functab C:\Users\PC\AppData\Local\Temp\s7l8.o
+intlevel1 0 0 ENTRY 0 functab C:\Users\PC\AppData\Local\Temp\s7l8.o
+intlevel2 0 0 ENTRY 0 functab C:\Users\PC\AppData\Local\Temp\s7l8.o
+intlevel3 0 0 ENTRY 0 functab C:\Users\PC\AppData\Local\Temp\s7l8.o
+intlevel4 0 0 ENTRY 0 functab C:\Users\PC\AppData\Local\Temp\s7l8.o
+intlevel5 0 0 ENTRY 0 functab C:\Users\PC\AppData\Local\Temp\s7l8.o
+wtemp0 7E 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Hfunctab 0 0 ENTRY 0 functab -
+__size_of_Decodificar_Display 0 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+___awdiv@sign 26 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Hclrtext 0 0 ABS 0 clrtext -
+_Mostrar_Digitos_Display 1C6 0 CODE 0 text1 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_ANSELH 189 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+___awdiv@dividend 22 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+Mostrar_Digitos_Display@value 29 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__end_of_Mostrar_Digitos_Display 316 0 CODE 0 text1 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+i1___awmod@divisor 70 0 COMMON 1 cstackCOMMON dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__end_ofi1___awdiv 4B6 0 CODE 0 text7 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__end_ofi1___awmod 61E 0 CODE 0 text6 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Lmaintext 0 0 ABS 0 maintext -
+___awdiv@divisor 20 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__size_ofi1___awdiv 0 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__size_ofi1___awmod 0 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__end_of___awdiv 3E8 0 CODE 0 text3 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__end_of___awmod 56C 0 CODE 0 text2 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_INTCON B 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_Decodificar_Display 61E 0 CODE 0 text4 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+___stackhi 0 0 ABS 0 - C:\Users\PC\AppData\Local\Temp\s7l8.o
+___stacklo 0 0 ABS 0 - C:\Users\PC\AppData\Local\Temp\s7l8.o
+__size_of_boton 0 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+i1___awdiv 3E8 0 CODE 0 text7 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+i1___awmod 56C 0 CODE 0 text6 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+start_initialization 22 0 CODE 0 cinit dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__pcstackBANK0 20 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+Decodificar_Display@value 20 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+i1___awdiv@counter 75 0 COMMON 1 cstackCOMMON dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+___int_sp 0 0 STACK 2 stack C:\Users\PC\AppData\Local\Temp\s7l8.o
+__Hbank0 0 0 ABS 0 bank0 -
+__Hbank1 0 0 ABS 0 bank1 -
+__Hbank2 0 0 ABS 0 bank2 -
+__Hbank3 0 0 ABS 0 bank3 -
+__Hcinit 3E 0 CODE 0 cinit -
+__Hstack 0 0 STACK 2 stack -
+__Hmaintext 0 0 ABS 0 maintext -
+__end_ofi1_Decodificar_Display 73A 0 CODE 0 text8 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Hcommon 0 0 ABS 0 common -
+__Hconfig 4012 0 CONFIG 4 config -
+__Lbank0 0 0 ABS 0 bank0 -
+__Lbank1 0 0 ABS 0 bank1 -
+__Lbank2 0 0 ABS 0 bank2 -
+__Lbank3 0 0 ABS 0 bank3 -
+__Lcinit 22 0 CODE 0 cinit -
+__Lstack 0 0 STACK 2 stack -
+_PORTBbits 6 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_INTCONbits B 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Habs1 0 0 ABS 0 abs1 -
+__Hcode 0 0 ABS 0 code -
+__Hinit 1C 0 CODE 0 init -
+__Hsfr0 0 0 ABS 0 sfr0 -
+__Hsfr1 0 0 ABS 0 sfr1 -
+__Hsfr2 0 0 ABS 0 sfr2 -
+__Hsfr3 0 0 ABS 0 sfr3 -
+__Htext 0 0 ABS 0 text -
+__Labs1 0 0 ABS 0 abs1 -
+__Lcode 0 0 ABS 0 code -
+__Linit 1C 0 CODE 0 init -
+__Lsfr0 0 0 ABS 0 sfr0 -
+__Lsfr1 0 0 ABS 0 sfr1 -
+__Lsfr2 0 0 ABS 0 sfr2 -
+__Lsfr3 0 0 ABS 0 sfr3 -
+__Ltext 0 0 ABS 0 text -
+__end_of_Decodificar_Display 6AC 0 CODE 0 text4 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__LcstackBANK0 0 0 ABS 0 cstackBANK0 -
+__HcstackCOMMON 0 0 ABS 0 cstackCOMMON -
+i1_Decodificar_Display 6AC 0 CODE 0 text8 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__S0 3C7 0 ABS 0 - -
+__S1 7E 0 ABS 0 - -
+__S2 0 0 ABS 0 - -
+__S3 0 0 ABS 0 - -
+saved_w 7E 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Lintentry 8 0 CODE 0 intentry -
+reset_vec 0 0 CODE 0 reset_vec C:\Users\PC\AppData\Local\Temp\s7l8.o
+__LbssBANK0 0 0 ABS 0 bssBANK0 -
+i1___awdiv@quotient 77 0 COMMON 1 cstackCOMMON dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+___awmod@counter 25 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+i1___awmod@sign 76 0 COMMON 1 cstackCOMMON dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+i1___awmod@dividend 72 0 COMMON 1 cstackCOMMON dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+___awdiv 316 0 CODE 0 text3 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+___awmod 4B6 0 CODE 0 text2 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_numero 2D 0 BANK0 1 bssBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__pmaintext 73A 0 CODE 0 maintext dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Lcommon 0 0 ABS 0 common -
+__Lconfig 0 0 CONFIG 4 config -
+i1___awdiv@divisor 70 0 COMMON 1 cstackCOMMON dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+i1___awdiv@sign 76 0 COMMON 1 cstackCOMMON dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__size_of_Mostrar_Digitos_Display 0 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Lspace_0 0 0 ABS 0 - -
+__Lspace_1 0 0 ABS 0 - -
+__Lspace_2 0 0 ABS 0 - -
+__Lspace_3 0 0 ABS 0 - -
+__Lspace_4 0 0 ABS 0 - -
+__HcstackBANK0 0 0 ABS 0 cstackBANK0 -
+__Lend_init 1C 0 CODE 0 end_init -
+__LcstackCOMMON 0 0 ABS 0 cstackCOMMON -
+end_of_initialization 36 0 CODE 0 cinit dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Hintentry 1C 0 CODE 0 intentry -
+__Lstrings 0 0 ABS 0 strings -
+___awdiv@quotient 27 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+?___awdiv 20 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+?___awmod 20 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Hreset_vec 6 0 CODE 0 reset_vec -
+__HbssBANK0 0 0 ABS 0 bssBANK0 -
+___awmod@dividend 22 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__ptext1 1C6 0 CODE 0 text1 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__ptext2 4B6 0 CODE 0 text2 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__ptext3 316 0 CODE 0 text3 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__ptext4 61E 0 CODE 0 text4 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__ptext5 3E 0 CODE 0 text5 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__ptext6 56C 0 CODE 0 text6 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__ptext7 3E8 0 CODE 0 text7 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__ptext8 6AC 0 CODE 0 text8 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Lpowerup 0 0 CODE 0 powerup -
+__Leeprom_data 0 0 EEDATA 3 eeprom_data -
+__Lreset_vec 0 0 CODE 0 reset_vec -
+?i1___awdiv 70 0 COMMON 1 cstackCOMMON dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+?i1___awmod 70 0 COMMON 1 cstackCOMMON dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__end_of__initialization 36 0 CODE 0 cinit dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+___awmod@divisor 20 0 BANK0 1 cstackBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Lfunctab 0 0 ENTRY 0 functab -
+__Lclrtext 0 0 ABS 0 clrtext -
+__pcstackCOMMON 70 0 COMMON 1 cstackCOMMON dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__size_ofi1_Decodificar_Display 0 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Hend_init 22 0 CODE 0 end_init -
+__end_of_main 78E 0 CODE 0 maintext dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_ANSEL 188 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__end_of_boton 1C6 0 CODE 0 text5 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_PORTB 6 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_PORTC 7 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_PORTD 8 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_TRISB 86 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_TRISC 87 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+_TRISD 88 0 ABS 0 - dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__Hram 0 0 ABS 0 ram -
+__Lram 0 0 ABS 0 ram -
+_boton 3E 0 CODE 0 text5 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+interrupt_function 8 0 CODE 0 intentry dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__pintentry 8 0 CODE 0 intentry dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__initialization 22 0 CODE 0 cinit dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+__pbssBANK0 2D 0 BANK0 1 bssBANK0 dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+i1Decodificar_Display@value 70 0 COMMON 1 cstackCOMMON dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+i1___awmod@counter 75 0 COMMON 1 cstackCOMMON dist/default/production\DISPLAY_3DIG_PULSADOR.X.production.o
+# %SPLITSTAB Section
+# This section enumerates all the psect splits performed by the assembler.
+# The beginning of the section is indicated by %SPLITSTAB.
+# Each line is a record a particular split, where the parent psect is on
+# the left and the child on the right.  Note that a child psect is always
+# split form the top of the parent psect. All splits from a given parent
+# are listed in the order in which they occurred.
+%SPLITSTAB
+# %DABS Section
+# This section contains a table of all usuage of the assember
+# directive DABS in the program. Each line has the following format:
+#   <name> <space> <address> <size>
+# If the DABS was originally labelled then that shall be <name>,
+# otherwise name will be "-".  The <space> number is in decimal.
+# <address> and <size> are in byte units as unqaulified hexadecimal
+%DABS
+- 1 7E 2
+# %SEGMENTS Section
+# This sections enumerates the segments of the program.  Each segment
+# is described on a single line as follows:
+#    <name> <space> <link address> <file address> <size> <delta>
+# Addresses and size are in unqualified hexadecimal.  The link address
+# and size are in units of delta. The file address is in units of bytes.
+# All other numeric quantities are in decimal.
+%SEGMENTS
+cstackCOMMON 1 70 70 E 1
+cstackBANK0 1 20 20 15 1
+intentry 0 4 8 3C3 2
+reset_vec 0 0 0 3 2
+# %NOTES Section
+# This section contains data of all the note-psects.  The beginning of the section
+# is indicated by %NOTES. The first line indicates the name and decimal
+# byte-length of the first note-psect, e.g.
+#   $codecov_info_hdr 16
+# Each line that follows contains the byte-data of the psect in hexadecimal as a
+# space-separated list. These lines are limited to 16 bytes of data.
+%NOTES

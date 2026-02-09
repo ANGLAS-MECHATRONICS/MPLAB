@@ -1,0 +1,263 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F2550 ]
+[d frameptr 4065 ]
+"4 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"43 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+"86 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"10 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"10 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+"5 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\TODOS\SERVO_PRUEBA2.X\FUNCION_MAP.c
+[v _map map `(d  1 e 4 0 ]
+"27 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\TODOS\SERVO_PRUEBA2.X\main.c
+[v _TMR0_Init TMR0_Init `(v  1 e 1 0 ]
+"34
+[v _interrupcion interrupcion `IIH(v  1 e 1 0 ]
+"45
+[v _servo_1_write servo_1_write `(v  1 e 1 0 ]
+"51
+[v _main main `(v  1 e 1 0 ]
+[s S75 . 1 `uc 1 LATC0 1 0 :1:0 
+`uc 1 LATC1 1 0 :1:1 
+`uc 1 LATC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 LATC6 1 0 :1:6 
+`uc 1 LATC7 1 0 :1:7 
+]
+"2783 F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h
+[s S82 . 1 `uc 1 LC0 1 0 :1:0 
+`uc 1 LC1 1 0 :1:1 
+`uc 1 LC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 LC6 1 0 :1:6 
+`uc 1 LC7 1 0 :1:7 
+]
+[u S89 . 1 `S75 1 . 1 0 `S82 1 . 1 0 ]
+[v _LATCbits LATCbits `VES89  1 e 1 @3979 ]
+[s S120 . 1 `uc 1 TRISA0 1 0 :1:0 
+`uc 1 TRISA1 1 0 :1:1 
+`uc 1 TRISA2 1 0 :1:2 
+`uc 1 TRISA3 1 0 :1:3 
+`uc 1 TRISA4 1 0 :1:4 
+`uc 1 TRISA5 1 0 :1:5 
+`uc 1 TRISA6 1 0 :1:6 
+]
+"2868
+[s S128 . 1 `uc 1 RA0 1 0 :1:0 
+`uc 1 RA1 1 0 :1:1 
+`uc 1 RA2 1 0 :1:2 
+`uc 1 RA3 1 0 :1:3 
+`uc 1 RA4 1 0 :1:4 
+`uc 1 RA5 1 0 :1:5 
+`uc 1 RA6 1 0 :1:6 
+]
+[u S136 . 1 `S120 1 . 1 0 `S128 1 . 1 0 ]
+[v _TRISAbits TRISAbits `VES136  1 e 1 @3986 ]
+[s S156 . 1 `uc 1 TRISC0 1 0 :1:0 
+`uc 1 TRISC1 1 0 :1:1 
+`uc 1 TRISC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 TRISC6 1 0 :1:6 
+`uc 1 TRISC7 1 0 :1:7 
+]
+"3286
+[s S163 . 1 `uc 1 RC0 1 0 :1:0 
+`uc 1 RC1 1 0 :1:1 
+`uc 1 RC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 RC6 1 0 :1:6 
+`uc 1 RC7 1 0 :1:7 
+]
+[u S170 . 1 `S156 1 . 1 0 `S163 1 . 1 0 ]
+[v _TRISCbits TRISCbits `VES170  1 e 1 @3988 ]
+"5401
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @4033 ]
+"6806
+[v _OSCCON OSCCON `VEuc  1 e 1 @4051 ]
+"6889
+[v _T0CON T0CON `VEuc  1 e 1 @4053 ]
+"6966
+[v _TMR0L TMR0L `VEuc  1 e 1 @4054 ]
+"6973
+[v _TMR0H TMR0H `VEuc  1 e 1 @4055 ]
+[s S25 . 1 `uc 1 RBIF 1 0 :1:0 
+`uc 1 INT0IF 1 0 :1:1 
+`uc 1 TMR0IF 1 0 :1:2 
+`uc 1 RBIE 1 0 :1:3 
+`uc 1 INT0IE 1 0 :1:4 
+`uc 1 TMR0IE 1 0 :1:5 
+`uc 1 PEIE_GIEL 1 0 :1:6 
+`uc 1 GIE_GIEH 1 0 :1:7 
+]
+"7434
+[s S34 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 INT0F 1 0 :1:1 
+`uc 1 T0IF 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 INT0E 1 0 :1:4 
+`uc 1 T0IE 1 0 :1:5 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+[s S43 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 GIEL 1 0 :1:6 
+`uc 1 GIEH 1 0 :1:7 
+]
+[u S47 . 1 `S25 1 . 1 0 `S34 1 . 1 0 `S43 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES47  1 e 1 @4082 ]
+"9396
+[v _TMR0IF TMR0IF `VEb  1 e 0 @32658 ]
+"25 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\TODOS\SERVO_PRUEBA2.X\main.c
+[v _TMR0_ini TMR0_ini `us  1 e 2 0 ]
+[v _pulse pulse `us  1 e 2 0 ]
+"51
+[v _main main `(v  1 e 1 0 ]
+{
+"93
+} 0
+"45
+[v _servo_1_write servo_1_write `(v  1 e 1 0 ]
+{
+[v servo_1_write@angle1 angle1 `uc  1 a 1 wreg ]
+[v servo_1_write@angle1 angle1 `uc  1 a 1 wreg ]
+"47
+[v servo_1_write@angle1 angle1 `uc  1 a 1 89 ]
+"48
+} 0
+"5 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\TODOS\SERVO_PRUEBA2.X\FUNCION_MAP.c
+[v _map map `(d  1 e 4 0 ]
+{
+[v map@valor valor `f  1 p 4 0 ]
+[v map@entradaMin entradaMin `f  1 p 4 4 ]
+[v map@entradaMax entradaMax `f  1 p 4 8 ]
+[v map@salidaMin salidaMin `f  1 p 4 12 ]
+[v map@salidaMax salidaMax `f  1 p 4 16 ]
+"7
+} 0
+"245 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\sprcadd.c
+[v ___flsub __flsub `(d  1 e 4 0 ]
+{
+[v ___flsub@b b `d  1 p 4 17 ]
+[v ___flsub@a a `d  1 p 4 21 ]
+"250
+} 0
+"10
+[v ___fladd __fladd `(d  1 e 4 0 ]
+{
+"17
+[v ___fladd@grs grs `uc  1 a 1 16 ]
+"15
+[v ___fladd@bexp bexp `uc  1 a 1 15 ]
+"16
+[v ___fladd@aexp aexp `uc  1 a 1 14 ]
+"13
+[v ___fladd@signs signs `uc  1 a 1 13 ]
+"10
+[v ___fladd@b b `d  1 p 4 1 ]
+[v ___fladd@a a `d  1 p 4 5 ]
+"237
+} 0
+"8 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+{
+[s S554 . 4 `uc 1 a 1 0 `uc 1 b 1 1 `uc 1 c 1 2 `uc 1 d 1 3 ]
+"13
+[s S559 . 4 `s 1 wordA 2 0 `s 1 wordB 2 2 ]
+[u S562 . 4 `l 1 i 4 0 `d 1 f 4 0 `S554 1 fAsBytes 4 0 `S559 1 fAsWords 4 0 ]
+[v ___flmul@prod prod `S562  1 a 4 44 ]
+"12
+[v ___flmul@grs grs `ul  1 a 4 38 ]
+[s S630 . 2 `uc 1 a 1 0 `uc 1 b 1 1 ]
+"14
+[u S633 . 2 `s 1 i 2 0 `us 1 n 2 0 `S630 1 nAsBytes 2 0 ]
+[v ___flmul@temp temp `S633  1 a 2 48 ]
+"10
+[v ___flmul@bexp bexp `uc  1 a 1 43 ]
+"11
+[v ___flmul@aexp aexp `uc  1 a 1 42 ]
+"9
+[v ___flmul@sign sign `uc  1 a 1 37 ]
+"8
+[v ___flmul@b b `d  1 p 4 25 ]
+[v ___flmul@a a `d  1 p 4 29 ]
+"205
+} 0
+"11 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+{
+"21
+[v ___fldiv@grs grs `ul  1 a 4 69 ]
+"22
+[v ___fldiv@rem rem `ul  1 a 4 62 ]
+"20
+[v ___fldiv@new_exp new_exp `s  1 a 2 67 ]
+"19
+[v ___fldiv@aexp aexp `uc  1 a 1 74 ]
+"18
+[v ___fldiv@bexp bexp `uc  1 a 1 73 ]
+"16
+[v ___fldiv@sign sign `uc  1 a 1 66 ]
+"11
+[v ___fldiv@b b `d  1 p 4 50 ]
+[v ___fldiv@a a `d  1 p 4 54 ]
+"185
+} 0
+"10 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+{
+[v ___xxtofl@sign sign `uc  1 a 1 wreg ]
+"13
+[v ___xxtofl@arg arg `ul  1 a 4 11 ]
+"12
+[v ___xxtofl@exp exp `uc  1 a 1 10 ]
+"10
+[v ___xxtofl@sign sign `uc  1 a 1 wreg ]
+[v ___xxtofl@val val `l  1 p 4 1 ]
+"15
+[v ___xxtofl@sign sign `uc  1 a 1 9 ]
+"44
+} 0
+"43 F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+{
+"45
+[v ___fltol@exp1 exp1 `uc  1 a 1 88 ]
+[v ___fltol@sign1 sign1 `uc  1 a 1 87 ]
+"43
+[v ___fltol@f1 f1 `d  1 p 4 79 ]
+"70
+} 0
+"27 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\TODOS\SERVO_PRUEBA2.X\main.c
+[v _TMR0_Init TMR0_Init `(v  1 e 1 0 ]
+{
+"32
+} 0
+"34
+[v _interrupcion interrupcion `IIH(v  1 e 1 0 ]
+{
+"43
+} 0

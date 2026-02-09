@@ -1,0 +1,555 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F2550 ]
+[d frameptr 4065 ]
+"4 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"43 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+"86 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"10 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"10 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+"24 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\DFPlayer_Mini_MP3.c
+[v _Enviar_Cmd_DFPlayer Enviar_Cmd_DFPlayer `(v  1 e 1 0 ]
+"48
+[v _DFPlayer_Next DFPlayer_Next `(v  1 e 1 0 ]
+"55
+[v _DFPlayer_Prev DFPlayer_Prev `(v  1 e 1 0 ]
+"76
+[v _DFPlayer_Play DFPlayer_Play `(v  1 e 1 0 ]
+"82
+[v _DFPlayer_Pause DFPlayer_Pause `(v  1 e 1 0 ]
+"100
+[v _DFPlayer_Set_Volume DFPlayer_Set_Volume `(v  1 e 1 0 ]
+"108
+[v _DFPlayer_Respuesta DFPlayer_Respuesta `(uc  1 e 1 0 ]
+"143
+[v _DFPlayer_Folder_Pista DFPlayer_Folder_Pista `(v  1 e 1 0 ]
+"45 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\main.c
+[v _play play `(v  1 e 1 0 ]
+"54
+[v _controlAudioNext controlAudioNext `(uc  1 e 1 0 ]
+"65
+[v _controlAudioPrev controlAudioPrev `(uc  1 e 1 0 ]
+"79
+[v _main main `(v  1 e 1 0 ]
+"8 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\TIMERS_INTERRUPT.c
+[v _interrupcion interrupcion `IIH(v  1 e 1 0 ]
+"6 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\UART.c
+[v _UART_Init UART_Init `(v  1 e 1 0 ]
+"21
+[v _UART_Write_Chr UART_Write_Chr `(v  1 e 1 0 ]
+"30
+[v _UART_Read UART_Read `(uc  1 e 1 0 ]
+"5 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X/DFPlayer_Mini_MP3.h
+[v _TFCard_En_Linea TFCard_En_Linea `[10]uc  1 e 10 0 ]
+"18
+[v _cmd_DFPlayer cmd_DFPlayer `[10]uc  1 e 10 0 ]
+"4 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X/TIMERS_INTERRUPT.h
+[v _i i `uc  1 e 1 0 ]
+"5
+[v _respDFPlayer respDFPlayer `[10]uc  1 e 10 0 ]
+[s S517 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 SUSPND 1 0 :1:1 
+`uc 1 RESUME 1 0 :1:2 
+`uc 1 USBEN 1 0 :1:3 
+`uc 1 PKTDIS 1 0 :1:4 
+`uc 1 SE0 1 0 :1:5 
+`uc 1 PPBRST 1 0 :1:6 
+]
+"467 C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f2550.h
+[u S525 . 1 `S517 1 . 1 0 ]
+[v _UCONbits UCONbits `VES525  1 e 1 @3949 ]
+[s S536 . 1 `uc 1 PPB 1 0 :2:0 
+`uc 1 FSEN 1 0 :1:2 
+`uc 1 UTRDIS 1 0 :1:3 
+`uc 1 UPUEN 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 UOEMON 1 0 :1:6 
+`uc 1 UTEYE 1 0 :1:7 
+]
+"590
+[s S544 . 1 `uc 1 PPB0 1 0 :1:0 
+`uc 1 PPB1 1 0 :1:1 
+]
+[s S547 . 1 `uc 1 UPP0 1 0 :1:0 
+`uc 1 UPP1 1 0 :1:1 
+]
+[u S550 . 1 `S536 1 . 1 0 `S544 1 . 1 0 `S547 1 . 1 0 ]
+[v _UCFGbits UCFGbits `VES550  1 e 1 @3951 ]
+[s S471 . 1 `uc 1 RA0 1 0 :1:0 
+`uc 1 RA1 1 0 :1:1 
+`uc 1 RA2 1 0 :1:2 
+`uc 1 RA3 1 0 :1:3 
+`uc 1 RA4 1 0 :1:4 
+`uc 1 RA5 1 0 :1:5 
+`uc 1 RA6 1 0 :1:6 
+]
+"2156
+[s S679 . 1 `uc 1 AN0 1 0 :1:0 
+`uc 1 AN1 1 0 :1:1 
+`uc 1 AN2 1 0 :1:2 
+`uc 1 AN3 1 0 :1:3 
+`uc 1 T0CKI 1 0 :1:4 
+`uc 1 AN4 1 0 :1:5 
+`uc 1 OSC2 1 0 :1:6 
+]
+[s S687 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 VREFM 1 0 :1:2 
+`uc 1 VREFP 1 0 :1:3 
+`uc 1 . 1 0 :1:4 
+`uc 1 LVDIN 1 0 :1:5 
+]
+[s S693 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 HLVDIN 1 0 :1:5 
+]
+[s S696 . 1 `uc 1 ULPWUIN 1 0 :1:0 
+]
+[u S698 . 1 `S471 1 . 1 0 `S679 1 . 1 0 `S687 1 . 1 0 `S693 1 . 1 0 `S696 1 . 1 0 ]
+[v _PORTAbits PORTAbits `VES698  1 e 1 @3968 ]
+[s S413 . 1 `uc 1 RB0 1 0 :1:0 
+`uc 1 RB1 1 0 :1:1 
+`uc 1 RB2 1 0 :1:2 
+`uc 1 RB3 1 0 :1:3 
+`uc 1 RB4 1 0 :1:4 
+`uc 1 RB5 1 0 :1:5 
+`uc 1 RB6 1 0 :1:6 
+`uc 1 RB7 1 0 :1:7 
+]
+"2286
+[s S422 . 1 `uc 1 INT0 1 0 :1:0 
+`uc 1 INT1 1 0 :1:1 
+`uc 1 INT2 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 PGM 1 0 :1:5 
+`uc 1 PGC 1 0 :1:6 
+`uc 1 PGD 1 0 :1:7 
+]
+[s S430 . 1 `uc 1 . 1 0 :3:0 
+`uc 1 CCP2_PA2 1 0 :1:3 
+]
+[u S433 . 1 `S413 1 . 1 0 `S422 1 . 1 0 `S430 1 . 1 0 ]
+[v _PORTBbits PORTBbits `VES433  1 e 1 @3969 ]
+[s S346 . 1 `uc 1 RC0 1 0 :1:0 
+`uc 1 RC1 1 0 :1:1 
+`uc 1 RC2 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 RC4 1 0 :1:4 
+`uc 1 RC5 1 0 :1:5 
+`uc 1 RC6 1 0 :1:6 
+`uc 1 RC7 1 0 :1:7 
+]
+"2408
+[s S355 . 1 `uc 1 T1OSO 1 0 :1:0 
+`uc 1 T1OSI 1 0 :1:1 
+`uc 1 CCP1 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 TX 1 0 :1:6 
+`uc 1 RX 1 0 :1:7 
+]
+[s S362 . 1 `uc 1 T13CKI 1 0 :1:0 
+`uc 1 . 1 0 :1:1 
+`uc 1 P1A 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 CK 1 0 :1:6 
+`uc 1 DT 1 0 :1:7 
+]
+[s S369 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 CCP2 1 0 :1:1 
+`uc 1 PA1 1 0 :1:2 
+]
+[s S373 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 PA2 1 0 :1:1 
+]
+[u S376 . 1 `S346 1 . 1 0 `S355 1 . 1 0 `S362 1 . 1 0 `S369 1 . 1 0 `S373 1 . 1 0 ]
+[v _PORTCbits PORTCbits `VES376  1 e 1 @3970 ]
+[s S609 . 1 `uc 1 LATC0 1 0 :1:0 
+`uc 1 LATC1 1 0 :1:1 
+`uc 1 LATC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 LATC6 1 0 :1:6 
+`uc 1 LATC7 1 0 :1:7 
+]
+"2782
+[s S616 . 1 `uc 1 LC0 1 0 :1:0 
+`uc 1 LC1 1 0 :1:1 
+`uc 1 LC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 LC6 1 0 :1:6 
+`uc 1 LC7 1 0 :1:7 
+]
+[u S623 . 1 `S609 1 . 1 0 `S616 1 . 1 0 ]
+[v _LATCbits LATCbits `VES623  1 e 1 @3979 ]
+[s S463 . 1 `uc 1 TRISA0 1 0 :1:0 
+`uc 1 TRISA1 1 0 :1:1 
+`uc 1 TRISA2 1 0 :1:2 
+`uc 1 TRISA3 1 0 :1:3 
+`uc 1 TRISA4 1 0 :1:4 
+`uc 1 TRISA5 1 0 :1:5 
+`uc 1 TRISA6 1 0 :1:6 
+]
+"2867
+[u S479 . 1 `S463 1 . 1 0 `S471 1 . 1 0 ]
+[v _TRISAbits TRISAbits `VES479  1 e 1 @3986 ]
+[s S569 . 1 `uc 1 TRISB0 1 0 :1:0 
+`uc 1 TRISB1 1 0 :1:1 
+`uc 1 TRISB2 1 0 :1:2 
+`uc 1 TRISB3 1 0 :1:3 
+`uc 1 TRISB4 1 0 :1:4 
+`uc 1 TRISB5 1 0 :1:5 
+`uc 1 TRISB6 1 0 :1:6 
+`uc 1 TRISB7 1 0 :1:7 
+]
+"3067
+[u S587 . 1 `S569 1 . 1 0 `S413 1 . 1 0 ]
+[v _TRISBbits TRISBbits `VES587  1 e 1 @3987 ]
+[s S154 . 1 `uc 1 TRISC0 1 0 :1:0 
+`uc 1 TRISC1 1 0 :1:1 
+`uc 1 TRISC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 TRISC6 1 0 :1:6 
+`uc 1 TRISC7 1 0 :1:7 
+]
+"3285
+[s S161 . 1 `uc 1 RC0 1 0 :1:0 
+`uc 1 RC1 1 0 :1:1 
+`uc 1 RC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 RC6 1 0 :1:6 
+`uc 1 RC7 1 0 :1:7 
+]
+[u S168 . 1 `S154 1 . 1 0 `S161 1 . 1 0 ]
+[v _TRISCbits TRISCbits `VES168  1 e 1 @3988 ]
+"3983
+[v _RCSTA RCSTA `VEuc  1 e 1 @4011 ]
+[s S244 . 1 `uc 1 RX9D 1 0 :1:0 
+`uc 1 OERR 1 0 :1:1 
+`uc 1 FERR 1 0 :1:2 
+`uc 1 ADDEN 1 0 :1:3 
+`uc 1 CREN 1 0 :1:4 
+`uc 1 SREN 1 0 :1:5 
+`uc 1 RX9 1 0 :1:6 
+`uc 1 SPEN 1 0 :1:7 
+]
+"4024
+[s S253 . 1 `uc 1 . 1 0 :3:0 
+`uc 1 ADEN 1 0 :1:3 
+]
+[s S256 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 SRENA 1 0 :1:5 
+]
+[s S259 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 RC8_9 1 0 :1:6 
+]
+[s S262 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 RC9 1 0 :1:6 
+]
+[s S265 . 1 `uc 1 RCD8 1 0 :1:0 
+]
+[u S267 . 1 `S244 1 . 1 0 `S253 1 . 1 0 `S256 1 . 1 0 `S259 1 . 1 0 `S262 1 . 1 0 `S265 1 . 1 0 ]
+[v _RCSTAbits RCSTAbits `VES267  1 e 1 @4011 ]
+"4193
+[v _TXSTA TXSTA `VEuc  1 e 1 @4012 ]
+[s S190 . 1 `uc 1 TX9D 1 0 :1:0 
+`uc 1 TRMT 1 0 :1:1 
+`uc 1 BRGH 1 0 :1:2 
+`uc 1 SENDB 1 0 :1:3 
+`uc 1 SYNC 1 0 :1:4 
+`uc 1 TXEN 1 0 :1:5 
+`uc 1 TX9 1 0 :1:6 
+`uc 1 CSRC 1 0 :1:7 
+]
+"4232
+[s S199 . 1 `uc 1 TX9D1 1 0 :1:0 
+`uc 1 TRMT1 1 0 :1:1 
+`uc 1 BRGH1 1 0 :1:2 
+`uc 1 SENDB1 1 0 :1:3 
+`uc 1 SYNC1 1 0 :1:4 
+`uc 1 TXEN1 1 0 :1:5 
+`uc 1 TX91 1 0 :1:6 
+`uc 1 CSRC1 1 0 :1:7 
+]
+[s S208 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 TX8_9 1 0 :1:6 
+]
+[s S211 . 1 `uc 1 TXD8 1 0 :1:0 
+]
+[u S213 . 1 `S190 1 . 1 0 `S199 1 . 1 0 `S208 1 . 1 0 `S211 1 . 1 0 ]
+[v _TXSTAbits TXSTAbits `VES213  1 e 1 @4012 ]
+"4449
+[v _TXREG TXREG `VEuc  1 e 1 @4013 ]
+"4461
+[v _RCREG RCREG `VEuc  1 e 1 @4014 ]
+"4473
+[v _SPBRG SPBRG `VEuc  1 e 1 @4015 ]
+"5400
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @4033 ]
+"6805
+[v _OSCCON OSCCON `VEuc  1 e 1 @4051 ]
+"6965
+[v _TMR0L TMR0L `VEuc  1 e 1 @4054 ]
+"6972
+[v _TMR0H TMR0H `VEuc  1 e 1 @4055 ]
+[s S88 . 1 `uc 1 RBIF 1 0 :1:0 
+`uc 1 INT0IF 1 0 :1:1 
+`uc 1 TMR0IF 1 0 :1:2 
+`uc 1 RBIE 1 0 :1:3 
+`uc 1 INT0IE 1 0 :1:4 
+`uc 1 TMR0IE 1 0 :1:5 
+`uc 1 PEIE_GIEL 1 0 :1:6 
+`uc 1 GIE_GIEH 1 0 :1:7 
+]
+"7433
+[s S97 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 INT0F 1 0 :1:1 
+`uc 1 T0IF 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 INT0E 1 0 :1:4 
+`uc 1 T0IE 1 0 :1:5 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+[s S106 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 GIEL 1 0 :1:6 
+`uc 1 GIEH 1 0 :1:7 
+]
+[u S110 . 1 `S88 1 . 1 0 `S97 1 . 1 0 `S106 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES110  1 e 1 @4082 ]
+"7996
+[v _CREN CREN `VEb  1 e 0 @32092 ]
+"9106
+[v _RCIE RCIE `VEb  1 e 0 @31981 ]
+"9109
+[v _RCIF RCIF `VEb  1 e 0 @31989 ]
+"9391
+[v _TMR0IF TMR0IF `VEb  1 e 0 @32658 ]
+"37 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\main.c
+[v _flagSalida flagSalida `uc  1 e 1 0 ]
+"38
+[v _audioEntrada audioEntrada `uc  1 e 1 0 ]
+"39
+[v _audioFondo audioFondo `uc  1 e 1 0 ]
+"40
+[v _audioSalida audioSalida `uc  1 e 1 0 ]
+"79
+[v _main main `(v  1 e 1 0 ]
+{
+"167
+} 0
+"45
+[v _play play `(v  1 e 1 0 ]
+{
+[v play@carpeta carpeta `uc  1 a 1 wreg ]
+[v play@carpeta carpeta `uc  1 a 1 wreg ]
+[v play@audio audio `uc  1 p 1 11 ]
+[v play@carpeta carpeta `uc  1 a 1 13 ]
+"52
+} 0
+"76 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\DFPlayer_Mini_MP3.c
+[v _DFPlayer_Play DFPlayer_Play `(v  1 e 1 0 ]
+{
+"81
+} 0
+"143
+[v _DFPlayer_Folder_Pista DFPlayer_Folder_Pista `(v  1 e 1 0 ]
+{
+[v DFPlayer_Folder_Pista@folder folder `uc  1 a 1 wreg ]
+[v DFPlayer_Folder_Pista@folder folder `uc  1 a 1 wreg ]
+[v DFPlayer_Folder_Pista@pista pista `uc  1 p 1 9 ]
+[v DFPlayer_Folder_Pista@folder folder `uc  1 a 1 10 ]
+"148
+} 0
+"65 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\main.c
+[v _controlAudioPrev controlAudioPrev `(uc  1 e 1 0 ]
+{
+[v controlAudioPrev@audio audio `uc  1 a 1 wreg ]
+[v controlAudioPrev@audio audio `uc  1 a 1 wreg ]
+[v controlAudioPrev@audio audio `uc  1 a 1 11 ]
+"77
+} 0
+"55 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\DFPlayer_Mini_MP3.c
+[v _DFPlayer_Prev DFPlayer_Prev `(v  1 e 1 0 ]
+{
+"60
+} 0
+"54 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\main.c
+[v _controlAudioNext controlAudioNext `(uc  1 e 1 0 ]
+{
+[v controlAudioNext@audio audio `uc  1 a 1 wreg ]
+[v controlAudioNext@audio audio `uc  1 a 1 wreg ]
+[v controlAudioNext@audio audio `uc  1 a 1 11 ]
+"63
+} 0
+"82 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\DFPlayer_Mini_MP3.c
+[v _DFPlayer_Pause DFPlayer_Pause `(v  1 e 1 0 ]
+{
+"87
+} 0
+"48
+[v _DFPlayer_Next DFPlayer_Next `(v  1 e 1 0 ]
+{
+"53
+} 0
+"6 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\UART.c
+[v _UART_Init UART_Init `(v  1 e 1 0 ]
+{
+[v UART_Init@BAUDRATE BAUDRATE `ul  1 p 4 2 ]
+"19
+} 0
+"10 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+{
+[v ___xxtofl@sign sign `uc  1 a 1 wreg ]
+"13
+[v ___xxtofl@arg arg `ul  1 a 4 12 ]
+"12
+[v ___xxtofl@exp exp `uc  1 a 1 11 ]
+"10
+[v ___xxtofl@sign sign `uc  1 a 1 wreg ]
+[v ___xxtofl@val val `l  1 p 4 2 ]
+"15
+[v ___xxtofl@sign sign `uc  1 a 1 10 ]
+"44
+} 0
+"43 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+{
+"45
+[v ___fltol@exp1 exp1 `uc  1 a 1 1 ]
+[v ___fltol@sign1 sign1 `uc  1 a 1 0 ]
+"43
+[v ___fltol@f1 f1 `d  1 p 4 82 ]
+"70
+} 0
+"8 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+{
+[s S1142 . 4 `uc 1 a 1 0 `uc 1 b 1 1 `uc 1 c 1 2 `uc 1 d 1 3 ]
+"13
+[s S1147 . 4 `s 1 wordA 2 0 `s 1 wordB 2 2 ]
+[u S1150 . 4 `l 1 i 4 0 `d 1 f 4 0 `S1142 1 fAsBytes 4 0 `S1147 1 fAsWords 4 0 ]
+[v ___flmul@prod prod `S1150  1 a 4 35 ]
+"12
+[v ___flmul@grs grs `ul  1 a 4 29 ]
+[s S1218 . 2 `uc 1 a 1 0 `uc 1 b 1 1 ]
+"14
+[u S1221 . 2 `s 1 i 2 0 `us 1 n 2 0 `S1218 1 nAsBytes 2 0 ]
+[v ___flmul@temp temp `S1221  1 a 2 39 ]
+"10
+[v ___flmul@bexp bexp `uc  1 a 1 34 ]
+"11
+[v ___flmul@aexp aexp `uc  1 a 1 33 ]
+"9
+[v ___flmul@sign sign `uc  1 a 1 28 ]
+"8
+[v ___flmul@b b `d  1 p 4 16 ]
+[v ___flmul@a a `d  1 p 4 20 ]
+"205
+} 0
+"11 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+{
+"21
+[v ___fldiv@grs grs `ul  1 a 4 60 ]
+"22
+[v ___fldiv@rem rem `ul  1 a 4 53 ]
+"20
+[v ___fldiv@new_exp new_exp `s  1 a 2 58 ]
+"19
+[v ___fldiv@aexp aexp `uc  1 a 1 65 ]
+"18
+[v ___fldiv@bexp bexp `uc  1 a 1 64 ]
+"16
+[v ___fldiv@sign sign `uc  1 a 1 57 ]
+"11
+[v ___fldiv@b b `d  1 p 4 41 ]
+[v ___fldiv@a a `d  1 p 4 45 ]
+"185
+} 0
+"10 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+{
+"17
+[v ___fladd@grs grs `uc  1 a 1 81 ]
+"15
+[v ___fladd@bexp bexp `uc  1 a 1 80 ]
+"16
+[v ___fladd@aexp aexp `uc  1 a 1 79 ]
+"13
+[v ___fladd@signs signs `uc  1 a 1 78 ]
+"10
+[v ___fladd@b b `d  1 p 4 66 ]
+[v ___fladd@a a `d  1 p 4 70 ]
+"237
+} 0
+"100 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\DFPlayer_Mini_MP3.c
+[v _DFPlayer_Set_Volume DFPlayer_Set_Volume `(v  1 e 1 0 ]
+{
+[v DFPlayer_Set_Volume@vol vol `c  1 a 1 wreg ]
+[v DFPlayer_Set_Volume@vol vol `c  1 a 1 wreg ]
+[v DFPlayer_Set_Volume@vol vol `c  1 a 1 9 ]
+"105
+} 0
+"24
+[v _Enviar_Cmd_DFPlayer Enviar_Cmd_DFPlayer `(v  1 e 1 0 ]
+{
+"25
+[v Enviar_Cmd_DFPlayer@checksum checksum `us  1 a 2 6 ]
+"26
+[v Enviar_Cmd_DFPlayer@i i `uc  1 a 1 8 ]
+"24
+[v Enviar_Cmd_DFPlayer@cmd cmd `*.39uc  1 p 2 3 ]
+"46
+} 0
+"21 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\UART.c
+[v _UART_Write_Chr UART_Write_Chr `(v  1 e 1 0 ]
+{
+[v UART_Write_Chr@letra letra `uc  1 a 1 wreg ]
+[v UART_Write_Chr@letra letra `uc  1 a 1 wreg ]
+[v UART_Write_Chr@letra letra `uc  1 a 1 2 ]
+"24
+} 0
+"108 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\DFPlayer_Mini_MP3.c
+[v _DFPlayer_Respuesta DFPlayer_Respuesta `(uc  1 e 1 0 ]
+{
+"109
+[v DFPlayer_Respuesta@checksum checksum `us  1 a 2 8 ]
+"110
+[v DFPlayer_Respuesta@i i `uc  1 a 1 10 ]
+"108
+[v DFPlayer_Respuesta@r r `*.39uc  1 p 2 2 ]
+[v DFPlayer_Respuesta@c c `*.39uc  1 p 2 4 ]
+"127
+} 0
+"8 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\TIMERS_INTERRUPT.c
+[v _interrupcion interrupcion `IIH(v  1 e 1 0 ]
+{
+"27
+} 0
+"30 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\PROYECTOS FREELANCER LATINOAMERICA\PROYECTO_LLAMADOR.X\UART.c
+[v _UART_Read UART_Read `(uc  1 e 1 0 ]
+{
+"40
+} 0

@@ -1,0 +1,3 @@
+build/default/production/1ER_PROGRAMA.o:  \
+	E:/GIOVANNY\ TODO/SKETCHS/MPLAB\ X\ IDE/ASEMBLER/1ER\ PROGRAMA.X/1ER_PROGRAMA.asm  \
+

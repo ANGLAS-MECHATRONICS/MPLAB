@@ -1,0 +1,38 @@
+MPLINK 5.09, LINKER
+Linker Map File - Created Mon Apr 06 13:21:14 2020
+
+                                 Section Info
+                  Section       Type    Address   Location Size(Bytes)
+                ---------  ---------  ---------  ---------  ---------
+                   .org_0       code   0x000000    program   0x000002
+                   .cinit    romdata   0x000001    program   0x000004
+                   .org_1       code   0x000005    program   0x000018
+.config_2007_BUILD/DEFAULT/PRODUCTION/ENTRADA       code   0x002007    program   0x000002
+
+
+
+                              Program Memory Usage 
+                               Start         End      
+                           ---------   ---------      
+                            0x000000    0x000002      
+                            0x000005    0x000010      
+                            0x002007    0x002007      
+            16 out of 1094 program addresses used, program memory utilization is 1%
+
+
+
+                              Symbols - Sorted by Name
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                   INICIO   0x000005    program     static E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\ENTRADA_SALIDA.X\ENTRADA_SALIDA.asm
+              LEER_PUERTO   0x00000d    program     static E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\ENTRADA_SALIDA.X\ENTRADA_SALIDA.asm
+
+
+
+                              Symbols - Sorted by Address
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                   INICIO   0x000005    program     static E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\ENTRADA_SALIDA.X\ENTRADA_SALIDA.asm
+              LEER_PUERTO   0x00000d    program     static E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\ENTRADA_SALIDA.X\ENTRADA_SALIDA.asm
+
+

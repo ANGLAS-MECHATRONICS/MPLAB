@@ -1,0 +1,3293 @@
+
+
+Microchip MPLAB XC8 Assembler V2.31 build 20201012212115 
+                                                                                               Tue Feb 15 14:05:18 2022
+
+Microchip MPLAB XC8 C Compiler v2.31 (Free license) build 20201012212115 Og1 
+     1                           	processor	18F4550
+     2                           	fnconf	rparam,??,?,0
+     3                           	pagewidth 120
+     4                           	opt	flic
+     5                           	psect	cinit,global,reloc=2,class=CODE,delta=1
+     6                           	psect	bssCOMRAM,global,class=COMRAM,space=1,delta=1,lowdata,noexec
+     7                           	psect	bssBANK0,global,class=BANK0,space=1,delta=1,lowdata,noexec
+     8                           	psect	cstackBANK0,global,class=BANK0,space=1,delta=1,lowdata,noexec
+     9                           	psect	cstackCOMRAM,global,class=COMRAM,space=1,delta=1,lowdata,noexec
+    10                           	psect	text0,global,reloc=2,class=CODE,delta=1
+    11                           	psect	text1,global,reloc=2,class=CODE,delta=1
+    12                           	psect	text2,global,reloc=2,class=CODE,delta=1,group=1
+    13                           	psect	text3,global,reloc=2,class=CODE,delta=1,group=1
+    14                           	psect	text4,global,reloc=2,class=CODE,delta=1,group=1
+    15                           	psect	text5,global,reloc=2,class=CODE,delta=1,group=1
+    16                           	psect	text6,global,reloc=2,class=CODE,delta=1,group=1
+    17                           	psect	text7,global,reloc=2,class=CODE,delta=1
+    18                           	psect	intsave_regs,global,class=BIGRAM,space=1,delta=1,noexec
+    19                           	psect	rparam,global,class=COMRAM,space=1,delta=1,noexec
+    20                           	psect	idloc,global,abs,ovrld,class=IDLOC,space=5,delta=1,noexec
+    21                           	psect	config,global,abs,ovrld,class=CONFIG,space=4,delta=1,noexec
+    22  0000                     
+    23                           ; Version 2.20
+    24                           ; Generated 12/02/2020 GMT
+    25                           ; 
+    26                           ; Copyright © 2020, Microchip Technology Inc. and its subsidiaries ("Microchip")
+    27                           ; All rights reserved.
+    28                           ; 
+    29                           ; This software is developed by Microchip Technology Inc. and its subsidiaries ("Microch
+      +                          ip").
+    30                           ; 
+    31                           ; Redistribution and use in source and binary forms, with or without modification, are
+    32                           ; permitted provided that the following conditions are met:
+    33                           ; 
+    34                           ;     1. Redistributions of source code must retain the above copyright notice, this lis
+      +                          t of
+    35                           ;        conditions and the following disclaimer.
+    36                           ; 
+    37                           ;     2. Redistributions in binary form must reproduce the above copyright notice, this 
+      +                          list
+    38                           ;        of conditions and the following disclaimer in the documentation and/or other
+    39                           ;        materials provided with the distribution.
+    40                           ; 
+    41                           ;     3. Microchip's name may not be used to endorse or promote products derived from th
+      +                          is
+    42                           ;        software without specific prior written permission.
+    43                           ; 
+    44                           ; THIS SOFTWARE IS PROVIDED BY MICROCHIP "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+    45                           ; INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS F
+      +                          OR
+    46                           ; PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL MICROCHIP BE LIABLE FOR ANY DIRECT, INDIREC
+      +                          T,
+    47                           ; INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING BUT NOT LIMITED TO
+    48                           ; PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS
+    49                           ; INTERRUPTION) HOWSOEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, ST
+      +                          RICT
+    50                           ; LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE U
+      +                          SE OF
+    51                           ; THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    52                           ; 
+    53                           ; 
+    54                           ; Code-generator required, PIC18F4550 Definitions
+    55                           ; 
+    56                           ; SFR Addresses
+    57  0000                     _RCREG	set	4014
+    58  0000                     _RCSTAbits	set	4011
+    59  0000                     _TXREG	set	4013
+    60  0000                     _TXSTAbits	set	4012
+    61  0000                     _RCSTA	set	4011
+    62  0000                     _TXSTA	set	4012
+    63  0000                     _SPBRG	set	4015
+    64  0000                     _ADRESL	set	4035
+    65  0000                     _ADRESH	set	4036
+    66  0000                     _ADCON0bits	set	4034
+    67  0000                     _ADCON2bits	set	4032
+    68  0000                     _ADCON1	set	4033
+    69  0000                     _PORTCbits	set	3970
+    70  0000                     _LATCbits	set	3979
+    71  0000                     _TRISCbits	set	3988
+    72  0000                     _LATBbits	set	3978
+    73  0000                     _LATB	set	3978
+    74  0000                     _TRISB	set	3987
+    75  0000                     _OSCCON	set	4051
+    76  0000                     _SSPBUF	set	4041
+    77  0000                     _SSPCON2bits	set	4037
+    78  0000                     _SSPSTAT	set	4039
+    79  0000                     _SSPCON2	set	4037
+    80  0000                     _SSPADD	set	4040
+    81  0000                     _SSPCON1bits	set	4038
+    82  0000                     _SSPSTATbits	set	4039
+    83  0000                     _TRISBbits	set	3987
+    84  0000                     _CREN	set	32092
+    85  0000                     _RCIF	set	31989
+    86  0000                     _RCIE	set	31981
+    87                           
+    88                           ; #config settings
+    89                           
+    90                           	psect	cinit
+    91  006F6E                     __pcinit:
+    92                           	callstack 0
+    93  006F6E                     start_initialization:
+    94                           	callstack 0
+    95  006F6E                     __initialization:
+    96                           	callstack 0
+    97                           
+    98                           ; Clear objects allocated to BANK0 (38 bytes)
+    99  006F6E  EE00  F060         	lfsr	0,__pbssBANK0
+   100  006F72  0E26               	movlw	38
+   101  006F74                     clear_0:
+   102  006F74  6AEE               	clrf	postinc0,c
+   103  006F76  06E8               	decf	wreg,f,c
+   104  006F78  E1FD               	bnz	clear_0
+   105                           
+   106                           ; Clear objects allocated to COMRAM (1 bytes)
+   107  006F7A  6A5F               	clrf	__pbssCOMRAM& (0+255),c
+   108  006F7C                     end_of_initialization:
+   109                           	callstack 0
+   110  006F7C                     __end_of__initialization:
+   111                           	callstack 0
+   112  006F7C  0E00               	movlw	low (__Lmediumconst shr (0+16))
+   113  006F7E  6EF8               	movwf	tblptru,c
+   114  006F80  0100               	movlb	0
+   115  006F82  EFD7  F037         	goto	_main	;jump to C main() function
+   116                           
+   117                           	psect	bssCOMRAM
+   118  00005F                     __pbssCOMRAM:
+   119                           	callstack 0
+   120  00005F                     _check:
+   121                           	callstack 0
+   122  00005F                     	ds	1
+   123                           
+   124                           	psect	bssBANK0
+   125  000060                     __pbssBANK0:
+   126                           	callstack 0
+   127  000060                     _bufSend:
+   128                           	callstack 0
+   129  000060                     	ds	16
+   130  000070                     _buffer:
+   131                           	callstack 0
+   132  000070                     	ds	16
+   133  000080                     _gas:
+   134                           	callstack 0
+   135  000080                     	ds	4
+   136  000084                     _hum:
+   137                           	callstack 0
+   138  000084                     	ds	1
+   139  000085                     _temp:
+   140                           	callstack 0
+   141  000085                     	ds	1
+   142                           
+   143                           	psect	cstackBANK0
+   144  000086                     __pcstackBANK0:
+   145                           	callstack 0
+   146  000086                     ??_main:
+   147                           
+   148                           ; 1 bytes @ 0x0
+   149  000086                     	ds	2
+   150                           
+   151                           	psect	cstackCOMRAM
+   152  000001                     __pcstackCOMRAM:
+   153                           	callstack 0
+   154  000001                     ?___xxtofl:
+   155                           	callstack 0
+   156  000001                     ADC_Init@Fosc:
+   157                           	callstack 0
+   158  000001                     ___xxtofl@val:
+   159                           	callstack 0
+   160                           
+   161                           ; 4 bytes @ 0x0
+   162  000001                     	ds	1
+   163  000002                     ??_ADC_Init:
+   164                           
+   165                           ; 1 bytes @ 0x1
+   166  000002                     	ds	1
+   167  000003                     ADC_Init@Tad:
+   168                           	callstack 0
+   169                           
+   170                           ; 1 bytes @ 0x2
+   171  000003                     	ds	2
+   172  000005                     ??___xxtofl:
+   173                           
+   174                           ; 1 bytes @ 0x4
+   175  000005                     	ds	4
+   176  000009                     ___xxtofl@sign:
+   177                           	callstack 0
+   178                           
+   179                           ; 1 bytes @ 0x8
+   180  000009                     	ds	1
+   181  00000A                     ___xxtofl@exp:
+   182                           	callstack 0
+   183                           
+   184                           ; 1 bytes @ 0x9
+   185  00000A                     	ds	1
+   186  00000B                     ___xxtofl@arg:
+   187                           	callstack 0
+   188                           
+   189                           ; 4 bytes @ 0xA
+   190  00000B                     	ds	4
+   191  00000F                     ?___flmul:
+   192                           	callstack 0
+   193  00000F                     ___flmul@b:
+   194                           	callstack 0
+   195                           
+   196                           ; 4 bytes @ 0xE
+   197  00000F                     	ds	4
+   198  000013                     ___flmul@a:
+   199                           	callstack 0
+   200                           
+   201                           ; 4 bytes @ 0x12
+   202  000013                     	ds	4
+   203  000017                     ??___flmul:
+   204                           
+   205                           ; 1 bytes @ 0x16
+   206  000017                     	ds	4
+   207  00001B                     ___flmul@sign:
+   208                           	callstack 0
+   209                           
+   210                           ; 1 bytes @ 0x1A
+   211  00001B                     	ds	1
+   212  00001C                     ___flmul@grs:
+   213                           	callstack 0
+   214                           
+   215                           ; 4 bytes @ 0x1B
+   216  00001C                     	ds	4
+   217  000020                     ___flmul@aexp:
+   218                           	callstack 0
+   219                           
+   220                           ; 1 bytes @ 0x1F
+   221  000020                     	ds	1
+   222  000021                     ___flmul@bexp:
+   223                           	callstack 0
+   224                           
+   225                           ; 1 bytes @ 0x20
+   226  000021                     	ds	1
+   227  000022                     ___flmul@prod:
+   228                           	callstack 0
+   229                           
+   230                           ; 4 bytes @ 0x21
+   231  000022                     	ds	4
+   232  000026                     ___flmul@temp:
+   233                           	callstack 0
+   234                           
+   235                           ; 2 bytes @ 0x25
+   236  000026                     	ds	2
+   237  000028                     ?___fldiv:
+   238                           	callstack 0
+   239  000028                     ___fldiv@b:
+   240                           	callstack 0
+   241                           
+   242                           ; 4 bytes @ 0x27
+   243  000028                     	ds	4
+   244  00002C                     ___fldiv@a:
+   245                           	callstack 0
+   246                           
+   247                           ; 4 bytes @ 0x2B
+   248  00002C                     	ds	4
+   249  000030                     ??___fldiv:
+   250                           
+   251                           ; 1 bytes @ 0x2F
+   252  000030                     	ds	4
+   253  000034                     ___fldiv@rem:
+   254                           	callstack 0
+   255                           
+   256                           ; 4 bytes @ 0x33
+   257  000034                     	ds	4
+   258  000038                     ___fldiv@sign:
+   259                           	callstack 0
+   260                           
+   261                           ; 1 bytes @ 0x37
+   262  000038                     	ds	1
+   263  000039                     ___fldiv@new_exp:
+   264                           	callstack 0
+   265                           
+   266                           ; 2 bytes @ 0x38
+   267  000039                     	ds	2
+   268  00003B                     ___fldiv@grs:
+   269                           	callstack 0
+   270                           
+   271                           ; 4 bytes @ 0x3A
+   272  00003B                     	ds	4
+   273  00003F                     ___fldiv@bexp:
+   274                           	callstack 0
+   275                           
+   276                           ; 1 bytes @ 0x3E
+   277  00003F                     	ds	1
+   278  000040                     ___fldiv@aexp:
+   279                           	callstack 0
+   280                           
+   281                           ; 1 bytes @ 0x3F
+   282  000040                     	ds	1
+   283  000041                     ?___fladd:
+   284                           	callstack 0
+   285  000041                     ___fladd@b:
+   286                           	callstack 0
+   287                           
+   288                           ; 4 bytes @ 0x40
+   289  000041                     	ds	4
+   290  000045                     ___fladd@a:
+   291                           	callstack 0
+   292                           
+   293                           ; 4 bytes @ 0x44
+   294  000045                     	ds	4
+   295  000049                     ??___fladd:
+   296                           
+   297                           ; 1 bytes @ 0x48
+   298  000049                     	ds	4
+   299  00004D                     ___fladd@signs:
+   300                           	callstack 0
+   301                           
+   302                           ; 1 bytes @ 0x4C
+   303  00004D                     	ds	1
+   304  00004E                     ___fladd@aexp:
+   305                           	callstack 0
+   306                           
+   307                           ; 1 bytes @ 0x4D
+   308  00004E                     	ds	1
+   309  00004F                     ___fladd@bexp:
+   310                           	callstack 0
+   311                           
+   312                           ; 1 bytes @ 0x4E
+   313  00004F                     	ds	1
+   314  000050                     ___fladd@grs:
+   315                           	callstack 0
+   316                           
+   317                           ; 1 bytes @ 0x4F
+   318  000050                     	ds	1
+   319  000051                     ?___fltol:
+   320                           	callstack 0
+   321  000051                     ___fltol@f1:
+   322                           	callstack 0
+   323                           
+   324                           ; 4 bytes @ 0x50
+   325  000051                     	ds	4
+   326  000055                     ??___fltol:
+   327                           
+   328                           ; 1 bytes @ 0x54
+   329  000055                     	ds	4
+   330  000059                     ___fltol@sign1:
+   331                           	callstack 0
+   332                           
+   333                           ; 1 bytes @ 0x58
+   334  000059                     	ds	1
+   335  00005A                     ___fltol@exp1:
+   336                           	callstack 0
+   337                           
+   338                           ; 1 bytes @ 0x59
+   339  00005A                     	ds	1
+   340  00005B                     UART_Init@BAUDRATE:
+   341                           	callstack 0
+   342                           
+   343                           ; 4 bytes @ 0x5A
+   344  00005B                     	ds	4
+   345  00005F                     
+   346                           ; 1 bytes @ 0x5E
+   347 ;;
+   348 ;;Main: autosize = 0, tempsize = 2, incstack = 0, save=0
+   349 ;;
+   350 ;; *************** function _main *****************
+   351 ;; Defined at:
+   352 ;;		line 26 in file "main.c"
+   353 ;; Parameters:    Size  Location     Type
+   354 ;;		None
+   355 ;; Auto vars:     Size  Location     Type
+   356 ;;		None
+   357 ;; Return value:  Size  Location     Type
+   358 ;;                  1    wreg      void 
+   359 ;; Registers used:
+   360 ;;		wreg, status,2, status,0, prodl, prodh, cstack
+   361 ;; Tracked objects:
+   362 ;;		On entry : 0/0
+   363 ;;		On exit  : 0/0
+   364 ;;		Unchanged: 0/0
+   365 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   366 ;;      Params:         0       0       0       0       0       0       0       0       0
+   367 ;;      Locals:         0       0       0       0       0       0       0       0       0
+   368 ;;      Temps:          0       2       0       0       0       0       0       0       0
+   369 ;;      Totals:         0       2       0       0       0       0       0       0       0
+   370 ;;Total ram usage:        2 bytes
+   371 ;; Hardware stack levels required when called:    2
+   372 ;; This function calls:
+   373 ;;		_ADC_Init
+   374 ;;		_UART_Init
+   375 ;; This function is called by:
+   376 ;;		Startup code after reset
+   377 ;; This function uses a non-reentrant model
+   378 ;;
+   379                           
+   380                           	psect	text0
+   381  006FAE                     __ptext0:
+   382                           	callstack 0
+   383  006FAE                     _main:
+   384                           	callstack 29
+   385  006FAE                     
+   386                           ;main.c: 28:     OSCCON = 0x72;
+   387  006FAE  0E72               	movlw	114
+   388  006FB0  6ED3               	movwf	211,c	;volatile
+   389                           
+   390                           ;main.c: 29:     TRISB=0;
+   391  006FB2  0E00               	movlw	0
+   392  006FB4  6E93               	movwf	147,c	;volatile
+   393                           
+   394                           ;main.c: 30:     LATB=0;
+   395  006FB6  0E00               	movlw	0
+   396  006FB8  6E8A               	movwf	138,c	;volatile
+   397  006FBA                     
+   398                           ;main.c: 32:     UART_Init(9600);
+   399  006FBA  0E80               	movlw	128
+   400  006FBC  6E5B               	movwf	UART_Init@BAUDRATE^0,c
+   401  006FBE  0E25               	movlw	37
+   402  006FC0  6E5C               	movwf	(UART_Init@BAUDRATE+1)^0,c
+   403  006FC2  0E00               	movlw	0
+   404  006FC4  6E5D               	movwf	(UART_Init@BAUDRATE+2)^0,c
+   405  006FC6  0E00               	movlw	0
+   406  006FC8  6E5E               	movwf	(UART_Init@BAUDRATE+3)^0,c
+   407  006FCA  EC0C  F038         	call	_UART_Init	;wreg free
+   408  006FCE                     
+   409                           ;main.c: 33:     ADC_Init(4,4);
+   410  006FCE  0E04               	movlw	4
+   411  006FD0  6E01               	movwf	ADC_Init@Fosc^0,c
+   412  006FD2  0E04               	movlw	4
+   413  006FD4  ECC3  F037         	call	_ADC_Init
+   414  006FD8                     l2713:
+   415                           
+   416                           ;main.c: 37:         LATBbits.LATB3=1;
+   417  006FD8  868A               	bsf	138,3,c	;volatile
+   418  006FDA                     
+   419                           ;main.c: 38:         _delay((unsigned long)((500)*(8000000L/4000.0)));
+   420  006FDA  0E06               	movlw	6
+   421  006FDC  0100               	movlb	0	; () banked
+   422  006FDE  6F87               	movwf	(??_main+1)& (0+255),b
+   423  006FE0  0E13               	movlw	19
+   424  006FE2  6F86               	movwf	??_main& (0+255),b
+   425  006FE4  0EAD               	movlw	173
+   426  006FE6                     u2217:
+   427  006FE6  2EE8               	decfsz	wreg,f,c
+   428  006FE8  D7FE               	bra	u2217
+   429  006FEA  2F86               	decfsz	??_main& (0+255),f,b
+   430  006FEC  D7FC               	bra	u2217
+   431  006FEE  2F87               	decfsz	(??_main+1)& (0+255),f,b
+   432  006FF0  D7FA               	bra	u2217
+   433  006FF2  D000               	nop2	
+   434  006FF4                     
+   435                           ;main.c: 39:         LATBbits.LATB3=0;
+   436  006FF4  968A               	bcf	138,3,c	;volatile
+   437  006FF6                     
+   438                           ;main.c: 40:         _delay((unsigned long)((500)*(8000000L/4000.0)));
+   439  006FF6  0E06               	movlw	6
+   440  006FF8  0100               	movlb	0	; () banked
+   441  006FFA  6F87               	movwf	(??_main+1)& (0+255),b
+   442  006FFC  0E13               	movlw	19
+   443  006FFE  6F86               	movwf	??_main& (0+255),b
+   444  007000  0EAD               	movlw	173
+   445  007002                     u2227:
+   446  007002  2EE8               	decfsz	wreg,f,c
+   447  007004  D7FE               	bra	u2227
+   448  007006  2F86               	decfsz	??_main& (0+255),f,b
+   449  007008  D7FC               	bra	u2227
+   450  00700A  2F87               	decfsz	(??_main+1)& (0+255),f,b
+   451  00700C  D7FA               	bra	u2227
+   452  00700E  D000               	nop2	
+   453  007010  EFEC  F037         	goto	l2713
+   454  007014  EF00  F000         	goto	start
+   455  007018                     __end_of_main:
+   456                           	callstack 0
+   457                           
+   458 ;; *************** function _UART_Init *****************
+   459 ;; Defined at:
+   460 ;;		line 5 in file "UART.c"
+   461 ;; Parameters:    Size  Location     Type
+   462 ;;  BAUDRATE        4   90[COMRAM] long 
+   463 ;; Auto vars:     Size  Location     Type
+   464 ;;		None
+   465 ;; Return value:  Size  Location     Type
+   466 ;;                  1    wreg      void 
+   467 ;; Registers used:
+   468 ;;		wreg, status,2, status,0, prodl, prodh, cstack
+   469 ;; Tracked objects:
+   470 ;;		On entry : 0/0
+   471 ;;		On exit  : 0/0
+   472 ;;		Unchanged: 0/0
+   473 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   474 ;;      Params:         4       0       0       0       0       0       0       0       0
+   475 ;;      Locals:         0       0       0       0       0       0       0       0       0
+   476 ;;      Temps:          0       0       0       0       0       0       0       0       0
+   477 ;;      Totals:         4       0       0       0       0       0       0       0       0
+   478 ;;Total ram usage:        4 bytes
+   479 ;; Hardware stack levels used:    1
+   480 ;; Hardware stack levels required when called:    1
+   481 ;; This function calls:
+   482 ;;		___fladd
+   483 ;;		___fldiv
+   484 ;;		___flmul
+   485 ;;		___fltol
+   486 ;;		___xxtofl
+   487 ;; This function is called by:
+   488 ;;		_main
+   489 ;; This function uses a non-reentrant model
+   490 ;;
+   491                           
+   492                           	psect	text1
+   493  007018                     __ptext1:
+   494                           	callstack 0
+   495  007018                     _UART_Init:
+   496                           	callstack 29
+   497  007018                     
+   498                           ;UART.c: 6:     TRISCbits.RC6 = 0;
+   499  007018  9C94               	bcf	148,6,c	;volatile
+   500                           
+   501                           ;UART.c: 7:     TRISCbits.RC7 = 1;
+   502  00701A  8E94               	bsf	148,7,c	;volatile
+   503  00701C                     
+   504                           ;UART.c: 13:         SPBRG = (unsigned char)((8000000L/(64.0*BAUDRATE))-1);
+   505  00701C  0E00               	movlw	0
+   506  00701E  6E45               	movwf	___fladd@a^0,c
+   507  007020  0E00               	movlw	0
+   508  007022  6E46               	movwf	(___fladd@a+1)^0,c
+   509  007024  0E80               	movlw	128
+   510  007026  6E47               	movwf	(___fladd@a+2)^0,c
+   511  007028  0EBF               	movlw	191
+   512  00702A  6E48               	movwf	(___fladd@a+3)^0,c
+   513  00702C  0E00               	movlw	0
+   514  00702E  6E13               	movwf	___flmul@a^0,c
+   515  007030  0E00               	movlw	0
+   516  007032  6E14               	movwf	(___flmul@a+1)^0,c
+   517  007034  0E80               	movlw	128
+   518  007036  6E15               	movwf	(___flmul@a+2)^0,c
+   519  007038  0E42               	movlw	66
+   520  00703A  6E16               	movwf	(___flmul@a+3)^0,c
+   521  00703C  C05B  F001         	movff	UART_Init@BAUDRATE,___xxtofl@val
+   522  007040  C05C  F002         	movff	UART_Init@BAUDRATE+1,___xxtofl@val+1
+   523  007044  C05D  F003         	movff	UART_Init@BAUDRATE+2,___xxtofl@val+2
+   524  007048  C05E  F004         	movff	UART_Init@BAUDRATE+3,___xxtofl@val+3
+   525  00704C  0E01               	movlw	1
+   526  00704E  ECE4  F038         	call	___xxtofl
+   527  007052  C001  F00F         	movff	?___xxtofl,___flmul@b
+   528  007056  C002  F010         	movff	?___xxtofl+1,___flmul@b+1
+   529  00705A  C003  F011         	movff	?___xxtofl+2,___flmul@b+2
+   530  00705E  C004  F012         	movff	?___xxtofl+3,___flmul@b+3
+   531  007062  EC8B  F03B         	call	___flmul	;wreg free
+   532  007066  C00F  F02C         	movff	?___flmul,___fldiv@a
+   533  00706A  C010  F02D         	movff	?___flmul+1,___fldiv@a+1
+   534  00706E  C011  F02E         	movff	?___flmul+2,___fldiv@a+2
+   535  007072  C012  F02F         	movff	?___flmul+3,___fldiv@a+3
+   536  007076  0E00               	movlw	0
+   537  007078  6E28               	movwf	___fldiv@b^0,c
+   538  00707A  0E24               	movlw	36
+   539  00707C  6E29               	movwf	(___fldiv@b+1)^0,c
+   540  00707E  0EF4               	movlw	244
+   541  007080  6E2A               	movwf	(___fldiv@b+2)^0,c
+   542  007082  0E4A               	movlw	74
+   543  007084  6E2B               	movwf	(___fldiv@b+3)^0,c
+   544  007086  ECBE  F039         	call	___fldiv	;wreg free
+   545  00708A  C028  F041         	movff	?___fldiv,___fladd@b
+   546  00708E  C029  F042         	movff	?___fldiv+1,___fladd@b+1
+   547  007092  C02A  F043         	movff	?___fldiv+2,___fladd@b+2
+   548  007096  C02B  F044         	movff	?___fldiv+3,___fladd@b+3
+   549  00709A  ECA0  F03D         	call	___fladd	;wreg free
+   550  00709E  C041  F051         	movff	?___fladd,___fltol@f1
+   551  0070A2  C042  F052         	movff	?___fladd+1,___fltol@f1+1
+   552  0070A6  C043  F053         	movff	?___fladd+2,___fltol@f1+2
+   553  0070AA  C044  F054         	movff	?___fladd+3,___fltol@f1+3
+   554  0070AE  EC61  F038         	call	___fltol	;wreg free
+   555  0070B2  5051               	movf	?___fltol^0,w,c
+   556  0070B4  6EAF               	movwf	175,c	;volatile
+   557  0070B6                     
+   558                           ;UART.c: 14:         TXSTA = 0x20;}
+   559  0070B6  0E20               	movlw	32
+   560  0070B8  6EAC               	movwf	172,c	;volatile
+   561  0070BA                     
+   562                           ;UART.c: 16:     RCSTA = 0x90;
+   563  0070BA  0E90               	movlw	144
+   564  0070BC  6EAB               	movwf	171,c	;volatile
+   565  0070BE                     
+   566                           ;UART.c: 17:     RCIE = 1;
+   567  0070BE  8A9D               	bsf	3997,5,c	;volatile
+   568  0070C0  0012               	return		;funcret
+   569  0070C2                     __end_of_UART_Init:
+   570                           	callstack 0
+   571                           
+   572 ;; *************** function ___xxtofl *****************
+   573 ;; Defined at:
+   574 ;;		line 10 in file "C:\Program Files\Microchip\xc8\v2.31\pic\sources\c99\common\xxtofl.c"
+   575 ;; Parameters:    Size  Location     Type
+   576 ;;  sign            1    wreg     unsigned char 
+   577 ;;  val             4    0[COMRAM] long 
+   578 ;; Auto vars:     Size  Location     Type
+   579 ;;  sign            1    8[COMRAM] unsigned char 
+   580 ;;  arg             4   10[COMRAM] unsigned long 
+   581 ;;  exp             1    9[COMRAM] unsigned char 
+   582 ;; Return value:  Size  Location     Type
+   583 ;;                  4    0[COMRAM] unsigned char 
+   584 ;; Registers used:
+   585 ;;		wreg, status,2, status,0
+   586 ;; Tracked objects:
+   587 ;;		On entry : 0/0
+   588 ;;		On exit  : 0/0
+   589 ;;		Unchanged: 0/0
+   590 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   591 ;;      Params:         4       0       0       0       0       0       0       0       0
+   592 ;;      Locals:         6       0       0       0       0       0       0       0       0
+   593 ;;      Temps:          4       0       0       0       0       0       0       0       0
+   594 ;;      Totals:        14       0       0       0       0       0       0       0       0
+   595 ;;Total ram usage:       14 bytes
+   596 ;; Hardware stack levels used:    1
+   597 ;; This function calls:
+   598 ;;		Nothing
+   599 ;; This function is called by:
+   600 ;;		_UART_Init
+   601 ;;		_I2C_Master_Init
+   602 ;; This function uses a non-reentrant model
+   603 ;;
+   604                           
+   605                           	psect	text2
+   606  0071C8                     __ptext2:
+   607                           	callstack 0
+   608  0071C8                     ___xxtofl:
+   609                           	callstack 29
+   610                           
+   611                           ;incstack = 0
+   612                           ;___xxtofl@sign stored from wreg
+   613  0071C8  6E09               	movwf	___xxtofl@sign^0,c
+   614  0071CA  5009               	movf	___xxtofl@sign^0,w,c
+   615  0071CC  B4D8               	btfsc	status,2,c
+   616  0071CE  EFEB  F038         	goto	u2111
+   617  0071D2  EFED  F038         	goto	u2110
+   618  0071D6                     u2111:
+   619  0071D6  EF0F  F039         	goto	l899
+   620  0071DA                     u2110:
+   621  0071DA  BE04               	btfsc	(___xxtofl@val+3)^0,7,c
+   622  0071DC  EFF4  F038         	goto	u2120
+   623  0071E0  EFF2  F038         	goto	u2121
+   624  0071E4                     u2121:
+   625  0071E4  EF0F  F039         	goto	l899
+   626  0071E8                     u2120:
+   627  0071E8  C001  F005         	movff	___xxtofl@val,??___xxtofl
+   628  0071EC  C002  F006         	movff	___xxtofl@val+1,??___xxtofl+1
+   629  0071F0  C003  F007         	movff	___xxtofl@val+2,??___xxtofl+2
+   630  0071F4  C004  F008         	movff	___xxtofl@val+3,??___xxtofl+3
+   631  0071F8  1E05               	comf	??___xxtofl^0,f,c
+   632  0071FA  1E06               	comf	(??___xxtofl+1)^0,f,c
+   633  0071FC  1E07               	comf	(??___xxtofl+2)^0,f,c
+   634  0071FE  1E08               	comf	(??___xxtofl+3)^0,f,c
+   635  007200  2A05               	incf	??___xxtofl^0,f,c
+   636  007202  0E00               	movlw	0
+   637  007204  2206               	addwfc	(??___xxtofl+1)^0,f,c
+   638  007206  2207               	addwfc	(??___xxtofl+2)^0,f,c
+   639  007208  2208               	addwfc	(??___xxtofl+3)^0,f,c
+   640  00720A  C005  F00B         	movff	??___xxtofl,___xxtofl@arg
+   641  00720E  C006  F00C         	movff	??___xxtofl+1,___xxtofl@arg+1
+   642  007212  C007  F00D         	movff	??___xxtofl+2,___xxtofl@arg+2
+   643  007216  C008  F00E         	movff	??___xxtofl+3,___xxtofl@arg+3
+   644  00721A  EF17  F039         	goto	l2461
+   645  00721E                     l899:
+   646  00721E  C001  F00B         	movff	___xxtofl@val,___xxtofl@arg
+   647  007222  C002  F00C         	movff	___xxtofl@val+1,___xxtofl@arg+1
+   648  007226  C003  F00D         	movff	___xxtofl@val+2,___xxtofl@arg+2
+   649  00722A  C004  F00E         	movff	___xxtofl@val+3,___xxtofl@arg+3
+   650  00722E                     l2461:
+   651  00722E  5001               	movf	___xxtofl@val^0,w,c
+   652  007230  1002               	iorwf	(___xxtofl@val+1)^0,w,c
+   653  007232  1003               	iorwf	(___xxtofl@val+2)^0,w,c
+   654  007234  1004               	iorwf	(___xxtofl@val+3)^0,w,c
+   655  007236  A4D8               	btfss	status,2,c
+   656  007238  EF20  F039         	goto	u2131
+   657  00723C  EF22  F039         	goto	u2130
+   658  007240                     u2131:
+   659  007240  EF2C  F039         	goto	l2467
+   660  007244                     u2130:
+   661  007244  0E00               	movlw	0
+   662  007246  6E01               	movwf	?___xxtofl^0,c
+   663  007248  0E00               	movlw	0
+   664  00724A  6E02               	movwf	(?___xxtofl+1)^0,c
+   665  00724C  0E00               	movlw	0
+   666  00724E  6E03               	movwf	(?___xxtofl+2)^0,c
+   667  007250  0E00               	movlw	0
+   668  007252  6E04               	movwf	(?___xxtofl+3)^0,c
+   669  007254  EFBD  F039         	goto	l902
+   670  007258                     l2467:
+   671  007258  0E96               	movlw	150
+   672  00725A  6E0A               	movwf	___xxtofl@exp^0,c
+   673  00725C  EF36  F039         	goto	l2471
+   674  007260                     l2469:
+   675  007260  2A0A               	incf	___xxtofl@exp^0,f,c
+   676  007262  90D8               	bcf	status,0,c
+   677  007264  320E               	rrcf	(___xxtofl@arg+3)^0,f,c
+   678  007266  320D               	rrcf	(___xxtofl@arg+2)^0,f,c
+   679  007268  320C               	rrcf	(___xxtofl@arg+1)^0,f,c
+   680  00726A  320B               	rrcf	___xxtofl@arg^0,f,c
+   681  00726C                     l2471:
+   682  00726C  0E00               	movlw	0
+   683  00726E  140B               	andwf	___xxtofl@arg^0,w,c
+   684  007270  6E05               	movwf	??___xxtofl^0,c
+   685  007272  0E00               	movlw	0
+   686  007274  140C               	andwf	(___xxtofl@arg+1)^0,w,c
+   687  007276  6E06               	movwf	(??___xxtofl+1)^0,c
+   688  007278  0E00               	movlw	0
+   689  00727A  140D               	andwf	(___xxtofl@arg+2)^0,w,c
+   690  00727C  6E07               	movwf	(??___xxtofl+2)^0,c
+   691  00727E  0EFE               	movlw	254
+   692  007280  140E               	andwf	(___xxtofl@arg+3)^0,w,c
+   693  007282  6E08               	movwf	(??___xxtofl+3)^0,c
+   694  007284  5005               	movf	??___xxtofl^0,w,c
+   695  007286  1006               	iorwf	(??___xxtofl+1)^0,w,c
+   696  007288  1007               	iorwf	(??___xxtofl+2)^0,w,c
+   697  00728A  1008               	iorwf	(??___xxtofl+3)^0,w,c
+   698  00728C  A4D8               	btfss	status,2,c
+   699  00728E  EF4B  F039         	goto	u2141
+   700  007292  EF4D  F039         	goto	u2140
+   701  007296                     u2141:
+   702  007296  EF30  F039         	goto	l2469
+   703  00729A                     u2140:
+   704  00729A  EF5B  F039         	goto	l906
+   705  00729E                     l2473:
+   706  00729E  2A0A               	incf	___xxtofl@exp^0,f,c
+   707  0072A0  0E01               	movlw	1
+   708  0072A2  260B               	addwf	___xxtofl@arg^0,f,c
+   709  0072A4  0E00               	movlw	0
+   710  0072A6  220C               	addwfc	(___xxtofl@arg+1)^0,f,c
+   711  0072A8  220D               	addwfc	(___xxtofl@arg+2)^0,f,c
+   712  0072AA  220E               	addwfc	(___xxtofl@arg+3)^0,f,c
+   713  0072AC  90D8               	bcf	status,0,c
+   714  0072AE  320E               	rrcf	(___xxtofl@arg+3)^0,f,c
+   715  0072B0  320D               	rrcf	(___xxtofl@arg+2)^0,f,c
+   716  0072B2  320C               	rrcf	(___xxtofl@arg+1)^0,f,c
+   717  0072B4  320B               	rrcf	___xxtofl@arg^0,f,c
+   718  0072B6                     l906:
+   719  0072B6  0E00               	movlw	0
+   720  0072B8  140B               	andwf	___xxtofl@arg^0,w,c
+   721  0072BA  6E05               	movwf	??___xxtofl^0,c
+   722  0072BC  0E00               	movlw	0
+   723  0072BE  140C               	andwf	(___xxtofl@arg+1)^0,w,c
+   724  0072C0  6E06               	movwf	(??___xxtofl+1)^0,c
+   725  0072C2  0E00               	movlw	0
+   726  0072C4  140D               	andwf	(___xxtofl@arg+2)^0,w,c
+   727  0072C6  6E07               	movwf	(??___xxtofl+2)^0,c
+   728  0072C8  0EFF               	movlw	255
+   729  0072CA  140E               	andwf	(___xxtofl@arg+3)^0,w,c
+   730  0072CC  6E08               	movwf	(??___xxtofl+3)^0,c
+   731  0072CE  5005               	movf	??___xxtofl^0,w,c
+   732  0072D0  1006               	iorwf	(??___xxtofl+1)^0,w,c
+   733  0072D2  1007               	iorwf	(??___xxtofl+2)^0,w,c
+   734  0072D4  1008               	iorwf	(??___xxtofl+3)^0,w,c
+   735  0072D6  A4D8               	btfss	status,2,c
+   736  0072D8  EF70  F039         	goto	u2151
+   737  0072DC  EF72  F039         	goto	u2150
+   738  0072E0                     u2151:
+   739  0072E0  EF4F  F039         	goto	l2473
+   740  0072E4                     u2150:
+   741  0072E4  EF7A  F039         	goto	l2481
+   742  0072E8                     l2479:
+   743  0072E8  060A               	decf	___xxtofl@exp^0,f,c
+   744  0072EA  90D8               	bcf	status,0,c
+   745  0072EC  360B               	rlcf	___xxtofl@arg^0,f,c
+   746  0072EE  360C               	rlcf	(___xxtofl@arg+1)^0,f,c
+   747  0072F0  360D               	rlcf	(___xxtofl@arg+2)^0,f,c
+   748  0072F2  360E               	rlcf	(___xxtofl@arg+3)^0,f,c
+   749  0072F4                     l2481:
+   750  0072F4  BE0D               	btfsc	(___xxtofl@arg+2)^0,7,c
+   751  0072F6  EF7F  F039         	goto	u2161
+   752  0072FA  EF81  F039         	goto	u2160
+   753  0072FE                     u2161:
+   754  0072FE  EF89  F039         	goto	l913
+   755  007302                     u2160:
+   756  007302  0E02               	movlw	2
+   757  007304  600A               	cpfslt	___xxtofl@exp^0,c
+   758  007306  EF87  F039         	goto	u2171
+   759  00730A  EF89  F039         	goto	u2170
+   760  00730E                     u2171:
+   761  00730E  EF74  F039         	goto	l2479
+   762  007312                     u2170:
+   763  007312                     l913:
+   764  007312  B00A               	btfsc	___xxtofl@exp^0,0,c
+   765  007314  EF8E  F039         	goto	u2181
+   766  007318  EF90  F039         	goto	u2180
+   767  00731C                     u2181:
+   768  00731C  EF91  F039         	goto	l2487
+   769  007320                     u2180:
+   770  007320  9E0D               	bcf	(___xxtofl@arg+2)^0,7,c
+   771  007322                     l2487:
+   772  007322  90D8               	bcf	status,0,c
+   773  007324  320A               	rrcf	___xxtofl@exp^0,f,c
+   774  007326  C00A  F005         	movff	___xxtofl@exp,??___xxtofl
+   775  00732A  6A06               	clrf	(??___xxtofl+1)^0,c
+   776  00732C  6A07               	clrf	(??___xxtofl+2)^0,c
+   777  00732E  6A08               	clrf	(??___xxtofl+3)^0,c
+   778  007330  C005  F008         	movff	??___xxtofl,??___xxtofl+3
+   779  007334  6A07               	clrf	(??___xxtofl+2)^0,c
+   780  007336  6A06               	clrf	(??___xxtofl+1)^0,c
+   781  007338  6A05               	clrf	??___xxtofl^0,c
+   782  00733A  5005               	movf	??___xxtofl^0,w,c
+   783  00733C  120B               	iorwf	___xxtofl@arg^0,f,c
+   784  00733E  5006               	movf	(??___xxtofl+1)^0,w,c
+   785  007340  120C               	iorwf	(___xxtofl@arg+1)^0,f,c
+   786  007342  5007               	movf	(??___xxtofl+2)^0,w,c
+   787  007344  120D               	iorwf	(___xxtofl@arg+2)^0,f,c
+   788  007346  5008               	movf	(??___xxtofl+3)^0,w,c
+   789  007348  120E               	iorwf	(___xxtofl@arg+3)^0,f,c
+   790  00734A  5009               	movf	___xxtofl@sign^0,w,c
+   791  00734C  B4D8               	btfsc	status,2,c
+   792  00734E  EFAB  F039         	goto	u2191
+   793  007352  EFAD  F039         	goto	u2190
+   794  007356                     u2191:
+   795  007356  EFB5  F039         	goto	l2497
+   796  00735A                     u2190:
+   797  00735A  BE04               	btfsc	(___xxtofl@val+3)^0,7,c
+   798  00735C  EFB4  F039         	goto	u2200
+   799  007360  EFB2  F039         	goto	u2201
+   800  007364                     u2201:
+   801  007364  EFB5  F039         	goto	l2497
+   802  007368                     u2200:
+   803  007368  8E0E               	bsf	(___xxtofl@arg+3)^0,7,c
+   804  00736A                     l2497:
+   805  00736A  C00B  F001         	movff	___xxtofl@arg,?___xxtofl
+   806  00736E  C00C  F002         	movff	___xxtofl@arg+1,?___xxtofl+1
+   807  007372  C00D  F003         	movff	___xxtofl@arg+2,?___xxtofl+2
+   808  007376  C00E  F004         	movff	___xxtofl@arg+3,?___xxtofl+3
+   809  00737A                     l902:
+   810  00737A  0012               	return		;funcret
+   811  00737C                     __end_of___xxtofl:
+   812                           	callstack 0
+   813                           
+   814 ;; *************** function ___fltol *****************
+   815 ;; Defined at:
+   816 ;;		line 43 in file "C:\Program Files\Microchip\xc8\v2.31\pic\sources\c99\common\fltol.c"
+   817 ;; Parameters:    Size  Location     Type
+   818 ;;  f1              4   80[COMRAM] unsigned char 
+   819 ;; Auto vars:     Size  Location     Type
+   820 ;;  exp1            1   89[COMRAM] unsigned char 
+   821 ;;  sign1           1   88[COMRAM] unsigned char 
+   822 ;; Return value:  Size  Location     Type
+   823 ;;                  4   80[COMRAM] long 
+   824 ;; Registers used:
+   825 ;;		wreg, status,2, status,0
+   826 ;; Tracked objects:
+   827 ;;		On entry : 0/0
+   828 ;;		On exit  : 0/0
+   829 ;;		Unchanged: 0/0
+   830 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   831 ;;      Params:         4       0       0       0       0       0       0       0       0
+   832 ;;      Locals:         2       0       0       0       0       0       0       0       0
+   833 ;;      Temps:          4       0       0       0       0       0       0       0       0
+   834 ;;      Totals:        10       0       0       0       0       0       0       0       0
+   835 ;;Total ram usage:       10 bytes
+   836 ;; Hardware stack levels used:    1
+   837 ;; This function calls:
+   838 ;;		Nothing
+   839 ;; This function is called by:
+   840 ;;		_UART_Init
+   841 ;;		_I2C_Master_Init
+   842 ;; This function uses a non-reentrant model
+   843 ;;
+   844                           
+   845                           	psect	text3
+   846  0070C2                     __ptext3:
+   847                           	callstack 0
+   848  0070C2                     ___fltol:
+   849                           	callstack 29
+   850  0070C2  3453               	rlcf	(___fltol@f1+2)^0,w,c
+   851  0070C4  3454               	rlcf	(___fltol@f1+3)^0,w,c
+   852  0070C6  6E5A               	movwf	___fltol@exp1^0,c
+   853  0070C8  505A               	movf	___fltol@exp1^0,w,c
+   854  0070CA  A4D8               	btfss	status,2,c
+   855  0070CC  EF6A  F038         	goto	u2041
+   856  0070D0  EF6C  F038         	goto	u2040
+   857  0070D4                     u2041:
+   858  0070D4  EF76  F038         	goto	l2417
+   859  0070D8                     u2040:
+   860  0070D8                     l2413:
+   861  0070D8  0E00               	movlw	0
+   862  0070DA  6E51               	movwf	?___fltol^0,c
+   863  0070DC  0E00               	movlw	0
+   864  0070DE  6E52               	movwf	(?___fltol+1)^0,c
+   865  0070E0  0E00               	movlw	0
+   866  0070E2  6E53               	movwf	(?___fltol+2)^0,c
+   867  0070E4  0E00               	movlw	0
+   868  0070E6  6E54               	movwf	(?___fltol+3)^0,c
+   869  0070E8  EFE3  F038         	goto	l541
+   870  0070EC                     l2417:
+   871  0070EC  C051  F055         	movff	___fltol@f1,??___fltol
+   872  0070F0  C052  F056         	movff	___fltol@f1+1,??___fltol+1
+   873  0070F4  C053  F057         	movff	___fltol@f1+2,??___fltol+2
+   874  0070F8  C054  F058         	movff	___fltol@f1+3,??___fltol+3
+   875  0070FC  0E20               	movlw	32
+   876  0070FE  EF86  F038         	goto	u2050
+   877  007102                     u2055:
+   878  007102  90D8               	bcf	status,0,c
+   879  007104  3258               	rrcf	(??___fltol+3)^0,f,c
+   880  007106  3257               	rrcf	(??___fltol+2)^0,f,c
+   881  007108  3256               	rrcf	(??___fltol+1)^0,f,c
+   882  00710A  3255               	rrcf	??___fltol^0,f,c
+   883  00710C                     u2050:
+   884  00710C  2EE8               	decfsz	wreg,f,c
+   885  00710E  EF81  F038         	goto	u2055
+   886  007112  5055               	movf	??___fltol^0,w,c
+   887  007114  6E59               	movwf	___fltol@sign1^0,c
+   888  007116  8E53               	bsf	(___fltol@f1+2)^0,7,c
+   889  007118  0EFF               	movlw	255
+   890  00711A  1651               	andwf	___fltol@f1^0,f,c
+   891  00711C  0EFF               	movlw	255
+   892  00711E  1652               	andwf	(___fltol@f1+1)^0,f,c
+   893  007120  0EFF               	movlw	255
+   894  007122  1653               	andwf	(___fltol@f1+2)^0,f,c
+   895  007124  0E00               	movlw	0
+   896  007126  1654               	andwf	(___fltol@f1+3)^0,f,c
+   897  007128  0E96               	movlw	150
+   898  00712A  5E5A               	subwf	___fltol@exp1^0,f,c
+   899  00712C  BE5A               	btfsc	___fltol@exp1^0,7,c
+   900  00712E  EF9D  F038         	goto	u2060
+   901  007132  EF9B  F038         	goto	u2061
+   902  007136                     u2061:
+   903  007136  EFB3  F038         	goto	l2437
+   904  00713A                     u2060:
+   905  00713A  505A               	movf	___fltol@exp1^0,w,c
+   906  00713C  0A80               	xorlw	128
+   907  00713E  0F97               	addlw	151
+   908  007140  B0D8               	btfsc	status,0,c
+   909  007142  EFA5  F038         	goto	u2071
+   910  007146  EFA7  F038         	goto	u2070
+   911  00714A                     u2071:
+   912  00714A  EFA9  F038         	goto	l2433
+   913  00714E                     u2070:
+   914  00714E  EF6C  F038         	goto	l2413
+   915  007152                     l2433:
+   916  007152  90D8               	bcf	status,0,c
+   917  007154  3254               	rrcf	(___fltol@f1+3)^0,f,c
+   918  007156  3253               	rrcf	(___fltol@f1+2)^0,f,c
+   919  007158  3252               	rrcf	(___fltol@f1+1)^0,f,c
+   920  00715A  3251               	rrcf	___fltol@f1^0,f,c
+   921  00715C  3E5A               	incfsz	___fltol@exp1^0,f,c
+   922  00715E  EFA9  F038         	goto	l2433
+   923  007162  EFCB  F038         	goto	l2447
+   924  007166                     l2437:
+   925  007166  0E1F               	movlw	31
+   926  007168  645A               	cpfsgt	___fltol@exp1^0,c
+   927  00716A  EFB9  F038         	goto	u2081
+   928  00716E  EFBB  F038         	goto	u2080
+   929  007172                     u2081:
+   930  007172  EFC3  F038         	goto	l2445
+   931  007176                     u2080:
+   932  007176  EF6C  F038         	goto	l2413
+   933  00717A                     l2443:
+   934  00717A  90D8               	bcf	status,0,c
+   935  00717C  3651               	rlcf	___fltol@f1^0,f,c
+   936  00717E  3652               	rlcf	(___fltol@f1+1)^0,f,c
+   937  007180  3653               	rlcf	(___fltol@f1+2)^0,f,c
+   938  007182  3654               	rlcf	(___fltol@f1+3)^0,f,c
+   939  007184  065A               	decf	___fltol@exp1^0,f,c
+   940  007186                     l2445:
+   941  007186  505A               	movf	___fltol@exp1^0,w,c
+   942  007188  A4D8               	btfss	status,2,c
+   943  00718A  EFC9  F038         	goto	u2091
+   944  00718E  EFCB  F038         	goto	u2090
+   945  007192                     u2091:
+   946  007192  EFBD  F038         	goto	l2443
+   947  007196                     u2090:
+   948  007196                     l2447:
+   949  007196  5059               	movf	___fltol@sign1^0,w,c
+   950  007198  B4D8               	btfsc	status,2,c
+   951  00719A  EFD1  F038         	goto	u2101
+   952  00719E  EFD3  F038         	goto	u2100
+   953  0071A2                     u2101:
+   954  0071A2  EFDB  F038         	goto	l2451
+   955  0071A6                     u2100:
+   956  0071A6  1E54               	comf	(___fltol@f1+3)^0,f,c
+   957  0071A8  1E53               	comf	(___fltol@f1+2)^0,f,c
+   958  0071AA  1E52               	comf	(___fltol@f1+1)^0,f,c
+   959  0071AC  6C51               	negf	___fltol@f1^0,c
+   960  0071AE  0E00               	movlw	0
+   961  0071B0  2252               	addwfc	(___fltol@f1+1)^0,f,c
+   962  0071B2  2253               	addwfc	(___fltol@f1+2)^0,f,c
+   963  0071B4  2254               	addwfc	(___fltol@f1+3)^0,f,c
+   964  0071B6                     l2451:
+   965  0071B6  C051  F051         	movff	___fltol@f1,?___fltol
+   966  0071BA  C052  F052         	movff	___fltol@f1+1,?___fltol+1
+   967  0071BE  C053  F053         	movff	___fltol@f1+2,?___fltol+2
+   968  0071C2  C054  F054         	movff	___fltol@f1+3,?___fltol+3
+   969  0071C6                     l541:
+   970  0071C6  0012               	return		;funcret
+   971  0071C8                     __end_of___fltol:
+   972                           	callstack 0
+   973                           
+   974 ;; *************** function ___flmul *****************
+   975 ;; Defined at:
+   976 ;;		line 8 in file "C:\Program Files\Microchip\xc8\v2.31\pic\sources\c99\common\sprcmul.c"
+   977 ;; Parameters:    Size  Location     Type
+   978 ;;  b               4   14[COMRAM] long 
+   979 ;;  a               4   18[COMRAM] long 
+   980 ;; Auto vars:     Size  Location     Type
+   981 ;;  prod            4   33[COMRAM] struct .
+   982 ;;  grs             4   27[COMRAM] unsigned long 
+   983 ;;  temp            2   37[COMRAM] struct .
+   984 ;;  bexp            1   32[COMRAM] unsigned char 
+   985 ;;  aexp            1   31[COMRAM] unsigned char 
+   986 ;;  sign            1   26[COMRAM] unsigned char 
+   987 ;; Return value:  Size  Location     Type
+   988 ;;                  4   14[COMRAM] unsigned char 
+   989 ;; Registers used:
+   990 ;;		wreg, status,2, status,0, prodl, prodh
+   991 ;; Tracked objects:
+   992 ;;		On entry : 0/0
+   993 ;;		On exit  : 0/0
+   994 ;;		Unchanged: 0/0
+   995 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   996 ;;      Params:         8       0       0       0       0       0       0       0       0
+   997 ;;      Locals:        13       0       0       0       0       0       0       0       0
+   998 ;;      Temps:          4       0       0       0       0       0       0       0       0
+   999 ;;      Totals:        25       0       0       0       0       0       0       0       0
+  1000 ;;Total ram usage:       25 bytes
+  1001 ;; Hardware stack levels used:    1
+  1002 ;; This function calls:
+  1003 ;;		Nothing
+  1004 ;; This function is called by:
+  1005 ;;		_UART_Init
+  1006 ;;		_I2C_Master_Init
+  1007 ;;		_map
+  1008 ;; This function uses a non-reentrant model
+  1009 ;;
+  1010                           
+  1011                           	psect	text4
+  1012  007716                     __ptext4:
+  1013                           	callstack 0
+  1014  007716                     ___flmul:
+  1015                           	callstack 29
+  1016  007716  5012               	movf	(___flmul@b+3)^0,w,c
+  1017  007718  0B80               	andlw	128
+  1018  00771A  6E1B               	movwf	___flmul@sign^0,c
+  1019  00771C  5012               	movf	(___flmul@b+3)^0,w,c
+  1020  00771E  2412               	addwf	(___flmul@b+3)^0,w,c
+  1021  007720  6E21               	movwf	___flmul@bexp^0,c
+  1022  007722  AE11               	btfss	(___flmul@b+2)^0,7,c
+  1023  007724  EF96  F03B         	goto	u1851
+  1024  007728  EF98  F03B         	goto	u1850
+  1025  00772C                     u1851:
+  1026  00772C  EF99  F03B         	goto	l2287
+  1027  007730                     u1850:
+  1028  007730  8021               	bsf	___flmul@bexp^0,0,c
+  1029  007732                     l2287:
+  1030  007732  5021               	movf	___flmul@bexp^0,w,c
+  1031  007734  B4D8               	btfsc	status,2,c
+  1032  007736  EF9F  F03B         	goto	u1861
+  1033  00773A  EFA1  F03B         	goto	u1860
+  1034  00773E                     u1861:
+  1035  00773E  EFB4  F03B         	goto	l2295
+  1036  007742                     u1860:
+  1037  007742  2821               	incf	___flmul@bexp^0,w,c
+  1038  007744  A4D8               	btfss	status,2,c
+  1039  007746  EFA7  F03B         	goto	u1871
+  1040  00774A  EFA9  F03B         	goto	u1870
+  1041  00774E                     u1871:
+  1042  00774E  EFB1  F03B         	goto	l2293
+  1043  007752                     u1870:
+  1044  007752  0E00               	movlw	0
+  1045  007754  6E0F               	movwf	___flmul@b^0,c
+  1046  007756  0E00               	movlw	0
+  1047  007758  6E10               	movwf	(___flmul@b+1)^0,c
+  1048  00775A  0E00               	movlw	0
+  1049  00775C  6E11               	movwf	(___flmul@b+2)^0,c
+  1050  00775E  0E00               	movlw	0
+  1051  007760  6E12               	movwf	(___flmul@b+3)^0,c
+  1052  007762                     l2293:
+  1053  007762  8E11               	bsf	(___flmul@b+2)^0,7,c
+  1054  007764  EFBC  F03B         	goto	l2297
+  1055  007768                     l2295:
+  1056  007768  0E00               	movlw	0
+  1057  00776A  6E0F               	movwf	___flmul@b^0,c
+  1058  00776C  0E00               	movlw	0
+  1059  00776E  6E10               	movwf	(___flmul@b+1)^0,c
+  1060  007770  0E00               	movlw	0
+  1061  007772  6E11               	movwf	(___flmul@b+2)^0,c
+  1062  007774  0E00               	movlw	0
+  1063  007776  6E12               	movwf	(___flmul@b+3)^0,c
+  1064  007778                     l2297:
+  1065  007778  5016               	movf	(___flmul@a+3)^0,w,c
+  1066  00777A  0B80               	andlw	128
+  1067  00777C  1A1B               	xorwf	___flmul@sign^0,f,c
+  1068  00777E  5016               	movf	(___flmul@a+3)^0,w,c
+  1069  007780  2416               	addwf	(___flmul@a+3)^0,w,c
+  1070  007782  6E20               	movwf	___flmul@aexp^0,c
+  1071  007784  AE15               	btfss	(___flmul@a+2)^0,7,c
+  1072  007786  EFC7  F03B         	goto	u1881
+  1073  00778A  EFC9  F03B         	goto	u1880
+  1074  00778E                     u1881:
+  1075  00778E  EFCA  F03B         	goto	l2305
+  1076  007792                     u1880:
+  1077  007792  8020               	bsf	___flmul@aexp^0,0,c
+  1078  007794                     l2305:
+  1079  007794  5020               	movf	___flmul@aexp^0,w,c
+  1080  007796  B4D8               	btfsc	status,2,c
+  1081  007798  EFD0  F03B         	goto	u1891
+  1082  00779C  EFD2  F03B         	goto	u1890
+  1083  0077A0                     u1891:
+  1084  0077A0  EFE5  F03B         	goto	l2313
+  1085  0077A4                     u1890:
+  1086  0077A4  2820               	incf	___flmul@aexp^0,w,c
+  1087  0077A6  A4D8               	btfss	status,2,c
+  1088  0077A8  EFD8  F03B         	goto	u1901
+  1089  0077AC  EFDA  F03B         	goto	u1900
+  1090  0077B0                     u1901:
+  1091  0077B0  EFE2  F03B         	goto	l2311
+  1092  0077B4                     u1900:
+  1093  0077B4  0E00               	movlw	0
+  1094  0077B6  6E13               	movwf	___flmul@a^0,c
+  1095  0077B8  0E00               	movlw	0
+  1096  0077BA  6E14               	movwf	(___flmul@a+1)^0,c
+  1097  0077BC  0E00               	movlw	0
+  1098  0077BE  6E15               	movwf	(___flmul@a+2)^0,c
+  1099  0077C0  0E00               	movlw	0
+  1100  0077C2  6E16               	movwf	(___flmul@a+3)^0,c
+  1101  0077C4                     l2311:
+  1102  0077C4  8E15               	bsf	(___flmul@a+2)^0,7,c
+  1103  0077C6  EFED  F03B         	goto	l858
+  1104  0077CA                     l2313:
+  1105  0077CA  0E00               	movlw	0
+  1106  0077CC  6E13               	movwf	___flmul@a^0,c
+  1107  0077CE  0E00               	movlw	0
+  1108  0077D0  6E14               	movwf	(___flmul@a+1)^0,c
+  1109  0077D2  0E00               	movlw	0
+  1110  0077D4  6E15               	movwf	(___flmul@a+2)^0,c
+  1111  0077D6  0E00               	movlw	0
+  1112  0077D8  6E16               	movwf	(___flmul@a+3)^0,c
+  1113  0077DA                     l858:
+  1114  0077DA  5020               	movf	___flmul@aexp^0,w,c
+  1115  0077DC  B4D8               	btfsc	status,2,c
+  1116  0077DE  EFF3  F03B         	goto	u1911
+  1117  0077E2  EFF5  F03B         	goto	u1910
+  1118  0077E6                     u1911:
+  1119  0077E6  EFFD  F03B         	goto	l2317
+  1120  0077EA                     u1910:
+  1121  0077EA  5021               	movf	___flmul@bexp^0,w,c
+  1122  0077EC  A4D8               	btfss	status,2,c
+  1123  0077EE  EFFB  F03B         	goto	u1921
+  1124  0077F2  EFFD  F03B         	goto	u1920
+  1125  0077F6                     u1921:
+  1126  0077F6  EF07  F03C         	goto	l2321
+  1127  0077FA                     u1920:
+  1128  0077FA                     l2317:
+  1129  0077FA  0E00               	movlw	0
+  1130  0077FC  6E0F               	movwf	?___flmul^0,c
+  1131  0077FE  0E00               	movlw	0
+  1132  007800  6E10               	movwf	(?___flmul+1)^0,c
+  1133  007802  0E00               	movlw	0
+  1134  007804  6E11               	movwf	(?___flmul+2)^0,c
+  1135  007806  0E00               	movlw	0
+  1136  007808  6E12               	movwf	(?___flmul+3)^0,c
+  1137  00780A  EF9F  F03D         	goto	l862
+  1138  00780E                     l2321:
+  1139  00780E  5015               	movf	(___flmul@a+2)^0,w,c
+  1140  007810  020F               	mulwf	___flmul@b^0,c
+  1141  007812  CFF3 F026          	movff	prodl,___flmul@temp
+  1142  007816  CFF4 F027          	movff	prodh,___flmul@temp+1
+  1143  00781A  5026               	movf	___flmul@temp^0,w,c
+  1144  00781C  6E1C               	movwf	___flmul@grs^0,c
+  1145  00781E  6A1D               	clrf	(___flmul@grs+1)^0,c
+  1146  007820  6A1E               	clrf	(___flmul@grs+2)^0,c
+  1147  007822  6A1F               	clrf	(___flmul@grs+3)^0,c
+  1148  007824  5027               	movf	(___flmul@temp+1)^0,w,c
+  1149  007826  6E22               	movwf	___flmul@prod^0,c
+  1150  007828  6A23               	clrf	(___flmul@prod+1)^0,c
+  1151  00782A  6A24               	clrf	(___flmul@prod+2)^0,c
+  1152  00782C  6A25               	clrf	(___flmul@prod+3)^0,c
+  1153  00782E  5014               	movf	(___flmul@a+1)^0,w,c
+  1154  007830  0210               	mulwf	(___flmul@b+1)^0,c
+  1155  007832  CFF3 F026          	movff	prodl,___flmul@temp
+  1156  007836  CFF4 F027          	movff	prodh,___flmul@temp+1
+  1157  00783A  5026               	movf	___flmul@temp^0,w,c
+  1158  00783C  261C               	addwf	___flmul@grs^0,f,c
+  1159  00783E  0E00               	movlw	0
+  1160  007840  221D               	addwfc	(___flmul@grs+1)^0,f,c
+  1161  007842  221E               	addwfc	(___flmul@grs+2)^0,f,c
+  1162  007844  221F               	addwfc	(___flmul@grs+3)^0,f,c
+  1163  007846  5027               	movf	(___flmul@temp+1)^0,w,c
+  1164  007848  2622               	addwf	___flmul@prod^0,f,c
+  1165  00784A  0E00               	movlw	0
+  1166  00784C  2223               	addwfc	(___flmul@prod+1)^0,f,c
+  1167  00784E  2224               	addwfc	(___flmul@prod+2)^0,f,c
+  1168  007850  2225               	addwfc	(___flmul@prod+3)^0,f,c
+  1169  007852  5013               	movf	___flmul@a^0,w,c
+  1170  007854  0211               	mulwf	(___flmul@b+2)^0,c
+  1171  007856  CFF3 F026          	movff	prodl,___flmul@temp
+  1172  00785A  CFF4 F027          	movff	prodh,___flmul@temp+1
+  1173  00785E  5026               	movf	___flmul@temp^0,w,c
+  1174  007860  261C               	addwf	___flmul@grs^0,f,c
+  1175  007862  0E00               	movlw	0
+  1176  007864  221D               	addwfc	(___flmul@grs+1)^0,f,c
+  1177  007866  221E               	addwfc	(___flmul@grs+2)^0,f,c
+  1178  007868  221F               	addwfc	(___flmul@grs+3)^0,f,c
+  1179  00786A  5027               	movf	(___flmul@temp+1)^0,w,c
+  1180  00786C  2622               	addwf	___flmul@prod^0,f,c
+  1181  00786E  0E00               	movlw	0
+  1182  007870  2223               	addwfc	(___flmul@prod+1)^0,f,c
+  1183  007872  2224               	addwfc	(___flmul@prod+2)^0,f,c
+  1184  007874  2225               	addwfc	(___flmul@prod+3)^0,f,c
+  1185  007876  C01E  F01F         	movff	___flmul@grs+2,___flmul@grs+3
+  1186  00787A  C01D  F01E         	movff	___flmul@grs+1,___flmul@grs+2
+  1187  00787E  C01C  F01D         	movff	___flmul@grs,___flmul@grs+1
+  1188  007882  6A1C               	clrf	___flmul@grs^0,c
+  1189  007884  5013               	movf	___flmul@a^0,w,c
+  1190  007886  0210               	mulwf	(___flmul@b+1)^0,c
+  1191  007888  CFF3 F026          	movff	prodl,___flmul@temp
+  1192  00788C  CFF4 F027          	movff	prodh,___flmul@temp+1
+  1193  007890  5026               	movf	___flmul@temp^0,w,c
+  1194  007892  261C               	addwf	___flmul@grs^0,f,c
+  1195  007894  5027               	movf	(___flmul@temp+1)^0,w,c
+  1196  007896  221D               	addwfc	(___flmul@grs+1)^0,f,c
+  1197  007898  0E00               	movlw	0
+  1198  00789A  221E               	addwfc	(___flmul@grs+2)^0,f,c
+  1199  00789C  0E00               	movlw	0
+  1200  00789E  221F               	addwfc	(___flmul@grs+3)^0,f,c
+  1201  0078A0  5014               	movf	(___flmul@a+1)^0,w,c
+  1202  0078A2  020F               	mulwf	___flmul@b^0,c
+  1203  0078A4  CFF3 F026          	movff	prodl,___flmul@temp
+  1204  0078A8  CFF4 F027          	movff	prodh,___flmul@temp+1
+  1205  0078AC  5026               	movf	___flmul@temp^0,w,c
+  1206  0078AE  261C               	addwf	___flmul@grs^0,f,c
+  1207  0078B0  5027               	movf	(___flmul@temp+1)^0,w,c
+  1208  0078B2  221D               	addwfc	(___flmul@grs+1)^0,f,c
+  1209  0078B4  0E00               	movlw	0
+  1210  0078B6  221E               	addwfc	(___flmul@grs+2)^0,f,c
+  1211  0078B8  0E00               	movlw	0
+  1212  0078BA  221F               	addwfc	(___flmul@grs+3)^0,f,c
+  1213  0078BC  C01E  F01F         	movff	___flmul@grs+2,___flmul@grs+3
+  1214  0078C0  C01D  F01E         	movff	___flmul@grs+1,___flmul@grs+2
+  1215  0078C4  C01C  F01D         	movff	___flmul@grs,___flmul@grs+1
+  1216  0078C8  6A1C               	clrf	___flmul@grs^0,c
+  1217  0078CA  5013               	movf	___flmul@a^0,w,c
+  1218  0078CC  020F               	mulwf	___flmul@b^0,c
+  1219  0078CE  CFF3 F026          	movff	prodl,___flmul@temp
+  1220  0078D2  CFF4 F027          	movff	prodh,___flmul@temp+1
+  1221  0078D6  5026               	movf	___flmul@temp^0,w,c
+  1222  0078D8  261C               	addwf	___flmul@grs^0,f,c
+  1223  0078DA  5027               	movf	(___flmul@temp+1)^0,w,c
+  1224  0078DC  221D               	addwfc	(___flmul@grs+1)^0,f,c
+  1225  0078DE  0E00               	movlw	0
+  1226  0078E0  221E               	addwfc	(___flmul@grs+2)^0,f,c
+  1227  0078E2  0E00               	movlw	0
+  1228  0078E4  221F               	addwfc	(___flmul@grs+3)^0,f,c
+  1229  0078E6  5015               	movf	(___flmul@a+2)^0,w,c
+  1230  0078E8  0210               	mulwf	(___flmul@b+1)^0,c
+  1231  0078EA  CFF3 F026          	movff	prodl,___flmul@temp
+  1232  0078EE  CFF4 F027          	movff	prodh,___flmul@temp+1
+  1233  0078F2  5026               	movf	___flmul@temp^0,w,c
+  1234  0078F4  2622               	addwf	___flmul@prod^0,f,c
+  1235  0078F6  5027               	movf	(___flmul@temp+1)^0,w,c
+  1236  0078F8  2223               	addwfc	(___flmul@prod+1)^0,f,c
+  1237  0078FA  0E00               	movlw	0
+  1238  0078FC  2224               	addwfc	(___flmul@prod+2)^0,f,c
+  1239  0078FE  0E00               	movlw	0
+  1240  007900  2225               	addwfc	(___flmul@prod+3)^0,f,c
+  1241  007902  5014               	movf	(___flmul@a+1)^0,w,c
+  1242  007904  0211               	mulwf	(___flmul@b+2)^0,c
+  1243  007906  CFF3 F026          	movff	prodl,___flmul@temp
+  1244  00790A  CFF4 F027          	movff	prodh,___flmul@temp+1
+  1245  00790E  5026               	movf	___flmul@temp^0,w,c
+  1246  007910  2622               	addwf	___flmul@prod^0,f,c
+  1247  007912  5027               	movf	(___flmul@temp+1)^0,w,c
+  1248  007914  2223               	addwfc	(___flmul@prod+1)^0,f,c
+  1249  007916  0E00               	movlw	0
+  1250  007918  2224               	addwfc	(___flmul@prod+2)^0,f,c
+  1251  00791A  0E00               	movlw	0
+  1252  00791C  2225               	addwfc	(___flmul@prod+3)^0,f,c
+  1253  00791E  5015               	movf	(___flmul@a+2)^0,w,c
+  1254  007920  0211               	mulwf	(___flmul@b+2)^0,c
+  1255  007922  CFF3 F026          	movff	prodl,___flmul@temp
+  1256  007926  CFF4 F027          	movff	prodh,___flmul@temp+1
+  1257  00792A  5026               	movf	___flmul@temp^0,w,c
+  1258  00792C  6E17               	movwf	??___flmul^0,c
+  1259  00792E  5027               	movf	(___flmul@temp+1)^0,w,c
+  1260  007930  6E18               	movwf	(??___flmul+1)^0,c
+  1261  007932  6A19               	clrf	(??___flmul+2)^0,c
+  1262  007934  6A1A               	clrf	(??___flmul+3)^0,c
+  1263  007936  C019  F01A         	movff	??___flmul+2,??___flmul+3
+  1264  00793A  C018  F019         	movff	??___flmul+1,??___flmul+2
+  1265  00793E  C017  F018         	movff	??___flmul,??___flmul+1
+  1266  007942  6A17               	clrf	??___flmul^0,c
+  1267  007944  5017               	movf	??___flmul^0,w,c
+  1268  007946  2622               	addwf	___flmul@prod^0,f,c
+  1269  007948  5018               	movf	(??___flmul+1)^0,w,c
+  1270  00794A  2223               	addwfc	(___flmul@prod+1)^0,f,c
+  1271  00794C  5019               	movf	(??___flmul+2)^0,w,c
+  1272  00794E  2224               	addwfc	(___flmul@prod+2)^0,f,c
+  1273  007950  501A               	movf	(??___flmul+3)^0,w,c
+  1274  007952  2225               	addwfc	(___flmul@prod+3)^0,f,c
+  1275  007954  C01C  F017         	movff	___flmul@grs,??___flmul
+  1276  007958  C01D  F018         	movff	___flmul@grs+1,??___flmul+1
+  1277  00795C  C01E  F019         	movff	___flmul@grs+2,??___flmul+2
+  1278  007960  C01F  F01A         	movff	___flmul@grs+3,??___flmul+3
+  1279  007964  0E19               	movlw	25
+  1280  007966  EFBA  F03C         	goto	u1930
+  1281  00796A                     u1935:
+  1282  00796A  90D8               	bcf	status,0,c
+  1283  00796C  321A               	rrcf	(??___flmul+3)^0,f,c
+  1284  00796E  3219               	rrcf	(??___flmul+2)^0,f,c
+  1285  007970  3218               	rrcf	(??___flmul+1)^0,f,c
+  1286  007972  3217               	rrcf	??___flmul^0,f,c
+  1287  007974                     u1930:
+  1288  007974  2EE8               	decfsz	wreg,f,c
+  1289  007976  EFB5  F03C         	goto	u1935
+  1290  00797A  5017               	movf	??___flmul^0,w,c
+  1291  00797C  2622               	addwf	___flmul@prod^0,f,c
+  1292  00797E  5018               	movf	(??___flmul+1)^0,w,c
+  1293  007980  2223               	addwfc	(___flmul@prod+1)^0,f,c
+  1294  007982  5019               	movf	(??___flmul+2)^0,w,c
+  1295  007984  2224               	addwfc	(___flmul@prod+2)^0,f,c
+  1296  007986  501A               	movf	(??___flmul+3)^0,w,c
+  1297  007988  2225               	addwfc	(___flmul@prod+3)^0,f,c
+  1298  00798A  C01E  F01F         	movff	___flmul@grs+2,___flmul@grs+3
+  1299  00798E  C01D  F01E         	movff	___flmul@grs+1,___flmul@grs+2
+  1300  007992  C01C  F01D         	movff	___flmul@grs,___flmul@grs+1
+  1301  007996  6A1C               	clrf	___flmul@grs^0,c
+  1302  007998  5020               	movf	___flmul@aexp^0,w,c
+  1303  00799A  C021  F017         	movff	___flmul@bexp,??___flmul
+  1304  00799E  6A18               	clrf	(??___flmul+1)^0,c
+  1305  0079A0  2617               	addwf	??___flmul^0,f,c
+  1306  0079A2  0E00               	movlw	0
+  1307  0079A4  2218               	addwfc	(??___flmul+1)^0,f,c
+  1308  0079A6  0E82               	movlw	130
+  1309  0079A8  2417               	addwf	??___flmul^0,w,c
+  1310  0079AA  6E26               	movwf	___flmul@temp^0,c
+  1311  0079AC  0EFF               	movlw	255
+  1312  0079AE  2018               	addwfc	(??___flmul+1)^0,w,c
+  1313  0079B0  6E27               	movwf	(___flmul@temp+1)^0,c
+  1314  0079B2  EFF0  F03C         	goto	l2369
+  1315  0079B6                     l2363:
+  1316  0079B6  90D8               	bcf	status,0,c
+  1317  0079B8  3622               	rlcf	___flmul@prod^0,f,c
+  1318  0079BA  3623               	rlcf	(___flmul@prod+1)^0,f,c
+  1319  0079BC  3624               	rlcf	(___flmul@prod+2)^0,f,c
+  1320  0079BE  3625               	rlcf	(___flmul@prod+3)^0,f,c
+  1321  0079C0  AE1F               	btfss	(___flmul@grs+3)^0,7,c
+  1322  0079C2  EFE5  F03C         	goto	u1941
+  1323  0079C6  EFE7  F03C         	goto	u1940
+  1324  0079CA                     u1941:
+  1325  0079CA  EFE8  F03C         	goto	l865
+  1326  0079CE                     u1940:
+  1327  0079CE  8022               	bsf	___flmul@prod^0,0,c
+  1328  0079D0                     l865:
+  1329  0079D0  90D8               	bcf	status,0,c
+  1330  0079D2  361C               	rlcf	___flmul@grs^0,f,c
+  1331  0079D4  361D               	rlcf	(___flmul@grs+1)^0,f,c
+  1332  0079D6  361E               	rlcf	(___flmul@grs+2)^0,f,c
+  1333  0079D8  361F               	rlcf	(___flmul@grs+3)^0,f,c
+  1334  0079DA  0626               	decf	___flmul@temp^0,f,c
+  1335  0079DC  A0D8               	btfss	status,0,c
+  1336  0079DE  0627               	decf	(___flmul@temp+1)^0,f,c
+  1337  0079E0                     l2369:
+  1338  0079E0  AE24               	btfss	(___flmul@prod+2)^0,7,c
+  1339  0079E2  EFF5  F03C         	goto	u1951
+  1340  0079E6  EFF7  F03C         	goto	u1950
+  1341  0079EA                     u1951:
+  1342  0079EA  EFDB  F03C         	goto	l2363
+  1343  0079EE                     u1950:
+  1344  0079EE  0E00               	movlw	0
+  1345  0079F0  6E20               	movwf	___flmul@aexp^0,c
+  1346  0079F2  AE1F               	btfss	(___flmul@grs+3)^0,7,c
+  1347  0079F4  EFFE  F03C         	goto	u1961
+  1348  0079F8  EF00  F03D         	goto	u1960
+  1349  0079FC                     u1961:
+  1350  0079FC  EF24  F03D         	goto	l867
+  1351  007A00                     u1960:
+  1352  007A00  0EFF               	movlw	255
+  1353  007A02  141C               	andwf	___flmul@grs^0,w,c
+  1354  007A04  6E17               	movwf	??___flmul^0,c
+  1355  007A06  0EFF               	movlw	255
+  1356  007A08  141D               	andwf	(___flmul@grs+1)^0,w,c
+  1357  007A0A  6E18               	movwf	(??___flmul+1)^0,c
+  1358  007A0C  0EFF               	movlw	255
+  1359  007A0E  141E               	andwf	(___flmul@grs+2)^0,w,c
+  1360  007A10  6E19               	movwf	(??___flmul+2)^0,c
+  1361  007A12  0E7F               	movlw	127
+  1362  007A14  141F               	andwf	(___flmul@grs+3)^0,w,c
+  1363  007A16  6E1A               	movwf	(??___flmul+3)^0,c
+  1364  007A18  5017               	movf	??___flmul^0,w,c
+  1365  007A1A  1018               	iorwf	(??___flmul+1)^0,w,c
+  1366  007A1C  1019               	iorwf	(??___flmul+2)^0,w,c
+  1367  007A1E  101A               	iorwf	(??___flmul+3)^0,w,c
+  1368  007A20  B4D8               	btfsc	status,2,c
+  1369  007A22  EF15  F03D         	goto	u1971
+  1370  007A26  EF17  F03D         	goto	u1970
+  1371  007A2A                     u1971:
+  1372  007A2A  EF1B  F03D         	goto	l868
+  1373  007A2E                     u1970:
+  1374  007A2E                     l2377:
+  1375  007A2E  0E01               	movlw	1
+  1376  007A30  6E20               	movwf	___flmul@aexp^0,c
+  1377  007A32  EF24  F03D         	goto	l867
+  1378  007A36                     l868:
+  1379  007A36  A022               	btfss	___flmul@prod^0,0,c
+  1380  007A38  EF20  F03D         	goto	u1981
+  1381  007A3C  EF22  F03D         	goto	u1980
+  1382  007A40                     u1981:
+  1383  007A40  EF24  F03D         	goto	l867
+  1384  007A44                     u1980:
+  1385  007A44  EF17  F03D         	goto	l2377
+  1386  007A48                     l867:
+  1387  007A48  5020               	movf	___flmul@aexp^0,w,c
+  1388  007A4A  B4D8               	btfsc	status,2,c
+  1389  007A4C  EF2A  F03D         	goto	u1991
+  1390  007A50  EF2C  F03D         	goto	u1990
+  1391  007A54                     u1991:
+  1392  007A54  EF50  F03D         	goto	l2389
+  1393  007A58                     u1990:
+  1394  007A58  0E01               	movlw	1
+  1395  007A5A  2622               	addwf	___flmul@prod^0,f,c
+  1396  007A5C  0E00               	movlw	0
+  1397  007A5E  2223               	addwfc	(___flmul@prod+1)^0,f,c
+  1398  007A60  2224               	addwfc	(___flmul@prod+2)^0,f,c
+  1399  007A62  2225               	addwfc	(___flmul@prod+3)^0,f,c
+  1400  007A64  A025               	btfss	(___flmul@prod+3)^0,0,c
+  1401  007A66  EF37  F03D         	goto	u2001
+  1402  007A6A  EF39  F03D         	goto	u2000
+  1403  007A6E                     u2001:
+  1404  007A6E  EF50  F03D         	goto	l2389
+  1405  007A72                     u2000:
+  1406  007A72  C022  F017         	movff	___flmul@prod,??___flmul
+  1407  007A76  C023  F018         	movff	___flmul@prod+1,??___flmul+1
+  1408  007A7A  C024  F019         	movff	___flmul@prod+2,??___flmul+2
+  1409  007A7E  C025  F01A         	movff	___flmul@prod+3,??___flmul+3
+  1410  007A82  341A               	rlcf	(??___flmul+3)^0,w,c
+  1411  007A84  321A               	rrcf	(??___flmul+3)^0,f,c
+  1412  007A86  3219               	rrcf	(??___flmul+2)^0,f,c
+  1413  007A88  3218               	rrcf	(??___flmul+1)^0,f,c
+  1414  007A8A  3217               	rrcf	??___flmul^0,f,c
+  1415  007A8C  C017  F022         	movff	??___flmul,___flmul@prod
+  1416  007A90  C018  F023         	movff	??___flmul+1,___flmul@prod+1
+  1417  007A94  C019  F024         	movff	??___flmul+2,___flmul@prod+2
+  1418  007A98  C01A  F025         	movff	??___flmul+3,___flmul@prod+3
+  1419  007A9C  4A26               	infsnz	___flmul@temp^0,f,c
+  1420  007A9E  2A27               	incf	(___flmul@temp+1)^0,f,c
+  1421  007AA0                     l2389:
+  1422  007AA0  BE27               	btfsc	(___flmul@temp+1)^0,7,c
+  1423  007AA2  EF5B  F03D         	goto	u2011
+  1424  007AA6  5027               	movf	(___flmul@temp+1)^0,w,c
+  1425  007AA8  E108               	bnz	u2010
+  1426  007AAA  2826               	incf	___flmul@temp^0,w,c
+  1427  007AAC  A0D8               	btfss	status,0,c
+  1428  007AAE  EF5B  F03D         	goto	u2011
+  1429  007AB2  EF5D  F03D         	goto	u2010
+  1430  007AB6                     u2011:
+  1431  007AB6  EF67  F03D         	goto	l2393
+  1432  007ABA                     u2010:
+  1433  007ABA  0E00               	movlw	0
+  1434  007ABC  6E22               	movwf	___flmul@prod^0,c
+  1435  007ABE  0E00               	movlw	0
+  1436  007AC0  6E23               	movwf	(___flmul@prod+1)^0,c
+  1437  007AC2  0E80               	movlw	128
+  1438  007AC4  6E24               	movwf	(___flmul@prod+2)^0,c
+  1439  007AC6  0E7F               	movlw	127
+  1440  007AC8  6E25               	movwf	(___flmul@prod+3)^0,c
+  1441  007ACA  EF95  F03D         	goto	l2405
+  1442  007ACE                     l2393:
+  1443  007ACE  BE27               	btfsc	(___flmul@temp+1)^0,7,c
+  1444  007AD0  EF74  F03D         	goto	u2020
+  1445  007AD4  5027               	movf	(___flmul@temp+1)^0,w,c
+  1446  007AD6  E106               	bnz	u2021
+  1447  007AD8  0426               	decf	___flmul@temp^0,w,c
+  1448  007ADA  B0D8               	btfsc	status,0,c
+  1449  007ADC  EF72  F03D         	goto	u2021
+  1450  007AE0  EF74  F03D         	goto	u2020
+  1451  007AE4                     u2021:
+  1452  007AE4  EF80  F03D         	goto	l875
+  1453  007AE8                     u2020:
+  1454  007AE8  0E00               	movlw	0
+  1455  007AEA  6E22               	movwf	___flmul@prod^0,c
+  1456  007AEC  0E00               	movlw	0
+  1457  007AEE  6E23               	movwf	(___flmul@prod+1)^0,c
+  1458  007AF0  0E00               	movlw	0
+  1459  007AF2  6E24               	movwf	(___flmul@prod+2)^0,c
+  1460  007AF4  0E00               	movlw	0
+  1461  007AF6  6E25               	movwf	(___flmul@prod+3)^0,c
+  1462  007AF8  0E00               	movlw	0
+  1463  007AFA  6E1B               	movwf	___flmul@sign^0,c
+  1464  007AFC  EF95  F03D         	goto	l2405
+  1465  007B00                     l875:
+  1466  007B00  C026  F021         	movff	___flmul@temp,___flmul@bexp
+  1467  007B04  0EFF               	movlw	255
+  1468  007B06  1622               	andwf	___flmul@prod^0,f,c
+  1469  007B08  0EFF               	movlw	255
+  1470  007B0A  1623               	andwf	(___flmul@prod+1)^0,f,c
+  1471  007B0C  0E7F               	movlw	127
+  1472  007B0E  1624               	andwf	(___flmul@prod+2)^0,f,c
+  1473  007B10  0E00               	movlw	0
+  1474  007B12  1625               	andwf	(___flmul@prod+3)^0,f,c
+  1475  007B14  A021               	btfss	___flmul@bexp^0,0,c
+  1476  007B16  EF8F  F03D         	goto	u2031
+  1477  007B1A  EF91  F03D         	goto	u2030
+  1478  007B1E                     u2031:
+  1479  007B1E  EF92  F03D         	goto	l2403
+  1480  007B22                     u2030:
+  1481  007B22  8E24               	bsf	(___flmul@prod+2)^0,7,c
+  1482  007B24                     l2403:
+  1483  007B24  90D8               	bcf	status,0,c
+  1484  007B26  3021               	rrcf	___flmul@bexp^0,w,c
+  1485  007B28  6E25               	movwf	(___flmul@prod+3)^0,c
+  1486  007B2A                     l2405:
+  1487  007B2A  501B               	movf	___flmul@sign^0,w,c
+  1488  007B2C  1225               	iorwf	(___flmul@prod+3)^0,f,c
+  1489  007B2E  C022  F00F         	movff	___flmul@prod,?___flmul
+  1490  007B32  C023  F010         	movff	___flmul@prod+1,?___flmul+1
+  1491  007B36  C024  F011         	movff	___flmul@prod+2,?___flmul+2
+  1492  007B3A  C025  F012         	movff	___flmul@prod+3,?___flmul+3
+  1493  007B3E                     l862:
+  1494  007B3E  0012               	return		;funcret
+  1495  007B40                     __end_of___flmul:
+  1496                           	callstack 0
+  1497                           
+  1498 ;; *************** function ___fldiv *****************
+  1499 ;; Defined at:
+  1500 ;;		line 11 in file "C:\Program Files\Microchip\xc8\v2.31\pic\sources\c99\common\sprcdiv.c"
+  1501 ;; Parameters:    Size  Location     Type
+  1502 ;;  b               4   39[COMRAM] unsigned char 
+  1503 ;;  a               4   43[COMRAM] unsigned char 
+  1504 ;; Auto vars:     Size  Location     Type
+  1505 ;;  grs             4   58[COMRAM] unsigned long 
+  1506 ;;  rem             4   51[COMRAM] unsigned long 
+  1507 ;;  new_exp         2   56[COMRAM] short 
+  1508 ;;  aexp            1   63[COMRAM] unsigned char 
+  1509 ;;  bexp            1   62[COMRAM] unsigned char 
+  1510 ;;  sign            1   55[COMRAM] unsigned char 
+  1511 ;; Return value:  Size  Location     Type
+  1512 ;;                  4   39[COMRAM] unsigned char 
+  1513 ;; Registers used:
+  1514 ;;		wreg, status,2, status,0
+  1515 ;; Tracked objects:
+  1516 ;;		On entry : 0/0
+  1517 ;;		On exit  : 0/0
+  1518 ;;		Unchanged: 0/0
+  1519 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+  1520 ;;      Params:         8       0       0       0       0       0       0       0       0
+  1521 ;;      Locals:        13       0       0       0       0       0       0       0       0
+  1522 ;;      Temps:          4       0       0       0       0       0       0       0       0
+  1523 ;;      Totals:        25       0       0       0       0       0       0       0       0
+  1524 ;;Total ram usage:       25 bytes
+  1525 ;; Hardware stack levels used:    1
+  1526 ;; This function calls:
+  1527 ;;		Nothing
+  1528 ;; This function is called by:
+  1529 ;;		_UART_Init
+  1530 ;;		_I2C_Master_Init
+  1531 ;;		_map
+  1532 ;; This function uses a non-reentrant model
+  1533 ;;
+  1534                           
+  1535                           	psect	text5
+  1536  00737C                     __ptext5:
+  1537                           	callstack 0
+  1538  00737C                     ___fldiv:
+  1539                           	callstack 29
+  1540  00737C  502B               	movf	(___fldiv@b+3)^0,w,c
+  1541  00737E  0B80               	andlw	128
+  1542  007380  6E38               	movwf	___fldiv@sign^0,c
+  1543  007382  502B               	movf	(___fldiv@b+3)^0,w,c
+  1544  007384  242B               	addwf	(___fldiv@b+3)^0,w,c
+  1545  007386  6E3F               	movwf	___fldiv@bexp^0,c
+  1546  007388  AE2A               	btfss	(___fldiv@b+2)^0,7,c
+  1547  00738A  EFC9  F039         	goto	u1621
+  1548  00738E  EFCB  F039         	goto	u1620
+  1549  007392                     u1621:
+  1550  007392  EFCC  F039         	goto	l2149
+  1551  007396                     u1620:
+  1552  007396  803F               	bsf	___fldiv@bexp^0,0,c
+  1553  007398                     l2149:
+  1554  007398  503F               	movf	___fldiv@bexp^0,w,c
+  1555  00739A  B4D8               	btfsc	status,2,c
+  1556  00739C  EFD2  F039         	goto	u1631
+  1557  0073A0  EFD4  F039         	goto	u1630
+  1558  0073A4                     u1631:
+  1559  0073A4  EFE9  F039         	goto	l2159
+  1560  0073A8                     u1630:
+  1561  0073A8  283F               	incf	___fldiv@bexp^0,w,c
+  1562  0073AA  A4D8               	btfss	status,2,c
+  1563  0073AC  EFDA  F039         	goto	u1641
+  1564  0073B0  EFDC  F039         	goto	u1640
+  1565  0073B4                     u1641:
+  1566  0073B4  EFE4  F039         	goto	l2155
+  1567  0073B8                     u1640:
+  1568  0073B8  0E00               	movlw	0
+  1569  0073BA  6E28               	movwf	___fldiv@b^0,c
+  1570  0073BC  0E00               	movlw	0
+  1571  0073BE  6E29               	movwf	(___fldiv@b+1)^0,c
+  1572  0073C0  0E00               	movlw	0
+  1573  0073C2  6E2A               	movwf	(___fldiv@b+2)^0,c
+  1574  0073C4  0E00               	movlw	0
+  1575  0073C6  6E2B               	movwf	(___fldiv@b+3)^0,c
+  1576  0073C8                     l2155:
+  1577  0073C8  8E2A               	bsf	(___fldiv@b+2)^0,7,c
+  1578  0073CA  0E00               	movlw	0
+  1579  0073CC  6E2B               	movwf	(___fldiv@b+3)^0,c
+  1580  0073CE  EFF1  F039         	goto	l2161
+  1581  0073D2                     l2159:
+  1582  0073D2  0E00               	movlw	0
+  1583  0073D4  6E28               	movwf	___fldiv@b^0,c
+  1584  0073D6  0E00               	movlw	0
+  1585  0073D8  6E29               	movwf	(___fldiv@b+1)^0,c
+  1586  0073DA  0E00               	movlw	0
+  1587  0073DC  6E2A               	movwf	(___fldiv@b+2)^0,c
+  1588  0073DE  0E00               	movlw	0
+  1589  0073E0  6E2B               	movwf	(___fldiv@b+3)^0,c
+  1590  0073E2                     l2161:
+  1591  0073E2  502F               	movf	(___fldiv@a+3)^0,w,c
+  1592  0073E4  0B80               	andlw	128
+  1593  0073E6  1A38               	xorwf	___fldiv@sign^0,f,c
+  1594  0073E8  502F               	movf	(___fldiv@a+3)^0,w,c
+  1595  0073EA  242F               	addwf	(___fldiv@a+3)^0,w,c
+  1596  0073EC  6E40               	movwf	___fldiv@aexp^0,c
+  1597  0073EE  AE2E               	btfss	(___fldiv@a+2)^0,7,c
+  1598  0073F0  EFFC  F039         	goto	u1651
+  1599  0073F4  EFFE  F039         	goto	u1650
+  1600  0073F8                     u1651:
+  1601  0073F8  EFFF  F039         	goto	l2169
+  1602  0073FC                     u1650:
+  1603  0073FC  8040               	bsf	___fldiv@aexp^0,0,c
+  1604  0073FE                     l2169:
+  1605  0073FE  5040               	movf	___fldiv@aexp^0,w,c
+  1606  007400  B4D8               	btfsc	status,2,c
+  1607  007402  EF05  F03A         	goto	u1661
+  1608  007406  EF07  F03A         	goto	u1660
+  1609  00740A                     u1661:
+  1610  00740A  EF1C  F03A         	goto	l2179
+  1611  00740E                     u1660:
+  1612  00740E  2840               	incf	___fldiv@aexp^0,w,c
+  1613  007410  A4D8               	btfss	status,2,c
+  1614  007412  EF0D  F03A         	goto	u1671
+  1615  007416  EF0F  F03A         	goto	u1670
+  1616  00741A                     u1671:
+  1617  00741A  EF17  F03A         	goto	l2175
+  1618  00741E                     u1670:
+  1619  00741E  0E00               	movlw	0
+  1620  007420  6E2C               	movwf	___fldiv@a^0,c
+  1621  007422  0E00               	movlw	0
+  1622  007424  6E2D               	movwf	(___fldiv@a+1)^0,c
+  1623  007426  0E00               	movlw	0
+  1624  007428  6E2E               	movwf	(___fldiv@a+2)^0,c
+  1625  00742A  0E00               	movlw	0
+  1626  00742C  6E2F               	movwf	(___fldiv@a+3)^0,c
+  1627  00742E                     l2175:
+  1628  00742E  8E2E               	bsf	(___fldiv@a+2)^0,7,c
+  1629  007430  0E00               	movlw	0
+  1630  007432  6E2F               	movwf	(___fldiv@a+3)^0,c
+  1631  007434  EF24  F03A         	goto	l2181
+  1632  007438                     l2179:
+  1633  007438  0E00               	movlw	0
+  1634  00743A  6E2C               	movwf	___fldiv@a^0,c
+  1635  00743C  0E00               	movlw	0
+  1636  00743E  6E2D               	movwf	(___fldiv@a+1)^0,c
+  1637  007440  0E00               	movlw	0
+  1638  007442  6E2E               	movwf	(___fldiv@a+2)^0,c
+  1639  007444  0E00               	movlw	0
+  1640  007446  6E2F               	movwf	(___fldiv@a+3)^0,c
+  1641  007448                     l2181:
+  1642  007448  502C               	movf	___fldiv@a^0,w,c
+  1643  00744A  102D               	iorwf	(___fldiv@a+1)^0,w,c
+  1644  00744C  102E               	iorwf	(___fldiv@a+2)^0,w,c
+  1645  00744E  102F               	iorwf	(___fldiv@a+3)^0,w,c
+  1646  007450  A4D8               	btfss	status,2,c
+  1647  007452  EF2D  F03A         	goto	u1681
+  1648  007456  EF2F  F03A         	goto	u1680
+  1649  00745A                     u1681:
+  1650  00745A  EF47  F03A         	goto	l2193
+  1651  00745E                     u1680:
+  1652  00745E  0E00               	movlw	0
+  1653  007460  6E28               	movwf	___fldiv@b^0,c
+  1654  007462  0E00               	movlw	0
+  1655  007464  6E29               	movwf	(___fldiv@b+1)^0,c
+  1656  007466  0E00               	movlw	0
+  1657  007468  6E2A               	movwf	(___fldiv@b+2)^0,c
+  1658  00746A  0E00               	movlw	0
+  1659  00746C  6E2B               	movwf	(___fldiv@b+3)^0,c
+  1660  00746E  0E80               	movlw	128
+  1661  007470  122A               	iorwf	(___fldiv@b+2)^0,f,c
+  1662  007472  0E7F               	movlw	127
+  1663  007474  122B               	iorwf	(___fldiv@b+3)^0,f,c
+  1664  007476                     l2187:
+  1665  007476  5038               	movf	___fldiv@sign^0,w,c
+  1666  007478  122B               	iorwf	(___fldiv@b+3)^0,f,c
+  1667  00747A  C028  F028         	movff	___fldiv@b,?___fldiv
+  1668  00747E  C029  F029         	movff	___fldiv@b+1,?___fldiv+1
+  1669  007482  C02A  F02A         	movff	___fldiv@b+2,?___fldiv+2
+  1670  007486  C02B  F02B         	movff	___fldiv@b+3,?___fldiv+3
+  1671  00748A  EF8A  F03B         	goto	l826
+  1672  00748E                     l2193:
+  1673  00748E  503F               	movf	___fldiv@bexp^0,w,c
+  1674  007490  A4D8               	btfss	status,2,c
+  1675  007492  EF4D  F03A         	goto	u1691
+  1676  007496  EF4F  F03A         	goto	u1690
+  1677  00749A                     u1691:
+  1678  00749A  EF59  F03A         	goto	l2201
+  1679  00749E                     u1690:
+  1680  00749E  0E00               	movlw	0
+  1681  0074A0  6E28               	movwf	?___fldiv^0,c
+  1682  0074A2  0E00               	movlw	0
+  1683  0074A4  6E29               	movwf	(?___fldiv+1)^0,c
+  1684  0074A6  0E00               	movlw	0
+  1685  0074A8  6E2A               	movwf	(?___fldiv+2)^0,c
+  1686  0074AA  0E00               	movlw	0
+  1687  0074AC  6E2B               	movwf	(?___fldiv+3)^0,c
+  1688  0074AE  EF8A  F03B         	goto	l826
+  1689  0074B2                     l2201:
+  1690  0074B2  5040               	movf	___fldiv@aexp^0,w,c
+  1691  0074B4  C03F  F030         	movff	___fldiv@bexp,??___fldiv
+  1692  0074B8  6A31               	clrf	(??___fldiv+1)^0,c
+  1693  0074BA  5E30               	subwf	??___fldiv^0,f,c
+  1694  0074BC  0E00               	movlw	0
+  1695  0074BE  5A31               	subwfb	(??___fldiv+1)^0,f,c
+  1696  0074C0  0E7F               	movlw	127
+  1697  0074C2  2430               	addwf	??___fldiv^0,w,c
+  1698  0074C4  6E39               	movwf	___fldiv@new_exp^0,c
+  1699  0074C6  0E00               	movlw	0
+  1700  0074C8  2031               	addwfc	(??___fldiv+1)^0,w,c
+  1701  0074CA  6E3A               	movwf	(___fldiv@new_exp+1)^0,c
+  1702  0074CC  C028  F034         	movff	___fldiv@b,___fldiv@rem
+  1703  0074D0  C029  F035         	movff	___fldiv@b+1,___fldiv@rem+1
+  1704  0074D4  C02A  F036         	movff	___fldiv@b+2,___fldiv@rem+2
+  1705  0074D8  C02B  F037         	movff	___fldiv@b+3,___fldiv@rem+3
+  1706  0074DC  0E00               	movlw	0
+  1707  0074DE  6E28               	movwf	___fldiv@b^0,c
+  1708  0074E0  0E00               	movlw	0
+  1709  0074E2  6E29               	movwf	(___fldiv@b+1)^0,c
+  1710  0074E4  0E00               	movlw	0
+  1711  0074E6  6E2A               	movwf	(___fldiv@b+2)^0,c
+  1712  0074E8  0E00               	movlw	0
+  1713  0074EA  6E2B               	movwf	(___fldiv@b+3)^0,c
+  1714  0074EC  0E00               	movlw	0
+  1715  0074EE  6E3B               	movwf	___fldiv@grs^0,c
+  1716  0074F0  0E00               	movlw	0
+  1717  0074F2  6E3C               	movwf	(___fldiv@grs+1)^0,c
+  1718  0074F4  0E00               	movlw	0
+  1719  0074F6  6E3D               	movwf	(___fldiv@grs+2)^0,c
+  1720  0074F8  0E00               	movlw	0
+  1721  0074FA  6E3E               	movwf	(___fldiv@grs+3)^0,c
+  1722  0074FC  0E00               	movlw	0
+  1723  0074FE  6E40               	movwf	___fldiv@aexp^0,c
+  1724  007500  EFBA  F03A         	goto	l828
+  1725  007504                     l2211:
+  1726  007504  5040               	movf	___fldiv@aexp^0,w,c
+  1727  007506  B4D8               	btfsc	status,2,c
+  1728  007508  EF88  F03A         	goto	u1701
+  1729  00750C  EF8A  F03A         	goto	u1700
+  1730  007510                     u1701:
+  1731  007510  EFA1  F03A         	goto	l2219
+  1732  007514                     u1700:
+  1733  007514  90D8               	bcf	status,0,c
+  1734  007516  3634               	rlcf	___fldiv@rem^0,f,c
+  1735  007518  3635               	rlcf	(___fldiv@rem+1)^0,f,c
+  1736  00751A  3636               	rlcf	(___fldiv@rem+2)^0,f,c
+  1737  00751C  3637               	rlcf	(___fldiv@rem+3)^0,f,c
+  1738  00751E  90D8               	bcf	status,0,c
+  1739  007520  3628               	rlcf	___fldiv@b^0,f,c
+  1740  007522  3629               	rlcf	(___fldiv@b+1)^0,f,c
+  1741  007524  362A               	rlcf	(___fldiv@b+2)^0,f,c
+  1742  007526  362B               	rlcf	(___fldiv@b+3)^0,f,c
+  1743  007528  AE3E               	btfss	(___fldiv@grs+3)^0,7,c
+  1744  00752A  EF99  F03A         	goto	u1711
+  1745  00752E  EF9B  F03A         	goto	u1710
+  1746  007532                     u1711:
+  1747  007532  EF9C  F03A         	goto	l831
+  1748  007536                     u1710:
+  1749  007536  8028               	bsf	___fldiv@b^0,0,c
+  1750  007538                     l831:
+  1751  007538  90D8               	bcf	status,0,c
+  1752  00753A  363B               	rlcf	___fldiv@grs^0,f,c
+  1753  00753C  363C               	rlcf	(___fldiv@grs+1)^0,f,c
+  1754  00753E  363D               	rlcf	(___fldiv@grs+2)^0,f,c
+  1755  007540  363E               	rlcf	(___fldiv@grs+3)^0,f,c
+  1756  007542                     l2219:
+  1757  007542  502C               	movf	___fldiv@a^0,w,c
+  1758  007544  5C34               	subwf	___fldiv@rem^0,w,c
+  1759  007546  502D               	movf	(___fldiv@a+1)^0,w,c
+  1760  007548  5835               	subwfb	(___fldiv@rem+1)^0,w,c
+  1761  00754A  502E               	movf	(___fldiv@a+2)^0,w,c
+  1762  00754C  5836               	subwfb	(___fldiv@rem+2)^0,w,c
+  1763  00754E  502F               	movf	(___fldiv@a+3)^0,w,c
+  1764  007550  5837               	subwfb	(___fldiv@rem+3)^0,w,c
+  1765  007552  A0D8               	btfss	status,0,c
+  1766  007554  EFAE  F03A         	goto	u1721
+  1767  007558  EFB0  F03A         	goto	u1720
+  1768  00755C                     u1721:
+  1769  00755C  EFB9  F03A         	goto	l2225
+  1770  007560                     u1720:
+  1771  007560  8C3E               	bsf	(___fldiv@grs+3)^0,6,c
+  1772  007562  502C               	movf	___fldiv@a^0,w,c
+  1773  007564  5E34               	subwf	___fldiv@rem^0,f,c
+  1774  007566  502D               	movf	(___fldiv@a+1)^0,w,c
+  1775  007568  5A35               	subwfb	(___fldiv@rem+1)^0,f,c
+  1776  00756A  502E               	movf	(___fldiv@a+2)^0,w,c
+  1777  00756C  5A36               	subwfb	(___fldiv@rem+2)^0,f,c
+  1778  00756E  502F               	movf	(___fldiv@a+3)^0,w,c
+  1779  007570  5A37               	subwfb	(___fldiv@rem+3)^0,f,c
+  1780  007572                     l2225:
+  1781  007572  2A40               	incf	___fldiv@aexp^0,f,c
+  1782  007574                     l828:
+  1783  007574  0E19               	movlw	25
+  1784  007576  6440               	cpfsgt	___fldiv@aexp^0,c
+  1785  007578  EFC0  F03A         	goto	u1731
+  1786  00757C  EFC2  F03A         	goto	u1730
+  1787  007580                     u1731:
+  1788  007580  EF82  F03A         	goto	l2211
+  1789  007584                     u1730:
+  1790  007584  5034               	movf	___fldiv@rem^0,w,c
+  1791  007586  1035               	iorwf	(___fldiv@rem+1)^0,w,c
+  1792  007588  1036               	iorwf	(___fldiv@rem+2)^0,w,c
+  1793  00758A  1037               	iorwf	(___fldiv@rem+3)^0,w,c
+  1794  00758C  B4D8               	btfsc	status,2,c
+  1795  00758E  EFCB  F03A         	goto	u1741
+  1796  007592  EFCD  F03A         	goto	u1740
+  1797  007596                     u1741:
+  1798  007596  EFE5  F03A         	goto	l2237
+  1799  00759A                     u1740:
+  1800  00759A  803B               	bsf	___fldiv@grs^0,0,c
+  1801  00759C  EFE5  F03A         	goto	l2237
+  1802  0075A0                     l2231:
+  1803  0075A0  90D8               	bcf	status,0,c
+  1804  0075A2  3628               	rlcf	___fldiv@b^0,f,c
+  1805  0075A4  3629               	rlcf	(___fldiv@b+1)^0,f,c
+  1806  0075A6  362A               	rlcf	(___fldiv@b+2)^0,f,c
+  1807  0075A8  362B               	rlcf	(___fldiv@b+3)^0,f,c
+  1808  0075AA  AE3E               	btfss	(___fldiv@grs+3)^0,7,c
+  1809  0075AC  EFDA  F03A         	goto	u1751
+  1810  0075B0  EFDC  F03A         	goto	u1750
+  1811  0075B4                     u1751:
+  1812  0075B4  EFDD  F03A         	goto	l837
+  1813  0075B8                     u1750:
+  1814  0075B8  8028               	bsf	___fldiv@b^0,0,c
+  1815  0075BA                     l837:
+  1816  0075BA  90D8               	bcf	status,0,c
+  1817  0075BC  363B               	rlcf	___fldiv@grs^0,f,c
+  1818  0075BE  363C               	rlcf	(___fldiv@grs+1)^0,f,c
+  1819  0075C0  363D               	rlcf	(___fldiv@grs+2)^0,f,c
+  1820  0075C2  363E               	rlcf	(___fldiv@grs+3)^0,f,c
+  1821  0075C4  0639               	decf	___fldiv@new_exp^0,f,c
+  1822  0075C6  A0D8               	btfss	status,0,c
+  1823  0075C8  063A               	decf	(___fldiv@new_exp+1)^0,f,c
+  1824  0075CA                     l2237:
+  1825  0075CA  AE2A               	btfss	(___fldiv@b+2)^0,7,c
+  1826  0075CC  EFEA  F03A         	goto	u1761
+  1827  0075D0  EFEC  F03A         	goto	u1760
+  1828  0075D4                     u1761:
+  1829  0075D4  EFD0  F03A         	goto	l2231
+  1830  0075D8                     u1760:
+  1831  0075D8  0E00               	movlw	0
+  1832  0075DA  6E40               	movwf	___fldiv@aexp^0,c
+  1833  0075DC  AE3E               	btfss	(___fldiv@grs+3)^0,7,c
+  1834  0075DE  EFF3  F03A         	goto	u1771
+  1835  0075E2  EFF5  F03A         	goto	u1770
+  1836  0075E6                     u1771:
+  1837  0075E6  EF19  F03B         	goto	l839
+  1838  0075EA                     u1770:
+  1839  0075EA  0EFF               	movlw	255
+  1840  0075EC  143B               	andwf	___fldiv@grs^0,w,c
+  1841  0075EE  6E30               	movwf	??___fldiv^0,c
+  1842  0075F0  0EFF               	movlw	255
+  1843  0075F2  143C               	andwf	(___fldiv@grs+1)^0,w,c
+  1844  0075F4  6E31               	movwf	(??___fldiv+1)^0,c
+  1845  0075F6  0EFF               	movlw	255
+  1846  0075F8  143D               	andwf	(___fldiv@grs+2)^0,w,c
+  1847  0075FA  6E32               	movwf	(??___fldiv+2)^0,c
+  1848  0075FC  0E7F               	movlw	127
+  1849  0075FE  143E               	andwf	(___fldiv@grs+3)^0,w,c
+  1850  007600  6E33               	movwf	(??___fldiv+3)^0,c
+  1851  007602  5030               	movf	??___fldiv^0,w,c
+  1852  007604  1031               	iorwf	(??___fldiv+1)^0,w,c
+  1853  007606  1032               	iorwf	(??___fldiv+2)^0,w,c
+  1854  007608  1033               	iorwf	(??___fldiv+3)^0,w,c
+  1855  00760A  B4D8               	btfsc	status,2,c
+  1856  00760C  EF0A  F03B         	goto	u1781
+  1857  007610  EF0C  F03B         	goto	u1780
+  1858  007614                     u1781:
+  1859  007614  EF10  F03B         	goto	l840
+  1860  007618                     u1780:
+  1861  007618                     l2245:
+  1862  007618  0E01               	movlw	1
+  1863  00761A  6E40               	movwf	___fldiv@aexp^0,c
+  1864  00761C  EF19  F03B         	goto	l839
+  1865  007620                     l840:
+  1866  007620  A028               	btfss	___fldiv@b^0,0,c
+  1867  007622  EF15  F03B         	goto	u1791
+  1868  007626  EF17  F03B         	goto	u1790
+  1869  00762A                     u1791:
+  1870  00762A  EF19  F03B         	goto	l839
+  1871  00762E                     u1790:
+  1872  00762E  EF0C  F03B         	goto	l2245
+  1873  007632                     l839:
+  1874  007632  5040               	movf	___fldiv@aexp^0,w,c
+  1875  007634  B4D8               	btfsc	status,2,c
+  1876  007636  EF1F  F03B         	goto	u1801
+  1877  00763A  EF21  F03B         	goto	u1800
+  1878  00763E                     u1801:
+  1879  00763E  EF45  F03B         	goto	l2257
+  1880  007642                     u1800:
+  1881  007642  0E01               	movlw	1
+  1882  007644  2628               	addwf	___fldiv@b^0,f,c
+  1883  007646  0E00               	movlw	0
+  1884  007648  2229               	addwfc	(___fldiv@b+1)^0,f,c
+  1885  00764A  222A               	addwfc	(___fldiv@b+2)^0,f,c
+  1886  00764C  222B               	addwfc	(___fldiv@b+3)^0,f,c
+  1887  00764E  A02B               	btfss	(___fldiv@b+3)^0,0,c
+  1888  007650  EF2C  F03B         	goto	u1811
+  1889  007654  EF2E  F03B         	goto	u1810
+  1890  007658                     u1811:
+  1891  007658  EF45  F03B         	goto	l2257
+  1892  00765C                     u1810:
+  1893  00765C  C028  F030         	movff	___fldiv@b,??___fldiv
+  1894  007660  C029  F031         	movff	___fldiv@b+1,??___fldiv+1
+  1895  007664  C02A  F032         	movff	___fldiv@b+2,??___fldiv+2
+  1896  007668  C02B  F033         	movff	___fldiv@b+3,??___fldiv+3
+  1897  00766C  3433               	rlcf	(??___fldiv+3)^0,w,c
+  1898  00766E  3233               	rrcf	(??___fldiv+3)^0,f,c
+  1899  007670  3232               	rrcf	(??___fldiv+2)^0,f,c
+  1900  007672  3231               	rrcf	(??___fldiv+1)^0,f,c
+  1901  007674  3230               	rrcf	??___fldiv^0,f,c
+  1902  007676  C030  F028         	movff	??___fldiv,___fldiv@b
+  1903  00767A  C031  F029         	movff	??___fldiv+1,___fldiv@b+1
+  1904  00767E  C032  F02A         	movff	??___fldiv+2,___fldiv@b+2
+  1905  007682  C033  F02B         	movff	??___fldiv+3,___fldiv@b+3
+  1906  007686  4A39               	infsnz	___fldiv@new_exp^0,f,c
+  1907  007688  2A3A               	incf	(___fldiv@new_exp+1)^0,f,c
+  1908  00768A                     l2257:
+  1909  00768A  BE3A               	btfsc	(___fldiv@new_exp+1)^0,7,c
+  1910  00768C  EF50  F03B         	goto	u1821
+  1911  007690  503A               	movf	(___fldiv@new_exp+1)^0,w,c
+  1912  007692  E108               	bnz	u1820
+  1913  007694  2839               	incf	___fldiv@new_exp^0,w,c
+  1914  007696  A0D8               	btfss	status,0,c
+  1915  007698  EF50  F03B         	goto	u1821
+  1916  00769C  EF52  F03B         	goto	u1820
+  1917  0076A0                     u1821:
+  1918  0076A0  EF5D  F03B         	goto	l2261
+  1919  0076A4                     u1820:
+  1920  0076A4  0E00               	movlw	0
+  1921  0076A6  6E3A               	movwf	(___fldiv@new_exp+1)^0,c
+  1922  0076A8  6839               	setf	___fldiv@new_exp^0,c
+  1923  0076AA  0E00               	movlw	0
+  1924  0076AC  6E28               	movwf	___fldiv@b^0,c
+  1925  0076AE  0E00               	movlw	0
+  1926  0076B0  6E29               	movwf	(___fldiv@b+1)^0,c
+  1927  0076B2  0E00               	movlw	0
+  1928  0076B4  6E2A               	movwf	(___fldiv@b+2)^0,c
+  1929  0076B6  0E00               	movlw	0
+  1930  0076B8  6E2B               	movwf	(___fldiv@b+3)^0,c
+  1931  0076BA                     l2261:
+  1932  0076BA  BE3A               	btfsc	(___fldiv@new_exp+1)^0,7,c
+  1933  0076BC  EF6A  F03B         	goto	u1830
+  1934  0076C0  503A               	movf	(___fldiv@new_exp+1)^0,w,c
+  1935  0076C2  E106               	bnz	u1831
+  1936  0076C4  0439               	decf	___fldiv@new_exp^0,w,c
+  1937  0076C6  B0D8               	btfsc	status,0,c
+  1938  0076C8  EF68  F03B         	goto	u1831
+  1939  0076CC  EF6A  F03B         	goto	u1830
+  1940  0076D0                     u1831:
+  1941  0076D0  EF78  F03B         	goto	l2265
+  1942  0076D4                     u1830:
+  1943  0076D4  0E00               	movlw	0
+  1944  0076D6  6E3A               	movwf	(___fldiv@new_exp+1)^0,c
+  1945  0076D8  0E00               	movlw	0
+  1946  0076DA  6E39               	movwf	___fldiv@new_exp^0,c
+  1947  0076DC  0E00               	movlw	0
+  1948  0076DE  6E28               	movwf	___fldiv@b^0,c
+  1949  0076E0  0E00               	movlw	0
+  1950  0076E2  6E29               	movwf	(___fldiv@b+1)^0,c
+  1951  0076E4  0E00               	movlw	0
+  1952  0076E6  6E2A               	movwf	(___fldiv@b+2)^0,c
+  1953  0076E8  0E00               	movlw	0
+  1954  0076EA  6E2B               	movwf	(___fldiv@b+3)^0,c
+  1955  0076EC  0E00               	movlw	0
+  1956  0076EE  6E38               	movwf	___fldiv@sign^0,c
+  1957  0076F0                     l2265:
+  1958  0076F0  C039  F03F         	movff	___fldiv@new_exp,___fldiv@bexp
+  1959  0076F4  A03F               	btfss	___fldiv@bexp^0,0,c
+  1960  0076F6  EF7F  F03B         	goto	u1841
+  1961  0076FA  EF81  F03B         	goto	u1840
+  1962  0076FE                     u1841:
+  1963  0076FE  EF84  F03B         	goto	l2271
+  1964  007702                     u1840:
+  1965  007702  8E2A               	bsf	(___fldiv@b+2)^0,7,c
+  1966  007704  EF85  F03B         	goto	l2273
+  1967  007708                     l2271:
+  1968  007708  9E2A               	bcf	(___fldiv@b+2)^0,7,c
+  1969  00770A                     l2273:
+  1970  00770A  90D8               	bcf	status,0,c
+  1971  00770C  303F               	rrcf	___fldiv@bexp^0,w,c
+  1972  00770E  6E2B               	movwf	(___fldiv@b+3)^0,c
+  1973  007710  EF3B  F03A         	goto	l2187
+  1974  007714                     l826:
+  1975  007714  0012               	return		;funcret
+  1976  007716                     __end_of___fldiv:
+  1977                           	callstack 0
+  1978                           
+  1979 ;; *************** function ___fladd *****************
+  1980 ;; Defined at:
+  1981 ;;		line 10 in file "C:\Program Files\Microchip\xc8\v2.31\pic\sources\c99\common\sprcadd.c"
+  1982 ;; Parameters:    Size  Location     Type
+  1983 ;;  b               4   64[COMRAM] unsigned char 
+  1984 ;;  a               4   68[COMRAM] unsigned char 
+  1985 ;; Auto vars:     Size  Location     Type
+  1986 ;;  grs             1   79[COMRAM] unsigned char 
+  1987 ;;  bexp            1   78[COMRAM] unsigned char 
+  1988 ;;  aexp            1   77[COMRAM] unsigned char 
+  1989 ;;  signs           1   76[COMRAM] unsigned char 
+  1990 ;; Return value:  Size  Location     Type
+  1991 ;;                  4   64[COMRAM] unsigned char 
+  1992 ;; Registers used:
+  1993 ;;		wreg, status,2, status,0
+  1994 ;; Tracked objects:
+  1995 ;;		On entry : 0/0
+  1996 ;;		On exit  : 0/0
+  1997 ;;		Unchanged: 0/0
+  1998 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+  1999 ;;      Params:         8       0       0       0       0       0       0       0       0
+  2000 ;;      Locals:         4       0       0       0       0       0       0       0       0
+  2001 ;;      Temps:          4       0       0       0       0       0       0       0       0
+  2002 ;;      Totals:        16       0       0       0       0       0       0       0       0
+  2003 ;;Total ram usage:       16 bytes
+  2004 ;; Hardware stack levels used:    1
+  2005 ;; This function calls:
+  2006 ;;		Nothing
+  2007 ;; This function is called by:
+  2008 ;;		_UART_Init
+  2009 ;;		_I2C_Master_Init
+  2010 ;;		_map
+  2011 ;; This function uses a non-reentrant model
+  2012 ;;
+  2013                           
+  2014                           	psect	text6
+  2015  007B40                     __ptext6:
+  2016                           	callstack 0
+  2017  007B40                     ___fladd:
+  2018                           	callstack 29
+  2019  007B40  5044               	movf	(___fladd@b+3)^0,w,c
+  2020  007B42  0B80               	andlw	128
+  2021  007B44  6E4D               	movwf	___fladd@signs^0,c
+  2022  007B46  5044               	movf	(___fladd@b+3)^0,w,c
+  2023  007B48  2444               	addwf	(___fladd@b+3)^0,w,c
+  2024  007B4A  6E4F               	movwf	___fladd@bexp^0,c
+  2025  007B4C  AE43               	btfss	(___fladd@b+2)^0,7,c
+  2026  007B4E  EFAB  F03D         	goto	u1231
+  2027  007B52  EFAD  F03D         	goto	u1230
+  2028  007B56                     u1231:
+  2029  007B56  EFAE  F03D         	goto	l1947
+  2030  007B5A                     u1230:
+  2031  007B5A  804F               	bsf	___fladd@bexp^0,0,c
+  2032  007B5C                     l1947:
+  2033  007B5C  504F               	movf	___fladd@bexp^0,w,c
+  2034  007B5E  B4D8               	btfsc	status,2,c
+  2035  007B60  EFB4  F03D         	goto	u1241
+  2036  007B64  EFB6  F03D         	goto	u1240
+  2037  007B68                     u1241:
+  2038  007B68  EFCB  F03D         	goto	l1957
+  2039  007B6C                     u1240:
+  2040  007B6C  284F               	incf	___fladd@bexp^0,w,c
+  2041  007B6E  A4D8               	btfss	status,2,c
+  2042  007B70  EFBC  F03D         	goto	u1251
+  2043  007B74  EFBE  F03D         	goto	u1250
+  2044  007B78                     u1251:
+  2045  007B78  EFC6  F03D         	goto	l1953
+  2046  007B7C                     u1250:
+  2047  007B7C  0E00               	movlw	0
+  2048  007B7E  6E41               	movwf	___fladd@b^0,c
+  2049  007B80  0E00               	movlw	0
+  2050  007B82  6E42               	movwf	(___fladd@b+1)^0,c
+  2051  007B84  0E00               	movlw	0
+  2052  007B86  6E43               	movwf	(___fladd@b+2)^0,c
+  2053  007B88  0E00               	movlw	0
+  2054  007B8A  6E44               	movwf	(___fladd@b+3)^0,c
+  2055  007B8C                     l1953:
+  2056  007B8C  8E43               	bsf	(___fladd@b+2)^0,7,c
+  2057  007B8E  0E00               	movlw	0
+  2058  007B90  6E44               	movwf	(___fladd@b+3)^0,c
+  2059  007B92  EFD3  F03D         	goto	l1959
+  2060  007B96                     l1957:
+  2061  007B96  0E00               	movlw	0
+  2062  007B98  6E41               	movwf	___fladd@b^0,c
+  2063  007B9A  0E00               	movlw	0
+  2064  007B9C  6E42               	movwf	(___fladd@b+1)^0,c
+  2065  007B9E  0E00               	movlw	0
+  2066  007BA0  6E43               	movwf	(___fladd@b+2)^0,c
+  2067  007BA2  0E00               	movlw	0
+  2068  007BA4  6E44               	movwf	(___fladd@b+3)^0,c
+  2069  007BA6                     l1959:
+  2070  007BA6  5048               	movf	(___fladd@a+3)^0,w,c
+  2071  007BA8  0B80               	andlw	128
+  2072  007BAA  6E4E               	movwf	___fladd@aexp^0,c
+  2073  007BAC  504D               	movf	___fladd@signs^0,w,c
+  2074  007BAE  184E               	xorwf	___fladd@aexp^0,w,c
+  2075  007BB0  B4D8               	btfsc	status,2,c
+  2076  007BB2  EFDD  F03D         	goto	u1261
+  2077  007BB6  EFDF  F03D         	goto	u1260
+  2078  007BBA                     u1261:
+  2079  007BBA  EFE0  F03D         	goto	l1965
+  2080  007BBE                     u1260:
+  2081  007BBE  8C4D               	bsf	___fladd@signs^0,6,c
+  2082  007BC0                     l1965:
+  2083  007BC0  5048               	movf	(___fladd@a+3)^0,w,c
+  2084  007BC2  2448               	addwf	(___fladd@a+3)^0,w,c
+  2085  007BC4  6E4E               	movwf	___fladd@aexp^0,c
+  2086  007BC6  AE47               	btfss	(___fladd@a+2)^0,7,c
+  2087  007BC8  EFE8  F03D         	goto	u1271
+  2088  007BCC  EFEA  F03D         	goto	u1270
+  2089  007BD0                     u1271:
+  2090  007BD0  EFEB  F03D         	goto	l1971
+  2091  007BD4                     u1270:
+  2092  007BD4  804E               	bsf	___fladd@aexp^0,0,c
+  2093  007BD6                     l1971:
+  2094  007BD6  504E               	movf	___fladd@aexp^0,w,c
+  2095  007BD8  B4D8               	btfsc	status,2,c
+  2096  007BDA  EFF1  F03D         	goto	u1281
+  2097  007BDE  EFF3  F03D         	goto	u1280
+  2098  007BE2                     u1281:
+  2099  007BE2  EF08  F03E         	goto	l1981
+  2100  007BE6                     u1280:
+  2101  007BE6  284E               	incf	___fladd@aexp^0,w,c
+  2102  007BE8  A4D8               	btfss	status,2,c
+  2103  007BEA  EFF9  F03D         	goto	u1291
+  2104  007BEE  EFFB  F03D         	goto	u1290
+  2105  007BF2                     u1291:
+  2106  007BF2  EF03  F03E         	goto	l1977
+  2107  007BF6                     u1290:
+  2108  007BF6  0E00               	movlw	0
+  2109  007BF8  6E45               	movwf	___fladd@a^0,c
+  2110  007BFA  0E00               	movlw	0
+  2111  007BFC  6E46               	movwf	(___fladd@a+1)^0,c
+  2112  007BFE  0E00               	movlw	0
+  2113  007C00  6E47               	movwf	(___fladd@a+2)^0,c
+  2114  007C02  0E00               	movlw	0
+  2115  007C04  6E48               	movwf	(___fladd@a+3)^0,c
+  2116  007C06                     l1977:
+  2117  007C06  8E47               	bsf	(___fladd@a+2)^0,7,c
+  2118  007C08  0E00               	movlw	0
+  2119  007C0A  6E48               	movwf	(___fladd@a+3)^0,c
+  2120  007C0C  EF10  F03E         	goto	l1983
+  2121  007C10                     l1981:
+  2122  007C10  0E00               	movlw	0
+  2123  007C12  6E45               	movwf	___fladd@a^0,c
+  2124  007C14  0E00               	movlw	0
+  2125  007C16  6E46               	movwf	(___fladd@a+1)^0,c
+  2126  007C18  0E00               	movlw	0
+  2127  007C1A  6E47               	movwf	(___fladd@a+2)^0,c
+  2128  007C1C  0E00               	movlw	0
+  2129  007C1E  6E48               	movwf	(___fladd@a+3)^0,c
+  2130  007C20                     l1983:
+  2131  007C20  504F               	movf	___fladd@bexp^0,w,c
+  2132  007C22  5C4E               	subwf	___fladd@aexp^0,w,c
+  2133  007C24  B0D8               	btfsc	status,0,c
+  2134  007C26  EF17  F03E         	goto	u1301
+  2135  007C2A  EF19  F03E         	goto	u1300
+  2136  007C2E                     u1301:
+  2137  007C2E  EF40  F03E         	goto	l2019
+  2138  007C32                     u1300:
+  2139  007C32  AC4D               	btfss	___fladd@signs^0,6,c
+  2140  007C34  EF1E  F03E         	goto	u1311
+  2141  007C38  EF20  F03E         	goto	u1310
+  2142  007C3C                     u1311:
+  2143  007C3C  EF22  F03E         	goto	l1989
+  2144  007C40                     u1310:
+  2145  007C40  0E80               	movlw	128
+  2146  007C42  1A4D               	xorwf	___fladd@signs^0,f,c
+  2147  007C44                     l1989:
+  2148  007C44  C04F  F050         	movff	___fladd@bexp,___fladd@grs
+  2149  007C48  C04E  F04F         	movff	___fladd@aexp,___fladd@bexp
+  2150  007C4C  C050  F04E         	movff	___fladd@grs,___fladd@aexp
+  2151  007C50  C041  F050         	movff	___fladd@b,___fladd@grs
+  2152  007C54  C045  F041         	movff	___fladd@a,___fladd@b
+  2153  007C58  C050  F045         	movff	___fladd@grs,___fladd@a
+  2154  007C5C  C042  F050         	movff	___fladd@b+1,___fladd@grs
+  2155  007C60  C046  F042         	movff	___fladd@a+1,___fladd@b+1
+  2156  007C64  C050  F046         	movff	___fladd@grs,___fladd@a+1
+  2157  007C68  C043  F050         	movff	___fladd@b+2,___fladd@grs
+  2158  007C6C  C047  F043         	movff	___fladd@a+2,___fladd@b+2
+  2159  007C70  C050  F047         	movff	___fladd@grs,___fladd@a+2
+  2160  007C74  C044  F050         	movff	___fladd@b+3,___fladd@grs
+  2161  007C78  C048  F044         	movff	___fladd@a+3,___fladd@b+3
+  2162  007C7C  C050  F048         	movff	___fladd@grs,___fladd@a+3
+  2163  007C80                     l2019:
+  2164  007C80  0E00               	movlw	0
+  2165  007C82  6E50               	movwf	___fladd@grs^0,c
+  2166  007C84  504F               	movf	___fladd@bexp^0,w,c
+  2167  007C86  C04E  F049         	movff	___fladd@aexp,??___fladd
+  2168  007C8A  6A4A               	clrf	(??___fladd+1)^0,c
+  2169  007C8C  5E49               	subwf	??___fladd^0,f,c
+  2170  007C8E  0E00               	movlw	0
+  2171  007C90  5A4A               	subwfb	(??___fladd+1)^0,f,c
+  2172  007C92  BE4A               	btfsc	(??___fladd+1)^0,7,c
+  2173  007C94  EF55  F03E         	goto	u1321
+  2174  007C98  504A               	movf	(??___fladd+1)^0,w,c
+  2175  007C9A  E109               	bnz	u1320
+  2176  007C9C  0E1A               	movlw	26
+  2177  007C9E  5C49               	subwf	??___fladd^0,w,c
+  2178  007CA0  A0D8               	btfss	status,0,c
+  2179  007CA2  EF55  F03E         	goto	u1321
+  2180  007CA6  EF57  F03E         	goto	u1320
+  2181  007CAA                     u1321:
+  2182  007CAA  EF8E  F03E         	goto	l773
+  2183  007CAE                     u1320:
+  2184  007CAE  5041               	movf	___fladd@b^0,w,c
+  2185  007CB0  1042               	iorwf	(___fladd@b+1)^0,w,c
+  2186  007CB2  1043               	iorwf	(___fladd@b+2)^0,w,c
+  2187  007CB4  1044               	iorwf	(___fladd@b+3)^0,w,c
+  2188  007CB6  A4D8               	btfss	status,2,c
+  2189  007CB8  EF60  F03E         	goto	u1331
+  2190  007CBC  EF63  F03E         	goto	u1330
+  2191  007CC0                     u1331:
+  2192  007CC0  0E01               	movlw	1
+  2193  007CC2  EF64  F03E         	goto	u1340
+  2194  007CC6                     u1330:
+  2195  007CC6  0E00               	movlw	0
+  2196  007CC8                     u1340:
+  2197  007CC8  6E50               	movwf	___fladd@grs^0,c
+  2198  007CCA  0E00               	movlw	0
+  2199  007CCC  6E41               	movwf	___fladd@b^0,c
+  2200  007CCE  0E00               	movlw	0
+  2201  007CD0  6E42               	movwf	(___fladd@b+1)^0,c
+  2202  007CD2  0E00               	movlw	0
+  2203  007CD4  6E43               	movwf	(___fladd@b+2)^0,c
+  2204  007CD6  0E00               	movlw	0
+  2205  007CD8  6E44               	movwf	(___fladd@b+3)^0,c
+  2206  007CDA  C04E  F04F         	movff	___fladd@aexp,___fladd@bexp
+  2207  007CDE  EF97  F03E         	goto	l772
+  2208  007CE2                     l774:
+  2209  007CE2  A050               	btfss	___fladd@grs^0,0,c
+  2210  007CE4  EF76  F03E         	goto	u1351
+  2211  007CE8  EF78  F03E         	goto	u1350
+  2212  007CEC                     u1351:
+  2213  007CEC  EF7E  F03E         	goto	l2031
+  2214  007CF0                     u1350:
+  2215  007CF0  90D8               	bcf	status,0,c
+  2216  007CF2  3050               	rrcf	___fladd@grs^0,w,c
+  2217  007CF4  0901               	iorlw	1
+  2218  007CF6  6E50               	movwf	___fladd@grs^0,c
+  2219  007CF8  EF80  F03E         	goto	l2033
+  2220  007CFC                     l2031:
+  2221  007CFC  90D8               	bcf	status,0,c
+  2222  007CFE  3250               	rrcf	___fladd@grs^0,f,c
+  2223  007D00                     l2033:
+  2224  007D00  A041               	btfss	___fladd@b^0,0,c
+  2225  007D02  EF85  F03E         	goto	u1361
+  2226  007D06  EF87  F03E         	goto	u1360
+  2227  007D0A                     u1361:
+  2228  007D0A  EF88  F03E         	goto	l2037
+  2229  007D0E                     u1360:
+  2230  007D0E  8E50               	bsf	___fladd@grs^0,7,c
+  2231  007D10                     l2037:
+  2232  007D10  3444               	rlcf	(___fladd@b+3)^0,w,c
+  2233  007D12  3244               	rrcf	(___fladd@b+3)^0,f,c
+  2234  007D14  3243               	rrcf	(___fladd@b+2)^0,f,c
+  2235  007D16  3242               	rrcf	(___fladd@b+1)^0,f,c
+  2236  007D18  3241               	rrcf	___fladd@b^0,f,c
+  2237  007D1A  2A4F               	incf	___fladd@bexp^0,f,c
+  2238  007D1C                     l773:
+  2239  007D1C  504E               	movf	___fladd@aexp^0,w,c
+  2240  007D1E  5C4F               	subwf	___fladd@bexp^0,w,c
+  2241  007D20  A0D8               	btfss	status,0,c
+  2242  007D22  EF95  F03E         	goto	u1371
+  2243  007D26  EF97  F03E         	goto	u1370
+  2244  007D2A                     u1371:
+  2245  007D2A  EF71  F03E         	goto	l774
+  2246  007D2E                     u1370:
+  2247  007D2E                     l772:
+  2248  007D2E  BC4D               	btfsc	___fladd@signs^0,6,c
+  2249  007D30  EF9C  F03E         	goto	u1381
+  2250  007D34  EF9E  F03E         	goto	u1380
+  2251  007D38                     u1381:
+  2252  007D38  EFDE  F03E         	goto	l2065
+  2253  007D3C                     u1380:
+  2254  007D3C  504F               	movf	___fladd@bexp^0,w,c
+  2255  007D3E  A4D8               	btfss	status,2,c
+  2256  007D40  EFA4  F03E         	goto	u1391
+  2257  007D44  EFA6  F03E         	goto	u1390
+  2258  007D48                     u1391:
+  2259  007D48  EFB0  F03E         	goto	l2047
+  2260  007D4C                     u1390:
+  2261  007D4C  0E00               	movlw	0
+  2262  007D4E  6E41               	movwf	?___fladd^0,c
+  2263  007D50  0E00               	movlw	0
+  2264  007D52  6E42               	movwf	(?___fladd+1)^0,c
+  2265  007D54  0E00               	movlw	0
+  2266  007D56  6E43               	movwf	(?___fladd+2)^0,c
+  2267  007D58  0E00               	movlw	0
+  2268  007D5A  6E44               	movwf	(?___fladd+3)^0,c
+  2269  007D5C  EFFF  F03F         	goto	l781
+  2270  007D60                     l2047:
+  2271  007D60  5045               	movf	___fladd@a^0,w,c
+  2272  007D62  2641               	addwf	___fladd@b^0,f,c
+  2273  007D64  5046               	movf	(___fladd@a+1)^0,w,c
+  2274  007D66  2242               	addwfc	(___fladd@b+1)^0,f,c
+  2275  007D68  5047               	movf	(___fladd@a+2)^0,w,c
+  2276  007D6A  2243               	addwfc	(___fladd@b+2)^0,f,c
+  2277  007D6C  5048               	movf	(___fladd@a+3)^0,w,c
+  2278  007D6E  2244               	addwfc	(___fladd@b+3)^0,f,c
+  2279  007D70  A044               	btfss	(___fladd@b+3)^0,0,c
+  2280  007D72  EFBD  F03E         	goto	u1401
+  2281  007D76  EFBF  F03E         	goto	u1400
+  2282  007D7A                     u1401:
+  2283  007D7A  EF6B  F03F         	goto	l2101
+  2284  007D7E                     u1400:
+  2285  007D7E  A050               	btfss	___fladd@grs^0,0,c
+  2286  007D80  EFC4  F03E         	goto	u1411
+  2287  007D84  EFC6  F03E         	goto	u1410
+  2288  007D88                     u1411:
+  2289  007D88  EFCC  F03E         	goto	l2055
+  2290  007D8C                     u1410:
+  2291  007D8C  90D8               	bcf	status,0,c
+  2292  007D8E  3050               	rrcf	___fladd@grs^0,w,c
+  2293  007D90  0901               	iorlw	1
+  2294  007D92  6E50               	movwf	___fladd@grs^0,c
+  2295  007D94  EFCE  F03E         	goto	l2057
+  2296  007D98                     l2055:
+  2297  007D98  90D8               	bcf	status,0,c
+  2298  007D9A  3250               	rrcf	___fladd@grs^0,f,c
+  2299  007D9C                     l2057:
+  2300  007D9C  A041               	btfss	___fladd@b^0,0,c
+  2301  007D9E  EFD3  F03E         	goto	u1421
+  2302  007DA2  EFD5  F03E         	goto	u1420
+  2303  007DA6                     u1421:
+  2304  007DA6  EFD6  F03E         	goto	l2061
+  2305  007DAA                     u1420:
+  2306  007DAA  8E50               	bsf	___fladd@grs^0,7,c
+  2307  007DAC                     l2061:
+  2308  007DAC  3444               	rlcf	(___fladd@b+3)^0,w,c
+  2309  007DAE  3244               	rrcf	(___fladd@b+3)^0,f,c
+  2310  007DB0  3243               	rrcf	(___fladd@b+2)^0,f,c
+  2311  007DB2  3242               	rrcf	(___fladd@b+1)^0,f,c
+  2312  007DB4  3241               	rrcf	___fladd@b^0,f,c
+  2313  007DB6  2A4F               	incf	___fladd@bexp^0,f,c
+  2314  007DB8  EF6B  F03F         	goto	l2101
+  2315  007DBC                     l2065:
+  2316  007DBC  5045               	movf	___fladd@a^0,w,c
+  2317  007DBE  5C41               	subwf	___fladd@b^0,w,c
+  2318  007DC0  5046               	movf	(___fladd@a+1)^0,w,c
+  2319  007DC2  5842               	subwfb	(___fladd@b+1)^0,w,c
+  2320  007DC4  5047               	movf	(___fladd@a+2)^0,w,c
+  2321  007DC6  5843               	subwfb	(___fladd@b+2)^0,w,c
+  2322  007DC8  5044               	movf	(___fladd@b+3)^0,w,c
+  2323  007DCA  0A80               	xorlw	128
+  2324  007DCC  6E49               	movwf	??___fladd^0,c
+  2325  007DCE  5048               	movf	(___fladd@a+3)^0,w,c
+  2326  007DD0  0A80               	xorlw	128
+  2327  007DD2  5849               	subwfb	??___fladd^0,w,c
+  2328  007DD4  B0D8               	btfsc	status,0,c
+  2329  007DD6  EFEF  F03E         	goto	u1431
+  2330  007DDA  EFF1  F03E         	goto	u1430
+  2331  007DDE                     u1431:
+  2332  007DDE  EF1C  F03F         	goto	l2075
+  2333  007DE2                     u1430:
+  2334  007DE2  5041               	movf	___fladd@b^0,w,c
+  2335  007DE4  5C45               	subwf	___fladd@a^0,w,c
+  2336  007DE6  6E49               	movwf	??___fladd^0,c
+  2337  007DE8  5042               	movf	(___fladd@b+1)^0,w,c
+  2338  007DEA  5846               	subwfb	(___fladd@a+1)^0,w,c
+  2339  007DEC  6E4A               	movwf	(??___fladd+1)^0,c
+  2340  007DEE  5043               	movf	(___fladd@b+2)^0,w,c
+  2341  007DF0  5847               	subwfb	(___fladd@a+2)^0,w,c
+  2342  007DF2  6E4B               	movwf	(??___fladd+2)^0,c
+  2343  007DF4  5044               	movf	(___fladd@b+3)^0,w,c
+  2344  007DF6  5848               	subwfb	(___fladd@a+3)^0,w,c
+  2345  007DF8  6E4C               	movwf	(??___fladd+3)^0,c
+  2346  007DFA  0EFF               	movlw	255
+  2347  007DFC  2449               	addwf	??___fladd^0,w,c
+  2348  007DFE  6E41               	movwf	___fladd@b^0,c
+  2349  007E00  0EFF               	movlw	255
+  2350  007E02  204A               	addwfc	(??___fladd+1)^0,w,c
+  2351  007E04  6E42               	movwf	(___fladd@b+1)^0,c
+  2352  007E06  0EFF               	movlw	255
+  2353  007E08  204B               	addwfc	(??___fladd+2)^0,w,c
+  2354  007E0A  6E43               	movwf	(___fladd@b+2)^0,c
+  2355  007E0C  0EFF               	movlw	255
+  2356  007E0E  204C               	addwfc	(??___fladd+3)^0,w,c
+  2357  007E10  6E44               	movwf	(___fladd@b+3)^0,c
+  2358  007E12  0E80               	movlw	128
+  2359  007E14  1A4D               	xorwf	___fladd@signs^0,f,c
+  2360  007E16  6C50               	negf	___fladd@grs^0,c
+  2361  007E18  5050               	movf	___fladd@grs^0,w,c
+  2362  007E1A  A4D8               	btfss	status,2,c
+  2363  007E1C  EF12  F03F         	goto	u1441
+  2364  007E20  EF14  F03F         	goto	u1440
+  2365  007E24                     u1441:
+  2366  007E24  EF24  F03F         	goto	l789
+  2367  007E28                     u1440:
+  2368  007E28  0E01               	movlw	1
+  2369  007E2A  2641               	addwf	___fladd@b^0,f,c
+  2370  007E2C  0E00               	movlw	0
+  2371  007E2E  2242               	addwfc	(___fladd@b+1)^0,f,c
+  2372  007E30  2243               	addwfc	(___fladd@b+2)^0,f,c
+  2373  007E32  2244               	addwfc	(___fladd@b+3)^0,f,c
+  2374  007E34  EF24  F03F         	goto	l789
+  2375  007E38                     l2075:
+  2376  007E38  5045               	movf	___fladd@a^0,w,c
+  2377  007E3A  5E41               	subwf	___fladd@b^0,f,c
+  2378  007E3C  5046               	movf	(___fladd@a+1)^0,w,c
+  2379  007E3E  5A42               	subwfb	(___fladd@b+1)^0,f,c
+  2380  007E40  5047               	movf	(___fladd@a+2)^0,w,c
+  2381  007E42  5A43               	subwfb	(___fladd@b+2)^0,f,c
+  2382  007E44  5048               	movf	(___fladd@a+3)^0,w,c
+  2383  007E46  5A44               	subwfb	(___fladd@b+3)^0,f,c
+  2384  007E48                     l789:
+  2385  007E48  5041               	movf	___fladd@b^0,w,c
+  2386  007E4A  1042               	iorwf	(___fladd@b+1)^0,w,c
+  2387  007E4C  1043               	iorwf	(___fladd@b+2)^0,w,c
+  2388  007E4E  1044               	iorwf	(___fladd@b+3)^0,w,c
+  2389  007E50  A4D8               	btfss	status,2,c
+  2390  007E52  EF2D  F03F         	goto	u1451
+  2391  007E56  EF2F  F03F         	goto	u1450
+  2392  007E5A                     u1451:
+  2393  007E5A  EF64  F03F         	goto	l2099
+  2394  007E5E                     u1450:
+  2395  007E5E  5050               	movf	___fladd@grs^0,w,c
+  2396  007E60  A4D8               	btfss	status,2,c
+  2397  007E62  EF35  F03F         	goto	u1461
+  2398  007E66  EF37  F03F         	goto	u1460
+  2399  007E6A                     u1461:
+  2400  007E6A  EF64  F03F         	goto	l2099
+  2401  007E6E                     u1460:
+  2402  007E6E  0E00               	movlw	0
+  2403  007E70  6E41               	movwf	?___fladd^0,c
+  2404  007E72  0E00               	movlw	0
+  2405  007E74  6E42               	movwf	(?___fladd+1)^0,c
+  2406  007E76  0E00               	movlw	0
+  2407  007E78  6E43               	movwf	(?___fladd+2)^0,c
+  2408  007E7A  0E00               	movlw	0
+  2409  007E7C  6E44               	movwf	(?___fladd+3)^0,c
+  2410  007E7E  EFFF  F03F         	goto	l781
+  2411  007E82                     l2083:
+  2412  007E82  90D8               	bcf	status,0,c
+  2413  007E84  3641               	rlcf	___fladd@b^0,f,c
+  2414  007E86  3642               	rlcf	(___fladd@b+1)^0,f,c
+  2415  007E88  3643               	rlcf	(___fladd@b+2)^0,f,c
+  2416  007E8A  3644               	rlcf	(___fladd@b+3)^0,f,c
+  2417  007E8C  AE50               	btfss	___fladd@grs^0,7,c
+  2418  007E8E  EF4B  F03F         	goto	u1471
+  2419  007E92  EF4D  F03F         	goto	u1470
+  2420  007E96                     u1471:
+  2421  007E96  EF4E  F03F         	goto	l2089
+  2422  007E9A                     u1470:
+  2423  007E9A  8041               	bsf	___fladd@b^0,0,c
+  2424  007E9C                     l2089:
+  2425  007E9C  A050               	btfss	___fladd@grs^0,0,c
+  2426  007E9E  EF53  F03F         	goto	u1481
+  2427  007EA2  EF55  F03F         	goto	u1480
+  2428  007EA6                     u1481:
+  2429  007EA6  EF59  F03F         	goto	l2093
+  2430  007EAA                     u1480:
+  2431  007EAA  80D8               	bsf	status,0,c
+  2432  007EAC  3650               	rlcf	___fladd@grs^0,f,c
+  2433  007EAE  EF5B  F03F         	goto	l2095
+  2434  007EB2                     l2093:
+  2435  007EB2  90D8               	bcf	status,0,c
+  2436  007EB4  3650               	rlcf	___fladd@grs^0,f,c
+  2437  007EB6                     l2095:
+  2438  007EB6  504F               	movf	___fladd@bexp^0,w,c
+  2439  007EB8  B4D8               	btfsc	status,2,c
+  2440  007EBA  EF61  F03F         	goto	u1491
+  2441  007EBE  EF63  F03F         	goto	u1490
+  2442  007EC2                     u1491:
+  2443  007EC2  EF64  F03F         	goto	l2099
+  2444  007EC6                     u1490:
+  2445  007EC6  064F               	decf	___fladd@bexp^0,f,c
+  2446  007EC8                     l2099:
+  2447  007EC8  AE43               	btfss	(___fladd@b+2)^0,7,c
+  2448  007ECA  EF69  F03F         	goto	u1501
+  2449  007ECE  EF6B  F03F         	goto	u1500
+  2450  007ED2                     u1501:
+  2451  007ED2  EF41  F03F         	goto	l2083
+  2452  007ED6                     u1500:
+  2453  007ED6                     l2101:
+  2454  007ED6  0E00               	movlw	0
+  2455  007ED8  6E4E               	movwf	___fladd@aexp^0,c
+  2456  007EDA  AE50               	btfss	___fladd@grs^0,7,c
+  2457  007EDC  EF72  F03F         	goto	u1511
+  2458  007EE0  EF74  F03F         	goto	u1510
+  2459  007EE4                     u1511:
+  2460  007EE4  EF8C  F03F         	goto	l798
+  2461  007EE8                     u1510:
+  2462  007EE8  C050  F049         	movff	___fladd@grs,??___fladd
+  2463  007EEC  0E7F               	movlw	127
+  2464  007EEE  1649               	andwf	??___fladd^0,f,c
+  2465  007EF0  B4D8               	btfsc	status,2,c
+  2466  007EF2  EF7D  F03F         	goto	u1521
+  2467  007EF6  EF7F  F03F         	goto	u1520
+  2468  007EFA                     u1521:
+  2469  007EFA  EF83  F03F         	goto	l799
+  2470  007EFE                     u1520:
+  2471  007EFE                     l2107:
+  2472  007EFE  0E01               	movlw	1
+  2473  007F00  6E4E               	movwf	___fladd@aexp^0,c
+  2474  007F02  EF8C  F03F         	goto	l798
+  2475  007F06                     l799:
+  2476  007F06  A041               	btfss	___fladd@b^0,0,c
+  2477  007F08  EF88  F03F         	goto	u1531
+  2478  007F0C  EF8A  F03F         	goto	u1530
+  2479  007F10                     u1531:
+  2480  007F10  EF8C  F03F         	goto	l798
+  2481  007F14                     u1530:
+  2482  007F14  EF7F  F03F         	goto	l2107
+  2483  007F18                     l798:
+  2484  007F18  504E               	movf	___fladd@aexp^0,w,c
+  2485  007F1A  B4D8               	btfsc	status,2,c
+  2486  007F1C  EF92  F03F         	goto	u1541
+  2487  007F20  EF94  F03F         	goto	u1540
+  2488  007F24                     u1541:
+  2489  007F24  EFBF  F03F         	goto	l2119
+  2490  007F28                     u1540:
+  2491  007F28  0E01               	movlw	1
+  2492  007F2A  2641               	addwf	___fladd@b^0,f,c
+  2493  007F2C  0E00               	movlw	0
+  2494  007F2E  2242               	addwfc	(___fladd@b+1)^0,f,c
+  2495  007F30  2243               	addwfc	(___fladd@b+2)^0,f,c
+  2496  007F32  2244               	addwfc	(___fladd@b+3)^0,f,c
+  2497  007F34  A044               	btfss	(___fladd@b+3)^0,0,c
+  2498  007F36  EF9F  F03F         	goto	u1551
+  2499  007F3A  EFA1  F03F         	goto	u1550
+  2500  007F3E                     u1551:
+  2501  007F3E  EFBF  F03F         	goto	l2119
+  2502  007F42                     u1550:
+  2503  007F42  C041  F049         	movff	___fladd@b,??___fladd
+  2504  007F46  C042  F04A         	movff	___fladd@b+1,??___fladd+1
+  2505  007F4A  C043  F04B         	movff	___fladd@b+2,??___fladd+2
+  2506  007F4E  C044  F04C         	movff	___fladd@b+3,??___fladd+3
+  2507  007F52  344C               	rlcf	(??___fladd+3)^0,w,c
+  2508  007F54  324C               	rrcf	(??___fladd+3)^0,f,c
+  2509  007F56  324B               	rrcf	(??___fladd+2)^0,f,c
+  2510  007F58  324A               	rrcf	(??___fladd+1)^0,f,c
+  2511  007F5A  3249               	rrcf	??___fladd^0,f,c
+  2512  007F5C  C049  F041         	movff	??___fladd,___fladd@b
+  2513  007F60  C04A  F042         	movff	??___fladd+1,___fladd@b+1
+  2514  007F64  C04B  F043         	movff	??___fladd+2,___fladd@b+2
+  2515  007F68  C04C  F044         	movff	??___fladd+3,___fladd@b+3
+  2516  007F6C  284F               	incf	___fladd@bexp^0,w,c
+  2517  007F6E  B4D8               	btfsc	status,2,c
+  2518  007F70  EFBC  F03F         	goto	u1561
+  2519  007F74  EFBE  F03F         	goto	u1560
+  2520  007F78                     u1561:
+  2521  007F78  EFBF  F03F         	goto	l2119
+  2522  007F7C                     u1560:
+  2523  007F7C  2A4F               	incf	___fladd@bexp^0,f,c
+  2524  007F7E                     l2119:
+  2525  007F7E  284F               	incf	___fladd@bexp^0,w,c
+  2526  007F80  B4D8               	btfsc	status,2,c
+  2527  007F82  EFC5  F03F         	goto	u1571
+  2528  007F86  EFC7  F03F         	goto	u1570
+  2529  007F8A                     u1571:
+  2530  007F8A  EFCF  F03F         	goto	l2123
+  2531  007F8E                     u1570:
+  2532  007F8E  504F               	movf	___fladd@bexp^0,w,c
+  2533  007F90  A4D8               	btfss	status,2,c
+  2534  007F92  EFCD  F03F         	goto	u1581
+  2535  007F96  EFCF  F03F         	goto	u1580
+  2536  007F9A                     u1581:
+  2537  007F9A  EFE1  F03F         	goto	l2127
+  2538  007F9E                     u1580:
+  2539  007F9E                     l2123:
+  2540  007F9E  0E00               	movlw	0
+  2541  007FA0  6E41               	movwf	___fladd@b^0,c
+  2542  007FA2  0E00               	movlw	0
+  2543  007FA4  6E42               	movwf	(___fladd@b+1)^0,c
+  2544  007FA6  0E00               	movlw	0
+  2545  007FA8  6E43               	movwf	(___fladd@b+2)^0,c
+  2546  007FAA  0E00               	movlw	0
+  2547  007FAC  6E44               	movwf	(___fladd@b+3)^0,c
+  2548  007FAE  504F               	movf	___fladd@bexp^0,w,c
+  2549  007FB0  A4D8               	btfss	status,2,c
+  2550  007FB2  EFDD  F03F         	goto	u1591
+  2551  007FB6  EFDF  F03F         	goto	u1590
+  2552  007FBA                     u1591:
+  2553  007FBA  EFE1  F03F         	goto	l2127
+  2554  007FBE                     u1590:
+  2555  007FBE  0E00               	movlw	0
+  2556  007FC0  6E4D               	movwf	___fladd@signs^0,c
+  2557  007FC2                     l2127:
+  2558  007FC2  A04F               	btfss	___fladd@bexp^0,0,c
+  2559  007FC4  EFE6  F03F         	goto	u1601
+  2560  007FC8  EFE8  F03F         	goto	u1600
+  2561  007FCC                     u1601:
+  2562  007FCC  EFEB  F03F         	goto	l2131
+  2563  007FD0                     u1600:
+  2564  007FD0  8E43               	bsf	(___fladd@b+2)^0,7,c
+  2565  007FD2  EFEC  F03F         	goto	l2133
+  2566  007FD6                     l2131:
+  2567  007FD6  9E43               	bcf	(___fladd@b+2)^0,7,c
+  2568  007FD8                     l2133:
+  2569  007FD8  90D8               	bcf	status,0,c
+  2570  007FDA  304F               	rrcf	___fladd@bexp^0,w,c
+  2571  007FDC  6E44               	movwf	(___fladd@b+3)^0,c
+  2572  007FDE  AE4D               	btfss	___fladd@signs^0,7,c
+  2573  007FE0  EFF4  F03F         	goto	u1611
+  2574  007FE4  EFF6  F03F         	goto	u1610
+  2575  007FE8                     u1611:
+  2576  007FE8  EFF7  F03F         	goto	l2139
+  2577  007FEC                     u1610:
+  2578  007FEC  8E44               	bsf	(___fladd@b+3)^0,7,c
+  2579  007FEE                     l2139:
+  2580  007FEE  C041  F041         	movff	___fladd@b,?___fladd
+  2581  007FF2  C042  F042         	movff	___fladd@b+1,?___fladd+1
+  2582  007FF6  C043  F043         	movff	___fladd@b+2,?___fladd+2
+  2583  007FFA  C044  F044         	movff	___fladd@b+3,?___fladd+3
+  2584  007FFE                     l781:
+  2585  007FFE  0012               	return		;funcret
+  2586  008000                     __end_of___fladd:
+  2587                           	callstack 0
+  2588                           
+  2589 ;; *************** function _ADC_Init *****************
+  2590 ;; Defined at:
+  2591 ;;		line 5 in file "ADC.c"
+  2592 ;; Parameters:    Size  Location     Type
+  2593 ;;  Tad             1    wreg     unsigned char 
+  2594 ;;  Fosc            1    0[COMRAM] unsigned char 
+  2595 ;; Auto vars:     Size  Location     Type
+  2596 ;;  Tad             1    2[COMRAM] unsigned char 
+  2597 ;; Return value:  Size  Location     Type
+  2598 ;;                  1    wreg      void 
+  2599 ;; Registers used:
+  2600 ;;		wreg, status,2, status,0
+  2601 ;; Tracked objects:
+  2602 ;;		On entry : 0/0
+  2603 ;;		On exit  : 0/0
+  2604 ;;		Unchanged: 0/0
+  2605 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+  2606 ;;      Params:         1       0       0       0       0       0       0       0       0
+  2607 ;;      Locals:         1       0       0       0       0       0       0       0       0
+  2608 ;;      Temps:          1       0       0       0       0       0       0       0       0
+  2609 ;;      Totals:         3       0       0       0       0       0       0       0       0
+  2610 ;;Total ram usage:        3 bytes
+  2611 ;; Hardware stack levels used:    1
+  2612 ;; This function calls:
+  2613 ;;		Nothing
+  2614 ;; This function is called by:
+  2615 ;;		_main
+  2616 ;; This function uses a non-reentrant model
+  2617 ;;
+  2618                           
+  2619                           	psect	text7
+  2620  006F86                     __ptext7:
+  2621                           	callstack 0
+  2622  006F86                     _ADC_Init:
+  2623                           	callstack 30
+  2624                           
+  2625                           ;incstack = 0
+  2626                           ;ADC_Init@Tad stored from wreg
+  2627  006F86  6E03               	movwf	ADC_Init@Tad^0,c
+  2628  006F88                     
+  2629                           ;ADC.c: 6:     ADCON1=0x0D;
+  2630  006F88  0E0D               	movlw	13
+  2631  006F8A  6EC1               	movwf	193,c	;volatile
+  2632  006F8C                     
+  2633                           ;ADC.c: 8:     ADCON2bits.ACQT = Tad;
+  2634  006F8C  C003  F002         	movff	ADC_Init@Tad,??_ADC_Init
+  2635  006F90  4602               	rlncf	??_ADC_Init^0,f,c
+  2636  006F92  4602               	rlncf	??_ADC_Init^0,f,c
+  2637  006F94  4602               	rlncf	??_ADC_Init^0,f,c
+  2638  006F96  50C0               	movf	192,w,c	;volatile
+  2639  006F98  1802               	xorwf	??_ADC_Init^0,w,c
+  2640  006F9A  0BC7               	andlw	-57
+  2641  006F9C  1802               	xorwf	??_ADC_Init^0,w,c
+  2642  006F9E  6EC0               	movwf	192,c	;volatile
+  2643  006FA0                     
+  2644                           ;ADC.c: 10:     ADCON2bits.ADCS = Fosc;
+  2645  006FA0  50C0               	movf	192,w,c	;volatile
+  2646  006FA2  1801               	xorwf	ADC_Init@Fosc^0,w,c
+  2647  006FA4  0BF8               	andlw	-8
+  2648  006FA6  1801               	xorwf	ADC_Init@Fosc^0,w,c
+  2649  006FA8  6EC0               	movwf	192,c	;volatile
+  2650  006FAA                     
+  2651                           ;ADC.c: 11:     ADCON2bits.ADFM = 1;
+  2652  006FAA  8EC0               	bsf	192,7,c	;volatile
+  2653  006FAC  0012               	return		;funcret
+  2654  006FAE                     __end_of_ADC_Init:
+  2655                           	callstack 0
+  2656  0000                     
+  2657                           	psect	rparam
+  2658  0000                     
+  2659                           	psect	idloc
+  2660                           
+  2661                           ;Config register IDLOC0 @ 0x200000
+  2662                           ;	unspecified, using default values
+  2663  200000                     	org	2097152
+  2664  200000  FF                 	db	255
+  2665                           
+  2666                           ;Config register IDLOC1 @ 0x200001
+  2667                           ;	unspecified, using default values
+  2668  200001                     	org	2097153
+  2669  200001  FF                 	db	255
+  2670                           
+  2671                           ;Config register IDLOC2 @ 0x200002
+  2672                           ;	unspecified, using default values
+  2673  200002                     	org	2097154
+  2674  200002  FF                 	db	255
+  2675                           
+  2676                           ;Config register IDLOC3 @ 0x200003
+  2677                           ;	unspecified, using default values
+  2678  200003                     	org	2097155
+  2679  200003  FF                 	db	255
+  2680                           
+  2681                           ;Config register IDLOC4 @ 0x200004
+  2682                           ;	unspecified, using default values
+  2683  200004                     	org	2097156
+  2684  200004  FF                 	db	255
+  2685                           
+  2686                           ;Config register IDLOC5 @ 0x200005
+  2687                           ;	unspecified, using default values
+  2688  200005                     	org	2097157
+  2689  200005  FF                 	db	255
+  2690                           
+  2691                           ;Config register IDLOC6 @ 0x200006
+  2692                           ;	unspecified, using default values
+  2693  200006                     	org	2097158
+  2694  200006  FF                 	db	255
+  2695                           
+  2696                           ;Config register IDLOC7 @ 0x200007
+  2697                           ;	unspecified, using default values
+  2698  200007                     	org	2097159
+  2699  200007  FF                 	db	255
+  2700                           
+  2701                           	psect	config
+  2702                           
+  2703                           ;Config register CONFIG1L @ 0x300000
+  2704                           ;	PLL Prescaler Selection bits
+  2705                           ;	PLLDIV = 1, No prescale (4 MHz oscillator input drives PLL directly)
+  2706                           ;	System Clock Postscaler Selection bits
+  2707                           ;	CPUDIV = OSC1_PLL2, [Primary Oscillator Src: /1][96 MHz PLL Src: /2]
+  2708                           ;	USB Clock Selection bit (used in Full-Speed USB mode only; UCFG:FSEN = 1)
+  2709                           ;	USBDIV = 1, USB clock source comes directly from the primary oscillator block with no 
+      +                          postscale
+  2710  300000                     	org	3145728
+  2711  300000  00                 	db	0
+  2712                           
+  2713                           ;Config register CONFIG1H @ 0x300001
+  2714                           ;	Oscillator Selection bits
+  2715                           ;	FOSC = INTOSC_HS, Internal oscillator, HS oscillator used by USB (INTHS)
+  2716                           ;	Fail-Safe Clock Monitor Enable bit
+  2717                           ;	FCMEN = OFF, Fail-Safe Clock Monitor disabled
+  2718                           ;	Internal/External Oscillator Switchover bit
+  2719                           ;	IESO = OFF, Oscillator Switchover mode disabled
+  2720  300001                     	org	3145729
+  2721  300001  0B                 	db	11
+  2722                           
+  2723                           ;Config register CONFIG2L @ 0x300002
+  2724                           ;	Power-up Timer Enable bit
+  2725                           ;	PWRT = ON, PWRT enabled
+  2726                           ;	Brown-out Reset Enable bits
+  2727                           ;	BOR = ON, Brown-out Reset enabled in hardware only (SBOREN is disabled)
+  2728                           ;	Brown-out Reset Voltage bits
+  2729                           ;	BORV = 3, Minimum setting 2.05V
+  2730                           ;	USB Voltage Regulator Enable bit
+  2731                           ;	VREGEN = OFF, USB voltage regulator disabled
+  2732  300002                     	org	3145730
+  2733  300002  1E                 	db	30
+  2734                           
+  2735                           ;Config register CONFIG2H @ 0x300003
+  2736                           ;	Watchdog Timer Enable bit
+  2737                           ;	WDT = OFF, WDT disabled (control is placed on the SWDTEN bit)
+  2738                           ;	Watchdog Timer Postscale Select bits
+  2739                           ;	WDTPS = 32768, 1:32768
+  2740  300003                     	org	3145731
+  2741  300003  1E                 	db	30
+  2742                           
+  2743                           ; Padding undefined space
+  2744  300004                     	org	3145732
+  2745  300004  FF                 	db	255
+  2746                           
+  2747                           ;Config register CONFIG3H @ 0x300005
+  2748                           ;	CCP2 MUX bit
+  2749                           ;	CCP2MX = ON, CCP2 input/output is multiplexed with RC1
+  2750                           ;	PORTB A/D Enable bit
+  2751                           ;	PBADEN = ON, PORTB<4:0> pins are configured as analog input channels on Reset
+  2752                           ;	Low-Power Timer 1 Oscillator Enable bit
+  2753                           ;	LPT1OSC = OFF, Timer1 configured for higher power operation
+  2754                           ;	MCLR Pin Enable bit
+  2755                           ;	MCLRE = OFF, RE3 input pin enabled; MCLR pin disabled
+  2756  300005                     	org	3145733
+  2757  300005  03                 	db	3
+  2758                           
+  2759                           ;Config register CONFIG4L @ 0x300006
+  2760                           ;	Stack Full/Underflow Reset Enable bit
+  2761                           ;	STVREN = ON, Stack full/underflow will cause Reset
+  2762                           ;	Single-Supply ICSP Enable bit
+  2763                           ;	LVP = OFF, Single-Supply ICSP disabled
+  2764                           ;	Dedicated In-Circuit Debug/Programming Port (ICPORT) Enable bit
+  2765                           ;	ICPRT = OFF, ICPORT disabled
+  2766                           ;	Extended Instruction Set Enable bit
+  2767                           ;	XINST = OFF, Instruction set extension and Indexed Addressing mode disabled (Legacy mo
+      +                          de)
+  2768                           ;	Background Debugger Enable bit
+  2769                           ;	DEBUG = 0x1, unprogrammed default
+  2770  300006                     	org	3145734
+  2771  300006  81                 	db	129
+  2772                           
+  2773                           ; Padding undefined space
+  2774  300007                     	org	3145735
+  2775  300007  FF                 	db	255
+  2776                           
+  2777                           ;Config register CONFIG5L @ 0x300008
+  2778                           ;	Code Protection bit
+  2779                           ;	CP0 = OFF, Block 0 (000800-001FFFh) is not code-protected
+  2780                           ;	Code Protection bit
+  2781                           ;	CP1 = OFF, Block 1 (002000-003FFFh) is not code-protected
+  2782                           ;	Code Protection bit
+  2783                           ;	CP2 = OFF, Block 2 (004000-005FFFh) is not code-protected
+  2784                           ;	Code Protection bit
+  2785                           ;	CP3 = OFF, Block 3 (006000-007FFFh) is not code-protected
+  2786  300008                     	org	3145736
+  2787  300008  0F                 	db	15
+  2788                           
+  2789                           ;Config register CONFIG5H @ 0x300009
+  2790                           ;	Boot Block Code Protection bit
+  2791                           ;	CPB = OFF, Boot block (000000-0007FFh) is not code-protected
+  2792                           ;	Data EEPROM Code Protection bit
+  2793                           ;	CPD = OFF, Data EEPROM is not code-protected
+  2794  300009                     	org	3145737
+  2795  300009  C0                 	db	192
+  2796                           
+  2797                           ;Config register CONFIG6L @ 0x30000A
+  2798                           ;	Write Protection bit
+  2799                           ;	WRT0 = OFF, Block 0 (000800-001FFFh) is not write-protected
+  2800                           ;	Write Protection bit
+  2801                           ;	WRT1 = OFF, Block 1 (002000-003FFFh) is not write-protected
+  2802                           ;	Write Protection bit
+  2803                           ;	WRT2 = OFF, Block 2 (004000-005FFFh) is not write-protected
+  2804                           ;	Write Protection bit
+  2805                           ;	WRT3 = OFF, Block 3 (006000-007FFFh) is not write-protected
+  2806  30000A                     	org	3145738
+  2807  30000A  0F                 	db	15
+  2808                           
+  2809                           ;Config register CONFIG6H @ 0x30000B
+  2810                           ;	Configuration Register Write Protection bit
+  2811                           ;	WRTC = OFF, Configuration registers (300000-3000FFh) are not write-protected
+  2812                           ;	Boot Block Write Protection bit
+  2813                           ;	WRTB = OFF, Boot block (000000-0007FFh) is not write-protected
+  2814                           ;	Data EEPROM Write Protection bit
+  2815                           ;	WRTD = OFF, Data EEPROM is not write-protected
+  2816  30000B                     	org	3145739
+  2817  30000B  E0                 	db	224
+  2818                           
+  2819                           ;Config register CONFIG7L @ 0x30000C
+  2820                           ;	Table Read Protection bit
+  2821                           ;	EBTR0 = OFF, Block 0 (000800-001FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+  2822                           ;	Table Read Protection bit
+  2823                           ;	EBTR1 = OFF, Block 1 (002000-003FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+  2824                           ;	Table Read Protection bit
+  2825                           ;	EBTR2 = OFF, Block 2 (004000-005FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+  2826                           ;	Table Read Protection bit
+  2827                           ;	EBTR3 = OFF, Block 3 (006000-007FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+  2828  30000C                     	org	3145740
+  2829  30000C  0F                 	db	15
+  2830                           
+  2831                           ;Config register CONFIG7H @ 0x30000D
+  2832                           ;	Boot Block Table Read Protection bit
+  2833                           ;	EBTRB = OFF, Boot block (000000-0007FFh) is not protected from table reads executed in
+      +                           other blocks
+  2834  30000D                     	org	3145741
+  2835  30000D  40                 	db	64
+  2836                           tosu	equ	0xFFF
+  2837                           tosh	equ	0xFFE
+  2838                           tosl	equ	0xFFD
+  2839                           stkptr	equ	0xFFC
+  2840                           pclatu	equ	0xFFB
+  2841                           pclath	equ	0xFFA
+  2842                           pcl	equ	0xFF9
+  2843                           tblptru	equ	0xFF8
+  2844                           tblptrh	equ	0xFF7
+  2845                           tblptrl	equ	0xFF6
+  2846                           tablat	equ	0xFF5
+  2847                           prodh	equ	0xFF4
+  2848                           prodl	equ	0xFF3
+  2849                           indf0	equ	0xFEF
+  2850                           postinc0	equ	0xFEE
+  2851                           postdec0	equ	0xFED
+  2852                           preinc0	equ	0xFEC
+  2853                           plusw0	equ	0xFEB
+  2854                           fsr0h	equ	0xFEA
+  2855                           fsr0l	equ	0xFE9
+  2856                           wreg	equ	0xFE8
+  2857                           indf1	equ	0xFE7
+  2858                           postinc1	equ	0xFE6
+  2859                           postdec1	equ	0xFE5
+  2860                           preinc1	equ	0xFE4
+  2861                           plusw1	equ	0xFE3
+  2862                           fsr1h	equ	0xFE2
+  2863                           fsr1l	equ	0xFE1
+  2864                           bsr	equ	0xFE0
+  2865                           indf2	equ	0xFDF
+  2866                           postinc2	equ	0xFDE
+  2867                           postdec2	equ	0xFDD
+  2868                           preinc2	equ	0xFDC
+  2869                           plusw2	equ	0xFDB
+  2870                           fsr2h	equ	0xFDA
+  2871                           fsr2l	equ	0xFD9
+  2872                           status	equ	0xFD8
+
+Data Sizes:
+    Strings     0
+    Constant    0
+    Data        0
+    BSS         39
+    Persistent  0
+    Stack       0
+
+Auto Spaces:
+    Space          Size  Autos    Used
+    COMRAM           95     94      95
+    BANK0           160      2      40
+    BANK1           256      0       0
+    BANK2           256      0       0
+    BANK3           256      0       0
+    BANK4           256      0       0
+    BANK5           256      0       0
+    BANK6           256      0       0
+    BANK7           256      0       0
+
+Pointer List with Targets:
+
+    None.
+
+Critical Paths under _main in COMRAM
+
+    _main->_UART_Init
+    _UART_Init->___fltol
+    ___fltol->___fladd
+    ___flmul->___xxtofl
+    ___fldiv->___flmul
+    ___fladd->___fldiv
+
+Critical Paths under _main in BANK0
+
+    None.
+
+Critical Paths under _main in BANK1
+
+    None.
+
+Critical Paths under _main in BANK2
+
+    None.
+
+Critical Paths under _main in BANK3
+
+    None.
+
+Critical Paths under _main in BANK4
+
+    None.
+
+Critical Paths under _main in BANK5
+
+    None.
+
+Critical Paths under _main in BANK6
+
+    None.
+
+Critical Paths under _main in BANK7
+
+    None.
+
+Call Graph Tables:
+
+ ---------------------------------------------------------------------------------
+ (Depth) Function   	        Calls       Base Space   Used Autos Params    Refs
+ ---------------------------------------------------------------------------------
+ (0) _main                                                 2     2      0    8146
+                                              0 BANK0      2     2      0
+                           _ADC_Init
+                          _UART_Init
+ ---------------------------------------------------------------------------------
+ (1) _UART_Init                                            4     0      4    8026
+                                             90 COMRAM     4     0      4
+                            ___fladd
+                            ___fldiv
+                            ___flmul
+                            ___fltol
+                           ___xxtofl
+ ---------------------------------------------------------------------------------
+ (2) ___xxtofl                                            14    10      4     550
+                                              0 COMRAM    14    10      4
+ ---------------------------------------------------------------------------------
+ (2) ___fltol                                             10     6      4     457
+                                             80 COMRAM    10     6      4
+                            ___fladd (ARG)
+                            ___fldiv (ARG)
+                            ___flmul (ARG)
+                           ___xxtofl (ARG)
+ ---------------------------------------------------------------------------------
+ (2) ___flmul                                             25    17      8    2200
+                                             14 COMRAM    25    17      8
+                           ___xxtofl (ARG)
+ ---------------------------------------------------------------------------------
+ (2) ___fldiv                                             25    17      8    1855
+                                             39 COMRAM    25    17      8
+                            ___flmul (ARG)
+                           ___xxtofl (ARG)
+ ---------------------------------------------------------------------------------
+ (2) ___fladd                                             16     8      8    2844
+                                             64 COMRAM    16     8      8
+                            ___fldiv (ARG)
+                            ___flmul (ARG)
+                           ___xxtofl (ARG)
+ ---------------------------------------------------------------------------------
+ (1) _ADC_Init                                             3     2      1     120
+                                              0 COMRAM     3     2      1
+ ---------------------------------------------------------------------------------
+ Estimated maximum stack depth 2
+ ---------------------------------------------------------------------------------
+
+ Call Graph Graphs:
+
+ _main (ROOT)
+   _ADC_Init
+   _UART_Init
+     ___fladd
+       ___fldiv (ARG)
+         ___flmul (ARG)
+           ___xxtofl (ARG)
+         ___xxtofl (ARG)
+       ___flmul (ARG)
+         ___xxtofl (ARG)
+       ___xxtofl (ARG)
+     ___fldiv
+       ___flmul (ARG)
+         ___xxtofl (ARG)
+       ___xxtofl (ARG)
+     ___flmul
+       ___xxtofl (ARG)
+     ___fltol
+       ___fladd (ARG)
+         ___fldiv (ARG)
+           ___flmul (ARG)
+             ___xxtofl (ARG)
+           ___xxtofl (ARG)
+         ___flmul (ARG)
+           ___xxtofl (ARG)
+         ___xxtofl (ARG)
+       ___fldiv (ARG)
+         ___flmul (ARG)
+           ___xxtofl (ARG)
+         ___xxtofl (ARG)
+       ___flmul (ARG)
+         ___xxtofl (ARG)
+       ___xxtofl (ARG)
+     ___xxtofl
+
+ Address spaces:
+Name               Size   Autos  Total    Cost      Usage
+BIGRAM             7FF      0       0      21        0.0%
+EEDATA             100      0       0       0        0.0%
+BITBANK7           100      0       0      18        0.0%
+BANK7              100      0       0      19        0.0%
+BITBANK6           100      0       0      16        0.0%
+BANK6              100      0       0      17        0.0%
+BITBANK5           100      0       0      14        0.0%
+BANK5              100      0       0      15        0.0%
+BITBANK4           100      0       0      12        0.0%
+BANK4              100      0       0      13        0.0%
+BITBANK3           100      0       0      10        0.0%
+BANK3              100      0       0      11        0.0%
+BITBANK2           100      0       0       8        0.0%
+BANK2              100      0       0       9        0.0%
+BITBANK1           100      0       0       6        0.0%
+BANK1              100      0       0       7        0.0%
+BITBANK0            A0      0       0       4        0.0%
+BANK0               A0      2      28       5       25.0%
+BITCOMRAM           5F      0       0       0        0.0%
+COMRAM              5F     5E      5F       1      100.0%
+BITSFR               0      0       0     200        0.0%
+SFR                  0      0       0     200        0.0%
+STACK                0      0       0       2        0.0%
+NULL                 0      0       0       0        0.0%
+ABS                  0      0      87      20        0.0%
+DATA                 0      0      87       3        0.0%
+CODE                 0      0       0       0        0.0%
+
+
+Microchip Technology PIC18 Macro Assembler V2.31 build 20201012212115 
+Symbol Table                                                                                   Tue Feb 15 14:05:18 2022
+
+           ___fldiv@aexp 0040             ___fldiv@bexp 003F             ___fldiv@sign 0038  
+            _SSPSTATbits 000FC7                      l204 70C0                      l169 6FAC  
+                    l541 71C6                      l902 737A                      l831 7538  
+                    l840 7620                      l913 7312                      l826 7714  
+                    l906 72B6                      l772 7D2E                      l828 7574  
+                    l781 7FFE                      l773 7D1C                      l837 75BA  
+                    l774 7CE2                      l862 7B3E                      l839 7632  
+                    l865 79D0                      l858 77DA                      l875 7B00  
+                    l867 7A48                      l868 7A36                      l789 7E48  
+                    l798 7F18                      l799 7F06                      l899 721E  
+                    _gas 0080                      _hum 0084                      wreg 000FE8  
+           ___flmul@aexp 0020             ___flmul@bexp 0021             ___flmul@sign 001B  
+           ___flmul@temp 0026             ___flmul@prod 0022             ___fltol@exp1 005A  
+                   l2001 7C5C                     l2011 7C70                     l2003 7C60  
+                   l2101 7ED6                     l2021 7C84                     l2013 7C74  
+                   l2005 7C64                     l2111 7F28                     l2103 7EDA  
+                   l2031 7CFC                     l2023 7CAE                     l2015 7C78  
+                   l2007 7C68                     l2121 7F8E                     l2113 7F34  
+                   l2105 7EE8                     l2041 7D3C                     l2033 7D00  
+                   l2025 7CCA                     l2017 7C7C                     l2009 7C6C  
+                   l2201 74B2                     l2131 7FD6                     l2123 7F9E  
+                   l2115 7F42                     l2107 7EFE                     l2051 7D7E  
+                   l2043 7D4C                     l2035 7D0E                     l2027 7CDA  
+                   l2019 7C80                     l2211 7504                     l2203 74CC  
+                   l2133 7FD8                     l2125 7FBE                     l2117 7F7C  
+                   l2061 7DAC                     l2053 7D8C                     l2037 7D10  
+                   l2029 7CF0                     l2221 7560                     l2213 7514  
+                   l2205 74DC                     l2301 7784                     l2135 7FDE  
+                   l2127 7FC2                     l2119 7F7E                     l2071 7E18  
+                   l2063 7DB6                     l2055 7D98                     l2047 7D60  
+                   l2039 7D1A                     l2231 75A0                     l2223 7562  
+                   l2215 7528                     l2207 74EC                     l2151 73A8  
+                   l2143 737C                     l2311 77C4                     l2303 7792  
+                   l2137 7FEC                     l2129 7FD0                     l2073 7E28  
+                   l2057 7D9C                     l2049 7D70                     l2065 7DBC  
+                   l2241 75DC                     l2233 75AA                     l2225 7572  
+                   l2217 7536                     l2209 74FC                     l2161 73E2  
+                   l2153 73B8                     l2145 7388                     l2401 7B22  
+                   l2321 780E                     l2313 77CA                     l2305 7794  
+                   l2139 7FEE                     l2091 7EAA                     l2083 7E82  
+                   l2067 7DE2                     l2075 7E38                     l2059 7DAA  
+                   l2251 764E                     l2243 75EA                     l2235 75B8  
+                   l2227 7584                     l2219 7542                     l2171 740E  
+                   l2163 73E8                     l2155 73C8                     l2147 7396  
+                   l2403 7B24                     l2331 785E                     l2323 781A  
+                   l2315 77EA                     l2307 77A4                     l2411 70C2  
+                   l2093 7EB2                     l2085 7E8C                     l2077 7E5E  
+                   l2069 7E16                     l2261 76BA                     l2253 765C  
+                   l2245 7618                     l2229 759A                     l2237 75CA  
+                   l2181 7448                     l2173 741E                     l2165 73EE  
+                   l2157 73CA                     l2149 7398                     l2405 7B2A  
+                   l2341 78A0                     l2333 786A                     l2325 7824  
+                   l2317 77FA                     l2309 77B4                     l2421 7118  
+                   l2413 70D8                     l2095 7EB6                     l2087 7E9A  
+                   l2079 7E6E                     l2271 7708                     l2263 76D4  
+                   l2255 7686                     l2239 75D8                     l2183 745E  
+                   l2175 742E                     l2167 73FC                     l2159 73D2  
+                   l2407 7B2E                     l2351 7902                     l2343 78AC  
+                   l2335 7876                     l2327 783A                     l2423 7128  
+                   l2097 7EC6                     l2089 7E9C                     l2273 770A  
+                   l2265 76F0                     l2249 7642                     l2257 768A  
+                   l2185 746E                     l2193 748E                     l2177 7430  
+                   l2169 73FE                     l2361 7998                     l2353 790E  
+                   l2345 78BC                     l2337 7884                     l2329 7846  
+                   l2281 7716                     l2433 7152                     l2425 712C  
+                   l2417 70EC                     l2521 70BE                     l2523 6F88  
+                   l2099 7EC8                     l2267 76F4                     l2259 76A4  
+                   l2195 749E                     l2187 7476                     l2179 7438  
+                   l2371 79EE                     l2363 79B6                     l2355 792A  
+                   l2347 78D6                     l2339 7890                     l2291 7752  
+                   l2283 7722                     l2451 71B6                     l2443 717A  
+                   l2435 715C                     l2427 713A                     l2419 7116  
+                   l2515 701C                     l2525 6F8C                     l2269 7702  
+                   l2197 749E                     l2189 747A                     l2381 7A58  
+                   l2373 79F2                     l2365 79C0                     l2357 7954  
+                   l2349 78E6                     l2293 7762                     l2285 7730  
+                   l2445 7186                     l2437 7166                     l2461 722E  
+                   l2517 70B6                     l2509 7018                     l2527 6FA0  
+                   l2391 7ABA                     l2383 7A64                     l2375 7A00  
+                   l2367 79CE                     l2359 798A                     l2295 7768  
+                   l2287 7732                     l2447 7196                     l2471 726C  
+                   l2463 7244                     l2455 71CA                     l2519 70BA  
+                   l2711 6FCE                     l2529 6FAA                     l2393 7ACE  
+                   l2385 7A72                     l2377 7A2E                     l2369 79E0  
+                   l2297 7778                     l2289 7742                     l2449 71A6  
+                   l2481 72F4                     l2473 729E                     l2457 71DA  
+                   l2713 6FD8                     l2395 7AE8                     l2387 7A9C  
+                   l2299 777E                     l2491 734A                     l2483 7302  
+                   l2475 72A0                     l2467 7258                     l2459 71E8  
+                   l2715 6FDA                     l2707 6FAE                     l1941 7B40  
+                   l2397 7B04                     l2389 7AA0                     l2493 735A  
+                   l2485 7320                     l2477 72AC                     l2469 7260  
+                   l2717 6FF4                     l2709 6FBA                     l1951 7B7C  
+                   l1943 7B4C                     l2399 7B14                     l2495 7368  
+                   l2487 7322                     l2479 72E8                     l2719 6FF6  
+                   l1961 7BAC                     l1953 7B8C                     l1945 7B5A  
+                   l2497 736A                     l2489 7326                     l1971 7BD6  
+                   l1963 7BBE                     l1955 7B8E                     l1947 7B5C  
+                   l1973 7BE6                     l1981 7C10                     l1965 7BC0  
+                   l1949 7B6C                     l1957 7B96                     l1991 7C48  
+                   l1983 7C20                     l1975 7BF6                     l1967 7BC6  
+                   l1959 7BA6                     l1993 7C4C                     l1985 7C32  
+                   l1977 7C06                     l1969 7BD4                     l1995 7C50  
+                   l1987 7C40                     l1979 7C08                     l1997 7C54  
+                   l1989 7C44                     l1999 7C58                     _CREN 007D5C  
+                   u2000 7A72                     u2001 7A6E                     u2010 7ABA  
+                   u2011 7AB6                     u1300 7C32                     u2020 7AE8  
+                   u2100 71A6                     u1301 7C2E                     u2021 7AE4  
+                   u2101 71A2                     u1310 7C40                     u1230 7B5A  
+                   u2030 7B22                     u2110 71DA                     u1311 7C3C  
+                   u1231 7B56                     u2031 7B1E                     u2111 71D6  
+                   u1400 7D7E                     u1320 7CAE                     u1240 7B6C  
+                   u2040 70D8                     u2200 7368                     u2120 71E8  
+                   u1401 7D7A                     u1321 7CAA                     u1241 7B68  
+                   u2041 70D4                     u2201 7364                     u2121 71E4  
+                   u1410 7D8C                     u1330 7CC6                     u1250 7B7C  
+                   u2050 710C                     u2130 7244                     u1411 7D88  
+                   u1331 7CC0                     u1251 7B78                     u2131 7240  
+                   u1500 7ED6                     u1420 7DAA                     u1340 7CC8  
+                   u1260 7BBE                     u2060 713A                     u2140 729A  
+                   u1501 7ED2                     u1421 7DA6                     u1261 7BBA  
+                   u2061 7136                     u2141 7296                     u1510 7EE8  
+                   u1430 7DE2                     u1350 7CF0                     u1270 7BD4  
+                   u2070 714E                     u2150 72E4                     _LATB 000F8A  
+                   u1511 7EE4                     u1431 7DDE                     u1351 7CEC  
+                   u1271 7BD0                     u2071 714A                     u2055 7102  
+                   u2151 72E0                     u1600 7FD0                     u1520 7EFE  
+                   u1440 7E28                     u1360 7D0E                     u1280 7BE6  
+                   u2080 7176                     u2160 7302                     u1601 7FCC  
+                   u1521 7EFA                     u1441 7E24                     u1361 7D0A  
+                   u1281 7BE2                     u2081 7172                     u2161 72FE  
+                   u2217 6FE6                     u1610 7FEC                     u1530 7F14  
+                   u1450 7E5E                     u1370 7D2E                     u1290 7BF6  
+                   u2090 7196                     u2170 7312                     u1611 7FE8  
+                   u1531 7F10                     u1451 7E5A                     u1371 7D2A  
+                   u1291 7BF2                     u2091 7192                     u2171 730E  
+                   u2227 7002                     u1540 7F28                     u1460 7E6E  
+                   u1380 7D3C                     u1700 7514                     u1620 7396  
+                   u2180 7320                     u1541 7F24                     u1461 7E6A  
+                   u1381 7D38                     u1701 7510                     u1621 7392  
+                   u2181 731C                     u1550 7F42                     u1470 7E9A  
+                   u1390 7D4C                     u1710 7536                     u1630 73A8  
+                   u2190 735A                     u1551 7F3E                     u1471 7E96  
+                   u1391 7D48                     u1711 7532                     u1631 73A4  
+                   u2191 7356                     u1560 7F7C                     u1480 7EAA  
+                   u1800 7642                     u1720 7560                     u1640 73B8  
+                   u1561 7F78                     u1481 7EA6                     u1801 763E  
+                   u1721 755C                     u1641 73B4                     u1570 7F8E  
+                   u1490 7EC6                     u1810 765C                     u1730 7584  
+                   u1650 73FC                     u1571 7F8A                     u1491 7EC2  
+                   u1811 7658                     u1731 7580                     u1651 73F8  
+                   u1580 7F9E                     u1820 76A4                     u1740 759A  
+                   u1660 740E                     u1900 77B4                     u1581 7F9A  
+                   u1821 76A0                     u1741 7596                     u1661 740A  
+                   u1901 77B0                     u1590 7FBE                     u1830 76D4  
+                   u1750 75B8                     u1670 741E                     u1910 77EA  
+                   u1591 7FBA                     u1831 76D0                     u1751 75B4  
+                   u1671 741A                     u1911 77E6                     u1840 7702  
+                   u1760 75D8                     u1680 745E                     u1920 77FA  
+                   u1841 76FE                     u1761 75D4                     u1681 745A  
+                   u1921 77F6                     u1770 75EA                     u1690 749E  
+                   u1930 7974                     u1850 7730                     u1771 75E6  
+                   u1691 749A                     u1851 772C                     u1780 7618  
+                   u1940 79CE                     u1860 7742                     u1781 7614  
+                   u1941 79CA                     u1861 773E                     u1790 762E  
+                   u1950 79EE                     u1870 7752                     u1791 762A  
+                   u1951 79EA                     u1935 796A                     u1871 774E  
+                   u1960 7A00                     u1880 7792                     u1961 79FC  
+                   u1881 778E                     u1970 7A2E                     u1890 77A4  
+                   u1971 7A2A                     u1891 77A0                     u1980 7A44  
+                   u1981 7A40                     u1990 7A58                     u1991 7A54  
+                   _RCIE 007CED                     _RCIF 007CF5                     _main 6FAE  
+                   _temp 0085         __end_of_ADC_Init 6FAE                     prodh 000FF4  
+                   prodl 000FF3                     start 0000          ___fldiv@new_exp 0039  
+           ___param_bank 000000            ___fltol@sign1 0059          __end_of___fladd 8000  
+                  ?_main 0001          __end_of___fldiv 7716          __end_of___flmul 7B40  
+        __end_of___fltol 71C8                    _RCREG 000FAE                    _RCSTA 000FAB  
+                  _SPBRG 000FAF                    _TRISB 000F93                    _TXREG 000FAD  
+                  _TXSTA 000FAC       __size_of_UART_Init 00AA                    _check 005F  
+                  status 000FD8          __initialization 6F6E             __end_of_main 7018  
+                 ??_main 0086            __activetblptr 000002                   _ADCON1 000FC1  
+                 _ADRESH 000FC4                   _ADRESL 000FC3                   _OSCCON 000FD3  
+                 _SSPADD 000FC8                   _SSPBUF 000FC9         __end_of___xxtofl 737C  
+      __end_of_UART_Init 70C2                ??___fladd 0049                ??___fldiv 0030  
+              ??___flmul 0017                ??___fltol 0055                   _buffer 0070  
+                 clear_0 6F74                ?_ADC_Init 0001                   tblptru 000FF8  
+           ___xxtofl@arg 000B             ___xxtofl@exp 000A             ___xxtofl@val 0001  
+             __accesstop 0060  __end_of__initialization 6F7C            ___rparam_used 000001  
+             ___fltol@f1 0051           __pcstackCOMRAM 0001               ??_ADC_Init 0002  
+             __pbssBANK0 0060                ?___xxtofl 0001                  _SSPCON2 000FC5  
+                _SSPSTAT 000FC7                  __Hparam 0000             ADC_Init@Fosc 0001  
+                __Lparam 0000                  ___fladd 7B40                  ___fldiv 737C  
+                ___flmul 7716                  ___fltol 70C2                  __pcinit 6F6E  
+                __ramtop 0800                  _bufSend 0060                  __ptext0 6FAE  
+                __ptext1 7018                  __ptext2 71C8                  __ptext3 70C2  
+                __ptext4 7716                  __ptext5 737C                  __ptext6 7B40  
+                __ptext7 6F86               ??___xxtofl 0005     end_of_initialization 6F7C  
+          __Lmediumconst 0000                _RCSTAbits 000FAB                  postinc0 000FEE  
+              _UART_Init 7018                _PORTCbits 000F82              ___fladd@grs 0050  
+          ___xxtofl@sign 0009                _TRISBbits 000F93                _TRISCbits 000F94  
+            ___fldiv@grs 003B              ___fldiv@rem 0034        __size_of_ADC_Init 0028  
+            ___flmul@grs 001C                _TXSTAbits 000FAC               ?_UART_Init 005B  
+    start_initialization 6F6E        UART_Init@BAUDRATE 005B                ___fladd@a 0045  
+              ___fladd@b 0041                ___fldiv@a 002C                ___fldiv@b 0028  
+              ___flmul@a 0013                ___flmul@b 000F              __pbssCOMRAM 005F  
+          __pcstackBANK0 0086        __size_of___xxtofl 01B4                 ?___fladd 0041  
+               ?___fldiv 0028                 ?___flmul 000F                 ?___fltol 0051  
+            ??_UART_Init 005F                 _ADC_Init 6F86              ADC_Init@Tad 0003  
+               _LATBbits 000F8A                 _LATCbits 000F8B               _ADCON0bits 000FC2  
+             _ADCON2bits 000FC0                 __Hrparam 0000                 __Lrparam 0000  
+       __size_of___fladd 04C0         __size_of___fldiv 039A         __size_of___flmul 042A  
+       __size_of___fltol 0106                 ___xxtofl 71C8            __size_of_main 006A  
+            _SSPCON1bits 000FC6              _SSPCON2bits 000FC5            ___fladd@signs 004D  
+           ___fladd@aexp 004E             ___fladd@bexp 004F  

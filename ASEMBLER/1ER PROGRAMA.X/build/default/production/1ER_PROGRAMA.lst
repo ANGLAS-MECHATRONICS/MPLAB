@@ -1,0 +1,174 @@
+MPASM 5.87                  1ER_PROGRAMA.ASM   4-4-2020  19:07:07         PAGE  1
+
+
+LOC  OBJECT CODE     LINE SOURCE TEXT
+  VALUE
+
+                      00001     list P = pic16f84a
+                      00002     #include "p16f84a.inc"
+                      00001         LIST
+                      00002 
+                      00003 ;==========================================================================
+                      00004 ; Build date : Jan 06 2020
+                      00005 ;  MPASM PIC16F84A processor include
+                      00006 ; 
+                      00007 ;  (c) Copyright 1999-2020 Microchip Technology, All rights reserved
+                      00008 ;==========================================================================
+                      00009 
+                      00209         LIST
+                      00003 
+                      00004     ; CONFIG
+                      00005     ; __config 0x3FF1
+2007   3FF1           00006     __CONFIG _FOSC_XT & _WDTE_OFF & _PWRTE_ON & _CP_OFF
+                      00007 ;=======================================================================================================
+                            ================
+                      00008 ; L: LITERAL O UN VALOR NUMERICO CREADO 
+                      00009 ; W: TRABAJO O LUGAR DONDE SE HACEN LAS OPERACIONES MATEMATICAS
+                      00010 ; F: FUNCION DONDE ESTARA ALMACENADA LA INFORMACION DEL RESULTADO DE LAS OPERACIONES MATEMATICAS  
+                      00011 ;=======================================================================================================
+                            ================    
+  0000000C            00012 AUXILIAR        EQU 0X0C           ; CREO UNA VARIABLE, EMPEZANDO DSDE 0X0C SEGUN EL DATASHEET
+                      00013        
+                      00014                 ORG  0             ; INICIO EN LA POSICION CERO O RESET
+0000   2???           00015                 GOTO INICIO        ; CREO LA FUNCION INICIO DE CONFIGURACION DE BANCOS
+                      00016                 ORG  5             ; INICIO EL PROGRAMA, PARA LA CUAL NECESITA EMPEZAR EN LA POISCION 5 
+                            DE MEMORIA
+                      00017 
+0005   1683           00018 INICIO          BSF STATUS,RP0     ; NOS COLOCAMOS EN EL BANCO 1
+0006   300F           00019                 MOVLW B'00001111'  ; MOVEMOS UN LITERAL A W
+Message[302]: Register in operand not in bank 0.  Ensure that bank bits are correct.
+0007   0086           00020                 MOVWF TRISB        ; MOVEMOS W A UNA FUNCION
+0008   1283           00021                 BCF STATUS,RP0     ; NOS COLOCAMOS EN EL BANCO 0
+                      00022             
+0009   0806           00023 LEER_PUERTO     MOVF PORTB,W       ; MOVEMOS LA FUNCION PORTB A W
+000A   390F           00024                 ANDLW 0X0F         ; ENMASCARAMOS (PORTB=00001111 & 00001111)=00001111
+000B   008C           00025                 MOVWF AUXILIAR     ; MOVEMOS W AUXILIAR A UNA FUNCION
+000C   090C           00026                 COMF AUXILIAR,W    ; INVERTIMOS VALORES Y MOVEMOS A W... EJM: 11001000---> 00110111
+000D   390F           00027                 ANDLW 0X0F         ; VOLVEMOS A ENMASCARAR PARA OBTENER VALORES DESEADOS EN CEROS EN EL 
+                            "MSB" O EN EL "LSB"
+000E   008C           00028                 MOVWF AUXILIAR     ; MOVEMOS W A LA FUNCION
+000F   0E0C           00029                 SWAPF AUXILIAR,W   ; CAMBIA NIBLES, LOS "MSB" PASAN AL LUGAR DE LOS "LSB" Y VICEVERSA EJ
+                            M: 00001111--->11110000
+0010   0086           00030                 MOVWF PORTB        ; ESCRIBIMOS EN EL PUERTO B AUXILIAR
+0011   2???           00031                 GOTO LEER_PUERTO   ; VUELVE A LEER_PUERTO Y SE REPITE INDEFINIDAMENTE
+                      00032                 
+3FF1                  00033                 END
+MPASM 5.87                  1ER_PROGRAMA.ASM   4-4-2020  19:07:07         PAGE  2
+
+
+SYMBOL TABLE
+  LABEL                             VALUE 
+
+AUXILIAR                          0000000C
+C                                 00000000
+DC                                00000001
+EEADR                             00000009
+EECON1                            00000088
+EECON2                            00000089
+EEDATA                            00000008
+EEIE                              00000006
+EEIF                              00000004
+F                                 00000001
+FSR                               00000004
+GIE                               00000007
+INDF                              00000000
+INICIO                            00000005
+INTCON                            0000000B
+INTE                              00000004
+INTEDG                            00000006
+INTF                              00000001
+IRP                               00000007
+LEER_PUERTO                       00000009
+NOT_PD                            00000003
+NOT_RBPU                          00000007
+NOT_TO                            00000004
+OPTION_REG                        00000081
+PCL                               00000002
+PCLATH                            0000000A
+PORTA                             00000005
+PORTB                             00000006
+PS0                               00000000
+PS1                               00000001
+PS2                               00000002
+PSA                               00000003
+RA0                               00000000
+RA1                               00000001
+RA2                               00000002
+RA3                               00000003
+RA4                               00000004
+RB0                               00000000
+RB1                               00000001
+RB2                               00000002
+RB3                               00000003
+RB4                               00000004
+RB5                               00000005
+RB6                               00000006
+RB7                               00000007
+RBIE                              00000003
+RBIF                              00000000
+RD                                00000000
+RP0                               00000005
+RP1                               00000006
+STATUS                            00000003
+T0CS                              00000005
+T0IE                              00000005
+MPASM 5.87                  1ER_PROGRAMA.ASM   4-4-2020  19:07:07         PAGE  3
+
+
+SYMBOL TABLE
+  LABEL                             VALUE 
+
+T0IF                              00000002
+T0SE                              00000004
+TMR0                              00000001
+TMR0IE                            00000005
+TMR0IF                            00000002
+TRISA                             00000085
+TRISA0                            00000000
+TRISA1                            00000001
+TRISA2                            00000002
+TRISA3                            00000003
+TRISA4                            00000004
+TRISB                             00000086
+TRISB0                            00000000
+TRISB1                            00000001
+TRISB2                            00000002
+TRISB3                            00000003
+TRISB4                            00000004
+TRISB5                            00000005
+TRISB6                            00000006
+TRISB7                            00000007
+W                                 00000000
+WR                                00000001
+WREN                              00000002
+WRERR                             00000003
+Z                                 00000002
+_CONFIG                           00002007
+_CP_OFF                           00003FFF
+_CP_ON                            0000000F
+_DEVID1                           00002006
+_FOSC_EXTRC                       00003FFF
+_FOSC_HS                          00003FFE
+_FOSC_LP                          00003FFC
+_FOSC_XT                          00003FFD
+_HS_OSC                           00003FFE
+_IDLOC0                           00002000
+_IDLOC1                           00002001
+_IDLOC2                           00002002
+_IDLOC3                           00002003
+_LP_OSC                           00003FFC
+_PWRTE_OFF                        00003FFF
+_PWRTE_ON                         00003FF7
+_RC_OSC                           00003FFF
+_WDTE_OFF                         00003FFB
+_WDTE_ON                          00003FFF
+_WDT_OFF                          00003FFB
+_WDT_ON                           00003FFF
+_XT_OSC                           00003FFD
+__16F84A                          00000001
+
+Errors   :     0
+Warnings :     0 reported,     0 suppressed
+Messages :     1 reported,     0 suppressed
+
+

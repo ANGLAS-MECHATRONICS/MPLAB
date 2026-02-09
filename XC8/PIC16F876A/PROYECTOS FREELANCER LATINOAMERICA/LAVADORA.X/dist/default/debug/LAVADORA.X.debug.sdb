@@ -1,0 +1,549 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PICREGULAR PICMID ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F876A ]
+[d frameptr 0 ]
+"1 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\abs.c
+[v _abs abs `(i  1 e 2 0 ]
+"5 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+"5 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+"193 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\doprnt.c
+[v _pad pad `(v  1 s 1 pad ]
+"513
+[v _dtoa dtoa `(v  1 s 1 dtoa ]
+"1158
+[v _read_prec_or_width read_prec_or_width `(i  1 s 2 read_prec_or_width ]
+"1177
+[v _vfpfcnvrt vfpfcnvrt `(v  1 s 1 vfpfcnvrt ]
+"1817
+[v _vfprintf vfprintf `(i  1 e 2 0 ]
+"43 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\nf_fputc.c
+[v _fputc fputc `(i  1 e 2 0 ]
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\nf_fputs.c
+[v _fputs fputs `(i  1 e 2 0 ]
+"9 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\nf_sprintf.c
+[v _sprintf sprintf `(i  1 e 2 0 ]
+"7 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\putch.c
+[v _putch putch `(v  1 e 1 0 ]
+"10 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+"4 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"10 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+"6 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"7 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F876A\PROYECTOS FREELANCER LATINOAMERICA\LAVADORA.X\I2C.c
+[v _I2C_Master_Init I2C_Master_Init `(v  1 e 1 0 ]
+"17
+[v _I2C_Master_Wait I2C_Master_Wait `(v  1 e 1 0 ]
+"21
+[v _I2C_Start I2C_Start `(v  1 e 1 0 ]
+"32
+[v _I2C_Stop I2C_Stop `(v  1 e 1 0 ]
+"49
+[v _I2C_Master_Write I2C_Master_Write `(uc  1 e 1 0 ]
+"7 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F876A\PROYECTOS FREELANCER LATINOAMERICA\LAVADORA.X\LCD_I2C.c
+[v _PCF8574_Write PCF8574_Write `(v  1 e 1 0 ]
+"19
+[v _LCD_I2C_WriteCommand LCD_I2C_WriteCommand `(v  1 e 1 0 ]
+"38
+[v _LCD_I2C_WriteData LCD_I2C_WriteData `(v  1 e 1 0 ]
+"57
+[v _LCD_I2C_Init LCD_I2C_Init `(v  1 e 1 0 ]
+"100
+[v _LCD_I2C_ClearText LCD_I2C_ClearText `(v  1 e 1 0 ]
+"106
+[v _LCD_I2C_WriteText LCD_I2C_WriteText `(v  1 e 1 0 ]
+"54 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F876A\PROYECTOS FREELANCER LATINOAMERICA\LAVADORA.X\main.c
+[v _print_Initial_Message print_Initial_Message `(v  1 e 1 0 ]
+"61
+[v _message_estMenu_1 message_estMenu_1 `(v  1 e 1 0 ]
+"72
+[v _message_estMenu_1_1 message_estMenu_1_1 `(v  1 e 1 0 ]
+"87
+[v _ControlButtonRele ControlButtonRele `(v  1 e 1 0 ]
+"130
+[v _main main `(v  1 e 1 0 ]
+"166 F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h
+[v _PORTA PORTA `VEuc  1 e 1 @5 ]
+[s S39 . 1 `uc 1 RA0 1 0 :1:0 
+`uc 1 RA1 1 0 :1:1 
+`uc 1 RA2 1 0 :1:2 
+`uc 1 RA3 1 0 :1:3 
+`uc 1 RA4 1 0 :1:4 
+`uc 1 RA5 1 0 :1:5 
+]
+"181
+[u S46 . 1 `S39 1 . 1 0 ]
+[v _PORTAbits PORTAbits `VES46  1 e 1 @5 ]
+"216
+[v _PORTB PORTB `VEuc  1 e 1 @6 ]
+"278
+[v _PORTC PORTC `VEuc  1 e 1 @7 ]
+"708
+[v _SSPBUF SSPBUF `VEuc  1 e 1 @19 ]
+"715
+[v _SSPCON SSPCON `VEuc  1 e 1 @20 ]
+"1225
+[v _TRISA TRISA `VEuc  1 e 1 @133 ]
+"1275
+[v _TRISB TRISB `VEuc  1 e 1 @134 ]
+"1337
+[v _TRISC TRISC `VEuc  1 e 1 @135 ]
+[s S137 . 1 `uc 1 TRISC0 1 0 :1:0 
+`uc 1 TRISC1 1 0 :1:1 
+`uc 1 TRISC2 1 0 :1:2 
+`uc 1 TRISC3 1 0 :1:3 
+`uc 1 TRISC4 1 0 :1:4 
+`uc 1 TRISC5 1 0 :1:5 
+`uc 1 TRISC6 1 0 :1:6 
+`uc 1 TRISC7 1 0 :1:7 
+]
+"1354
+[u S146 . 1 `S137 1 . 1 0 ]
+[v _TRISCbits TRISCbits `VES146  1 e 1 @135 ]
+"1529
+[v _SSPCON2 SSPCON2 `VEuc  1 e 1 @145 ]
+"1598
+[v _SSPADD SSPADD `VEuc  1 e 1 @147 ]
+"1605
+[v _SSPSTAT SSPSTAT `VEuc  1 e 1 @148 ]
+"1862
+[v _CMCON CMCON `VEuc  1 e 1 @156 ]
+"2004
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @159 ]
+"2153
+[v _ACKDT ACKDT `VEb  1 e 0 @1165 ]
+"2156
+[v _ACKEN ACKEN `VEb  1 e 0 @1164 ]
+"2159
+[v _ACKSTAT ACKSTAT `VEb  1 e 0 @1166 ]
+"2402
+[v _PEN PEN `VEb  1 e 0 @1162 ]
+"2498
+[v _RCEN RCEN `VEb  1 e 0 @1163 ]
+"2519
+[v _RSEN RSEN `VEb  1 e 0 @1161 ]
+"2534
+[v _SEN SEN `VEb  1 e 0 @1160 ]
+"2552
+[v _SSPIF SSPIF `VEb  1 e 0 @99 ]
+"153 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\doprnt.c
+[v _prec prec `i  1 s 2 prec ]
+[v _width width `i  1 s 2 width ]
+"154
+[v _flags flags `uc  1 s 1 flags ]
+"185
+[v _dbuf dbuf `[32]uc  1 s 32 dbuf ]
+"41 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F876A\PROYECTOS FREELANCER LATINOAMERICA\LAVADORA.X\main.c
+[v _buff buff `[20]uc  1 e 20 0 ]
+"43
+[v _estMenu estMenu `uc  1 e 1 0 ]
+"44
+[v _pos pos `uc  1 e 1 0 ]
+"48
+[v _flagPreLavados flagPreLavados `uc  1 e 1 0 ]
+"50
+[v _itemLavado itemLavado `uc  1 e 1 0 ]
+"130
+[v _main main `(v  1 e 1 0 ]
+{
+"204
+} 0
+"9 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\nf_sprintf.c
+[v _sprintf sprintf `(i  1 e 2 0 ]
+{
+[v sprintf@s s `*.4uc  1 a 1 wreg ]
+[u S662 . 2 `*.1uc 1 buffer 2 0 `*.1DCuc 1 source 2 0 ]
+"13
+[s S665 _IO_FILE 11 `S662 1 . 2 0 `i 1 count 2 2 `[3]uc 1 ungetbuf 3 4 `i 1 ungetcnt 2 7 `i 1 limit 2 9 ]
+[v sprintf@f f `S665  1 a 11 45 ]
+"12
+[v sprintf@ap ap `[1]*.4v  1 a 1 43 ]
+"9
+[v sprintf@s s `*.4uc  1 a 1 wreg ]
+[v sprintf@fmt fmt `*.25DCuc  1 p 2 38 ]
+"15
+[v sprintf@s s `*.4uc  1 a 1 44 ]
+"23
+} 0
+"1817 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\doprnt.c
+[v _vfprintf vfprintf `(i  1 e 2 0 ]
+{
+[s S697 _IO_FILE 0 ]
+[v vfprintf@fp fp `*.4S697  1 a 1 wreg ]
+"1820
+[v vfprintf@cfmt cfmt `*.25uc  1 a 2 36 ]
+"1817
+[v vfprintf@fp fp `*.4S697  1 a 1 wreg ]
+[v vfprintf@fmt fmt `*.25DCuc  1 p 2 32 ]
+[v vfprintf@ap ap `*.4*.4v  1 p 1 34 ]
+"1822
+"1817
+[v vfprintf@fp fp `*.4S697  1 a 1 35 ]
+"1840
+} 0
+"1177
+[v _vfpfcnvrt vfpfcnvrt `(v  1 s 1 vfpfcnvrt ]
+{
+[s S697 _IO_FILE 0 ]
+[v vfpfcnvrt@fp fp `*.4S697  1 a 1 wreg ]
+[u S721 . 4 `i 1 sint 2 0 `ui 1 uint 2 0 `d 1 f 4 0 ]
+"1188
+[v vfpfcnvrt@convarg convarg `S721  1 a 4 25 ]
+"1179
+[v vfpfcnvrt@cp cp `*.25uc  1 a 2 30 ]
+"1177
+[v vfpfcnvrt@fp fp `*.4S697  1 a 1 wreg ]
+[v vfpfcnvrt@fmt fmt `*.4*.25uc  1 p 1 19 ]
+[v vfpfcnvrt@ap ap `*.4*.4v  1 p 1 20 ]
+"1201
+"1177
+[v vfpfcnvrt@fp fp `*.4S697  1 a 1 29 ]
+"1814
+} 0
+"1158
+[v _read_prec_or_width read_prec_or_width `(i  1 s 2 read_prec_or_width ]
+{
+[v read_prec_or_width@fmt fmt `*.4*.25DCuc  1 a 1 wreg ]
+"1164
+[v read_prec_or_width@c c `uc  1 a 1 10 ]
+"1159
+[v read_prec_or_width@n n `i  1 a 2 11 ]
+"1158
+[v read_prec_or_width@fmt fmt `*.4*.25DCuc  1 a 1 wreg ]
+[v read_prec_or_width@ap ap `*.4[1]*.4v  1 p 1 6 ]
+[v read_prec_or_width@fmt fmt `*.4*.25DCuc  1 a 1 13 ]
+"1171
+} 0
+"15 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+{
+"17
+[v ___wmul@product product `ui  1 a 2 4 ]
+"15
+[v ___wmul@multiplier multiplier `ui  1 p 2 0 ]
+[v ___wmul@multiplicand multiplicand `ui  1 p 2 2 ]
+"53
+} 0
+"513 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\doprnt.c
+[v _dtoa dtoa `(v  1 s 1 dtoa ]
+{
+[s S697 _IO_FILE 0 ]
+[v dtoa@fp fp `*.4S697  1 a 1 wreg ]
+"516
+[v dtoa@i i `i  1 a 2 17 ]
+[v dtoa@w w `i  1 a 2 13 ]
+"515
+[v dtoa@s s `uc  1 a 1 16 ]
+"520
+[v dtoa@p p `a  1 a 1 15 ]
+"513
+[v dtoa@fp fp `*.4S697  1 a 1 wreg ]
+[v dtoa@d d `i  1 p 2 8 ]
+"520
+"513
+[v dtoa@fp fp `*.4S697  1 a 1 12 ]
+"583
+} 0
+"193
+[v _pad pad `(v  1 s 1 pad ]
+{
+[s S697 _IO_FILE 0 ]
+[v pad@fp fp `*.4S697  1 a 1 wreg ]
+"195
+[v pad@i i `i  1 a 2 5 ]
+"193
+[v pad@fp fp `*.4S697  1 a 1 wreg ]
+[v pad@buf buf `*.4uc  1 p 1 11 ]
+[v pad@p p `i  1 p 2 12 ]
+"199
+"193
+[v pad@fp fp `*.4S697  1 a 1 7 ]
+"226
+} 0
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\nf_fputs.c
+[v _fputs fputs `(i  1 e 2 0 ]
+{
+[v fputs@s s `*.4DCuc  1 a 1 wreg ]
+"11
+[v fputs@i i `i  1 a 2 1 ]
+"10
+[v fputs@c c `uc  1 a 1 0 ]
+"8
+[v fputs@s s `*.4DCuc  1 a 1 wreg ]
+[u S662 . 2 `*.1uc 1 buffer 2 0 `*.1DCuc 1 source 2 0 ]
+[s S665 _IO_FILE 11 `S662 1 . 2 0 `i 1 count 2 2 `[3]uc 1 ungetbuf 3 4 `i 1 ungetcnt 2 7 `i 1 limit 2 9 ]
+[v fputs@fp fp `*.4S665  1 p 1 8 ]
+"13
+[v fputs@s s `*.4DCuc  1 a 1 3 ]
+"19
+} 0
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\nf_fputc.c
+[v _fputc fputc `(i  1 e 2 0 ]
+{
+[v fputc@c c `i  1 p 2 0 ]
+[u S662 . 2 `*.1uc 1 buffer 2 0 `*.1DCuc 1 source 2 0 ]
+[s S665 _IO_FILE 11 `S662 1 . 2 0 `i 1 count 2 2 `[3]uc 1 ungetbuf 3 4 `i 1 ungetcnt 2 7 `i 1 limit 2 9 ]
+[v fputc@fp fp `*.4S665  1 p 1 2 ]
+"24
+} 0
+"7 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\putch.c
+[v _putch putch `(v  1 e 1 0 ]
+{
+"9
+} 0
+"1 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\abs.c
+[v _abs abs `(i  1 e 2 0 ]
+{
+[v abs@a a `i  1 p 2 6 ]
+"4
+} 0
+"5 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+{
+"10
+[v ___awmod@sign sign `uc  1 a 1 5 ]
+[v ___awmod@counter counter `uc  1 a 1 4 ]
+"5
+[v ___awmod@divisor divisor `i  1 p 2 0 ]
+[v ___awmod@dividend dividend `i  1 p 2 2 ]
+"34
+} 0
+"5 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+{
+"10
+[v ___awdiv@quotient quotient `i  1 a 2 6 ]
+"11
+[v ___awdiv@sign sign `uc  1 a 1 5 ]
+[v ___awdiv@counter counter `uc  1 a 1 4 ]
+"5
+[v ___awdiv@divisor divisor `i  1 p 2 0 ]
+[v ___awdiv@dividend dividend `i  1 p 2 2 ]
+"41
+} 0
+"57 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F876A\PROYECTOS FREELANCER LATINOAMERICA\LAVADORA.X\LCD_I2C.c
+[v _LCD_I2C_Init LCD_I2C_Init `(v  1 e 1 0 ]
+{
+"97
+} 0
+"7 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F876A\PROYECTOS FREELANCER LATINOAMERICA\LAVADORA.X\I2C.c
+[v _I2C_Master_Init I2C_Master_Init `(v  1 e 1 0 ]
+{
+[v I2C_Master_Init@clock clock `ul  1 p 4 2 ]
+"15
+} 0
+"10 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+{
+[v ___xxtofl@sign sign `uc  1 a 1 wreg ]
+"13
+[v ___xxtofl@arg arg `ul  1 a 4 10 ]
+"12
+[v ___xxtofl@exp exp `uc  1 a 1 9 ]
+"10
+[v ___xxtofl@sign sign `uc  1 a 1 wreg ]
+[v ___xxtofl@val val `l  1 p 4 0 ]
+"15
+[v ___xxtofl@sign sign `uc  1 a 1 8 ]
+"44
+} 0
+"43 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+{
+"45
+[v ___fltol@exp1 exp1 `uc  1 a 1 1 ]
+[v ___fltol@sign1 sign1 `uc  1 a 1 0 ]
+"43
+[v ___fltol@f1 f1 `d  1 p 4 72 ]
+"70
+} 0
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+{
+[s S515 . 4 `uc 1 a 1 0 `uc 1 b 1 1 `uc 1 c 1 2 `uc 1 d 1 3 ]
+"13
+[s S520 . 4 `s 1 wordA 2 0 `s 1 wordB 2 2 ]
+[u S523 . 4 `l 1 i 4 0 `d 1 f 4 0 `S515 1 fAsBytes 4 0 `S520 1 fAsWords 4 0 ]
+[v ___flmul@prod prod `S523  1 a 4 20 ]
+"12
+[v ___flmul@grs grs `ul  1 a 4 14 ]
+[s S592 . 2 `uc 1 a 1 0 `uc 1 b 1 1 ]
+"14
+[u S595 . 2 `s 1 i 2 0 `us 1 n 2 0 `S592 1 nAsBytes 2 0 ]
+[v ___flmul@temp temp `S595  1 a 2 24 ]
+"10
+[v ___flmul@bexp bexp `uc  1 a 1 19 ]
+"11
+[v ___flmul@aexp aexp `uc  1 a 1 18 ]
+"9
+[v ___flmul@sign sign `uc  1 a 1 13 ]
+"8
+[v ___flmul@b b `d  1 p 4 0 ]
+[v ___flmul@a a `d  1 p 4 4 ]
+"205
+} 0
+"4 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+{
+[v __Umul8_16@multiplier multiplier `uc  1 a 1 wreg ]
+"6
+[v __Umul8_16@word_mpld word_mpld `us  1 a 2 6 ]
+"5
+[v __Umul8_16@product product `us  1 a 2 4 ]
+"4
+[v __Umul8_16@multiplier multiplier `uc  1 a 1 wreg ]
+[v __Umul8_16@multiplicand multiplicand `uc  1 p 1 0 ]
+[v __Umul8_16@multiplier multiplier `uc  1 a 1 8 ]
+"60
+} 0
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+{
+"21
+[v ___fldiv@grs grs `ul  1 a 4 46 ]
+"22
+[v ___fldiv@rem rem `ul  1 a 4 39 ]
+"20
+[v ___fldiv@new_exp new_exp `s  1 a 2 44 ]
+"19
+[v ___fldiv@aexp aexp `uc  1 a 1 51 ]
+"18
+[v ___fldiv@bexp bexp `uc  1 a 1 50 ]
+"16
+[v ___fldiv@sign sign `uc  1 a 1 43 ]
+"8
+[v ___fldiv@a a `d  1 p 4 26 ]
+[v ___fldiv@b b `d  1 p 4 30 ]
+"185
+} 0
+"10 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+{
+"17
+[v ___fladd@grs grs `uc  1 a 1 71 ]
+"15
+[v ___fladd@bexp bexp `uc  1 a 1 70 ]
+"16
+[v ___fladd@aexp aexp `uc  1 a 1 69 ]
+"13
+[v ___fladd@signs signs `uc  1 a 1 68 ]
+"10
+[v ___fladd@b b `d  1 p 4 52 ]
+[v ___fladd@a a `d  1 p 4 56 ]
+"237
+} 0
+"87 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F876A\PROYECTOS FREELANCER LATINOAMERICA\LAVADORA.X\main.c
+[v _ControlButtonRele ControlButtonRele `(v  1 e 1 0 ]
+{
+[v ControlButtonRele@cantOpciones cantOpciones `uc  1 a 1 wreg ]
+"93
+[v ControlButtonRele@i i `uc  1 a 1 4 ]
+"87
+[v ControlButtonRele@cantOpciones cantOpciones `uc  1 a 1 wreg ]
+[v ControlButtonRele@cantOpciones cantOpciones `uc  1 a 1 3 ]
+"127
+} 0
+"54
+[v _print_Initial_Message print_Initial_Message `(v  1 e 1 0 ]
+{
+"59
+} 0
+"72
+[v _message_estMenu_1_1 message_estMenu_1_1 `(v  1 e 1 0 ]
+{
+"85
+} 0
+"61
+[v _message_estMenu_1 message_estMenu_1 `(v  1 e 1 0 ]
+{
+"70
+} 0
+"106 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F876A\PROYECTOS FREELANCER LATINOAMERICA\LAVADORA.X\LCD_I2C.c
+[v _LCD_I2C_WriteText LCD_I2C_WriteText `(v  1 e 1 0 ]
+{
+[v LCD_I2C_WriteText@row row `uc  1 a 1 wreg ]
+[v LCD_I2C_WriteText@row row `uc  1 a 1 wreg ]
+[v LCD_I2C_WriteText@col col `uc  1 p 1 6 ]
+[v LCD_I2C_WriteText@string string `*.26uc  1 p 2 7 ]
+[v LCD_I2C_WriteText@row row `uc  1 a 1 9 ]
+"121
+} 0
+"38
+[v _LCD_I2C_WriteData LCD_I2C_WriteData `(v  1 e 1 0 ]
+{
+[v LCD_I2C_WriteData@data data `uc  1 a 1 wreg ]
+"40
+[v LCD_I2C_WriteData@lownibble lownibble `uc  1 a 1 5 ]
+"39
+[v LCD_I2C_WriteData@highnibble highnibble `uc  1 a 1 4 ]
+"38
+[v LCD_I2C_WriteData@data data `uc  1 a 1 wreg ]
+"42
+[v LCD_I2C_WriteData@data data `uc  1 a 1 3 ]
+"55
+} 0
+"100
+[v _LCD_I2C_ClearText LCD_I2C_ClearText `(v  1 e 1 0 ]
+{
+"103
+} 0
+"19
+[v _LCD_I2C_WriteCommand LCD_I2C_WriteCommand `(v  1 e 1 0 ]
+{
+[v LCD_I2C_WriteCommand@command command `uc  1 a 1 wreg ]
+"21
+[v LCD_I2C_WriteCommand@lownibble lownibble `uc  1 a 1 5 ]
+"20
+[v LCD_I2C_WriteCommand@highnibble highnibble `uc  1 a 1 4 ]
+"19
+[v LCD_I2C_WriteCommand@command command `uc  1 a 1 wreg ]
+"23
+[v LCD_I2C_WriteCommand@command command `uc  1 a 1 3 ]
+"35
+} 0
+"7
+[v _PCF8574_Write PCF8574_Write `(v  1 e 1 0 ]
+{
+[v PCF8574_Write@byte byte `uc  1 a 1 wreg ]
+[v PCF8574_Write@byte byte `uc  1 a 1 wreg ]
+[v PCF8574_Write@byte byte `uc  1 a 1 1 ]
+"16
+} 0
+"32 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F876A\PROYECTOS FREELANCER LATINOAMERICA\LAVADORA.X\I2C.c
+[v _I2C_Stop I2C_Stop `(v  1 e 1 0 ]
+{
+"35
+} 0
+"21
+[v _I2C_Start I2C_Start `(v  1 e 1 0 ]
+{
+"24
+} 0
+"49
+[v _I2C_Master_Write I2C_Master_Write `(uc  1 e 1 0 ]
+{
+[v I2C_Master_Write@data data `uc  1 a 1 wreg ]
+[v I2C_Master_Write@data data `uc  1 a 1 wreg ]
+[v I2C_Master_Write@data data `uc  1 a 1 0 ]
+"55
+} 0
+"17
+[v _I2C_Master_Wait I2C_Master_Wait `(v  1 e 1 0 ]
+{
+"19
+} 0

@@ -1,0 +1,807 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"34 ./LCD_I2C.h
+[; ;./LCD_I2C.h: 34: void LCD_I2C_WriteText(uint8_t row, uint8_t col, char* string);
+[v _LCD_I2C_WriteText `(v ~T0 @X0 0 ef3`uc`uc`*uc ]
+"33
+[; ;./LCD_I2C.h: 33: void LCD_I2C_ClearText(void);
+[v _LCD_I2C_ClearText `(v ~T0 @X0 0 ef ]
+[v F164 `(v ~T0 @X0 1 tf1`ul ]
+"20 F:\Program Files\Microchip\xc8\v2.46\pic\include\builtins.h
+[v __delay `JF164 ~T0 @X0 0 e ]
+[p i __delay ]
+"172 F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 172:     struct {
+[s S10 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S10 . RA0 RA1 RA2 RA3 RA4 RA5 ]
+"171
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 171: typedef union {
+[u S9 `S10 1 ]
+[n S9 . . ]
+"181
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 181: extern volatile PORTAbits_t PORTAbits __attribute__((address(0x005)));
+[v _PORTAbits `VS9 ~T0 @X0 0 e@5 ]
+[p mainexit ]
+"1862
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1862: extern volatile unsigned char CMCON __attribute__((address(0x09C)));
+[v _CMCON `Vuc ~T0 @X0 0 e@156 ]
+"2004
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 2004: extern volatile unsigned char ADCON1 __attribute__((address(0x09F)));
+[v _ADCON1 `Vuc ~T0 @X0 0 e@159 ]
+"1225
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1225: extern volatile unsigned char TRISA __attribute__((address(0x085)));
+[v _TRISA `Vuc ~T0 @X0 0 e@133 ]
+"1275
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1275: extern volatile unsigned char TRISB __attribute__((address(0x086)));
+[v _TRISB `Vuc ~T0 @X0 0 e@134 ]
+"1337
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1337: extern volatile unsigned char TRISC __attribute__((address(0x087)));
+[v _TRISC `Vuc ~T0 @X0 0 e@135 ]
+"166
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 166: extern volatile unsigned char PORTA __attribute__((address(0x005)));
+[v _PORTA `Vuc ~T0 @X0 0 e@5 ]
+"216
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 216: extern volatile unsigned char PORTB __attribute__((address(0x006)));
+[v _PORTB `Vuc ~T0 @X0 0 e@6 ]
+"278
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 278: extern volatile unsigned char PORTC __attribute__((address(0x007)));
+[v _PORTC `Vuc ~T0 @X0 0 e@7 ]
+"32 ./LCD_I2C.h
+[; ;./LCD_I2C.h: 32: void LCD_I2C_Init(void);
+[v _LCD_I2C_Init `(v ~T0 @X0 0 ef ]
+"121 F:\Program Files\Microchip\xc8\v2.46\pic\include\c99\stdio.h
+[; ;F:\Program Files\Microchip\xc8\v2.46\pic\include\c99\stdio.h: 121: int sprintf(char *restrict, const char *restrict, ...);
+[v _sprintf `(i ~T0 @X0 0 e1v`*uc`*Cuc ]
+"54 F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 54: __asm("INDF equ 00h");
+[; <" INDF equ 00h ;# ">
+"61
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 61: __asm("TMR0 equ 01h");
+[; <" TMR0 equ 01h ;# ">
+"68
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 68: __asm("PCL equ 02h");
+[; <" PCL equ 02h ;# ">
+"75
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 75: __asm("STATUS equ 03h");
+[; <" STATUS equ 03h ;# ">
+"161
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 161: __asm("FSR equ 04h");
+[; <" FSR equ 04h ;# ">
+"168
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 168: __asm("PORTA equ 05h");
+[; <" PORTA equ 05h ;# ">
+"218
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 218: __asm("PORTB equ 06h");
+[; <" PORTB equ 06h ;# ">
+"280
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 280: __asm("PORTC equ 07h");
+[; <" PORTC equ 07h ;# ">
+"342
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 342: __asm("PCLATH equ 0Ah");
+[; <" PCLATH equ 0Ah ;# ">
+"362
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 362: __asm("INTCON equ 0Bh");
+[; <" INTCON equ 0Bh ;# ">
+"440
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 440: __asm("PIR1 equ 0Ch");
+[; <" PIR1 equ 0Ch ;# ">
+"496
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 496: __asm("PIR2 equ 0Dh");
+[; <" PIR2 equ 0Dh ;# ">
+"536
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 536: __asm("TMR1 equ 0Eh");
+[; <" TMR1 equ 0Eh ;# ">
+"543
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 543: __asm("TMR1L equ 0Eh");
+[; <" TMR1L equ 0Eh ;# ">
+"550
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 550: __asm("TMR1H equ 0Fh");
+[; <" TMR1H equ 0Fh ;# ">
+"557
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 557: __asm("T1CON equ 010h");
+[; <" T1CON equ 010h ;# ">
+"632
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 632: __asm("TMR2 equ 011h");
+[; <" TMR2 equ 011h ;# ">
+"639
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 639: __asm("T2CON equ 012h");
+[; <" T2CON equ 012h ;# ">
+"710
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 710: __asm("SSPBUF equ 013h");
+[; <" SSPBUF equ 013h ;# ">
+"717
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 717: __asm("SSPCON equ 014h");
+[; <" SSPCON equ 014h ;# ">
+"787
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 787: __asm("CCPR1 equ 015h");
+[; <" CCPR1 equ 015h ;# ">
+"794
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 794: __asm("CCPR1L equ 015h");
+[; <" CCPR1L equ 015h ;# ">
+"801
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 801: __asm("CCPR1H equ 016h");
+[; <" CCPR1H equ 016h ;# ">
+"808
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 808: __asm("CCP1CON equ 017h");
+[; <" CCP1CON equ 017h ;# ">
+"866
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 866: __asm("RCSTA equ 018h");
+[; <" RCSTA equ 018h ;# ">
+"961
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 961: __asm("TXREG equ 019h");
+[; <" TXREG equ 019h ;# ">
+"968
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 968: __asm("RCREG equ 01Ah");
+[; <" RCREG equ 01Ah ;# ">
+"975
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 975: __asm("CCPR2 equ 01Bh");
+[; <" CCPR2 equ 01Bh ;# ">
+"982
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 982: __asm("CCPR2L equ 01Bh");
+[; <" CCPR2L equ 01Bh ;# ">
+"989
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 989: __asm("CCPR2H equ 01Ch");
+[; <" CCPR2H equ 01Ch ;# ">
+"996
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 996: __asm("CCP2CON equ 01Dh");
+[; <" CCP2CON equ 01Dh ;# ">
+"1054
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1054: __asm("ADRESH equ 01Eh");
+[; <" ADRESH equ 01Eh ;# ">
+"1061
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1061: __asm("ADCON0 equ 01Fh");
+[; <" ADCON0 equ 01Fh ;# ">
+"1157
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1157: __asm("OPTION_REG equ 081h");
+[; <" OPTION_REG equ 081h ;# ">
+"1227
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1227: __asm("TRISA equ 085h");
+[; <" TRISA equ 085h ;# ">
+"1277
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1277: __asm("TRISB equ 086h");
+[; <" TRISB equ 086h ;# ">
+"1339
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1339: __asm("TRISC equ 087h");
+[; <" TRISC equ 087h ;# ">
+"1401
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1401: __asm("PIE1 equ 08Ch");
+[; <" PIE1 equ 08Ch ;# ">
+"1457
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1457: __asm("PIE2 equ 08Dh");
+[; <" PIE2 equ 08Dh ;# ">
+"1497
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1497: __asm("PCON equ 08Eh");
+[; <" PCON equ 08Eh ;# ">
+"1531
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1531: __asm("SSPCON2 equ 091h");
+[; <" SSPCON2 equ 091h ;# ">
+"1593
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1593: __asm("PR2 equ 092h");
+[; <" PR2 equ 092h ;# ">
+"1600
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1600: __asm("SSPADD equ 093h");
+[; <" SSPADD equ 093h ;# ">
+"1607
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1607: __asm("SSPSTAT equ 094h");
+[; <" SSPSTAT equ 094h ;# ">
+"1776
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1776: __asm("TXSTA equ 098h");
+[; <" TXSTA equ 098h ;# ">
+"1857
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1857: __asm("SPBRG equ 099h");
+[; <" SPBRG equ 099h ;# ">
+"1864
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1864: __asm("CMCON equ 09Ch");
+[; <" CMCON equ 09Ch ;# ">
+"1934
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1934: __asm("CVRCON equ 09Dh");
+[; <" CVRCON equ 09Dh ;# ">
+"1999
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 1999: __asm("ADRESL equ 09Eh");
+[; <" ADRESL equ 09Eh ;# ">
+"2006
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 2006: __asm("ADCON1 equ 09Fh");
+[; <" ADCON1 equ 09Fh ;# ">
+"2065
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 2065: __asm("EEDATA equ 010Ch");
+[; <" EEDATA equ 010Ch ;# ">
+"2072
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 2072: __asm("EEADR equ 010Dh");
+[; <" EEADR equ 010Dh ;# ">
+"2079
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 2079: __asm("EEDATH equ 010Eh");
+[; <" EEDATH equ 010Eh ;# ">
+"2086
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 2086: __asm("EEADRH equ 010Fh");
+[; <" EEADRH equ 010Fh ;# ">
+"2093
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 2093: __asm("EECON1 equ 018Ch");
+[; <" EECON1 equ 018Ch ;# ">
+"2138
+[; ;F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc\pic16f876a.h: 2138: __asm("EECON2 equ 018Dh");
+[; <" EECON2 equ 018Dh ;# ">
+"41 main.c
+[; ;main.c: 41: char buff[20];
+[v _buff `uc ~T0 @X0 -> 20 `i e ]
+"43
+[; ;main.c: 43: uint8_t estMenu=0;
+[v _estMenu `uc ~T0 @X0 1 e ]
+[i _estMenu
+-> -> 0 `i `uc
+]
+"44
+[; ;main.c: 44: uint8_t pos=0;
+[v _pos `uc ~T0 @X0 1 e ]
+[i _pos
+-> -> 0 `i `uc
+]
+"45
+[; ;main.c: 45: uint8_t agua=0;
+[v _agua `uc ~T0 @X0 1 e ]
+[i _agua
+-> -> 0 `i `uc
+]
+"46
+[; ;main.c: 46: uint8_t nivel=0;
+[v _nivel `uc ~T0 @X0 1 e ]
+[i _nivel
+-> -> 0 `i `uc
+]
+"47
+[; ;main.c: 47: uint8_t tiempo=0;
+[v _tiempo `uc ~T0 @X0 1 e ]
+[i _tiempo
+-> -> 0 `i `uc
+]
+"48
+[; ;main.c: 48: uint8_t flagPreLavados=0;
+[v _flagPreLavados `uc ~T0 @X0 1 e ]
+[i _flagPreLavados
+-> -> 0 `i `uc
+]
+"50
+[; ;main.c: 50: uint8_t itemLavado=0;
+[v _itemLavado `uc ~T0 @X0 1 e ]
+[i _itemLavado
+-> -> 0 `i `uc
+]
+"54
+[; ;main.c: 54: void print_Initial_Message(void){
+[v _print_Initial_Message `(v ~T0 @X0 1 ef ]
+{
+[e :U _print_Initial_Message ]
+[f ]
+"55
+[; ;main.c: 55:    LCD_I2C_WriteText(0,0,"PRUEBA DE PIC16F876A");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 0 `i `uc -> -> 0 `i `uc :s 1C ]
+"56
+[; ;main.c: 56:    LCD_I2C_WriteText(1,0,"DISPLAY LCD I2C 20x4");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 1 `i `uc -> -> 0 `i `uc :s 2C ]
+"57
+[; ;main.c: 57:    LCD_I2C_WriteText(2,0," PROYECTO LAVADORA  ");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 2 `i `uc -> -> 0 `i `uc :s 3C ]
+"58
+[; ;main.c: 58:    LCD_I2C_WriteText(3,0,"1234567890ABCDEFGHIJ");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 3 `i `uc -> -> 0 `i `uc :s 4C ]
+"59
+[; ;main.c: 59: }
+[e :UE 93 ]
+}
+"61
+[; ;main.c: 61: void message_estMenu_1(void){
+[v _message_estMenu_1 `(v ~T0 @X0 1 ef ]
+{
+[e :U _message_estMenu_1 ]
+[f ]
+"62
+[; ;main.c: 62:     LCD_I2C_ClearText();
+[e ( _LCD_I2C_ClearText ..  ]
+"63
+[; ;main.c: 63:     LCD_I2C_WriteText(0,0,"*LAVADOS POR DEFECTO");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 0 `i `uc -> -> 0 `i `uc :s 5C ]
+"64
+[; ;main.c: 64:     LCD_I2C_WriteText(1,0," OPCION 2");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 1 `i `uc -> -> 0 `i `uc :s 6C ]
+"65
+[; ;main.c: 65:     LCD_I2C_WriteText(2,0," OPCION 3");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 2 `i `uc -> -> 0 `i `uc :s 7C ]
+"66
+[; ;main.c: 66:     LCD_I2C_WriteText(3,0," OPCION 4");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 3 `i `uc -> -> 0 `i `uc :s 8C ]
+"67
+[; ;main.c: 67:     estMenu=1;
+[e = _estMenu -> -> 1 `i `uc ]
+"68
+[; ;main.c: 68:     pos=0;
+[e = _pos -> -> 0 `i `uc ]
+"69
+[; ;main.c: 69:     _delay((unsigned long)((350)*(20000000L/4000.0)));
+[e ( __delay (1 -> * -> -> 350 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"70
+[; ;main.c: 70: }
+[e :UE 94 ]
+}
+"72
+[; ;main.c: 72: void message_estMenu_1_1(void){
+[v _message_estMenu_1_1 `(v ~T0 @X0 1 ef ]
+{
+[e :U _message_estMenu_1_1 ]
+[f ]
+"73
+[; ;main.c: 73:     LCD_I2C_ClearText();
+[e ( _LCD_I2C_ClearText ..  ]
+"74
+[; ;main.c: 74:     LCD_I2C_WriteText(0,0, "*LAVADO 1");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 0 `i `uc -> -> 0 `i `uc :s 9C ]
+"75
+[; ;main.c: 75:     LCD_I2C_WriteText(1,0, " LAVADO 2");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 1 `i `uc -> -> 0 `i `uc :s 10C ]
+"76
+[; ;main.c: 76:     LCD_I2C_WriteText(2,0, " LAVADO 3");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 2 `i `uc -> -> 0 `i `uc :s 11C ]
+"77
+[; ;main.c: 77:     LCD_I2C_WriteText(3,0, " LAVADO 4");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 3 `i `uc -> -> 0 `i `uc :s 12C ]
+"78
+[; ;main.c: 78:     LCD_I2C_WriteText(0,10," LAVADO 5");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 0 `i `uc -> -> 10 `i `uc :s 13C ]
+"79
+[; ;main.c: 79:     LCD_I2C_WriteText(1,10," CONFIG 1");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 1 `i `uc -> -> 10 `i `uc :s 14C ]
+"80
+[; ;main.c: 80:     LCD_I2C_WriteText(2,10," CONFIG 2");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 2 `i `uc -> -> 10 `i `uc :s 15C ]
+"81
+[; ;main.c: 81:     LCD_I2C_WriteText(3,10," CONFIG 3");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 3 `i `uc -> -> 10 `i `uc :s 16C ]
+"82
+[; ;main.c: 82:     estMenu=2;
+[e = _estMenu -> -> 2 `i `uc ]
+"83
+[; ;main.c: 83:     pos=0;
+[e = _pos -> -> 0 `i `uc ]
+"84
+[; ;main.c: 84:     _delay((unsigned long)((350)*(20000000L/4000.0)));
+[e ( __delay (1 -> * -> -> 350 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"85
+[; ;main.c: 85: }
+[e :UE 95 ]
+}
+"87
+[; ;main.c: 87: void ControlButtonRele(uint8_t cantOpciones){
+[v _ControlButtonRele `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _ControlButtonRele ]
+[v _cantOpciones `uc ~T0 @X0 1 r1 ]
+[f ]
+"88
+[; ;main.c: 88:     if(PORTAbits.RA0==1){
+[e $ ! == -> . . _PORTAbits 0 0 `i -> 1 `i 97  ]
+{
+"89
+[; ;main.c: 89:         _delay((unsigned long)((180)*(20000000L/4000.0)));
+[e ( __delay (1 -> * -> -> 180 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"90
+[; ;main.c: 90:         pos++;
+[e ++ _pos -> -> 1 `i `uc ]
+"91
+[; ;main.c: 91:         if(pos>cantOpciones-1)pos=0;
+[e $ ! > -> _pos `i - -> _cantOpciones `i -> 1 `i 98  ]
+[e = _pos -> -> 0 `i `uc ]
+[e :U 98 ]
+"93
+[; ;main.c: 93:         for(uint8_t i=0; i<cantOpciones; i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 102  ]
+[e :U 99 ]
+{
+"94
+[; ;main.c: 94:             if(cantOpciones==3){
+[e $ ! == -> _cantOpciones `i -> 3 `i 103  ]
+{
+"95
+[; ;main.c: 95:                 if(pos == i) LCD_I2C_WriteText(pos+1,0,"*");
+[e $ ! == -> _pos `i -> _i `i 104  ]
+[e ( _LCD_I2C_WriteText (3 , , -> + -> _pos `i -> 1 `i `uc -> -> 0 `i `uc :s 17C ]
+[e $U 105  ]
+"96
+[; ;main.c: 96:                 else LCD_I2C_WriteText(i+1,0," ");
+[e :U 104 ]
+[e ( _LCD_I2C_WriteText (3 , , -> + -> _i `i -> 1 `i `uc -> -> 0 `i `uc :s 18C ]
+[e :U 105 ]
+"97
+[; ;main.c: 97:             }
+}
+[e :U 103 ]
+"99
+[; ;main.c: 99:             if(cantOpciones==4){
+[e $ ! == -> _cantOpciones `i -> 4 `i 106  ]
+{
+"100
+[; ;main.c: 100:                 if(pos == i) LCD_I2C_WriteText(pos,0,"*");
+[e $ ! == -> _pos `i -> _i `i 107  ]
+[e ( _LCD_I2C_WriteText (3 , , _pos -> -> 0 `i `uc :s 19C ]
+[e $U 108  ]
+"101
+[; ;main.c: 101:                 else LCD_I2C_WriteText(i,0," ");
+[e :U 107 ]
+[e ( _LCD_I2C_WriteText (3 , , _i -> -> 0 `i `uc :s 20C ]
+[e :U 108 ]
+"102
+[; ;main.c: 102:             }
+}
+[e :U 106 ]
+"103
+[; ;main.c: 103:             if(cantOpciones==8){
+[e $ ! == -> _cantOpciones `i -> 8 `i 109  ]
+{
+"104
+[; ;main.c: 104:                 if(i>=0 && i<=3){
+[e $ ! && >= -> _i `i -> 0 `i <= -> _i `i -> 3 `i 110  ]
+{
+"105
+[; ;main.c: 105:                     if(pos == i) LCD_I2C_WriteText(pos,0,"*");
+[e $ ! == -> _pos `i -> _i `i 111  ]
+[e ( _LCD_I2C_WriteText (3 , , _pos -> -> 0 `i `uc :s 21C ]
+[e $U 112  ]
+"106
+[; ;main.c: 106:                     else LCD_I2C_WriteText(i,0," ");
+[e :U 111 ]
+[e ( _LCD_I2C_WriteText (3 , , _i -> -> 0 `i `uc :s 22C ]
+[e :U 112 ]
+"107
+[; ;main.c: 107:                 }else{
+}
+[e $U 113  ]
+[e :U 110 ]
+{
+"108
+[; ;main.c: 108:                     if(pos == i) LCD_I2C_WriteText(pos-4,10,"*");
+[e $ ! == -> _pos `i -> _i `i 114  ]
+[e ( _LCD_I2C_WriteText (3 , , -> - -> _pos `i -> 4 `i `uc -> -> 10 `i `uc :s 23C ]
+[e $U 115  ]
+"109
+[; ;main.c: 109:                     else LCD_I2C_WriteText(i-4,10," ");
+[e :U 114 ]
+[e ( _LCD_I2C_WriteText (3 , , -> - -> _i `i -> 4 `i `uc -> -> 10 `i `uc :s 24C ]
+[e :U 115 ]
+"110
+[; ;main.c: 110:                 }
+}
+[e :U 113 ]
+"111
+[; ;main.c: 111:             }
+}
+[e :U 109 ]
+"112
+[; ;main.c: 112:         }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 102 ]
+[e $ < -> _i `i -> _cantOpciones `i 99  ]
+[e :U 100 ]
+}
+"113
+[; ;main.c: 113:     }
+}
+[e :U 97 ]
+"115
+[; ;main.c: 115:     if(PORTAbits.RA1==1){
+[e $ ! == -> . . _PORTAbits 0 1 `i -> 1 `i 116  ]
+{
+"116
+[; ;main.c: 116:         _delay((unsigned long)((180)*(20000000L/4000.0)));
+[e ( __delay (1 -> * -> -> 180 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"117
+[; ;main.c: 117:         estMenu--;
+[e -- _estMenu -> -> 1 `i `uc ]
+"118
+[; ;main.c: 118:         LCD_I2C_ClearText();
+[e ( _LCD_I2C_ClearText ..  ]
+"119
+[; ;main.c: 119:         switch(estMenu){
+[e $U 118  ]
+{
+"120
+[; ;main.c: 120:             case 0: print_Initial_Message();break;
+[e :U 119 ]
+[e ( _print_Initial_Message ..  ]
+[e $U 117  ]
+"121
+[; ;main.c: 121:             case 1: message_estMenu_1(); break;
+[e :U 120 ]
+[e ( _message_estMenu_1 ..  ]
+[e $U 117  ]
+"122
+[; ;main.c: 122:             case 2: message_estMenu_1_1(); break;
+[e :U 121 ]
+[e ( _message_estMenu_1_1 ..  ]
+[e $U 117  ]
+"123
+[; ;main.c: 123:         }
+}
+[e $U 117  ]
+[e :U 118 ]
+[e [\ _estMenu , $ -> 0 `i 119
+ , $ -> 1 `i 120
+ , $ -> 2 `i 121
+ 117 ]
+[e :U 117 ]
+"124
+[; ;main.c: 124:         if(estMenu<0) estMenu=0;
+[e $ ! < -> _estMenu `i -> 0 `i 122  ]
+[e = _estMenu -> -> 0 `i `uc ]
+[e :U 122 ]
+"125
+[; ;main.c: 125:     }
+}
+[e :U 116 ]
+"127
+[; ;main.c: 127: }
+[e :UE 96 ]
+}
+[v $root$_main `(v ~T0 @X0 0 e ]
+"130
+[; ;main.c: 130: void main(void) {
+[v _main `(v ~T0 @X0 1 ef ]
+{
+[e :U _main ]
+[f ]
+"131
+[; ;main.c: 131:     CMCON = 0X07;
+[e = _CMCON -> -> 7 `i `uc ]
+"132
+[; ;main.c: 132:     ADCON1 = 0X07;
+[e = _ADCON1 -> -> 7 `i `uc ]
+"134
+[; ;main.c: 134:     TRISA = 0B00011111;
+[e = _TRISA -> -> 31 `i `uc ]
+"135
+[; ;main.c: 135:     TRISB = 0b00000000;
+[e = _TRISB -> -> 0 `i `uc ]
+"136
+[; ;main.c: 136:     TRISC = 0b00000000;
+[e = _TRISC -> -> 0 `i `uc ]
+"138
+[; ;main.c: 138:     PORTA = 0B00000000;
+[e = _PORTA -> -> 0 `i `uc ]
+"139
+[; ;main.c: 139:     PORTB = 0B00000000;
+[e = _PORTB -> -> 0 `i `uc ]
+"140
+[; ;main.c: 140:     PORTC = 0B00000000;
+[e = _PORTC -> -> 0 `i `uc ]
+"142
+[; ;main.c: 142:     LCD_I2C_Init();
+[e ( _LCD_I2C_Init ..  ]
+"143
+[; ;main.c: 143:     print_Initial_Message();
+[e ( _print_Initial_Message ..  ]
+"145
+[; ;main.c: 145:     while(1){
+[e :U 125 ]
+{
+"147
+[; ;main.c: 147:         switch(estMenu){
+[e $U 128  ]
+{
+"148
+[; ;main.c: 148:             case 0:
+[e :U 129 ]
+"149
+[; ;main.c: 149:                 if(PORTAbits.RA2) message_estMenu_1();
+[e $ ! != -> . . _PORTAbits 0 2 `i -> 0 `i 130  ]
+[e ( _message_estMenu_1 ..  ]
+[e :U 130 ]
+"151
+[; ;main.c: 151:               break;
+[e $U 127  ]
+"153
+[; ;main.c: 153:             case 1:
+[e :U 131 ]
+"154
+[; ;main.c: 154:                 ControlButtonRele(4);
+[e ( _ControlButtonRele (1 -> -> 4 `i `uc ]
+"155
+[; ;main.c: 155:                 if(PORTAbits.RA2 && pos==0) message_estMenu_1_1();
+[e $ ! && != -> . . _PORTAbits 0 2 `i -> 0 `i == -> _pos `i -> 0 `i 132  ]
+[e ( _message_estMenu_1_1 ..  ]
+[e :U 132 ]
+"157
+[; ;main.c: 157:               break;
+[e $U 127  ]
+"159
+[; ;main.c: 159:             case 2:
+[e :U 133 ]
+"160
+[; ;main.c: 160:                 ControlButtonRele(8);
+[e ( _ControlButtonRele (1 -> -> 8 `i `uc ]
+"161
+[; ;main.c: 161:                 if(PORTAbits.RA2){
+[e $ ! != -> . . _PORTAbits 0 2 `i -> 0 `i 134  ]
+{
+"162
+[; ;main.c: 162:                     LCD_I2C_ClearText();
+[e ( _LCD_I2C_ClearText ..  ]
+"163
+[; ;main.c: 163:                     sprintf(buff,"      LAVADO %i     ",pos+1);LCD_I2C_WriteText(0,0, buff);
+[e ( _sprintf (1 , (. , &U _buff :s 25C + -> _pos `i -> 1 `i ]
+[e ( _LCD_I2C_WriteText (3 , , -> -> 0 `i `uc -> -> 0 `i `uc &U _buff ]
+"164
+[; ;main.c: 164:                     sprintf(buff,"*AGUA  : %2i",agua);LCD_I2C_WriteText(1,0, buff);
+[e ( _sprintf (1 , (. , &U _buff :s 26C -> _agua `i ]
+[e ( _LCD_I2C_WriteText (3 , , -> -> 1 `i `uc -> -> 0 `i `uc &U _buff ]
+"165
+[; ;main.c: 165:                     sprintf(buff," NIVEL : %2i",nivel);LCD_I2C_WriteText(2,0, buff);
+[e ( _sprintf (1 , (. , &U _buff :s 27C -> _nivel `i ]
+[e ( _LCD_I2C_WriteText (3 , , -> -> 2 `i `uc -> -> 0 `i `uc &U _buff ]
+"166
+[; ;main.c: 166:                     sprintf(buff," TIEMPO: %2i",tiempo);LCD_I2C_WriteText(3,0, buff);
+[e ( _sprintf (1 , (. , &U _buff :s 28C -> _tiempo `i ]
+[e ( _LCD_I2C_WriteText (3 , , -> -> 3 `i `uc -> -> 0 `i `uc &U _buff ]
+"167
+[; ;main.c: 167:                     estMenu=3;
+[e = _estMenu -> -> 3 `i `uc ]
+"168
+[; ;main.c: 168:                     pos=0;
+[e = _pos -> -> 0 `i `uc ]
+"169
+[; ;main.c: 169:                     _delay((unsigned long)((350)*(20000000L/4000.0)));
+[e ( __delay (1 -> * -> -> 350 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"170
+[; ;main.c: 170:                 }
+}
+[e :U 134 ]
+"171
+[; ;main.c: 171:               break;
+[e $U 127  ]
+"173
+[; ;main.c: 173:             case 3: ControlButtonRele(3);
+[e :U 135 ]
+[e ( _ControlButtonRele (1 -> -> 3 `i `uc ]
+"174
+[; ;main.c: 174:                     if(PORTAbits.RA2){
+[e $ ! != -> . . _PORTAbits 0 2 `i -> 0 `i 136  ]
+{
+"175
+[; ;main.c: 175:                         _delay((unsigned long)((200)*(20000000L/4000.0)));
+[e ( __delay (1 -> * -> -> 200 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"176
+[; ;main.c: 176:                         while(pos==0 && flagPreLavados==0){
+[e $U 137  ]
+[e :U 138 ]
+{
+"177
+[; ;main.c: 177:                             LCD_I2C_WriteText(1,0, " ");LCD_I2C_WriteText(1,9, "*");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 1 `i `uc -> -> 0 `i `uc :s 29C ]
+[e ( _LCD_I2C_WriteText (3 , , -> -> 1 `i `uc -> -> 9 `i `uc :s 30C ]
+"178
+[; ;main.c: 178:                             if(PORTAbits.RA0){
+[e $ ! != -> . . _PORTAbits 0 0 `i -> 0 `i 140  ]
+{
+"179
+[; ;main.c: 179:                                 _delay((unsigned long)((180)*(20000000L/4000.0)));
+[e ( __delay (1 -> * -> -> 180 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"180
+[; ;main.c: 180:                                 itemLavado++;
+[e ++ _itemLavado -> -> 1 `i `uc ]
+"181
+[; ;main.c: 181:                                 if(itemLavado>=2)itemLavado=0;
+[e $ ! >= -> _itemLavado `i -> 2 `i 141  ]
+[e = _itemLavado -> -> 0 `i `uc ]
+[e :U 141 ]
+"183
+[; ;main.c: 183:                             }
+}
+[e :U 140 ]
+"184
+[; ;main.c: 184:                             switch(itemLavado){
+[e $U 143  ]
+{
+"185
+[; ;main.c: 185:                                 case 0:
+[e :U 144 ]
+"186
+[; ;main.c: 186:                                     LCD_I2C_WriteText(1,10, "FRIA    ");break;
+[e ( _LCD_I2C_WriteText (3 , , -> -> 1 `i `uc -> -> 10 `i `uc :s 31C ]
+[e $U 142  ]
+"187
+[; ;main.c: 187:                                 case 1:
+[e :U 145 ]
+"188
+[; ;main.c: 188:                                     LCD_I2C_WriteText(1,10, "CALIENTE");break;
+[e ( _LCD_I2C_WriteText (3 , , -> -> 1 `i `uc -> -> 10 `i `uc :s 32C ]
+[e $U 142  ]
+"189
+[; ;main.c: 189:                             }
+}
+[e $U 142  ]
+[e :U 143 ]
+[e [\ _itemLavado , $ -> 0 `i 144
+ , $ -> 1 `i 145
+ 142 ]
+[e :U 142 ]
+"191
+[; ;main.c: 191:                             if(PORTAbits.RA2){
+[e $ ! != -> . . _PORTAbits 0 2 `i -> 0 `i 146  ]
+{
+"192
+[; ;main.c: 192:                                 LCD_I2C_WriteText(1,0, "*");LCD_I2C_WriteText(1,9, " ");
+[e ( _LCD_I2C_WriteText (3 , , -> -> 1 `i `uc -> -> 0 `i `uc :s 33C ]
+[e ( _LCD_I2C_WriteText (3 , , -> -> 1 `i `uc -> -> 9 `i `uc :s 34C ]
+"193
+[; ;main.c: 193:                                 flagPreLavados=1;
+[e = _flagPreLavados -> -> 1 `i `uc ]
+"194
+[; ;main.c: 194:                             }
+}
+[e :U 146 ]
+"198
+[; ;main.c: 198:                         }
+}
+[e :U 137 ]
+"176
+[; ;main.c: 176:                         while(pos==0 && flagPreLavados==0){
+[e $ && == -> _pos `i -> 0 `i == -> _flagPreLavados `i -> 0 `i 138  ]
+[e :U 139 ]
+"200
+[; ;main.c: 200:                     }
+}
+[e :U 136 ]
+"201
+[; ;main.c: 201:         }
+}
+[e $U 127  ]
+[e :U 128 ]
+[e [\ _estMenu , $ -> 0 `i 129
+ , $ -> 1 `i 131
+ , $ -> 2 `i 133
+ , $ -> 3 `i 135
+ 127 ]
+[e :U 127 ]
+"203
+[; ;main.c: 203:     }
+}
+[e :U 124 ]
+[e $U 125  ]
+[e :U 126 ]
+"204
+[; ;main.c: 204: }
+[e :UE 123 ]
+}
+[p f _sprintf 8421504 ]
+[a 28C 32 84 73 69 77 80 79 58 32 37 50 105 0 ]
+[a 27C 32 78 73 86 69 76 32 58 32 37 50 105 0 ]
+[a 26C 42 65 71 85 65 32 32 58 32 37 50 105 0 ]
+[a 5C 42 76 65 86 65 68 79 83 32 80 79 82 32 68 69 70 69 67 84 79 0 ]
+[a 4C 49 50 51 52 53 54 55 56 57 48 65 66 67 68 69 70 71 72 73 74 0 ]
+[a 32C 67 65 76 73 69 78 84 69 0 ]
+[a 1C 80 82 85 69 66 65 32 68 69 32 80 73 67 49 54 70 56 55 54 65 0 ]
+[a 13C 32 76 65 86 65 68 79 32 53 0 ]
+[a 2C 68 73 83 80 76 65 89 32 76 67 68 32 73 50 67 32 50 48 120 52 0 ]
+[a 12C 32 76 65 86 65 68 79 32 52 0 ]
+[a 8C 32 79 80 67 73 79 78 32 52 0 ]
+[a 11C 32 76 65 86 65 68 79 32 51 0 ]
+[a 7C 32 79 80 67 73 79 78 32 51 0 ]
+[a 16C 32 67 79 78 70 73 71 32 51 0 ]
+[a 10C 32 76 65 86 65 68 79 32 50 0 ]
+[a 6C 32 79 80 67 73 79 78 32 50 0 ]
+[a 15C 32 67 79 78 70 73 71 32 50 0 ]
+[a 9C 42 76 65 86 65 68 79 32 49 0 ]
+[a 14C 32 67 79 78 70 73 71 32 49 0 ]
+[a 17C 42 0 ]
+[a 19C 42 0 ]
+[a 21C 42 0 ]
+[a 23C 42 0 ]
+[a 30C 42 0 ]
+[a 33C 42 0 ]
+[a 3C 32 80 82 79 89 69 67 84 79 32 76 65 86 65 68 79 82 65 32 32 0 ]
+[a 31C 70 82 73 65 32 32 32 32 0 ]
+[a 25C 32 32 32 32 32 32 76 65 86 65 68 79 32 37 105 32 32 32 32 32 0 ]
+[a 18C 32 0 ]
+[a 20C 32 0 ]
+[a 22C 32 0 ]
+[a 24C 32 0 ]
+[a 29C 32 0 ]
+[a 34C 32 0 ]

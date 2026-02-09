@@ -1,0 +1,3250 @@
+Version 4.0 HI-TECH Software Intermediate Code
+[t ~ __interrupt . k ]
+[t T36 __interrupt ]
+"10820 F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 10820: extern volatile __bit TMR0IF __attribute__((address(0x7F92)));
+[v _TMR0IF `Vb ~T0 @X0 0 e@32658 ]
+"8154
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8154: extern volatile unsigned char TMR0H __attribute__((address(0xFD7)));
+[v _TMR0H `Vuc ~T0 @X0 0 e@4055 ]
+"8147
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8147: extern volatile unsigned char TMR0L __attribute__((address(0xFD6)));
+[v _TMR0L `Vuc ~T0 @X0 0 e@4054 ]
+"2321
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2321:     struct {
+[s S101 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S101 . RA0 RA1 RA2 RA3 RA4 RA5 RA6 ]
+"2330
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2330:     struct {
+[s S102 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S102 . AN0 AN1 AN2 AN3 T0CKI AN4 OSC2 ]
+"2339
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2339:     struct {
+[s S103 :2 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S103 . . VREFM VREFP . LVDIN ]
+"2346
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2346:     struct {
+[s S104 :5 `uc 1 :1 `uc 1 ]
+[n S104 . . HLVDIN ]
+"2350
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2350:     struct {
+[s S105 :1 `uc 1 ]
+[n S105 . ULPWUIN ]
+"2320
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2320: typedef union {
+[u S100 `S101 1 `S102 1 `S103 1 `S104 1 `S105 1 ]
+[n S100 . . . . . . ]
+"2354
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2354: extern volatile PORTAbits_t PORTAbits __attribute__((address(0xF80)));
+[v _PORTAbits `VS100 ~T0 @X0 0 e@3968 ]
+"2570
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2570:     struct {
+[s S111 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S111 . RC0 RC1 RC2 . RC4 RC5 RC6 RC7 ]
+"2580
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2580:     struct {
+[s S112 :1 `uc 1 :1 `uc 1 :1 `uc 1 :3 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S112 . T1OSO T1OSI CCP1 . TX RX ]
+"2588
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2588:     struct {
+[s S113 :1 `uc 1 :1 `uc 1 :1 `uc 1 :3 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S113 . T13CKI . P1A . CK DT ]
+"2596
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2596:     struct {
+[s S114 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S114 . . CCP2 PA1 ]
+"2601
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2601:     struct {
+[s S115 :1 `uc 1 :1 `uc 1 ]
+[n S115 . . PA2 ]
+"2569
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2569: typedef union {
+[u S110 `S111 1 `S112 1 `S113 1 `S114 1 `S115 1 ]
+[n S110 . . . . . . ]
+"2606
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2606: extern volatile PORTCbits_t PORTCbits __attribute__((address(0xF82)));
+[v _PORTCbits `VS110 ~T0 @X0 0 e@3970 ]
+[p mainexit ]
+"3859
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3859:     struct {
+[s S154 :1 `uc 1 :1 `uc 1 :1 `uc 1 :3 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S154 . TRISC0 TRISC1 TRISC2 . TRISC6 TRISC7 ]
+"3867
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3867:     struct {
+[s S155 :1 `uc 1 :1 `uc 1 :1 `uc 1 :3 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S155 . RC0 RC1 RC2 . RC6 RC7 ]
+"3858
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3858: typedef union {
+[u S153 `S154 1 `S155 1 ]
+[n S153 . . . ]
+"3876
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3876: extern volatile TRISCbits_t TRISCbits __attribute__((address(0xF94)));
+[v _TRISCbits `VS153 ~T0 @X0 0 e@3988 ]
+"3192
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3192:     struct {
+[s S133 :1 `uc 1 :1 `uc 1 :1 `uc 1 :3 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S133 . LATC0 LATC1 LATC2 . LATC6 LATC7 ]
+"3200
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3200:     struct {
+[s S134 :1 `uc 1 :1 `uc 1 :1 `uc 1 :3 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S134 . LC0 LC1 LC2 . LC6 LC7 ]
+"3191
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3191: typedef union {
+[u S132 `S133 1 `S134 1 ]
+[n S132 . . . ]
+"3209
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3209: extern volatile LATCbits_t LATCbits __attribute__((address(0xF8B)));
+[v _LATCbits `VS132 ~T0 @X0 0 e@3979 ]
+"7987
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7987: extern volatile unsigned char OSCCON __attribute__((address(0xFD3)));
+[v _OSCCON `Vuc ~T0 @X0 0 e@4051 ]
+"39 ./GLCD128x64_ST7920.h
+[; ;./GLCD128x64_ST7920.h: 39: void GLCD_Init(void);
+[v _GLCD_Init `(v ~T0 @X0 0 ef ]
+"40 ./DAC_14BITS.h
+[; ;./DAC_14BITS.h: 40: void DAC_Init(void);
+[v _DAC_Init `(v ~T0 @X0 0 ef ]
+"15 ./ENCODER_ROT.h
+[; ;./ENCODER_ROT.h: 15: void Encoder_Init(void);
+[v _Encoder_Init `(v ~T0 @X0 0 ef ]
+"4 ./TMR0_CONT.h
+[; ;./TMR0_CONT.h: 4: void TMR0_Init(void);
+[v _TMR0_Init `(v ~T0 @X0 0 ef ]
+"22 ./ADC.h
+[; ;./ADC.h: 22: void ADC_Init(char Tad, char Fosc);
+[v _ADC_Init `(v ~T0 @X0 0 ef2`uc`uc ]
+"7 ./I2C.h
+[; ;./I2C.h: 7: void I2C_Master_Init(long clock);
+[v _I2C_Master_Init `(v ~T0 @X0 0 ef1`l ]
+"44 ./GLCD128x64_ST7920.h
+[; ;./GLCD128x64_ST7920.h: 44: void GLCD_EnableGraphics(void);
+[v _GLCD_EnableGraphics `(v ~T0 @X0 0 ef ]
+"47
+[; ;./GLCD128x64_ST7920.h: 47: void GLCD_FillScreenGraphics(const unsigned char* graphic);
+[v _GLCD_FillScreenGraphics `(v ~T0 @X0 0 ef1`*Cuc ]
+[v F192 `(v ~T0 @X0 1 tf1`ul ]
+"12 F:\Program Files\Microchip\xc8\v2.40\pic\include\builtins.h
+[v __delay `JF192 ~T0 @X0 0 e ]
+[p i __delay ]
+"45 ./GLCD128x64_ST7920.h
+[; ;./GLCD128x64_ST7920.h: 45: void GLCD_DisableGraphics(void);
+[v _GLCD_DisableGraphics `(v ~T0 @X0 0 ef ]
+"41
+[; ;./GLCD128x64_ST7920.h: 41: void GLCD_WriteText(unsigned char row, unsigned char col, char* string);
+[v _GLCD_WriteText `(v ~T0 @X0 0 ef3`uc`uc`*uc ]
+"4 ./FUNCION_MAP.h
+[; ;./FUNCION_MAP.h: 4: double map(float valor, float entradaMin, float entradaMax, float salidaMin, float salidaMax);
+[v _map `(d ~T0 @X0 0 ef5`f`f`f`f`f ]
+"23 ./ADC.h
+[; ;./ADC.h: 23: unsigned int ADC_Read(unsigned char canal);
+[v _ADC_Read `(ui ~T0 @X0 0 ef1`uc ]
+"4 ./ADS1115.h
+[; ;./ADS1115.h: 4: unsigned long ADS1115_Read(char canal);
+[v _ADS1115_Read `(ul ~T0 @X0 0 ef1`uc ]
+"109 F:\Program Files\Microchip\xc8\v2.40\pic\include\c99\stdio.h
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\c99\stdio.h: 109: int sprintf(char *restrict, const char *restrict, ...);
+[v _sprintf `(i ~T0 @X0 0 e1v`*uc`*Cuc ]
+"39 ./DAC_14BITS.h
+[; ;./DAC_14BITS.h: 39: void DAC_Send(unsigned long bits);
+[v _DAC_Send `(v ~T0 @X0 0 ef1`ul ]
+"55 F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 55: __asm("SPPDATA equ 0F62h");
+[; <" SPPDATA equ 0F62h ;# ">
+"75
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 75: __asm("SPPCFG equ 0F63h");
+[; <" SPPCFG equ 0F63h ;# ">
+"152
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 152: __asm("SPPEPS equ 0F64h");
+[; <" SPPEPS equ 0F64h ;# ">
+"226
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 226: __asm("SPPCON equ 0F65h");
+[; <" SPPCON equ 0F65h ;# ">
+"252
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 252: __asm("UFRM equ 0F66h");
+[; <" UFRM equ 0F66h ;# ">
+"259
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 259: __asm("UFRML equ 0F66h");
+[; <" UFRML equ 0F66h ;# ">
+"337
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 337: __asm("UFRMH equ 0F67h");
+[; <" UFRMH equ 0F67h ;# ">
+"377
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 377: __asm("UIR equ 0F68h");
+[; <" UIR equ 0F68h ;# ">
+"433
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 433: __asm("UIE equ 0F69h");
+[; <" UIE equ 0F69h ;# ">
+"489
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 489: __asm("UEIR equ 0F6Ah");
+[; <" UEIR equ 0F6Ah ;# ">
+"540
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 540: __asm("UEIE equ 0F6Bh");
+[; <" UEIE equ 0F6Bh ;# ">
+"591
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 591: __asm("USTAT equ 0F6Ch");
+[; <" USTAT equ 0F6Ch ;# ">
+"651
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 651: __asm("UCON equ 0F6Dh");
+[; <" UCON equ 0F6Dh ;# ">
+"702
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 702: __asm("UADDR equ 0F6Eh");
+[; <" UADDR equ 0F6Eh ;# ">
+"766
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 766: __asm("UCFG equ 0F6Fh");
+[; <" UCFG equ 0F6Fh ;# ">
+"845
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 845: __asm("UEP0 equ 0F70h");
+[; <" UEP0 equ 0F70h ;# ">
+"953
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 953: __asm("UEP1 equ 0F71h");
+[; <" UEP1 equ 0F71h ;# ">
+"1061
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 1061: __asm("UEP2 equ 0F72h");
+[; <" UEP2 equ 0F72h ;# ">
+"1169
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 1169: __asm("UEP3 equ 0F73h");
+[; <" UEP3 equ 0F73h ;# ">
+"1277
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 1277: __asm("UEP4 equ 0F74h");
+[; <" UEP4 equ 0F74h ;# ">
+"1385
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 1385: __asm("UEP5 equ 0F75h");
+[; <" UEP5 equ 0F75h ;# ">
+"1493
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 1493: __asm("UEP6 equ 0F76h");
+[; <" UEP6 equ 0F76h ;# ">
+"1601
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 1601: __asm("UEP7 equ 0F77h");
+[; <" UEP7 equ 0F77h ;# ">
+"1709
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 1709: __asm("UEP8 equ 0F78h");
+[; <" UEP8 equ 0F78h ;# ">
+"1785
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 1785: __asm("UEP9 equ 0F79h");
+[; <" UEP9 equ 0F79h ;# ">
+"1861
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 1861: __asm("UEP10 equ 0F7Ah");
+[; <" UEP10 equ 0F7Ah ;# ">
+"1937
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 1937: __asm("UEP11 equ 0F7Bh");
+[; <" UEP11 equ 0F7Bh ;# ">
+"2013
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2013: __asm("UEP12 equ 0F7Ch");
+[; <" UEP12 equ 0F7Ch ;# ">
+"2089
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2089: __asm("UEP13 equ 0F7Dh");
+[; <" UEP13 equ 0F7Dh ;# ">
+"2165
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2165: __asm("UEP14 equ 0F7Eh");
+[; <" UEP14 equ 0F7Eh ;# ">
+"2241
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2241: __asm("UEP15 equ 0F7Fh");
+[; <" UEP15 equ 0F7Fh ;# ">
+"2317
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2317: __asm("PORTA equ 0F80h");
+[; <" PORTA equ 0F80h ;# ">
+"2456
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2456: __asm("PORTB equ 0F81h");
+[; <" PORTB equ 0F81h ;# ">
+"2566
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2566: __asm("PORTC equ 0F82h");
+[; <" PORTC equ 0F82h ;# ">
+"2708
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2708: __asm("PORTD equ 0F83h");
+[; <" PORTD equ 0F83h ;# ">
+"2829
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2829: __asm("PORTE equ 0F84h");
+[; <" PORTE equ 0F84h ;# ">
+"2976
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 2976: __asm("LATA equ 0F89h");
+[; <" LATA equ 0F89h ;# ">
+"3076
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3076: __asm("LATB equ 0F8Ah");
+[; <" LATB equ 0F8Ah ;# ">
+"3188
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3188: __asm("LATC equ 0F8Bh");
+[; <" LATC equ 0F8Bh ;# ">
+"3266
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3266: __asm("LATD equ 0F8Ch");
+[; <" LATD equ 0F8Ch ;# ">
+"3378
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3378: __asm("LATE equ 0F8Dh");
+[; <" LATE equ 0F8Dh ;# ">
+"3430
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3430: __asm("TRISA equ 0F92h");
+[; <" TRISA equ 0F92h ;# ">
+"3435
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3435: __asm("DDRA equ 0F92h");
+[; <" DDRA equ 0F92h ;# ">
+"3628
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3628: __asm("TRISB equ 0F93h");
+[; <" TRISB equ 0F93h ;# ">
+"3633
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3633: __asm("DDRB equ 0F93h");
+[; <" DDRB equ 0F93h ;# ">
+"3850
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3850: __asm("TRISC equ 0F94h");
+[; <" TRISC equ 0F94h ;# ">
+"3855
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 3855: __asm("DDRC equ 0F94h");
+[; <" DDRC equ 0F94h ;# ">
+"4004
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4004: __asm("TRISD equ 0F95h");
+[; <" TRISD equ 0F95h ;# ">
+"4009
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4009: __asm("DDRD equ 0F95h");
+[; <" DDRD equ 0F95h ;# ">
+"4226
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4226: __asm("TRISE equ 0F96h");
+[; <" TRISE equ 0F96h ;# ">
+"4231
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4231: __asm("DDRE equ 0F96h");
+[; <" DDRE equ 0F96h ;# ">
+"4328
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4328: __asm("OSCTUNE equ 0F9Bh");
+[; <" OSCTUNE equ 0F9Bh ;# ">
+"4387
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4387: __asm("PIE1 equ 0F9Dh");
+[; <" PIE1 equ 0F9Dh ;# ">
+"4471
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4471: __asm("PIR1 equ 0F9Eh");
+[; <" PIR1 equ 0F9Eh ;# ">
+"4555
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4555: __asm("IPR1 equ 0F9Fh");
+[; <" IPR1 equ 0F9Fh ;# ">
+"4639
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4639: __asm("PIE2 equ 0FA0h");
+[; <" PIE2 equ 0FA0h ;# ">
+"4710
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4710: __asm("PIR2 equ 0FA1h");
+[; <" PIR2 equ 0FA1h ;# ">
+"4781
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4781: __asm("IPR2 equ 0FA2h");
+[; <" IPR2 equ 0FA2h ;# ">
+"4852
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4852: __asm("EECON1 equ 0FA6h");
+[; <" EECON1 equ 0FA6h ;# ">
+"4918
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4918: __asm("EECON2 equ 0FA7h");
+[; <" EECON2 equ 0FA7h ;# ">
+"4925
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4925: __asm("EEDATA equ 0FA8h");
+[; <" EEDATA equ 0FA8h ;# ">
+"4932
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4932: __asm("EEADR equ 0FA9h");
+[; <" EEADR equ 0FA9h ;# ">
+"4939
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4939: __asm("RCSTA equ 0FABh");
+[; <" RCSTA equ 0FABh ;# ">
+"4944
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 4944: __asm("RCSTA1 equ 0FABh");
+[; <" RCSTA1 equ 0FABh ;# ">
+"5149
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5149: __asm("TXSTA equ 0FACh");
+[; <" TXSTA equ 0FACh ;# ">
+"5154
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5154: __asm("TXSTA1 equ 0FACh");
+[; <" TXSTA1 equ 0FACh ;# ">
+"5405
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5405: __asm("TXREG equ 0FADh");
+[; <" TXREG equ 0FADh ;# ">
+"5410
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5410: __asm("TXREG1 equ 0FADh");
+[; <" TXREG1 equ 0FADh ;# ">
+"5417
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5417: __asm("RCREG equ 0FAEh");
+[; <" RCREG equ 0FAEh ;# ">
+"5422
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5422: __asm("RCREG1 equ 0FAEh");
+[; <" RCREG1 equ 0FAEh ;# ">
+"5429
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5429: __asm("SPBRG equ 0FAFh");
+[; <" SPBRG equ 0FAFh ;# ">
+"5434
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5434: __asm("SPBRG1 equ 0FAFh");
+[; <" SPBRG1 equ 0FAFh ;# ">
+"5441
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5441: __asm("SPBRGH equ 0FB0h");
+[; <" SPBRGH equ 0FB0h ;# ">
+"5448
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5448: __asm("T3CON equ 0FB1h");
+[; <" T3CON equ 0FB1h ;# ">
+"5569
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5569: __asm("TMR3 equ 0FB2h");
+[; <" TMR3 equ 0FB2h ;# ">
+"5576
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5576: __asm("TMR3L equ 0FB2h");
+[; <" TMR3L equ 0FB2h ;# ">
+"5583
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5583: __asm("TMR3H equ 0FB3h");
+[; <" TMR3H equ 0FB3h ;# ">
+"5590
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5590: __asm("CMCON equ 0FB4h");
+[; <" CMCON equ 0FB4h ;# ">
+"5680
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5680: __asm("CVRCON equ 0FB5h");
+[; <" CVRCON equ 0FB5h ;# ">
+"5765
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5765: __asm("ECCP1AS equ 0FB6h");
+[; <" ECCP1AS equ 0FB6h ;# ">
+"5770
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5770: __asm("CCP1AS equ 0FB6h");
+[; <" CCP1AS equ 0FB6h ;# ">
+"5927
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5927: __asm("ECCP1DEL equ 0FB7h");
+[; <" ECCP1DEL equ 0FB7h ;# ">
+"5932
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 5932: __asm("CCP1DEL equ 0FB7h");
+[; <" CCP1DEL equ 0FB7h ;# ">
+"6065
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6065: __asm("BAUDCON equ 0FB8h");
+[; <" BAUDCON equ 0FB8h ;# ">
+"6070
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6070: __asm("BAUDCTL equ 0FB8h");
+[; <" BAUDCTL equ 0FB8h ;# ">
+"6245
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6245: __asm("CCP2CON equ 0FBAh");
+[; <" CCP2CON equ 0FBAh ;# ">
+"6309
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6309: __asm("CCPR2 equ 0FBBh");
+[; <" CCPR2 equ 0FBBh ;# ">
+"6316
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6316: __asm("CCPR2L equ 0FBBh");
+[; <" CCPR2L equ 0FBBh ;# ">
+"6323
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6323: __asm("CCPR2H equ 0FBCh");
+[; <" CCPR2H equ 0FBCh ;# ">
+"6330
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6330: __asm("CCP1CON equ 0FBDh");
+[; <" CCP1CON equ 0FBDh ;# ">
+"6335
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6335: __asm("ECCP1CON equ 0FBDh");
+[; <" ECCP1CON equ 0FBDh ;# ">
+"6492
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6492: __asm("CCPR1 equ 0FBEh");
+[; <" CCPR1 equ 0FBEh ;# ">
+"6499
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6499: __asm("CCPR1L equ 0FBEh");
+[; <" CCPR1L equ 0FBEh ;# ">
+"6506
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6506: __asm("CCPR1H equ 0FBFh");
+[; <" CCPR1H equ 0FBFh ;# ">
+"6513
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6513: __asm("ADCON2 equ 0FC0h");
+[; <" ADCON2 equ 0FC0h ;# ">
+"6584
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6584: __asm("ADCON1 equ 0FC1h");
+[; <" ADCON1 equ 0FC1h ;# ">
+"6669
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6669: __asm("ADCON0 equ 0FC2h");
+[; <" ADCON0 equ 0FC2h ;# ">
+"6788
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6788: __asm("ADRES equ 0FC3h");
+[; <" ADRES equ 0FC3h ;# ">
+"6795
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6795: __asm("ADRESL equ 0FC3h");
+[; <" ADRESL equ 0FC3h ;# ">
+"6802
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6802: __asm("ADRESH equ 0FC4h");
+[; <" ADRESH equ 0FC4h ;# ">
+"6809
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6809: __asm("SSPCON2 equ 0FC5h");
+[; <" SSPCON2 equ 0FC5h ;# ">
+"6871
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6871: __asm("SSPCON1 equ 0FC6h");
+[; <" SSPCON1 equ 0FC6h ;# ">
+"6941
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 6941: __asm("SSPSTAT equ 0FC7h");
+[; <" SSPSTAT equ 0FC7h ;# ">
+"7189
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7189: __asm("SSPADD equ 0FC8h");
+[; <" SSPADD equ 0FC8h ;# ">
+"7196
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7196: __asm("SSPBUF equ 0FC9h");
+[; <" SSPBUF equ 0FC9h ;# ">
+"7203
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7203: __asm("T2CON equ 0FCAh");
+[; <" T2CON equ 0FCAh ;# ">
+"7301
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7301: __asm("PR2 equ 0FCBh");
+[; <" PR2 equ 0FCBh ;# ">
+"7306
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7306: __asm("MEMCON equ 0FCBh");
+[; <" MEMCON equ 0FCBh ;# ">
+"7411
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7411: __asm("TMR2 equ 0FCCh");
+[; <" TMR2 equ 0FCCh ;# ">
+"7418
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7418: __asm("T1CON equ 0FCDh");
+[; <" T1CON equ 0FCDh ;# ">
+"7521
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7521: __asm("TMR1 equ 0FCEh");
+[; <" TMR1 equ 0FCEh ;# ">
+"7528
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7528: __asm("TMR1L equ 0FCEh");
+[; <" TMR1L equ 0FCEh ;# ">
+"7535
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7535: __asm("TMR1H equ 0FCFh");
+[; <" TMR1H equ 0FCFh ;# ">
+"7542
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7542: __asm("RCON equ 0FD0h");
+[; <" RCON equ 0FD0h ;# ">
+"7691
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7691: __asm("WDTCON equ 0FD1h");
+[; <" WDTCON equ 0FD1h ;# ">
+"7719
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7719: __asm("HLVDCON equ 0FD2h");
+[; <" HLVDCON equ 0FD2h ;# ">
+"7724
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7724: __asm("LVDCON equ 0FD2h");
+[; <" LVDCON equ 0FD2h ;# ">
+"7989
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 7989: __asm("OSCCON equ 0FD3h");
+[; <" OSCCON equ 0FD3h ;# ">
+"8072
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8072: __asm("T0CON equ 0FD5h");
+[; <" T0CON equ 0FD5h ;# ">
+"8142
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8142: __asm("TMR0 equ 0FD6h");
+[; <" TMR0 equ 0FD6h ;# ">
+"8149
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8149: __asm("TMR0L equ 0FD6h");
+[; <" TMR0L equ 0FD6h ;# ">
+"8156
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8156: __asm("TMR0H equ 0FD7h");
+[; <" TMR0H equ 0FD7h ;# ">
+"8163
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8163: __asm("STATUS equ 0FD8h");
+[; <" STATUS equ 0FD8h ;# ">
+"8234
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8234: __asm("FSR2 equ 0FD9h");
+[; <" FSR2 equ 0FD9h ;# ">
+"8241
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8241: __asm("FSR2L equ 0FD9h");
+[; <" FSR2L equ 0FD9h ;# ">
+"8248
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8248: __asm("FSR2H equ 0FDAh");
+[; <" FSR2H equ 0FDAh ;# ">
+"8255
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8255: __asm("PLUSW2 equ 0FDBh");
+[; <" PLUSW2 equ 0FDBh ;# ">
+"8262
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8262: __asm("PREINC2 equ 0FDCh");
+[; <" PREINC2 equ 0FDCh ;# ">
+"8269
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8269: __asm("POSTDEC2 equ 0FDDh");
+[; <" POSTDEC2 equ 0FDDh ;# ">
+"8276
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8276: __asm("POSTINC2 equ 0FDEh");
+[; <" POSTINC2 equ 0FDEh ;# ">
+"8283
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8283: __asm("INDF2 equ 0FDFh");
+[; <" INDF2 equ 0FDFh ;# ">
+"8290
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8290: __asm("BSR equ 0FE0h");
+[; <" BSR equ 0FE0h ;# ">
+"8297
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8297: __asm("FSR1 equ 0FE1h");
+[; <" FSR1 equ 0FE1h ;# ">
+"8304
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8304: __asm("FSR1L equ 0FE1h");
+[; <" FSR1L equ 0FE1h ;# ">
+"8311
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8311: __asm("FSR1H equ 0FE2h");
+[; <" FSR1H equ 0FE2h ;# ">
+"8318
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8318: __asm("PLUSW1 equ 0FE3h");
+[; <" PLUSW1 equ 0FE3h ;# ">
+"8325
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8325: __asm("PREINC1 equ 0FE4h");
+[; <" PREINC1 equ 0FE4h ;# ">
+"8332
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8332: __asm("POSTDEC1 equ 0FE5h");
+[; <" POSTDEC1 equ 0FE5h ;# ">
+"8339
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8339: __asm("POSTINC1 equ 0FE6h");
+[; <" POSTINC1 equ 0FE6h ;# ">
+"8346
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8346: __asm("INDF1 equ 0FE7h");
+[; <" INDF1 equ 0FE7h ;# ">
+"8353
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8353: __asm("WREG equ 0FE8h");
+[; <" WREG equ 0FE8h ;# ">
+"8360
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8360: __asm("FSR0 equ 0FE9h");
+[; <" FSR0 equ 0FE9h ;# ">
+"8367
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8367: __asm("FSR0L equ 0FE9h");
+[; <" FSR0L equ 0FE9h ;# ">
+"8374
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8374: __asm("FSR0H equ 0FEAh");
+[; <" FSR0H equ 0FEAh ;# ">
+"8381
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8381: __asm("PLUSW0 equ 0FEBh");
+[; <" PLUSW0 equ 0FEBh ;# ">
+"8388
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8388: __asm("PREINC0 equ 0FECh");
+[; <" PREINC0 equ 0FECh ;# ">
+"8395
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8395: __asm("POSTDEC0 equ 0FEDh");
+[; <" POSTDEC0 equ 0FEDh ;# ">
+"8402
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8402: __asm("POSTINC0 equ 0FEEh");
+[; <" POSTINC0 equ 0FEEh ;# ">
+"8409
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8409: __asm("INDF0 equ 0FEFh");
+[; <" INDF0 equ 0FEFh ;# ">
+"8416
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8416: __asm("INTCON3 equ 0FF0h");
+[; <" INTCON3 equ 0FF0h ;# ">
+"8508
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8508: __asm("INTCON2 equ 0FF1h");
+[; <" INTCON2 equ 0FF1h ;# ">
+"8585
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8585: __asm("INTCON equ 0FF2h");
+[; <" INTCON equ 0FF2h ;# ">
+"8702
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8702: __asm("PROD equ 0FF3h");
+[; <" PROD equ 0FF3h ;# ">
+"8709
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8709: __asm("PRODL equ 0FF3h");
+[; <" PRODL equ 0FF3h ;# ">
+"8716
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8716: __asm("PRODH equ 0FF4h");
+[; <" PRODH equ 0FF4h ;# ">
+"8723
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8723: __asm("TABLAT equ 0FF5h");
+[; <" TABLAT equ 0FF5h ;# ">
+"8732
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8732: __asm("TBLPTR equ 0FF6h");
+[; <" TBLPTR equ 0FF6h ;# ">
+"8739
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8739: __asm("TBLPTRL equ 0FF6h");
+[; <" TBLPTRL equ 0FF6h ;# ">
+"8746
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8746: __asm("TBLPTRH equ 0FF7h");
+[; <" TBLPTRH equ 0FF7h ;# ">
+"8753
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8753: __asm("TBLPTRU equ 0FF8h");
+[; <" TBLPTRU equ 0FF8h ;# ">
+"8762
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8762: __asm("PCLAT equ 0FF9h");
+[; <" PCLAT equ 0FF9h ;# ">
+"8769
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8769: __asm("PC equ 0FF9h");
+[; <" PC equ 0FF9h ;# ">
+"8776
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8776: __asm("PCL equ 0FF9h");
+[; <" PCL equ 0FF9h ;# ">
+"8783
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8783: __asm("PCLATH equ 0FFAh");
+[; <" PCLATH equ 0FFAh ;# ">
+"8790
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8790: __asm("PCLATU equ 0FFBh");
+[; <" PCLATU equ 0FFBh ;# ">
+"8797
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8797: __asm("STKPTR equ 0FFCh");
+[; <" STKPTR equ 0FFCh ;# ">
+"8873
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8873: __asm("TOS equ 0FFDh");
+[; <" TOS equ 0FFDh ;# ">
+"8880
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8880: __asm("TOSL equ 0FFDh");
+[; <" TOSL equ 0FFDh ;# ">
+"8887
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8887: __asm("TOSH equ 0FFEh");
+[; <" TOSH equ 0FFEh ;# ">
+"8894
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f4550.h: 8894: __asm("TOSU equ 0FFFh");
+[; <" TOSU equ 0FFFh ;# ">
+"6 ./IMAGENES.h
+[; ;./IMAGENES.h: 6: const unsigned char logo_prisma_cem[] = {
+[v _logo_prisma_cem `Cuc ~T0 @X0 -> 1024 `i e ]
+[i _logo_prisma_cem
+:U ..
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 7 `i `uc
+-> -> 254 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 15 `i `uc
+-> -> 255 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 31 `i `uc
+-> -> 255 `i `uc
+-> -> 128 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 63 `i `uc
+-> -> 191 `i `uc
+-> -> 192 `i `uc
+-> -> 0 `i `uc
+-> -> 7 `i `uc
+-> -> 254 `i `uc
+-> -> 63 `i `uc
+-> -> 240 `i `uc
+-> -> 241 `i `uc
+-> -> 255 `i `uc
+-> -> 28 `i `uc
+-> -> 15 `i `uc
+-> -> 1 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 127 `i `uc
+-> -> 31 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 7 `i `uc
+-> -> 255 `i `uc
+-> -> 63 `i `uc
+-> -> 248 `i `uc
+-> -> 243 `i `uc
+-> -> 255 `i `uc
+-> -> 30 `i `uc
+-> -> 15 `i `uc
+-> -> 1 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 254 `i `uc
+-> -> 15 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 7 `i `uc
+-> -> 255 `i `uc
+-> -> 63 `i `uc
+-> -> 248 `i `uc
+-> -> 243 `i `uc
+-> -> 255 `i `uc
+-> -> 30 `i `uc
+-> -> 15 `i `uc
+-> -> 3 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 7 `i `uc
+-> -> 143 `i `uc
+-> -> 60 `i `uc
+-> -> 120 `i `uc
+-> -> 243 `i `uc
+-> -> 135 `i `uc
+-> -> 30 `i `uc
+-> -> 31 `i `uc
+-> -> 3 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 248 `i `uc
+-> -> 3 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 7 `i `uc
+-> -> 143 `i `uc
+-> -> 60 `i `uc
+-> -> 120 `i `uc
+-> -> 243 `i `uc
+-> -> 135 `i `uc
+-> -> 31 `i `uc
+-> -> 31 `i `uc
+-> -> 3 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 7 `i `uc
+-> -> 240 `i `uc
+-> -> 1 `i `uc
+-> -> 254 `i `uc
+-> -> 0 `i `uc
+-> -> 7 `i `uc
+-> -> 143 `i `uc
+-> -> 60 `i `uc
+-> -> 120 `i `uc
+-> -> 243 `i `uc
+-> -> 128 `i `uc
+-> -> 31 `i `uc
+-> -> 63 `i `uc
+-> -> 3 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 15 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 255 `i `uc
+-> -> 0 `i `uc
+-> -> 7 `i `uc
+-> -> 143 `i `uc
+-> -> 60 `i `uc
+-> -> 120 `i `uc
+-> -> 243 `i `uc
+-> -> 192 `i `uc
+-> -> 31 `i `uc
+-> -> 191 `i `uc
+-> -> 7 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 31 `i `uc
+-> -> 192 `i `uc
+-> -> 64 `i `uc
+-> -> 127 `i `uc
+-> -> 128 `i `uc
+-> -> 7 `i `uc
+-> -> 143 `i `uc
+-> -> 60 `i `uc
+-> -> 120 `i `uc
+-> -> 243 `i `uc
+-> -> 224 `i `uc
+-> -> 31 `i `uc
+-> -> 191 `i `uc
+-> -> 7 `i `uc
+-> -> 184 `i `uc
+-> -> 0 `i `uc
+-> -> 63 `i `uc
+-> -> 128 `i `uc
+-> -> 224 `i `uc
+-> -> 63 `i `uc
+-> -> 192 `i `uc
+-> -> 7 `i `uc
+-> -> 255 `i `uc
+-> -> 63 `i `uc
+-> -> 248 `i `uc
+-> -> 243 `i `uc
+-> -> 248 `i `uc
+-> -> 31 `i `uc
+-> -> 255 `i `uc
+-> -> 7 `i `uc
+-> -> 184 `i `uc
+-> -> 0 `i `uc
+-> -> 127 `i `uc
+-> -> 1 `i `uc
+-> -> 240 `i `uc
+-> -> 31 `i `uc
+-> -> 224 `i `uc
+-> -> 7 `i `uc
+-> -> 255 `i `uc
+-> -> 63 `i `uc
+-> -> 248 `i `uc
+-> -> 240 `i `uc
+-> -> 254 `i `uc
+-> -> 31 `i `uc
+-> -> 255 `i `uc
+-> -> 7 `i `uc
+-> -> 60 `i `uc
+-> -> 0 `i `uc
+-> -> 254 `i `uc
+-> -> 3 `i `uc
+-> -> 248 `i `uc
+-> -> 15 `i `uc
+-> -> 240 `i `uc
+-> -> 7 `i `uc
+-> -> 255 `i `uc
+-> -> 63 `i `uc
+-> -> 248 `i `uc
+-> -> 240 `i `uc
+-> -> 63 `i `uc
+-> -> 29 `i `uc
+-> -> 247 `i `uc
+-> -> 7 `i `uc
+-> -> 60 `i `uc
+-> -> 1 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 248 `i `uc
+-> -> 7 `i `uc
+-> -> 254 `i `uc
+-> -> 63 `i `uc
+-> -> 240 `i `uc
+-> -> 240 `i `uc
+-> -> 31 `i `uc
+-> -> 29 `i `uc
+-> -> 247 `i `uc
+-> -> 15 `i `uc
+-> -> 60 `i `uc
+-> -> 3 `i `uc
+-> -> 248 `i `uc
+-> -> 15 `i `uc
+-> -> 254 `i `uc
+-> -> 3 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 128 `i `uc
+-> -> 60 `i `uc
+-> -> 240 `i `uc
+-> -> 240 `i `uc
+-> -> 7 `i `uc
+-> -> 29 `i `uc
+-> -> 231 `i `uc
+-> -> 15 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 240 `i `uc
+-> -> 31 `i `uc
+-> -> 255 `i `uc
+-> -> 1 `i `uc
+-> -> 254 `i `uc
+-> -> 7 `i `uc
+-> -> 128 `i `uc
+-> -> 60 `i `uc
+-> -> 240 `i `uc
+-> -> 240 `i `uc
+-> -> 7 `i `uc
+-> -> 29 `i `uc
+-> -> 231 `i `uc
+-> -> 15 `i `uc
+-> -> 252 `i `uc
+-> -> 15 `i `uc
+-> -> 224 `i `uc
+-> -> 63 `i `uc
+-> -> 255 `i `uc
+-> -> 128 `i `uc
+-> -> 255 `i `uc
+-> -> 7 `i `uc
+-> -> 128 `i `uc
+-> -> 60 `i `uc
+-> -> 112 `i `uc
+-> -> 240 `i `uc
+-> -> 7 `i `uc
+-> -> 28 `i `uc
+-> -> 231 `i `uc
+-> -> 15 `i `uc
+-> -> 254 `i `uc
+-> -> 31 `i `uc
+-> -> 192 `i `uc
+-> -> 127 `i `uc
+-> -> 159 `i `uc
+-> -> 192 `i `uc
+-> -> 127 `i `uc
+-> -> 135 `i `uc
+-> -> 128 `i `uc
+-> -> 60 `i `uc
+-> -> 120 `i `uc
+-> -> 243 `i `uc
+-> -> 135 `i `uc
+-> -> 28 `i `uc
+-> -> 231 `i `uc
+-> -> 30 `i `uc
+-> -> 30 `i `uc
+-> -> 63 `i `uc
+-> -> 128 `i `uc
+-> -> 255 `i `uc
+-> -> 15 `i `uc
+-> -> 224 `i `uc
+-> -> 63 `i `uc
+-> -> 199 `i `uc
+-> -> 128 `i `uc
+-> -> 60 `i `uc
+-> -> 120 `i `uc
+-> -> 243 `i `uc
+-> -> 135 `i `uc
+-> -> 28 `i `uc
+-> -> 7 `i `uc
+-> -> 30 `i `uc
+-> -> 30 `i `uc
+-> -> 127 `i `uc
+-> -> 1 `i `uc
+-> -> 254 `i `uc
+-> -> 7 `i `uc
+-> -> 240 `i `uc
+-> -> 31 `i `uc
+-> -> 199 `i `uc
+-> -> 128 `i `uc
+-> -> 60 `i `uc
+-> -> 120 `i `uc
+-> -> 243 `i `uc
+-> -> 255 `i `uc
+-> -> 28 `i `uc
+-> -> 7 `i `uc
+-> -> 30 `i `uc
+-> -> 14 `i `uc
+-> -> 126 `i `uc
+-> -> 3 `i `uc
+-> -> 252 `i `uc
+-> -> 3 `i `uc
+-> -> 248 `i `uc
+-> -> 15 `i `uc
+-> -> 231 `i `uc
+-> -> 128 `i `uc
+-> -> 60 `i `uc
+-> -> 56 `i `uc
+-> -> 243 `i `uc
+-> -> 255 `i `uc
+-> -> 28 `i `uc
+-> -> 7 `i `uc
+-> -> 28 `i `uc
+-> -> 15 `i `uc
+-> -> 254 `i `uc
+-> -> 7 `i `uc
+-> -> 248 `i `uc
+-> -> 1 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 231 `i `uc
+-> -> 192 `i `uc
+-> -> 60 `i `uc
+-> -> 60 `i `uc
+-> -> 243 `i `uc
+-> -> 255 `i `uc
+-> -> 28 `i `uc
+-> -> 7 `i `uc
+-> -> 60 `i `uc
+-> -> 15 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 254 `i `uc
+-> -> 7 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 126 `i `uc
+-> -> 7 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 225 `i `uc
+-> -> 254 `i `uc
+-> -> 31 `i `uc
+-> -> 249 `i `uc
+-> -> 224 `i `uc
+-> -> 112 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 240 `i `uc
+-> -> 1 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 227 `i `uc
+-> -> 255 `i `uc
+-> -> 31 `i `uc
+-> -> 249 `i `uc
+-> -> 224 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 120 `i `uc
+-> -> 0 `i `uc
+-> -> 126 `i `uc
+-> -> 3 `i `uc
+-> -> 248 `i `uc
+-> -> 3 `i `uc
+-> -> 252 `i `uc
+-> -> 15 `i `uc
+-> -> 227 `i `uc
+-> -> 255 `i `uc
+-> -> 31 `i `uc
+-> -> 249 `i `uc
+-> -> 224 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 127 `i `uc
+-> -> 1 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 248 `i `uc
+-> -> 15 `i `uc
+-> -> 195 `i `uc
+-> -> 207 `i `uc
+-> -> 28 `i `uc
+-> -> 1 `i `uc
+-> -> 240 `i `uc
+-> -> 248 `i `uc
+-> -> 255 `i `uc
+-> -> 255 `i `uc
+-> -> 204 `i `uc
+-> -> 0 `i `uc
+-> -> 63 `i `uc
+-> -> 128 `i `uc
+-> -> 254 `i `uc
+-> -> 3 `i `uc
+-> -> 240 `i `uc
+-> -> 31 `i `uc
+-> -> 195 `i `uc
+-> -> 135 `i `uc
+-> -> 28 `i `uc
+-> -> 1 `i `uc
+-> -> 241 `i `uc
+-> -> 249 `i `uc
+-> -> 255 `i `uc
+-> -> 255 `i `uc
+-> -> 204 `i `uc
+-> -> 0 `i `uc
+-> -> 63 `i `uc
+-> -> 192 `i `uc
+-> -> 127 `i `uc
+-> -> 0 `i `uc
+-> -> 224 `i `uc
+-> -> 63 `i `uc
+-> -> 131 `i `uc
+-> -> 128 `i `uc
+-> -> 28 `i `uc
+-> -> 1 `i `uc
+-> -> 249 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 31 `i `uc
+-> -> 224 `i `uc
+-> -> 63 `i `uc
+-> -> 128 `i `uc
+-> -> 64 `i `uc
+-> -> 127 `i `uc
+-> -> 3 `i `uc
+-> -> 128 `i `uc
+-> -> 28 `i `uc
+-> -> 1 `i `uc
+-> -> 251 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 15 `i `uc
+-> -> 240 `i `uc
+-> -> 31 `i `uc
+-> -> 192 `i `uc
+-> -> 0 `i `uc
+-> -> 254 `i `uc
+-> -> 3 `i `uc
+-> -> 128 `i `uc
+-> -> 31 `i `uc
+-> -> 225 `i `uc
+-> -> 251 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 48 `i `uc
+-> -> 0 `i `uc
+-> -> 7 `i `uc
+-> -> 248 `i `uc
+-> -> 15 `i `uc
+-> -> 240 `i `uc
+-> -> 1 `i `uc
+-> -> 252 `i `uc
+-> -> 3 `i `uc
+-> -> 128 `i `uc
+-> -> 31 `i `uc
+-> -> 225 `i `uc
+-> -> 255 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 248 `i `uc
+-> -> 3 `i `uc
+-> -> 248 `i `uc
+-> -> 3 `i `uc
+-> -> 128 `i `uc
+-> -> 31 `i `uc
+-> -> 225 `i `uc
+-> -> 255 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 254 `i `uc
+-> -> 3 `i `uc
+-> -> 248 `i `uc
+-> -> 7 `i `uc
+-> -> 240 `i `uc
+-> -> 3 `i `uc
+-> -> 128 `i `uc
+-> -> 31 `i `uc
+-> -> 225 `i `uc
+-> -> 255 `i `uc
+-> -> 249 `i `uc
+-> -> 255 `i `uc
+-> -> 128 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 255 `i `uc
+-> -> 1 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 224 `i `uc
+-> -> 3 `i `uc
+-> -> 128 `i `uc
+-> -> 28 `i `uc
+-> -> 1 `i `uc
+-> -> 223 `i `uc
+-> -> 120 `i `uc
+-> -> 255 `i `uc
+-> -> 128 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 127 `i `uc
+-> -> 128 `i `uc
+-> -> 255 `i `uc
+-> -> 1 `i `uc
+-> -> 192 `i `uc
+-> -> 3 `i `uc
+-> -> 128 `i `uc
+-> -> 28 `i `uc
+-> -> 1 `i `uc
+-> -> 223 `i `uc
+-> -> 120 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 63 `i `uc
+-> -> 192 `i `uc
+-> -> 127 `i `uc
+-> -> 128 `i `uc
+-> -> 128 `i `uc
+-> -> 3 `i `uc
+-> -> 128 `i `uc
+-> -> 28 `i `uc
+-> -> 1 `i `uc
+-> -> 207 `i `uc
+-> -> 120 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 31 `i `uc
+-> -> 224 `i `uc
+-> -> 63 `i `uc
+-> -> 192 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 128 `i `uc
+-> -> 28 `i `uc
+-> -> 1 `i `uc
+-> -> 206 `i `uc
+-> -> 120 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 120 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 15 `i `uc
+-> -> 240 `i `uc
+-> -> 31 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 135 `i `uc
+-> -> 28 `i `uc
+-> -> 1 `i `uc
+-> -> 206 `i `uc
+-> -> 120 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 7 `i `uc
+-> -> 248 `i `uc
+-> -> 15 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 135 `i `uc
+-> -> 28 `i `uc
+-> -> 1 `i `uc
+-> -> 192 `i `uc
+-> -> 120 `i `uc
+-> -> 255 `i `uc
+-> -> 255 `i `uc
+-> -> 204 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 252 `i `uc
+-> -> 7 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 255 `i `uc
+-> -> 31 `i `uc
+-> -> 249 `i `uc
+-> -> 192 `i `uc
+-> -> 121 `i `uc
+-> -> 255 `i `uc
+-> -> 255 `i `uc
+-> -> 204 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 254 `i `uc
+-> -> 3 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 255 `i `uc
+-> -> 31 `i `uc
+-> -> 249 `i `uc
+-> -> 192 `i `uc
+-> -> 120 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 255 `i `uc
+-> -> 1 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 255 `i `uc
+-> -> 31 `i `uc
+-> -> 249 `i `uc
+-> -> 192 `i `uc
+-> -> 120 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 120 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 127 `i `uc
+-> -> 128 `i `uc
+-> -> 192 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 63 `i `uc
+-> -> 192 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 31 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 15 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 198 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 7 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 198 `i `uc
+-> -> 0 `i `uc
+-> -> 2 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 198 `i `uc
+-> -> 0 `i `uc
+-> -> 2 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 230 `i `uc
+-> -> 15 `i `uc
+-> -> 7 `i `uc
+-> -> 225 `i `uc
+-> -> 4 `i `uc
+-> -> 30 `i `uc
+-> -> 9 `i `uc
+-> -> 195 `i `uc
+-> -> 8 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 64 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 166 `i `uc
+-> -> 63 `i `uc
+-> -> 135 `i `uc
+-> -> 225 `i `uc
+-> -> 6 `i `uc
+-> -> 63 `i `uc
+-> -> 15 `i `uc
+-> -> 227 `i `uc
+-> -> 24 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 182 `i `uc
+-> -> 48 `i `uc
+-> -> 130 `i `uc
+-> -> 1 `i `uc
+-> -> 6 `i `uc
+-> -> 97 `i `uc
+-> -> 142 `i `uc
+-> -> 35 `i `uc
+-> -> 112 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 182 `i `uc
+-> -> 32 `i `uc
+-> -> 130 `i `uc
+-> -> 1 `i `uc
+-> -> 36 `i `uc
+-> -> 97 `i `uc
+-> -> 140 `i `uc
+-> -> 35 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 158 `i `uc
+-> -> 63 `i `uc
+-> -> 130 `i `uc
+-> -> 1 `i `uc
+-> -> 36 `i `uc
+-> -> 97 `i `uc
+-> -> 136 `i `uc
+-> -> 3 `i `uc
+-> -> 192 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 158 `i `uc
+-> -> 63 `i `uc
+-> -> 130 `i `uc
+-> -> 1 `i `uc
+-> -> 52 `i `uc
+-> -> 97 `i `uc
+-> -> 136 `i `uc
+-> -> 3 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 142 `i `uc
+-> -> 48 `i `uc
+-> -> 2 `i `uc
+-> -> 17 `i `uc
+-> -> 252 `i `uc
+-> -> 97 `i `uc
+-> -> 136 `i `uc
+-> -> 3 `i `uc
+-> -> 48 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 142 `i `uc
+-> -> 63 `i `uc
+-> -> 131 `i `uc
+-> -> 241 `i `uc
+-> -> 252 `i `uc
+-> -> 63 `i `uc
+-> -> 8 `i `uc
+-> -> 3 `i `uc
+-> -> 28 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 134 `i `uc
+-> -> 31 `i `uc
+-> -> 129 `i `uc
+-> -> 224 `i `uc
+-> -> 216 `i `uc
+-> -> 30 `i `uc
+-> -> 8 `i `uc
+-> -> 1 `i `uc
+-> -> 12 `i `uc
+..
+]
+"73
+[; ;./IMAGENES.h: 73: const unsigned char blink_182[] = {
+[v _blink_182 `Cuc ~T0 @X0 -> 1024 `i e ]
+[i _blink_182
+:U ..
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 16 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 0 `i `uc
+-> -> 48 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 128 `i `uc
+-> -> 96 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 192 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 193 `i `uc
+-> -> 192 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 227 `i `uc
+-> -> 128 `i `uc
+-> -> 4 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 127 `i `uc
+-> -> 0 `i `uc
+-> -> 4 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 30 `i `uc
+-> -> 62 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 30 `i `uc
+-> -> 30 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 126 `i `uc
+-> -> 62 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 112 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 126 `i `uc
+-> -> 127 `i `uc
+-> -> 0 `i `uc
+-> -> 8 `i `uc
+-> -> 2 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 126 `i `uc
+-> -> 33 `i `uc
+-> -> 140 `i `uc
+-> -> 12 `i `uc
+-> -> 6 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 128 `i `uc
+-> -> 15 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 124 `i `uc
+-> -> 0 `i `uc
+-> -> 156 `i `uc
+-> -> 15 `i `uc
+-> -> 14 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 7 `i `uc
+-> -> 240 `i `uc
+-> -> 63 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 192 `i `uc
+-> -> 0 `i `uc
+-> -> 124 `i `uc
+-> -> 0 `i `uc
+-> -> 92 `i `uc
+-> -> 15 `i `uc
+-> -> 14 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 15 `i `uc
+-> -> 24 `i `uc
+-> -> 120 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 124 `i `uc
+-> -> 12 `i `uc
+-> -> 60 `i `uc
+-> -> 15 `i `uc
+-> -> 28 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 14 `i `uc
+-> -> 28 `i `uc
+-> -> 28 `i `uc
+-> -> 224 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 124 `i `uc
+-> -> 28 `i `uc
+-> -> 28 `i `uc
+-> -> 31 `i `uc
+-> -> 28 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 14 `i `uc
+-> -> 56 `i `uc
+-> -> 57 `i `uc
+-> -> 129 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 124 `i `uc
+-> -> 60 `i `uc
+-> -> 30 `i `uc
+-> -> 31 `i `uc
+-> -> 28 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 28 `i `uc
+-> -> 112 `i `uc
+-> -> 48 `i `uc
+-> -> 1 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 124 `i `uc
+-> -> 60 `i `uc
+-> -> 62 `i `uc
+-> -> 31 `i `uc
+-> -> 56 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 60 `i `uc
+-> -> 224 `i `uc
+-> -> 96 `i `uc
+-> -> 3 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 124 `i `uc
+-> -> 60 `i `uc
+-> -> 62 `i `uc
+-> -> 31 `i `uc
+-> -> 56 `i `uc
+-> -> 3 `i `uc
+-> -> 0 `i `uc
+-> -> 125 `i `uc
+-> -> 224 `i `uc
+-> -> 224 `i `uc
+-> -> 3 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 124 `i `uc
+-> -> 60 `i `uc
+-> -> 62 `i `uc
+-> -> 30 `i `uc
+-> -> 56 `i `uc
+-> -> 30 `i `uc
+-> -> 0 `i `uc
+-> -> 255 `i `uc
+-> -> 193 `i `uc
+-> -> 240 `i `uc
+-> -> 7 `i `uc
+-> -> 192 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 124 `i `uc
+-> -> 60 `i `uc
+-> -> 63 `i `uc
+-> -> 30 `i `uc
+-> -> 112 `i `uc
+-> -> 252 `i `uc
+-> -> 1 `i `uc
+-> -> 191 `i `uc
+-> -> 135 `i `uc
+-> -> 252 `i `uc
+-> -> 15 `i `uc
+-> -> 192 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 124 `i `uc
+-> -> 60 `i `uc
+-> -> 63 `i `uc
+-> -> 30 `i `uc
+-> -> 127 `i `uc
+-> -> 248 `i `uc
+-> -> 7 `i `uc
+-> -> 57 `i `uc
+-> -> 223 `i `uc
+-> -> 254 `i `uc
+-> -> 31 `i `uc
+-> -> 128 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 241 `i `uc
+-> -> 255 `i `uc
+-> -> 252 `i `uc
+-> -> 60 `i `uc
+-> -> 63 `i `uc
+-> -> 30 `i `uc
+-> -> 127 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 56 `i `uc
+-> -> 254 `i `uc
+-> -> 126 `i `uc
+-> -> 31 `i `uc
+-> -> 0 `i `uc
+-> -> 64 `i `uc
+-> -> 0 `i `uc
+-> -> 255 `i `uc
+-> -> 255 `i `uc
+-> -> 252 `i `uc
+-> -> 56 `i `uc
+-> -> 63 `i `uc
+-> -> 158 `i `uc
+-> -> 255 `i `uc
+-> -> 128 `i `uc
+-> -> 0 `i `uc
+-> -> 56 `i `uc
+-> -> 248 `i `uc
+-> -> 124 `i `uc
+-> -> 60 `i `uc
+-> -> 7 `i `uc
+-> -> 128 `i `uc
+-> -> 0 `i `uc
+-> -> 255 `i `uc
+-> -> 3 `i `uc
+-> -> 252 `i `uc
+-> -> 56 `i `uc
+-> -> 63 `i `uc
+-> -> 255 `i `uc
+-> -> 254 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 56 `i `uc
+-> -> 240 `i `uc
+-> -> 124 `i `uc
+-> -> 124 `i `uc
+-> -> 62 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 120 `i `uc
+-> -> 3 `i `uc
+-> -> 252 `i `uc
+-> -> 56 `i `uc
+-> -> 63 `i `uc
+-> -> 255 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 49 `i `uc
+-> -> 240 `i `uc
+-> -> 252 `i `uc
+-> -> 255 `i `uc
+-> -> 254 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 120 `i `uc
+-> -> 3 `i `uc
+-> -> 252 `i `uc
+-> -> 56 `i `uc
+-> -> 60 `i `uc
+-> -> 255 `i `uc
+-> -> 249 `i `uc
+-> -> 0 `i `uc
+-> -> 16 `i `uc
+-> -> 51 `i `uc
+-> -> 224 `i `uc
+-> -> 249 `i `uc
+-> -> 255 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 120 `i `uc
+-> -> 3 `i `uc
+-> -> 252 `i `uc
+-> -> 56 `i `uc
+-> -> 60 `i `uc
+-> -> 255 `i `uc
+-> -> 254 `i `uc
+-> -> 31 `i `uc
+-> -> 240 `i `uc
+-> -> 127 `i `uc
+-> -> 225 `i `uc
+-> -> 241 `i `uc
+-> -> 255 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 120 `i `uc
+-> -> 3 `i `uc
+-> -> 252 `i `uc
+-> -> 48 `i `uc
+-> -> 56 `i `uc
+-> -> 127 `i `uc
+-> -> 248 `i `uc
+-> -> 31 `i `uc
+-> -> 128 `i `uc
+-> -> 127 `i `uc
+-> -> 227 `i `uc
+-> -> 243 `i `uc
+-> -> 255 `i `uc
+-> -> 252 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 120 `i `uc
+-> -> 7 `i `uc
+-> -> 248 `i `uc
+-> -> 48 `i `uc
+-> -> 56 `i `uc
+-> -> 127 `i `uc
+-> -> 252 `i `uc
+-> -> 4 `i `uc
+-> -> 0 `i `uc
+-> -> 127 `i `uc
+-> -> 231 `i `uc
+-> -> 195 `i `uc
+-> -> 255 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 56 `i `uc
+-> -> 7 `i `uc
+-> -> 248 `i `uc
+-> -> 48 `i `uc
+-> -> 56 `i `uc
+-> -> 63 `i `uc
+-> -> 254 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 127 `i `uc
+-> -> 254 `i `uc
+-> -> 3 `i `uc
+-> -> 255 `i `uc
+-> -> 128 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 56 `i `uc
+-> -> 15 `i `uc
+-> -> 248 `i `uc
+-> -> 32 `i `uc
+-> -> 48 `i `uc
+-> -> 63 `i `uc
+-> -> 255 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 99 `i `uc
+-> -> 248 `i `uc
+-> -> 3 `i `uc
+-> -> 248 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 56 `i `uc
+-> -> 31 `i `uc
+-> -> 56 `i `uc
+-> -> 32 `i `uc
+-> -> 48 `i `uc
+-> -> 63 `i `uc
+-> -> 31 `i `uc
+-> -> 128 `i `uc
+-> -> 0 `i `uc
+-> -> 225 `i `uc
+-> -> 224 `i `uc
+-> -> 7 `i `uc
+-> -> 192 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 56 `i `uc
+-> -> 62 `i `uc
+-> -> 56 `i `uc
+-> -> 55 `i `uc
+-> -> 224 `i `uc
+-> -> 31 `i `uc
+-> -> 15 `i `uc
+-> -> 192 `i `uc
+-> -> 0 `i `uc
+-> -> 96 `i `uc
+-> -> 0 `i `uc
+-> -> 6 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 60 `i `uc
+-> -> 60 `i `uc
+-> -> 63 `i `uc
+-> -> 255 `i `uc
+-> -> 224 `i `uc
+-> -> 31 `i `uc
+-> -> 7 `i `uc
+-> -> 224 `i `uc
+-> -> 0 `i `uc
+-> -> 64 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 24 `i `uc
+-> -> 120 `i `uc
+-> -> 63 `i `uc
+-> -> 255 `i `uc
+-> -> 224 `i `uc
+-> -> 2 `i `uc
+-> -> 1 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 24 `i `uc
+-> -> 224 `i `uc
+-> -> 63 `i `uc
+-> -> 252 `i `uc
+-> -> 32 `i `uc
+-> -> 14 `i `uc
+-> -> 0 `i `uc
+-> -> 240 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 28 `i `uc
+-> -> 128 `i `uc
+-> -> 63 `i `uc
+-> -> 224 `i `uc
+-> -> 32 `i `uc
+-> -> 4 `i `uc
+-> -> 0 `i `uc
+-> -> 120 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 16 `i `uc
+-> -> 0 `i `uc
+-> -> 127 `i `uc
+-> -> 128 `i `uc
+-> -> 32 `i `uc
+-> -> 4 `i `uc
+-> -> 0 `i `uc
+-> -> 28 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 16 `i `uc
+-> -> 0 `i `uc
+-> -> 8 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 14 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 64 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 3 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 64 `i `uc
+-> -> 8 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 64 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+-> -> 0 `i `uc
+..
+]
+"26 main.c
+[; ;main.c: 26: float shunt=0.413;
+[v _shunt `f ~T0 @X0 1 e ]
+[i _shunt
+-> .0.413 `f
+]
+"27
+[; ;main.c: 27: int Dac=0;
+[v _Dac `i ~T0 @X0 1 e ]
+[i _Dac
+-> 0 `i
+]
+"29
+[; ;main.c: 29: float calCurrent;
+[v _calCurrent `f ~T0 @X0 1 e ]
+"30
+[; ;main.c: 30: float calVoltios;
+[v _calVoltios `f ~T0 @X0 1 e ]
+"31
+[; ;main.c: 31: float calDac;
+[v _calDac `f ~T0 @X0 1 e ]
+"33
+[; ;main.c: 33: float Voltios;
+[v _Voltios `f ~T0 @X0 1 e ]
+"34
+[; ;main.c: 34: float Shunt_mV;
+[v _Shunt_mV `f ~T0 @X0 1 e ]
+"35
+[; ;main.c: 35: float Shunt_mA;
+[v _Shunt_mA `f ~T0 @X0 1 e ]
+"36
+[; ;main.c: 36: float Dac_mV;
+[v _Dac_mV `f ~T0 @X0 1 e ]
+"37
+[; ;main.c: 37: float Dac_mA;
+[v _Dac_mA `f ~T0 @X0 1 e ]
+"38
+[; ;main.c: 38: float Potencia;
+[v _Potencia `f ~T0 @X0 1 e ]
+"42
+[; ;main.c: 42: char buffer_Dac[16];
+[v _buffer_Dac `uc ~T0 @X0 -> 16 `i e ]
+"43
+[; ;main.c: 43: char buffer_Voltios[16];
+[v _buffer_Voltios `uc ~T0 @X0 -> 16 `i e ]
+"44
+[; ;main.c: 44: char buffer_Shunt_mV[16];
+[v _buffer_Shunt_mV `uc ~T0 @X0 -> 16 `i e ]
+"45
+[; ;main.c: 45: char buffer_Shunt_mA[16];
+[v _buffer_Shunt_mA `uc ~T0 @X0 -> 16 `i e ]
+"46
+[; ;main.c: 46: char buffer_Dac_mV[16];
+[v _buffer_Dac_mV `uc ~T0 @X0 -> 16 `i e ]
+"47
+[; ;main.c: 47: char buffer_Dac_mA[16];
+[v _buffer_Dac_mA `uc ~T0 @X0 -> 16 `i e ]
+"48
+[; ;main.c: 48: char buffer_Potencia[16];
+[v _buffer_Potencia `uc ~T0 @X0 -> 16 `i e ]
+"50
+[; ;main.c: 50: int contButton=0;
+[v _contButton `i ~T0 @X0 1 e ]
+[i _contButton
+-> 0 `i
+]
+"51
+[; ;main.c: 51: int powerSupply=2;
+[v _powerSupply `i ~T0 @X0 1 e ]
+[i _powerSupply
+-> 2 `i
+]
+"52
+[; ;main.c: 52: int paso_Encoder=1;
+[v _paso_Encoder `i ~T0 @X0 1 e ]
+[i _paso_Encoder
+-> 1 `i
+]
+"96
+[; ;main.c: 96: const float constCurrent = 0.00018750;
+[v _constCurrent `Cf ~T0 @X0 1 e ]
+[i _constCurrent
+-> .0.00018750 `f
+]
+"97
+[; ;main.c: 97: const float constVolt = 0.0039375;
+[v _constVolt `Cf ~T0 @X0 1 e ]
+[i _constVolt
+-> .0.0039375 `f
+]
+"98
+[; ;main.c: 98: unsigned long millis_count=0;
+[v _millis_count `ul ~T0 @X0 1 e ]
+[i _millis_count
+-> -> -> 0 `i `l `ul
+]
+"99
+[; ;main.c: 99: unsigned long t1=0;
+[v _t1 `ul ~T0 @X0 1 e ]
+[i _t1
+-> -> -> 0 `i `l `ul
+]
+"100
+[; ;main.c: 100: char bit_anterior = 0, bit_actual = 0, bit_armado = 0;
+[v _bit_anterior `uc ~T0 @X0 1 e ]
+[i _bit_anterior
+-> -> 0 `i `uc
+]
+[v _bit_actual `uc ~T0 @X0 1 e ]
+[i _bit_actual
+-> -> 0 `i `uc
+]
+[v _bit_armado `uc ~T0 @X0 1 e ]
+[i _bit_armado
+-> -> 0 `i `uc
+]
+"102
+[; ;main.c: 102: char mem=0;
+[v _mem `uc ~T0 @X0 1 e ]
+[i _mem
+-> -> 0 `i `uc
+]
+"103
+[; ;main.c: 103: unsigned int suma=1;
+[v _suma `ui ~T0 @X0 1 e ]
+[i _suma
+-> -> 1 `i `ui
+]
+[v $root$_interrupcion `(v ~T0 @X0 0 e ]
+"105
+[; ;main.c: 105: void __attribute__((picinterrupt(("")))) interrupcion(){
+[v _interrupcion `(v ~T36 @X0 1 ef ]
+{
+[e :U _interrupcion ]
+[f ]
+"106
+[; ;main.c: 106:     if(TMR0IF==1){
+[e $ ! == -> _TMR0IF `i -> 1 `i 370  ]
+{
+"107
+[; ;main.c: 107:         TMR0IF=0;
+[e = _TMR0IF -> -> 0 `i `b ]
+"108
+[; ;main.c: 108:         TMR0H = 0xD8;
+[e = _TMR0H -> -> 216 `i `uc ]
+"109
+[; ;main.c: 109:         TMR0L = 0xF0;
+[e = _TMR0L -> -> 240 `i `uc ]
+"110
+[; ;main.c: 110:         millis_count++;
+[e ++ _millis_count -> -> -> 1 `i `l `ul ]
+"114
+[; ;main.c: 114:         bit_actual = (PORTAbits.RA3 << 1) | PORTCbits.RC5;
+[e = _bit_actual -> | << -> . . _PORTAbits 0 3 `i -> 1 `i -> . . _PORTCbits 0 5 `i `uc ]
+"115
+[; ;main.c: 115:         bit_armado = (bit_anterior << 2) | bit_actual;
+[e = _bit_armado -> | << -> _bit_anterior `i -> 2 `i -> _bit_actual `i `uc ]
+"116
+[; ;main.c: 116:         bit_anterior = bit_actual;
+[e = _bit_anterior _bit_actual ]
+"117
+[; ;main.c: 117:         if( (bit_armado==14)||(bit_armado==7) )Dac+=paso_Encoder;
+[e $ ! || == -> _bit_armado `i -> 14 `i == -> _bit_armado `i -> 7 `i 371  ]
+[e =+ _Dac _paso_Encoder ]
+[e :U 371 ]
+"118
+[; ;main.c: 118:         if( (bit_armado==4) ||(bit_armado==2) )Dac-=paso_Encoder;
+[e $ ! || == -> _bit_armado `i -> 4 `i == -> _bit_armado `i -> 2 `i 372  ]
+[e =- _Dac _paso_Encoder ]
+[e :U 372 ]
+"119
+[; ;main.c: 119:         if(Dac<=0)Dac=0;
+[e $ ! <= _Dac -> 0 `i 373  ]
+[e = _Dac -> 0 `i ]
+[e :U 373 ]
+"120
+[; ;main.c: 120:         if(Dac>=0x3FFF)Dac=0x3FFF;
+[e $ ! >= _Dac -> 16383 `i 374  ]
+[e = _Dac -> 16383 `i ]
+[e :U 374 ]
+"121
+[; ;main.c: 121:     }
+}
+[e :U 370 ]
+"122
+[; ;main.c: 122: }
+[e :UE 369 ]
+}
+"127
+[; ;main.c: 127: unsigned long millis(){
+[v _millis `(ul ~T0 @X0 1 ef ]
+{
+[e :U _millis ]
+[f ]
+"128
+[; ;main.c: 128:     return(millis_count);
+[e ) _millis_count ]
+[e $UE 375  ]
+"129
+[; ;main.c: 129: }
+[e :UE 375 ]
+}
+[v $root$_main `(v ~T0 @X0 0 e ]
+"131
+[; ;main.c: 131: void main(void) {
+[v _main `(v ~T0 @X0 1 ef ]
+{
+[e :U _main ]
+[f ]
+"132
+[; ;main.c: 132:     TRISCbits.RC2=0;
+[e = . . _TRISCbits 1 2 -> -> 0 `i `uc ]
+"133
+[; ;main.c: 133:     LATCbits.LC2 = 1;
+[e = . . _LATCbits 1 2 -> -> 1 `i `uc ]
+"134
+[; ;main.c: 134:     OSCCON = 0x72;
+[e = _OSCCON -> -> 114 `i `uc ]
+"136
+[; ;main.c: 136:     GLCD_Init();
+[e ( _GLCD_Init ..  ]
+"137
+[; ;main.c: 137:     DAC_Init();
+[e ( _DAC_Init ..  ]
+"138
+[; ;main.c: 138:     Encoder_Init();
+[e ( _Encoder_Init ..  ]
+"139
+[; ;main.c: 139:     TMR0_Init();
+[e ( _TMR0_Init ..  ]
+"140
+[; ;main.c: 140:     ADC_Init(4,4);
+[e ( _ADC_Init (2 , -> -> 4 `i `uc -> -> 4 `i `uc ]
+"141
+[; ;main.c: 141:     I2C_Master_Init(100000);
+[e ( _I2C_Master_Init (1 -> 100000 `l ]
+"143
+[; ;main.c: 143:     GLCD_EnableGraphics();
+[e ( _GLCD_EnableGraphics ..  ]
+"144
+[; ;main.c: 144:     GLCD_FillScreenGraphics(logo_prisma_cem);
+[e ( _GLCD_FillScreenGraphics (1 &U _logo_prisma_cem ]
+"145
+[; ;main.c: 145:     _delay((unsigned long)((2000)*(8000000/4000.0)));
+[e ( __delay (1 -> * -> -> 2000 `i `d / -> -> 8000000 `l `d .4000.0 `ul ]
+"146
+[; ;main.c: 146:     GLCD_DisableGraphics();
+[e ( _GLCD_DisableGraphics ..  ]
+"147
+[; ;main.c: 147:     GLCD_WriteText(2,6,"OFF");
+[e ( _GLCD_WriteText (3 , , -> -> 2 `i `uc -> -> 6 `i `uc :s 1C ]
+"149
+[; ;main.c: 149:     while(1){
+[e :U 378 ]
+{
+"156
+[; ;main.c: 156:         calVoltios = map(ADC_Read(0),0.0,1023.0,0.0000001,0.0000800);
+[e = _calVoltios -> ( _map (4 , , , , -> ( _ADC_Read (1 -> -> 0 `i `uc `f -> .0.0 `f -> .1023.0 `f -> .0.0000001 `f -> .0.0000800 `f `f ]
+"157
+[; ;main.c: 157:         calCurrent = map(ADC_Read(1),0.0,1023.0,0.0000001,0.0000800);
+[e = _calCurrent -> ( _map (4 , , , , -> ( _ADC_Read (1 -> -> 1 `i `uc `f -> .0.0 `f -> .1023.0 `f -> .0.0000001 `f -> .0.0000800 `f `f ]
+"158
+[; ;main.c: 158:         calDac = map(ADC_Read(2),0.0,1023.0,0.0000001,0.0000800);
+[e = _calDac -> ( _map (4 , , , , -> ( _ADC_Read (1 -> -> 2 `i `uc `f -> .0.0 `f -> .1023.0 `f -> .0.0000001 `f -> .0.0000800 `f `f ]
+"167
+[; ;main.c: 167:         Voltios = ADS1115_Read(0)*(constVolt + calVoltios)+ (Shunt_mV*0.000035);
+[e = _Voltios -> + -> * -> ( _ADS1115_Read (1 -> -> 0 `i `uc `f + _constVolt _calVoltios `d * -> _Shunt_mV `d .0.000035 `f ]
+"170
+[; ;main.c: 170:         if(Voltios >= 0.0 && Voltios <= 100.0) sprintf(buffer_Voltios,"V=%2.1fV",Voltios);
+[e $ ! && >= -> _Voltios `d .0.0 <= -> _Voltios `d .100.0 380  ]
+[e ( _sprintf (1 , (. , &U _buffer_Voltios :s 2C -> _Voltios `d ]
+[e :U 380 ]
+"173
+[; ;main.c: 173:         Shunt_mV = (ADS1115_Read(1)*(constCurrent + calCurrent)*1000);
+[e = _Shunt_mV * * -> ( _ADS1115_Read (1 -> -> 1 `i `uc `f + _constCurrent _calCurrent -> -> 1000 `i `f ]
+"174
+[; ;main.c: 174:         sprintf(buffer_Shunt_mV,"S%4.0fmV",Shunt_mV);
+[e ( _sprintf (1 , (. , &U _buffer_Shunt_mV :s 3C -> _Shunt_mV `d ]
+"177
+[; ;main.c: 177:         Shunt_mA = (Shunt_mV/shunt);
+[e = _Shunt_mA / _Shunt_mV _shunt ]
+"180
+[; ;main.c: 180:         if(Shunt_mA >= 0.0 && Shunt_mA <= 5000.0) sprintf(buffer_Shunt_mA,"AMP=%4.0fmA",Shunt_mA);
+[e $ ! && >= -> _Shunt_mA `d .0.0 <= -> _Shunt_mA `d .5000.0 381  ]
+[e ( _sprintf (1 , (. , &U _buffer_Shunt_mA :s 4C -> _Shunt_mA `d ]
+[e :U 381 ]
+"183
+[; ;main.c: 183:         Dac_mV = (ADS1115_Read(3)*(constCurrent + calDac)*1000);
+[e = _Dac_mV * * -> ( _ADS1115_Read (1 -> -> 3 `i `uc `f + _constCurrent _calDac -> -> 1000 `i `f ]
+"184
+[; ;main.c: 184:         sprintf(buffer_Dac_mV,"D%4.0fmV",Dac_mV);
+[e ( _sprintf (1 , (. , &U _buffer_Dac_mV :s 5C -> _Dac_mV `d ]
+"197
+[; ;main.c: 197:         Dac_mA = (Dac * 0.313/shunt)+85;
+[e = _Dac_mA -> + / * -> _Dac `d .0.313 -> _shunt `d -> -> 85 `i `d `f ]
+"198
+[; ;main.c: 198:         sprintf(buffer_Dac_mA,"SET=%4.0fmA",Dac_mA);
+[e ( _sprintf (1 , (. , &U _buffer_Dac_mA :s 6C -> _Dac_mA `d ]
+"201
+[; ;main.c: 201:         Potencia = Voltios * Shunt_mA/1000;
+[e = _Potencia / * _Voltios _Shunt_mA -> -> 1000 `i `f ]
+"204
+[; ;main.c: 204:         if( (Voltios >= 0.0 && Voltios <= 100.0) && (Shunt_mA >= 0.0 && Shunt_mA <= 5000.0) ) sprintf(buffer_Potencia,"W=%2.1fW",Potencia);
+[e $ ! && && >= -> _Voltios `d .0.0 <= -> _Voltios `d .100.0 && >= -> _Shunt_mA `d .0.0 <= -> _Shunt_mA `d .5000.0 382  ]
+[e ( _sprintf (1 , (. , &U _buffer_Potencia :s 7C -> _Potencia `d ]
+[e :U 382 ]
+"208
+[; ;main.c: 208:         if(millis()-t1>=200){
+[e $ ! >= - ( _millis ..  _t1 -> -> -> 200 `i `l `ul 383  ]
+{
+"217
+[; ;main.c: 217:             GLCD_WriteText(0,0," CARGA VARIABLE ");
+[e ( _GLCD_WriteText (3 , , -> -> 0 `i `uc -> -> 0 `i `uc :s 8C ]
+"218
+[; ;main.c: 218:             GLCD_WriteText(1,0,buffer_Voltios);
+[e ( _GLCD_WriteText (3 , , -> -> 1 `i `uc -> -> 0 `i `uc &U _buffer_Voltios ]
+"219
+[; ;main.c: 219:             GLCD_WriteText(1,4,buffer_Potencia);
+[e ( _GLCD_WriteText (3 , , -> -> 1 `i `uc -> -> 4 `i `uc &U _buffer_Potencia ]
+"221
+[; ;main.c: 221:             GLCD_WriteText(3,0,buffer_Shunt_mA);
+[e ( _GLCD_WriteText (3 , , -> -> 3 `i `uc -> -> 0 `i `uc &U _buffer_Shunt_mA ]
+"222
+[; ;main.c: 222:             if(Voltios < 10.0) GLCD_WriteText(1,3," ");
+[e $ ! < -> _Voltios `d .10.0 384  ]
+[e ( _GLCD_WriteText (3 , , -> -> 1 `i `uc -> -> 3 `i `uc :s 9C ]
+[e :U 384 ]
+"223
+[; ;main.c: 223:             if(Potencia < 10.0) GLCD_WriteText(1,7," ");
+[e $ ! < -> _Potencia `d .10.0 385  ]
+[e ( _GLCD_WriteText (3 , , -> -> 1 `i `uc -> -> 7 `i `uc :s 10C ]
+[e :U 385 ]
+"224
+[; ;main.c: 224:             t1=millis();
+[e = _t1 ( _millis ..  ]
+"225
+[; ;main.c: 225:         }
+}
+[e :U 383 ]
+"230
+[; ;main.c: 230:         if(PORTCbits.RC4 == 0 && mem == 0){
+[e $ ! && == -> . . _PORTCbits 0 4 `i -> 0 `i == -> _mem `i -> 0 `i 386  ]
+{
+"231
+[; ;main.c: 231:             mem = 1;}
+[e = _mem -> -> 1 `i `uc ]
+}
+[e :U 386 ]
+"232
+[; ;main.c: 232:         if(PORTCbits.RC4 == 1 && mem == 1){
+[e $ ! && == -> . . _PORTCbits 0 4 `i -> 1 `i == -> _mem `i -> 1 `i 387  ]
+{
+"233
+[; ;main.c: 233:             suma++;
+[e ++ _suma -> -> 1 `i `ui ]
+"234
+[; ;main.c: 234:             mem = 0;
+[e = _mem -> -> 0 `i `uc ]
+"235
+[; ;main.c: 235:         }
+}
+[e :U 387 ]
+"236
+[; ;main.c: 236:         if(suma==1){
+[e $ ! == _suma -> -> 1 `i `ui 388  ]
+{
+"237
+[; ;main.c: 237:             suma=2;
+[e = _suma -> -> 2 `i `ui ]
+"238
+[; ;main.c: 238:             paso_Encoder = 1;
+[e = _paso_Encoder -> 1 `i ]
+"239
+[; ;main.c: 239:             GLCD_WriteText(3,6,"1  ");
+[e ( _GLCD_WriteText (3 , , -> -> 3 `i `uc -> -> 6 `i `uc :s 11C ]
+"240
+[; ;main.c: 240:         }
+}
+[e :U 388 ]
+"241
+[; ;main.c: 241:         if(suma==3){
+[e $ ! == _suma -> -> 3 `i `ui 389  ]
+{
+"242
+[; ;main.c: 242:             suma=4;
+[e = _suma -> -> 4 `i `ui ]
+"243
+[; ;main.c: 243:             paso_Encoder = 13;
+[e = _paso_Encoder -> 13 `i ]
+"244
+[; ;main.c: 244:             GLCD_WriteText(3,6,"10 ");
+[e ( _GLCD_WriteText (3 , , -> -> 3 `i `uc -> -> 6 `i `uc :s 12C ]
+"245
+[; ;main.c: 245:         }
+}
+[e :U 389 ]
+"246
+[; ;main.c: 246:         if(suma==5){
+[e $ ! == _suma -> -> 5 `i `ui 390  ]
+{
+"247
+[; ;main.c: 247:             suma=0;
+[e = _suma -> -> 0 `i `ui ]
+"248
+[; ;main.c: 248:             paso_Encoder = 129;
+[e = _paso_Encoder -> 129 `i ]
+"249
+[; ;main.c: 249:             GLCD_WriteText(3,6,"100");
+[e ( _GLCD_WriteText (3 , , -> -> 3 `i `uc -> -> 6 `i `uc :s 13C ]
+"250
+[; ;main.c: 250:         }
+}
+[e :U 390 ]
+"254
+[; ;main.c: 254:         if(PORTCbits.RC4 == 0){
+[e $ ! == -> . . _PORTCbits 0 4 `i -> 0 `i 391  ]
+{
+"255
+[; ;main.c: 255:             contButton++;
+[e ++ _contButton -> 1 `i ]
+"256
+[; ;main.c: 256:             if(contButton>7){
+[e $ ! > _contButton -> 7 `i 392  ]
+{
+"257
+[; ;main.c: 257:                 contButton=0;
+[e = _contButton -> 0 `i ]
+"258
+[; ;main.c: 258:                 powerSupply++;
+[e ++ _powerSupply -> 1 `i ]
+"259
+[; ;main.c: 259:             }
+}
+[e :U 392 ]
+"260
+[; ;main.c: 260:         }
+}
+[e :U 391 ]
+"261
+[; ;main.c: 261:         if(PORTCbits.RC4 == 1 && contButton>0){contButton=0;}
+[e $ ! && == -> . . _PORTCbits 0 4 `i -> 1 `i > _contButton -> 0 `i 393  ]
+{
+[e = _contButton -> 0 `i ]
+}
+[e :U 393 ]
+"263
+[; ;main.c: 263:         if(powerSupply==1){
+[e $ ! == _powerSupply -> 1 `i 394  ]
+{
+"264
+[; ;main.c: 264:             DAC_Send(Dac);
+[e ( _DAC_Send (1 -> -> _Dac `l `ul ]
+"265
+[; ;main.c: 265:             GLCD_WriteText(2,6,"ON ");
+[e ( _GLCD_WriteText (3 , , -> -> 2 `i `uc -> -> 6 `i `uc :s 14C ]
+"266
+[; ;main.c: 266:         }
+}
+[e :U 394 ]
+"268
+[; ;main.c: 268:         if(powerSupply==2){
+[e $ ! == _powerSupply -> 2 `i 395  ]
+{
+"269
+[; ;main.c: 269:             powerSupply=0;
+[e = _powerSupply -> 0 `i ]
+"270
+[; ;main.c: 270:             DAC_Send(0);
+[e ( _DAC_Send (1 -> -> -> 0 `i `l `ul ]
+"271
+[; ;main.c: 271:             GLCD_WriteText(2,6,"OFF");
+[e ( _GLCD_WriteText (3 , , -> -> 2 `i `uc -> -> 6 `i `uc :s 15C ]
+"272
+[; ;main.c: 272:         }
+}
+[e :U 395 ]
+"285
+[; ;main.c: 285:         if(Voltios > 9.9 && Voltios <= 10.0) GLCD_WriteText(1,0,"V=10.0V ");
+[e $ ! && > -> _Voltios `d .9.9 <= -> _Voltios `d .10.0 396  ]
+[e ( _GLCD_WriteText (3 , , -> -> 1 `i `uc -> -> 0 `i `uc :s 16C ]
+[e :U 396 ]
+"286
+[; ;main.c: 286:         if(Potencia > 9.9 && Potencia <= 10.0) GLCD_WriteText(1,4,"W=10.0W ");
+[e $ ! && > -> _Potencia `d .9.9 <= -> _Potencia `d .10.0 397  ]
+[e ( _GLCD_WriteText (3 , , -> -> 1 `i `uc -> -> 4 `i `uc :s 17C ]
+[e :U 397 ]
+"289
+[; ;main.c: 289:         if(Shunt_mA > 999.0 && Shunt_mA <= 1000.0) GLCD_WriteText(3,0,"AMP=1000mA");
+[e $ ! && > -> _Shunt_mA `d .999.0 <= -> _Shunt_mA `d .1000.0 398  ]
+[e ( _GLCD_WriteText (3 , , -> -> 3 `i `uc -> -> 0 `i `uc :s 18C ]
+[e :U 398 ]
+"293
+[; ;main.c: 293:         if(Dac_mA > 999.0 && Dac_mA <= 1000.0)sprintf(buffer_Dac_mA,"SET=%dmA",((int)Dac_mA)+1);
+[e $ ! && > -> _Dac_mA `d .999.0 <= -> _Dac_mA `d .1000.0 399  ]
+[e ( _sprintf (1 , (. , &U _buffer_Dac_mA :s 19C + -> _Dac_mA `i -> 1 `i ]
+[e :U 399 ]
+"295
+[; ;main.c: 295:         GLCD_WriteText(2,0,buffer_Dac_mA);
+[e ( _GLCD_WriteText (3 , , -> -> 2 `i `uc -> -> 0 `i `uc &U _buffer_Dac_mA ]
+"296
+[; ;main.c: 296:     }
+}
+[e :U 377 ]
+[e $U 378  ]
+[e :U 379 ]
+"297
+[; ;main.c: 297: }
+[e :UE 376 ]
+}
+[p f _sprintf 8495232 ]
+[a 7C 87 61 37 50 46 49 102 87 0 ]
+[a 3C 83 37 52 46 48 102 109 86 0 ]
+[a 5C 68 37 52 46 48 102 109 86 0 ]
+[a 2C 86 61 37 50 46 49 102 86 0 ]
+[a 1C 79 70 70 0 ]
+[a 15C 79 70 70 0 ]
+[a 6C 83 69 84 61 37 52 46 48 102 109 65 0 ]
+[a 4C 65 77 80 61 37 52 46 48 102 109 65 0 ]
+[a 19C 83 69 84 61 37 100 109 65 0 ]
+[a 18C 65 77 80 61 49 48 48 48 109 65 0 ]
+[a 13C 49 48 48 0 ]
+[a 17C 87 61 49 48 46 48 87 32 0 ]
+[a 16C 86 61 49 48 46 48 86 32 0 ]
+[a 14C 79 78 32 0 ]
+[a 8C 32 67 65 82 71 65 32 86 65 82 73 65 66 76 69 32 0 ]
+[a 12C 49 48 32 0 ]
+[a 11C 49 32 32 0 ]
+[a 9C 32 0 ]
+[a 10C 32 0 ]

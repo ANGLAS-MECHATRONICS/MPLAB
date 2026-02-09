@@ -1,0 +1,14 @@
+#include <xc.h>
+#include <stdint.h>
+#include "config.h"
+#include "TIMERS_INTERRUPT.h"
+#include "UART.h"
+
+
+void __interrupt() interrupcion(){
+
+    if(UART_Available()>0){
+        UART_Read_String(cadena,18);
+    }
+ 
+}

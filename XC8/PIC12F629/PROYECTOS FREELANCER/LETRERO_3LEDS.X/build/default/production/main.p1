@@ -1,0 +1,552 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"1374 C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 1374: extern volatile __bit GPIO0 __attribute__((address(0x28)));
+[v _GPIO0 `Vb ~T0 @X0 0 e@40 ]
+"1377
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 1377: extern volatile __bit GPIO1 __attribute__((address(0x29)));
+[v _GPIO1 `Vb ~T0 @X0 0 e@41 ]
+"1380
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 1380: extern volatile __bit GPIO2 __attribute__((address(0x2A)));
+[v _GPIO2 `Vb ~T0 @X0 0 e@42 ]
+[v F36 `(v ~T0 @X0 1 tf1`ul ]
+"12 C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\builtins.h
+[v __delay `JF36 ~T0 @X0 0 e ]
+[p i __delay ]
+[p mainexit ]
+"571 C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 571:     struct {
+[s S32 :3 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S32 . CM CIS CINV . COUT ]
+"578
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 578:     struct {
+[s S33 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S33 . CM0 CM1 CM2 ]
+"570
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 570: typedef union {
+[u S31 `S32 1 `S33 1 ]
+[n S31 . . . ]
+"584
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 584: extern volatile CMCONbits_t CMCONbits __attribute__((address(0x019)));
+[v _CMCONbits `VS31 ~T0 @X0 0 e@25 ]
+"694
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 694: extern volatile unsigned char TRISIO __attribute__((address(0x085)));
+[v _TRISIO `Vuc ~T0 @X0 0 e@133 ]
+"219
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 219: extern volatile unsigned char GPIO __attribute__((address(0x005)));
+[v _GPIO `Vuc ~T0 @X0 0 e@5 ]
+"55 C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 55: __asm("INDF equ 00h");
+[; <" INDF equ 00h ;# ">
+"75
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 75: __asm("TMR0 equ 01h");
+[; <" TMR0 equ 01h ;# ">
+"95
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 95: __asm("PCL equ 02h");
+[; <" PCL equ 02h ;# ">
+"115
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 115: __asm("STATUS equ 03h");
+[; <" STATUS equ 03h ;# ">
+"201
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 201: __asm("FSR equ 04h");
+[; <" FSR equ 04h ;# ">
+"221
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 221: __asm("GPIO equ 05h");
+[; <" GPIO equ 05h ;# ">
+"309
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 309: __asm("PCLATH equ 0Ah");
+[; <" PCLATH equ 0Ah ;# ">
+"329
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 329: __asm("INTCON equ 0Bh");
+[; <" INTCON equ 0Bh ;# ">
+"407
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 407: __asm("PIR1 equ 0Ch");
+[; <" PIR1 equ 0Ch ;# ">
+"455
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 455: __asm("TMR1 equ 0Eh");
+[; <" TMR1 equ 0Eh ;# ">
+"462
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 462: __asm("TMR1L equ 0Eh");
+[; <" TMR1L equ 0Eh ;# ">
+"482
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 482: __asm("TMR1H equ 0Fh");
+[; <" TMR1H equ 0Fh ;# ">
+"502
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 502: __asm("T1CON equ 010h");
+[; <" T1CON equ 010h ;# ">
+"567
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 567: __asm("CMCON equ 019h");
+[; <" CMCON equ 019h ;# ">
+"626
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 626: __asm("OPTION_REG equ 081h");
+[; <" OPTION_REG equ 081h ;# ">
+"696
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 696: __asm("TRISIO equ 085h");
+[; <" TRISIO equ 085h ;# ">
+"746
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 746: __asm("PIE1 equ 08Ch");
+[; <" PIE1 equ 08Ch ;# ">
+"794
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 794: __asm("PCON equ 08Eh");
+[; <" PCON equ 08Eh ;# ">
+"828
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 828: __asm("OSCCAL equ 090h");
+[; <" OSCCAL equ 090h ;# ">
+"888
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 888: __asm("WPU equ 095h");
+[; <" WPU equ 095h ;# ">
+"933
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 933: __asm("IOC equ 096h");
+[; <" IOC equ 096h ;# ">
+"938
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 938: __asm("IOCB equ 096h");
+[; <" IOCB equ 096h ;# ">
+"1107
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 1107: __asm("VRCON equ 099h");
+[; <" VRCON equ 099h ;# ">
+"1167
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 1167: __asm("EEDATA equ 09Ah");
+[; <" EEDATA equ 09Ah ;# ">
+"1172
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 1172: __asm("EEDAT equ 09Ah");
+[; <" EEDAT equ 09Ah ;# ">
+"1205
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 1205: __asm("EEADR equ 09Bh");
+[; <" EEADR equ 09Bh ;# ">
+"1225
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 1225: __asm("EECON1 equ 09Ch");
+[; <" EECON1 equ 09Ch ;# ">
+"1263
+[; ;C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC10-12Fxxx_DFP/1.4.56/xc8\pic\include\proc\pic12f629.h: 1263: __asm("EECON2 equ 09Dh");
+[; <" EECON2 equ 09Dh ;# ">
+"16 main.c
+[; ;main.c: 16: void EncenderTodo(){
+[v _EncenderTodo `(v ~T0 @X0 1 ef ]
+{
+[e :U _EncenderTodo ]
+[f ]
+"17
+[; ;main.c: 17:     GPIO0=1;GPIO1=1;GPIO2=1;
+[e = _GPIO0 -> -> 1 `i `b ]
+[e = _GPIO1 -> -> 1 `i `b ]
+[e = _GPIO2 -> -> 1 `i `b ]
+"18
+[; ;main.c: 18: }
+[e :UE 69 ]
+}
+"20
+[; ;main.c: 20: void ApagarTodo(){
+[v _ApagarTodo `(v ~T0 @X0 1 ef ]
+{
+[e :U _ApagarTodo ]
+[f ]
+"21
+[; ;main.c: 21:     GPIO0=0;GPIO1=0;GPIO2=0;
+[e = _GPIO0 -> -> 0 `i `b ]
+[e = _GPIO1 -> -> 0 `i `b ]
+[e = _GPIO2 -> -> 0 `i `b ]
+"22
+[; ;main.c: 22: }
+[e :UE 70 ]
+}
+"24
+[; ;main.c: 24: void Blink(uint8_t veces){
+[v _Blink `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _Blink ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"25
+[; ;main.c: 25:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 75  ]
+[e :U 72 ]
+{
+"26
+[; ;main.c: 26:         EncenderTodo();_delay((unsigned long)((1500)*(4000000L/4000.0)));ApagarTodo();_delay((unsigned long)((250)*(4000000L/4000.0)));
+[e ( _EncenderTodo ..  ]
+[e ( __delay (1 -> * -> -> 1500 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e ( _ApagarTodo ..  ]
+[e ( __delay (1 -> * -> -> 250 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"27
+[; ;main.c: 27:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 75 ]
+[e $ < -> _i `i -> _veces `i 72  ]
+[e :U 73 ]
+}
+"28
+[; ;main.c: 28: }
+[e :UE 71 ]
+}
+"30
+[; ;main.c: 30: void Barrido1_Lento(uint8_t veces){
+[v _Barrido1_Lento `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _Barrido1_Lento ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"31
+[; ;main.c: 31:     const uint16_t tiempo=170;
+[v F507 `Cui ~T0 @X0 1 s tiempo ]
+[i F507
+-> -> 170 `i `ui
+]
+"33
+[; ;main.c: 33:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 80  ]
+[e :U 77 ]
+{
+"34
+[; ;main.c: 34:         GPIO0=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO0 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F507 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"35
+[; ;main.c: 35:         GPIO1=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO1 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F507 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"36
+[; ;main.c: 36:         GPIO2=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO2 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F507 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"38
+[; ;main.c: 38:         GPIO0=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO0 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F507 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"39
+[; ;main.c: 39:         GPIO1=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO1 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F507 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"40
+[; ;main.c: 40:         GPIO2=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO2 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F507 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"41
+[; ;main.c: 41:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 80 ]
+[e $ < -> _i `i -> _veces `i 77  ]
+[e :U 78 ]
+}
+"42
+[; ;main.c: 42: }
+[e :UE 76 ]
+}
+"44
+[; ;main.c: 44: void Barrido1_Rapido(uint8_t veces){
+[v _Barrido1_Rapido `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _Barrido1_Rapido ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"45
+[; ;main.c: 45:     const uint16_t tiempo=100;
+[v F511 `Cui ~T0 @X0 1 s tiempo ]
+[i F511
+-> -> 100 `i `ui
+]
+"47
+[; ;main.c: 47:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 85  ]
+[e :U 82 ]
+{
+"48
+[; ;main.c: 48:         GPIO0=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO0 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F511 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"49
+[; ;main.c: 49:         GPIO1=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO1 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F511 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"50
+[; ;main.c: 50:         GPIO2=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO2 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F511 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"52
+[; ;main.c: 52:         GPIO0=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO0 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F511 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"53
+[; ;main.c: 53:         GPIO1=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO1 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F511 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"54
+[; ;main.c: 54:         GPIO2=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO2 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F511 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"55
+[; ;main.c: 55:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 85 ]
+[e $ < -> _i `i -> _veces `i 82  ]
+[e :U 83 ]
+}
+"56
+[; ;main.c: 56: }
+[e :UE 81 ]
+}
+"58
+[; ;main.c: 58: void Barrido2_Lento(uint8_t veces){
+[v _Barrido2_Lento `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _Barrido2_Lento ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"59
+[; ;main.c: 59:     const uint16_t tiempo=170;
+[v F515 `Cui ~T0 @X0 1 s tiempo ]
+[i F515
+-> -> 170 `i `ui
+]
+"61
+[; ;main.c: 61:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 90  ]
+[e :U 87 ]
+{
+"62
+[; ;main.c: 62:         GPIO2=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO2 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F515 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"63
+[; ;main.c: 63:         GPIO1=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO1 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F515 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"64
+[; ;main.c: 64:         GPIO0=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO0 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F515 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"66
+[; ;main.c: 66:         GPIO2=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO2 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F515 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"67
+[; ;main.c: 67:         GPIO1=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO1 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F515 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"68
+[; ;main.c: 68:         GPIO0=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO0 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F515 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"69
+[; ;main.c: 69:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 90 ]
+[e $ < -> _i `i -> _veces `i 87  ]
+[e :U 88 ]
+}
+"70
+[; ;main.c: 70: }
+[e :UE 86 ]
+}
+"72
+[; ;main.c: 72: void Barrido2_Rapido(uint8_t veces){
+[v _Barrido2_Rapido `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _Barrido2_Rapido ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"73
+[; ;main.c: 73:     const uint16_t tiempo=100;
+[v F519 `Cui ~T0 @X0 1 s tiempo ]
+[i F519
+-> -> 100 `i `ui
+]
+"75
+[; ;main.c: 75:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 95  ]
+[e :U 92 ]
+{
+"76
+[; ;main.c: 76:         GPIO2=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO2 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F519 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"77
+[; ;main.c: 77:         GPIO1=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO1 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F519 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"78
+[; ;main.c: 78:         GPIO0=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO0 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F519 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"80
+[; ;main.c: 80:         GPIO2=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO2 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F519 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"81
+[; ;main.c: 81:         GPIO1=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO1 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F519 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"82
+[; ;main.c: 82:         GPIO0=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO0 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F519 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"83
+[; ;main.c: 83:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 95 ]
+[e $ < -> _i `i -> _veces `i 92  ]
+[e :U 93 ]
+}
+"84
+[; ;main.c: 84: }
+[e :UE 91 ]
+}
+"87
+[; ;main.c: 87: void AbrirCerrar1(uint8_t veces){
+[v _AbrirCerrar1 `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _AbrirCerrar1 ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"88
+[; ;main.c: 88:     const uint16_t tiempo=100;
+[v F523 `Cui ~T0 @X0 1 s tiempo ]
+[i F523
+-> -> 100 `i `ui
+]
+"89
+[; ;main.c: 89:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 100  ]
+[e :U 97 ]
+{
+"90
+[; ;main.c: 90:         GPIO0=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO0 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F523 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"91
+[; ;main.c: 91:         GPIO1=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO1 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F523 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"92
+[; ;main.c: 92:         GPIO2=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO2 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F523 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"94
+[; ;main.c: 94:         GPIO0=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO0 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F523 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"95
+[; ;main.c: 95:         GPIO1=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO1 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F523 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"96
+[; ;main.c: 96:         GPIO2=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO2 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F523 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"98
+[; ;main.c: 98:         GPIO2=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO2 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F523 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"99
+[; ;main.c: 99:         GPIO1=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO1 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F523 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"100
+[; ;main.c: 100:         GPIO0=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO0 -> -> 1 `i `b ]
+[e ( __delay (1 -> * -> F523 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"102
+[; ;main.c: 102:         GPIO2=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO2 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F523 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"103
+[; ;main.c: 103:         GPIO1=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO1 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F523 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"104
+[; ;main.c: 104:         GPIO0=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+[e = _GPIO0 -> -> 0 `i `b ]
+[e ( __delay (1 -> * -> F523 `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"105
+[; ;main.c: 105:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 100 ]
+[e $ < -> _i `i -> _veces `i 97  ]
+[e :U 98 ]
+}
+"106
+[; ;main.c: 106: }
+[e :UE 96 ]
+}
+[v $root$_main `(v ~T0 @X0 0 e ]
+"108
+[; ;main.c: 108: void main(void){
+[v _main `(v ~T0 @X0 1 ef ]
+{
+[e :U _main ]
+[f ]
+"109
+[; ;main.c: 109:     CMCONbits.CM = 0b111;
+[e = . . _CMCONbits 0 0 -> -> 7 `i `uc ]
+"110
+[; ;main.c: 110:     TRISIO = 0;
+[e = _TRISIO -> -> 0 `i `uc ]
+"111
+[; ;main.c: 111:     GPIO = 0;
+[e = _GPIO -> -> 0 `i `uc ]
+"113
+[; ;main.c: 113:     while(1){
+[e :U 103 ]
+{
+"114
+[; ;main.c: 114:         Barrido1_Lento(4);
+[e ( _Barrido1_Lento (1 -> -> 4 `i `uc ]
+"115
+[; ;main.c: 115:         Blink(2);
+[e ( _Blink (1 -> -> 2 `i `uc ]
+"116
+[; ;main.c: 116:         Barrido1_Rapido(8);
+[e ( _Barrido1_Rapido (1 -> -> 8 `i `uc ]
+"117
+[; ;main.c: 117:         Blink(3);
+[e ( _Blink (1 -> -> 3 `i `uc ]
+"118
+[; ;main.c: 118:         AbrirCerrar1(8);
+[e ( _AbrirCerrar1 (1 -> -> 8 `i `uc ]
+"119
+[; ;main.c: 119:         Blink(2);
+[e ( _Blink (1 -> -> 2 `i `uc ]
+"120
+[; ;main.c: 120:         Barrido2_Lento(4);
+[e ( _Barrido2_Lento (1 -> -> 4 `i `uc ]
+"121
+[; ;main.c: 121:         Blink(3);
+[e ( _Blink (1 -> -> 3 `i `uc ]
+"122
+[; ;main.c: 122:         Barrido2_Rapido(8);
+[e ( _Barrido2_Rapido (1 -> -> 8 `i `uc ]
+"123
+[; ;main.c: 123:         Blink(2);
+[e ( _Blink (1 -> -> 2 `i `uc ]
+"124
+[; ;main.c: 124:     }
+}
+[e :U 102 ]
+[e $U 103  ]
+[e :U 104 ]
+"125
+[; ;main.c: 125: }
+[e :UE 101 ]
+}

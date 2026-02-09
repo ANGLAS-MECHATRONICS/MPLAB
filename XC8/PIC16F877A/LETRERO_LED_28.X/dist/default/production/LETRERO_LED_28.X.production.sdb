@@ -1,0 +1,246 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PICREGULAR PICMID ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F877A ]
+[d frameptr 0 ]
+"5 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+"10 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"6 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"53 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F877A\LETRERO_LED_28.X\main.c
+[v _ON__ALL ON__ALL `(v  1 e 1 0 ]
+"57
+[v _OFF_ALL OFF_ALL `(v  1 e 1 0 ]
+"61
+[v _Encendiendo_Inicio_Final Encendiendo_Inicio_Final `(v  1 e 1 0 ]
+"67
+[v _Encendiendo_Final_Inicio Encendiendo_Final_Inicio `(v  1 e 1 0 ]
+"73
+[v _Apagando_Final_Inicio Apagando_Final_Inicio `(v  1 e 1 0 ]
+"79
+[v _Apagando_Inicio_Final Apagando_Inicio_Final `(v  1 e 1 0 ]
+"85
+[v _BlinkAll BlinkAll `(v  1 e 1 0 ]
+"91
+[v _Encendiendo_Medio_Extremos Encendiendo_Medio_Extremos `(v  1 e 1 0 ]
+"97
+[v _Encendiendo_Extremos_Medio Encendiendo_Extremos_Medio `(v  1 e 1 0 ]
+"103
+[v _Apagando_Extremos_Medios Apagando_Extremos_Medios `(v  1 e 1 0 ]
+"109
+[v _Apagando_Medios_Extremos Apagando_Medios_Extremos `(v  1 e 1 0 ]
+"115
+[v _Encendiendo_Medio_Extremos_1LED Encendiendo_Medio_Extremos_1LED `(v  1 e 1 0 ]
+"121
+[v _Encendiendo_Extremos_Medio_1LED Encendiendo_Extremos_Medio_1LED `(v  1 e 1 0 ]
+"127
+[v _Circulos Circulos `(v  1 e 1 0 ]
+"135
+[v _TMR0_Init TMR0_Init `(v  1 e 1 0 ]
+"141
+[v _interrupcion interrupcion `II(v  1 e 1 0 ]
+"178
+[v _main main `(v  1 e 1 0 ]
+"59 C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16f877a.h
+[v _TMR0 TMR0 `VEuc  1 e 1 @1 ]
+"166
+[v _PORTA PORTA `VEuc  1 e 1 @5 ]
+[s S32 . 1 `uc 1 RA0 1 0 :1:0 
+`uc 1 RA1 1 0 :1:1 
+`uc 1 RA2 1 0 :1:2 
+`uc 1 RA3 1 0 :1:3 
+`uc 1 RA4 1 0 :1:4 
+`uc 1 RA5 1 0 :1:5 
+]
+"181
+[u S39 . 1 `S32 1 . 1 0 ]
+[v _PORTAbits PORTAbits `VES39  1 e 1 @5 ]
+"216
+[v _PORTB PORTB `VEuc  1 e 1 @6 ]
+[s S49 . 1 `uc 1 RB0 1 0 :1:0 
+`uc 1 RB1 1 0 :1:1 
+`uc 1 RB2 1 0 :1:2 
+`uc 1 RB3 1 0 :1:3 
+`uc 1 RB4 1 0 :1:4 
+`uc 1 RB5 1 0 :1:5 
+`uc 1 RB6 1 0 :1:6 
+`uc 1 RB7 1 0 :1:7 
+]
+"233
+[u S58 . 1 `S49 1 . 1 0 ]
+[v _PORTBbits PORTBbits `VES58  1 e 1 @6 ]
+"278
+[v _PORTC PORTC `VEuc  1 e 1 @7 ]
+[s S91 . 1 `uc 1 RC0 1 0 :1:0 
+`uc 1 RC1 1 0 :1:1 
+`uc 1 RC2 1 0 :1:2 
+`uc 1 RC3 1 0 :1:3 
+`uc 1 RC4 1 0 :1:4 
+`uc 1 RC5 1 0 :1:5 
+`uc 1 RC6 1 0 :1:6 
+`uc 1 RC7 1 0 :1:7 
+]
+"295
+[u S100 . 1 `S91 1 . 1 0 ]
+[v _PORTCbits PORTCbits `VES100  1 e 1 @7 ]
+"340
+[v _PORTD PORTD `VEuc  1 e 1 @8 ]
+[s S70 . 1 `uc 1 RD0 1 0 :1:0 
+`uc 1 RD1 1 0 :1:1 
+`uc 1 RD2 1 0 :1:2 
+`uc 1 RD3 1 0 :1:3 
+`uc 1 RD4 1 0 :1:4 
+`uc 1 RD5 1 0 :1:5 
+`uc 1 RD6 1 0 :1:6 
+`uc 1 RD7 1 0 :1:7 
+]
+"357
+[u S79 . 1 `S70 1 . 1 0 ]
+[v _PORTDbits PORTDbits `VES79  1 e 1 @8 ]
+"454
+[v _INTCON INTCON `VEuc  1 e 1 @11 ]
+"1255
+[v _OPTION_REG OPTION_REG `VEuc  1 e 1 @129 ]
+"1325
+[v _TRISA TRISA `VEuc  1 e 1 @133 ]
+"1375
+[v _TRISB TRISB `VEuc  1 e 1 @134 ]
+"1437
+[v _TRISC TRISC `VEuc  1 e 1 @135 ]
+"1499
+[v _TRISD TRISD `VEuc  1 e 1 @136 ]
+"2229
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @159 ]
+"2881
+[v _TMR0IF TMR0IF `VEb  1 e 0 @90 ]
+"51 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F877A\LETRERO_LED_28.X\main.c
+[v _flags flags `[28]uc  1 e 28 0 ]
+"178
+[v _main main `(v  1 e 1 0 ]
+{
+"192
+[v main@i i `c  1 a 1 10 ]
+"203
+} 0
+"135
+[v _TMR0_Init TMR0_Init `(v  1 e 1 0 ]
+{
+"139
+} 0
+"91
+[v _Encendiendo_Medio_Extremos Encendiendo_Medio_Extremos `(v  1 e 1 0 ]
+{
+"92
+[v Encendiendo_Medio_Extremos@i i `c  1 a 1 4 ]
+"95
+} 0
+"61
+[v _Encendiendo_Inicio_Final Encendiendo_Inicio_Final `(v  1 e 1 0 ]
+{
+"62
+[v Encendiendo_Inicio_Final@i i `uc  1 a 1 4 ]
+"65
+} 0
+"67
+[v _Encendiendo_Final_Inicio Encendiendo_Final_Inicio `(v  1 e 1 0 ]
+{
+"68
+[v Encendiendo_Final_Inicio@i i `c  1 a 1 4 ]
+"71
+} 0
+"97
+[v _Encendiendo_Extremos_Medio Encendiendo_Extremos_Medio `(v  1 e 1 0 ]
+{
+"98
+[v Encendiendo_Extremos_Medio@i i `c  1 a 1 4 ]
+"101
+} 0
+"127
+[v _Circulos Circulos `(v  1 e 1 0 ]
+{
+[v Circulos@veces veces `uc  1 a 1 wreg ]
+"128
+[v Circulos@i i `uc  1 a 1 9 ]
+"127
+[v Circulos@veces veces `uc  1 a 1 wreg ]
+[v Circulos@veces veces `uc  1 a 1 8 ]
+"132
+} 0
+"115
+[v _Encendiendo_Medio_Extremos_1LED Encendiendo_Medio_Extremos_1LED `(v  1 e 1 0 ]
+{
+"116
+[v Encendiendo_Medio_Extremos_1LED@i i `c  1 a 1 6 ]
+"119
+} 0
+"121
+[v _Encendiendo_Extremos_Medio_1LED Encendiendo_Extremos_Medio_1LED `(v  1 e 1 0 ]
+{
+"122
+[v Encendiendo_Extremos_Medio_1LED@i i `c  1 a 1 6 ]
+"125
+} 0
+"85
+[v _BlinkAll BlinkAll `(v  1 e 1 0 ]
+{
+[v BlinkAll@veces veces `uc  1 a 1 wreg ]
+"86
+[v BlinkAll@i i `uc  1 a 1 8 ]
+"85
+[v BlinkAll@veces veces `uc  1 a 1 wreg ]
+[v BlinkAll@veces veces `uc  1 a 1 7 ]
+"89
+} 0
+"53
+[v _ON__ALL ON__ALL `(v  1 e 1 0 ]
+{
+"54
+[v ON__ALL@i i `uc  1 a 1 3 ]
+"55
+} 0
+"57
+[v _OFF_ALL OFF_ALL `(v  1 e 1 0 ]
+{
+"58
+[v OFF_ALL@i i `c  1 a 1 3 ]
+"59
+} 0
+"109
+[v _Apagando_Medios_Extremos Apagando_Medios_Extremos `(v  1 e 1 0 ]
+{
+"110
+[v Apagando_Medios_Extremos@i i `c  1 a 1 4 ]
+"113
+} 0
+"79
+[v _Apagando_Inicio_Final Apagando_Inicio_Final `(v  1 e 1 0 ]
+{
+"80
+[v Apagando_Inicio_Final@i i `uc  1 a 1 4 ]
+"83
+} 0
+"73
+[v _Apagando_Final_Inicio Apagando_Final_Inicio `(v  1 e 1 0 ]
+{
+"74
+[v Apagando_Final_Inicio@i i `c  1 a 1 4 ]
+"77
+} 0
+"103
+[v _Apagando_Extremos_Medios Apagando_Extremos_Medios `(v  1 e 1 0 ]
+{
+"104
+[v Apagando_Extremos_Medios@i i `c  1 a 1 4 ]
+"107
+} 0
+"141
+[v _interrupcion interrupcion `II(v  1 e 1 0 ]
+{
+"175
+} 0

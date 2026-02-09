@@ -1,0 +1,1093 @@
+
+
+Microchip MPLAB XC8 Assembler V2.40 build 20220703182018 
+                                                                                               Wed Jul 26 01:03:50 2023
+
+Microchip MPLAB XC8 C Compiler v2.40 (Free license) build 20220703182018 Og1 
+     1                           	processor	18F2550
+     2                           	fnconf	rparam,??,?,0
+     3                           	pagewidth 120
+     4                           	opt	flic
+     5                           	psect	cinit,global,reloc=2,class=CODE,delta=1
+     6                           	psect	cstackCOMRAM,global,class=COMRAM,space=1,delta=1,lowdata,noexec
+     7                           	psect	text0,global,reloc=2,class=CODE,delta=1
+     8                           	psect	text1,global,reloc=2,class=CODE,delta=1
+     9                           	psect	text2,global,reloc=2,class=CODE,delta=1,group=1
+    10                           	psect	text3,global,reloc=2,class=CODE,delta=1,group=1
+    11                           	psect	text4,global,reloc=2,class=CODE,delta=1
+    12                           	psect	intsave_regs,global,class=BIGRAM,space=1,delta=1,noexec
+    13                           	psect	rparam,global,class=COMRAM,space=1,delta=1,noexec
+    14                           	psect	idloc,global,abs,ovrld,class=IDLOC,space=5,delta=1,noexec
+    15                           	psect	config,global,abs,ovrld,class=CONFIG,space=4,delta=1,noexec
+    16   000000                     
+    17                           ; Version 2.40
+    18                           ; Generated 17/11/2021 GMT
+    19                           ; 
+    20                           ; Copyright © 2021, Microchip Technology Inc. and its subsidiaries ("Microchip")
+    21                           ; All rights reserved.
+    22                           ; 
+    23                           ; This software is developed by Microchip Technology Inc. and its subsidiaries ("Microch
+      +                          ip").
+    24                           ; 
+    25                           ; Redistribution and use in source and binary forms, with or without modification, are
+    26                           ; permitted provided that the following conditions are met:
+    27                           ; 
+    28                           ;     1. Redistributions of source code must retain the above copyright notice, this lis
+      +                          t of
+    29                           ;        conditions and the following disclaimer.
+    30                           ; 
+    31                           ;     2. Redistributions in binary form must reproduce the above copyright notice, this 
+      +                          list
+    32                           ;        of conditions and the following disclaimer in the documentation and/or other
+    33                           ;        materials provided with the distribution. Publication is not required when
+    34                           ;        this file is used in an embedded application.
+    35                           ; 
+    36                           ;     3. Microchip's name may not be used to endorse or promote products derived from th
+      +                          is
+    37                           ;        software without specific prior written permission.
+    38                           ; 
+    39                           ; THIS SOFTWARE IS PROVIDED BY MICROCHIP "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+    40                           ; INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS F
+      +                          OR
+    41                           ; PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL MICROCHIP BE LIABLE FOR ANY DIRECT, INDIREC
+      +                          T,
+    42                           ; INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING BUT NOT LIMITED TO
+    43                           ; PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS
+    44                           ; INTERRUPTION) HOWSOEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, ST
+      +                          RICT
+    45                           ; LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE U
+      +                          SE OF
+    46                           ; THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    47                           ; 
+    48                           ; 
+    49                           ; Code-generator required, PIC18F2550 Definitions
+    50                           ; 
+    51                           ; SFR Addresses
+    52   000000                     _LATCbits	set	3979
+    53   000000                     _TRISCbits	set	3988
+    54   000000                     _OSCCON	set	4051
+    55                           
+    56                           ; #config settings
+    57                           
+    58                           	psect	cinit
+    59   007D88                     __pcinit:
+    60                           	callstack 0
+    61   007D88                     start_initialization:
+    62                           	callstack 0
+    63   007D88                     __initialization:
+    64                           	callstack 0
+    65   007D88                     end_of_initialization:
+    66                           	callstack 0
+    67   007D88                     __end_of__initialization:
+    68                           	callstack 0
+    69   007D88  0100               	movlb	0
+    70   007D8A  EFED  F03E         	goto	_main	;jump to C main() function
+    71                           
+    72                           	psect	cstackCOMRAM
+    73   000001                     __pcstackCOMRAM:
+    74                           	callstack 0
+    75   000001                     ?___lmul:
+    76                           	callstack 0
+    77   000001                     VDelay_us@time_us:
+    78                           	callstack 0
+    79   000001                     ___lmul@multiplier:
+    80                           	callstack 0
+    81                           
+    82                           ; 4 bytes @ 0x0
+    83   000001                     	ds	4
+    84   000005                     ??_VDelay_us:
+    85   000005                     ___lmul@multiplicand:
+    86                           	callstack 0
+    87                           
+    88                           ; 4 bytes @ 0x4
+    89   000005                     	ds	4
+    90   000009                     ___lmul@product:
+    91                           	callstack 0
+    92                           
+    93                           ; 4 bytes @ 0x8
+    94   000009                     	ds	4
+    95   00000D                     ?___lldiv:
+    96                           	callstack 0
+    97   00000D                     ___lldiv@dividend:
+    98                           	callstack 0
+    99                           
+   100                           ; 4 bytes @ 0xC
+   101   00000D                     	ds	4
+   102   000011                     ___lldiv@divisor:
+   103                           	callstack 0
+   104                           
+   105                           ; 4 bytes @ 0x10
+   106   000011                     	ds	4
+   107   000015                     ___lldiv@quotient:
+   108                           	callstack 0
+   109                           
+   110                           ; 4 bytes @ 0x14
+   111   000015                     	ds	4
+   112   000019                     ___lldiv@counter:
+   113                           	callstack 0
+   114                           
+   115                           ; 1 bytes @ 0x18
+   116   000019                     	ds	1
+   117   00001A                     servoWrite@maximo:
+   118                           	callstack 0
+   119                           
+   120                           ; 2 bytes @ 0x19
+   121   00001A                     	ds	2
+   122   00001C                     servoWrite@grados:
+   123                           	callstack 0
+   124                           
+   125                           ; 1 bytes @ 0x1B
+   126   00001C                     	ds	1
+   127   00001D                     servoWrite@valor:
+   128                           	callstack 0
+   129                           
+   130                           ; 4 bytes @ 0x1C
+   131   00001D                     	ds	4
+   132   000021                     servoWrite@i:
+   133                           	callstack 0
+   134                           
+   135                           ; 1 bytes @ 0x20
+   136   000021                     	ds	1
+   137   000022                     ??_main:
+   138                           
+   139                           ; 1 bytes @ 0x21
+   140   000022                     	ds	2
+   141                           
+   142 ;;
+   143 ;;Main: autosize = 0, tempsize = 2, incstack = 0, save=0
+   144 ;;
+   145 ;; *************** function _main *****************
+   146 ;; Defined at:
+   147 ;;		line 39 in file "main.c"
+   148 ;; Parameters:    Size  Location     Type
+   149 ;;		None
+   150 ;; Auto vars:     Size  Location     Type
+   151 ;;		None
+   152 ;; Return value:  Size  Location     Type
+   153 ;;                  1    wreg      void 
+   154 ;; Registers used:
+   155 ;;		wreg, status,2, status,0, cstack
+   156 ;; Tracked objects:
+   157 ;;		On entry : 0/0
+   158 ;;		On exit  : 0/0
+   159 ;;		Unchanged: 0/0
+   160 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   161 ;;      Params:         0       0       0       0       0       0       0       0       0
+   162 ;;      Locals:         0       0       0       0       0       0       0       0       0
+   163 ;;      Temps:          2       0       0       0       0       0       0       0       0
+   164 ;;      Totals:         2       0       0       0       0       0       0       0       0
+   165 ;;Total ram usage:        2 bytes
+   166 ;; Hardware stack levels required when called: 2
+   167 ;; This function calls:
+   168 ;;		_servoWrite
+   169 ;; This function is called by:
+   170 ;;		Startup code after reset
+   171 ;; This function uses a non-reentrant model
+   172 ;;
+   173                           
+   174                           	psect	text0
+   175   007DDA                     __ptext0:
+   176                           	callstack 0
+   177   007DDA                     _main:
+   178                           	callstack 29
+   179   007DDA                     
+   180                           ;main.c: 41:     OSCCON = 0x72;
+   181   007DDA  0E72               	movlw	114
+   182   007DDC  6ED3               	movwf	211,c	;volatile
+   183   007DDE                     
+   184                           ;main.c: 42:     TRISCbits.RC0 = 0;
+   185   007DDE  9094               	bcf	148,0,c	;volatile
+   186   007DE0                     l833:
+   187                           
+   188                           ;main.c: 45:     {;main.c: 46:         servoWrite(0);_delay((unsigned long)((2000)*(8000
+      +                          000L/4000.0)));
+   189   007DE0  0E00               	movlw	0
+   190   007DE2  ECA8  F03F         	call	_servoWrite
+   191   007DE6  0E15               	movlw	21
+   192   007DE8  6E23               	movwf	(??_main+1)^0,c
+   193   007DEA  0E4B               	movlw	75
+   194   007DEC  6E22               	movwf	??_main^0,c
+   195   007DEE  0EBE               	movlw	190
+   196   007DF0                     u177:
+   197   007DF0  2EE8               	decfsz	wreg,f,c
+   198   007DF2  D7FE               	bra	u177
+   199   007DF4  2E22               	decfsz	??_main^0,f,c
+   200   007DF6  D7FC               	bra	u177
+   201   007DF8  2E23               	decfsz	(??_main+1)^0,f,c
+   202   007DFA  D7FA               	bra	u177
+   203   007DFC  D000               	nop2	
+   204   007DFE                     
+   205                           ;main.c: 47:         servoWrite(90);_delay((unsigned long)((2000)*(8000000L/4000.0)));
+   206   007DFE  0E5A               	movlw	90
+   207   007E00  ECA8  F03F         	call	_servoWrite
+   208   007E04  0E15               	movlw	21
+   209   007E06  6E23               	movwf	(??_main+1)^0,c
+   210   007E08  0E4B               	movlw	75
+   211   007E0A  6E22               	movwf	??_main^0,c
+   212   007E0C  0EBE               	movlw	190
+   213   007E0E                     u187:
+   214   007E0E  2EE8               	decfsz	wreg,f,c
+   215   007E10  D7FE               	bra	u187
+   216   007E12  2E22               	decfsz	??_main^0,f,c
+   217   007E14  D7FC               	bra	u187
+   218   007E16  2E23               	decfsz	(??_main+1)^0,f,c
+   219   007E18  D7FA               	bra	u187
+   220   007E1A  D000               	nop2	
+   221   007E1C                     
+   222                           ;main.c: 48:         servoWrite(180);_delay((unsigned long)((2000)*(8000000L/4000.0)));
+   223   007E1C  0EB4               	movlw	180
+   224   007E1E  ECA8  F03F         	call	_servoWrite
+   225   007E22  0E15               	movlw	21
+   226   007E24  6E23               	movwf	(??_main+1)^0,c
+   227   007E26  0E4B               	movlw	75
+   228   007E28  6E22               	movwf	??_main^0,c
+   229   007E2A  0EBE               	movlw	190
+   230   007E2C                     u197:
+   231   007E2C  2EE8               	decfsz	wreg,f,c
+   232   007E2E  D7FE               	bra	u197
+   233   007E30  2E22               	decfsz	??_main^0,f,c
+   234   007E32  D7FC               	bra	u197
+   235   007E34  2E23               	decfsz	(??_main+1)^0,f,c
+   236   007E36  D7FA               	bra	u197
+   237   007E38  D000               	nop2	
+   238   007E3A  EFF0  F03E         	goto	l833
+   239   007E3E  EF00  F000         	goto	start
+   240   007E42                     __end_of_main:
+   241                           	callstack 0
+   242                           
+   243 ;; *************** function _servoWrite *****************
+   244 ;; Defined at:
+   245 ;;		line 24 in file "main.c"
+   246 ;; Parameters:    Size  Location     Type
+   247 ;;  grados          1    wreg     unsigned char 
+   248 ;; Auto vars:     Size  Location     Type
+   249 ;;  grados          1   27[COMRAM] unsigned char 
+   250 ;;  valor           4   28[COMRAM] unsigned long 
+   251 ;;  minimo          2    0        const unsigned short 
+   252 ;;  maximo          2   25[COMRAM] const unsigned short 
+   253 ;;  i               1   32[COMRAM] unsigned char 
+   254 ;; Return value:  Size  Location     Type
+   255 ;;                  1    wreg      void 
+   256 ;; Registers used:
+   257 ;;		wreg, status,2, status,0, cstack
+   258 ;; Tracked objects:
+   259 ;;		On entry : 0/0
+   260 ;;		On exit  : 0/0
+   261 ;;		Unchanged: 0/0
+   262 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   263 ;;      Params:         0       0       0       0       0       0       0       0       0
+   264 ;;      Locals:         8       0       0       0       0       0       0       0       0
+   265 ;;      Temps:          0       0       0       0       0       0       0       0       0
+   266 ;;      Totals:         8       0       0       0       0       0       0       0       0
+   267 ;;Total ram usage:        8 bytes
+   268 ;; Hardware stack levels used: 1
+   269 ;; Hardware stack levels required when called: 1
+   270 ;; This function calls:
+   271 ;;		_VDelay_us
+   272 ;;		___lldiv
+   273 ;;		___lmul
+   274 ;; This function is called by:
+   275 ;;		_main
+   276 ;; This function uses a non-reentrant model
+   277 ;;
+   278                           
+   279                           	psect	text1
+   280   007F50                     __ptext1:
+   281                           	callstack 0
+   282   007F50                     _servoWrite:
+   283                           	callstack 29
+   284                           
+   285                           ;incstack = 0
+   286                           ;servoWrite@grados stored from wreg
+   287   007F50  6E1C               	movwf	servoWrite@grados^0,c
+   288   007F52                     
+   289                           ;main.c: 28:     const uint16_t maximo = 2500;
+   290   007F52  0E09               	movlw	9
+   291   007F54  6E1B               	movwf	(servoWrite@maximo+1)^0,c
+   292   007F56  0EC4               	movlw	196
+   293   007F58  6E1A               	movwf	servoWrite@maximo^0,c
+   294   007F5A                     
+   295                           ;main.c: 30:     valor =(((unsigned long)grados * (maximo-minimo))/180)+minimo;
+   296   007F5A  501C               	movf	servoWrite@grados^0,w,c
+   297   007F5C  6E01               	movwf	___lmul@multiplier^0,c
+   298   007F5E  6A02               	clrf	(___lmul@multiplier+1)^0,c
+   299   007F60  6A03               	clrf	(___lmul@multiplier+2)^0,c
+   300   007F62  6A04               	clrf	(___lmul@multiplier+3)^0,c
+   301   007F64  0ED0               	movlw	208
+   302   007F66  6E05               	movwf	___lmul@multiplicand^0,c
+   303   007F68  0E07               	movlw	7
+   304   007F6A  6E06               	movwf	(___lmul@multiplicand+1)^0,c
+   305   007F6C  0E00               	movlw	0
+   306   007F6E  6E07               	movwf	(___lmul@multiplicand+2)^0,c
+   307   007F70  0E00               	movlw	0
+   308   007F72  6E08               	movwf	(___lmul@multiplicand+3)^0,c
+   309   007F74  EC21  F03F         	call	___lmul	;wreg free
+   310   007F78  C001  F00D         	movff	?___lmul,___lldiv@dividend
+   311   007F7C  C002  F00E         	movff	?___lmul+1,___lldiv@dividend+1
+   312   007F80  C003  F00F         	movff	?___lmul+2,___lldiv@dividend+2
+   313   007F84  C004  F010         	movff	?___lmul+3,___lldiv@dividend+3
+   314   007F88  0EB4               	movlw	180
+   315   007F8A  6E11               	movwf	___lldiv@divisor^0,c
+   316   007F8C  0E00               	movlw	0
+   317   007F8E  6E12               	movwf	(___lldiv@divisor+1)^0,c
+   318   007F90  0E00               	movlw	0
+   319   007F92  6E13               	movwf	(___lldiv@divisor+2)^0,c
+   320   007F94  0E00               	movlw	0
+   321   007F96  6E14               	movwf	(___lldiv@divisor+3)^0,c
+   322   007F98  EC56  F03F         	call	___lldiv	;wreg free
+   323   007F9C  0EF4               	movlw	244
+   324   007F9E  240D               	addwf	?___lldiv^0,w,c
+   325   007FA0  6E1D               	movwf	servoWrite@valor^0,c
+   326   007FA2  0E01               	movlw	1
+   327   007FA4  200E               	addwfc	(?___lldiv+1)^0,w,c
+   328   007FA6  6E1E               	movwf	(servoWrite@valor+1)^0,c
+   329   007FA8  0E00               	movlw	0
+   330   007FAA  200F               	addwfc	(?___lldiv+2)^0,w,c
+   331   007FAC  6E1F               	movwf	(servoWrite@valor+2)^0,c
+   332   007FAE  0E00               	movlw	0
+   333   007FB0  2010               	addwfc	(?___lldiv+3)^0,w,c
+   334   007FB2  6E20               	movwf	(servoWrite@valor+3)^0,c
+   335   007FB4                     
+   336                           ;main.c: 32:     for(i=0;i<50;i++){
+   337   007FB4  0E00               	movlw	0
+   338   007FB6  6E21               	movwf	servoWrite@i^0,c
+   339   007FB8                     l19:
+   340                           
+   341                           ;main.c: 33:        LATCbits.LATC0=1;
+   342   007FB8  808B               	bsf	139,0,c	;volatile
+   343   007FBA                     
+   344                           ;main.c: 34:        VDelay_us(valor);
+   345   007FBA  C01D  F001         	movff	servoWrite@valor,VDelay_us@time_us
+   346   007FBE  C01E  F002         	movff	servoWrite@valor+1,VDelay_us@time_us+1
+   347   007FC2  C01F  F003         	movff	servoWrite@valor+2,VDelay_us@time_us+2
+   348   007FC6  C020  F004         	movff	servoWrite@valor+3,VDelay_us@time_us+3
+   349   007FCA  ECC7  F03E         	call	_VDelay_us	;wreg free
+   350   007FCE                     
+   351                           ;main.c: 35:        LATCbits.LATC0=0;
+   352   007FCE  908B               	bcf	139,0,c	;volatile
+   353                           
+   354                           ;main.c: 36:        VDelay_us(20000-valor);
+   355   007FD0  501D               	movf	servoWrite@valor^0,w,c
+   356   007FD2  0820               	sublw	32
+   357   007FD4  6E01               	movwf	VDelay_us@time_us^0,c
+   358   007FD6  0E4E               	movlw	78
+   359   007FD8  541E               	subfwb	(servoWrite@valor+1)^0,w,c
+   360   007FDA  6E02               	movwf	(VDelay_us@time_us+1)^0,c
+   361   007FDC  0E00               	movlw	0
+   362   007FDE  541F               	subfwb	(servoWrite@valor+2)^0,w,c
+   363   007FE0  6E03               	movwf	(VDelay_us@time_us+2)^0,c
+   364   007FE2  0E00               	movlw	0
+   365   007FE4  5420               	subfwb	(servoWrite@valor+3)^0,w,c
+   366   007FE6  6E04               	movwf	(VDelay_us@time_us+3)^0,c
+   367   007FE8  ECC7  F03E         	call	_VDelay_us	;wreg free
+   368   007FEC                     
+   369                           ;main.c: 37:     }
+   370   007FEC  2A21               	incf	servoWrite@i^0,f,c
+   371   007FEE  0E31               	movlw	49
+   372   007FF0  6421               	cpfsgt	servoWrite@i^0,c
+   373   007FF2  EFFD  F03F         	goto	u161
+   374   007FF6  EFFF  F03F         	goto	u160
+   375   007FFA                     u161:
+   376   007FFA  EFDC  F03F         	goto	l19
+   377   007FFE                     u160:
+   378   007FFE  0012               	return		;funcret
+   379   008000                     __end_of_servoWrite:
+   380                           	callstack 0
+   381                           
+   382 ;; *************** function ___lmul *****************
+   383 ;; Defined at:
+   384 ;;		line 15 in file "F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\Umul32.c"
+   385 ;; Parameters:    Size  Location     Type
+   386 ;;  multiplier      4    0[COMRAM] unsigned long 
+   387 ;;  multiplicand    4    4[COMRAM] unsigned long 
+   388 ;; Auto vars:     Size  Location     Type
+   389 ;;  product         4    8[COMRAM] unsigned long 
+   390 ;; Return value:  Size  Location     Type
+   391 ;;                  4    0[COMRAM] unsigned long 
+   392 ;; Registers used:
+   393 ;;		wreg, status,2, status,0
+   394 ;; Tracked objects:
+   395 ;;		On entry : 0/0
+   396 ;;		On exit  : 0/0
+   397 ;;		Unchanged: 0/0
+   398 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   399 ;;      Params:         8       0       0       0       0       0       0       0       0
+   400 ;;      Locals:         4       0       0       0       0       0       0       0       0
+   401 ;;      Temps:          0       0       0       0       0       0       0       0       0
+   402 ;;      Totals:        12       0       0       0       0       0       0       0       0
+   403 ;;Total ram usage:       12 bytes
+   404 ;; Hardware stack levels used: 1
+   405 ;; This function calls:
+   406 ;;		Nothing
+   407 ;; This function is called by:
+   408 ;;		_servoWrite
+   409 ;; This function uses a non-reentrant model
+   410 ;;
+   411                           
+   412                           	psect	text2
+   413   007E42                     __ptext2:
+   414                           	callstack 0
+   415   007E42                     ___lmul:
+   416                           	callstack 29
+   417   007E42  0E00               	movlw	0
+   418   007E44  6E09               	movwf	___lmul@product^0,c
+   419   007E46  0E00               	movlw	0
+   420   007E48  6E0A               	movwf	(___lmul@product+1)^0,c
+   421   007E4A  0E00               	movlw	0
+   422   007E4C  6E0B               	movwf	(___lmul@product+2)^0,c
+   423   007E4E  0E00               	movlw	0
+   424   007E50  6E0C               	movwf	(___lmul@product+3)^0,c
+   425   007E52                     l781:
+   426   007E52  A001               	btfss	___lmul@multiplier^0,0,c
+   427   007E54  EF2E  F03F         	goto	u111
+   428   007E58  EF30  F03F         	goto	u110
+   429   007E5C                     u111:
+   430   007E5C  EF38  F03F         	goto	l785
+   431   007E60                     u110:
+   432   007E60  5005               	movf	___lmul@multiplicand^0,w,c
+   433   007E62  2609               	addwf	___lmul@product^0,f,c
+   434   007E64  5006               	movf	(___lmul@multiplicand+1)^0,w,c
+   435   007E66  220A               	addwfc	(___lmul@product+1)^0,f,c
+   436   007E68  5007               	movf	(___lmul@multiplicand+2)^0,w,c
+   437   007E6A  220B               	addwfc	(___lmul@product+2)^0,f,c
+   438   007E6C  5008               	movf	(___lmul@multiplicand+3)^0,w,c
+   439   007E6E  220C               	addwfc	(___lmul@product+3)^0,f,c
+   440   007E70                     l785:
+   441   007E70  90D8               	bcf	status,0,c
+   442   007E72  3605               	rlcf	___lmul@multiplicand^0,f,c
+   443   007E74  3606               	rlcf	(___lmul@multiplicand+1)^0,f,c
+   444   007E76  3607               	rlcf	(___lmul@multiplicand+2)^0,f,c
+   445   007E78  3608               	rlcf	(___lmul@multiplicand+3)^0,f,c
+   446   007E7A  90D8               	bcf	status,0,c
+   447   007E7C  3204               	rrcf	(___lmul@multiplier+3)^0,f,c
+   448   007E7E  3203               	rrcf	(___lmul@multiplier+2)^0,f,c
+   449   007E80  3202               	rrcf	(___lmul@multiplier+1)^0,f,c
+   450   007E82  3201               	rrcf	___lmul@multiplier^0,f,c
+   451   007E84  5001               	movf	___lmul@multiplier^0,w,c
+   452   007E86  1002               	iorwf	(___lmul@multiplier+1)^0,w,c
+   453   007E88  1003               	iorwf	(___lmul@multiplier+2)^0,w,c
+   454   007E8A  1004               	iorwf	(___lmul@multiplier+3)^0,w,c
+   455   007E8C  A4D8               	btfss	status,2,c
+   456   007E8E  EF4B  F03F         	goto	u121
+   457   007E92  EF4D  F03F         	goto	u120
+   458   007E96                     u121:
+   459   007E96  EF29  F03F         	goto	l781
+   460   007E9A                     u120:
+   461   007E9A  C009  F001         	movff	___lmul@product,?___lmul
+   462   007E9E  C00A  F002         	movff	___lmul@product+1,?___lmul+1
+   463   007EA2  C00B  F003         	movff	___lmul@product+2,?___lmul+2
+   464   007EA6  C00C  F004         	movff	___lmul@product+3,?___lmul+3
+   465   007EAA  0012               	return		;funcret
+   466   007EAC                     __end_of___lmul:
+   467                           	callstack 0
+   468                           
+   469 ;; *************** function ___lldiv *****************
+   470 ;; Defined at:
+   471 ;;		line 7 in file "F:\Program Files\Microchip\xc8\v2.40\pic\sources\c99\common\__lldiv.c"
+   472 ;; Parameters:    Size  Location     Type
+   473 ;;  dividend        4   12[COMRAM] unsigned long 
+   474 ;;  divisor         4   16[COMRAM] unsigned long 
+   475 ;; Auto vars:     Size  Location     Type
+   476 ;;  quotient        4   20[COMRAM] unsigned long 
+   477 ;;  counter         1   24[COMRAM] unsigned char 
+   478 ;; Return value:  Size  Location     Type
+   479 ;;                  4   12[COMRAM] unsigned long 
+   480 ;; Registers used:
+   481 ;;		wreg, status,2, status,0
+   482 ;; Tracked objects:
+   483 ;;		On entry : 0/0
+   484 ;;		On exit  : 0/0
+   485 ;;		Unchanged: 0/0
+   486 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   487 ;;      Params:         8       0       0       0       0       0       0       0       0
+   488 ;;      Locals:         5       0       0       0       0       0       0       0       0
+   489 ;;      Temps:          0       0       0       0       0       0       0       0       0
+   490 ;;      Totals:        13       0       0       0       0       0       0       0       0
+   491 ;;Total ram usage:       13 bytes
+   492 ;; Hardware stack levels used: 1
+   493 ;; This function calls:
+   494 ;;		Nothing
+   495 ;; This function is called by:
+   496 ;;		_servoWrite
+   497 ;; This function uses a non-reentrant model
+   498 ;;
+   499                           
+   500                           	psect	text3
+   501   007EAC                     __ptext3:
+   502                           	callstack 0
+   503   007EAC                     ___lldiv:
+   504                           	callstack 29
+   505   007EAC  0E00               	movlw	0
+   506   007EAE  6E15               	movwf	___lldiv@quotient^0,c
+   507   007EB0  0E00               	movlw	0
+   508   007EB2  6E16               	movwf	(___lldiv@quotient+1)^0,c
+   509   007EB4  0E00               	movlw	0
+   510   007EB6  6E17               	movwf	(___lldiv@quotient+2)^0,c
+   511   007EB8  0E00               	movlw	0
+   512   007EBA  6E18               	movwf	(___lldiv@quotient+3)^0,c
+   513   007EBC  5011               	movf	___lldiv@divisor^0,w,c
+   514   007EBE  1012               	iorwf	(___lldiv@divisor+1)^0,w,c
+   515   007EC0  1013               	iorwf	(___lldiv@divisor+2)^0,w,c
+   516   007EC2  1014               	iorwf	(___lldiv@divisor+3)^0,w,c
+   517   007EC4  B4D8               	btfsc	status,2,c
+   518   007EC6  EF67  F03F         	goto	u131
+   519   007ECA  EF69  F03F         	goto	u130
+   520   007ECE                     u131:
+   521   007ECE  EF9F  F03F         	goto	l59
+   522   007ED2                     u130:
+   523   007ED2  0E01               	movlw	1
+   524   007ED4  6E19               	movwf	___lldiv@counter^0,c
+   525   007ED6  EF73  F03F         	goto	l797
+   526   007EDA                     l795:
+   527   007EDA  90D8               	bcf	status,0,c
+   528   007EDC  3611               	rlcf	___lldiv@divisor^0,f,c
+   529   007EDE  3612               	rlcf	(___lldiv@divisor+1)^0,f,c
+   530   007EE0  3613               	rlcf	(___lldiv@divisor+2)^0,f,c
+   531   007EE2  3614               	rlcf	(___lldiv@divisor+3)^0,f,c
+   532   007EE4  2A19               	incf	___lldiv@counter^0,f,c
+   533   007EE6                     l797:
+   534   007EE6  AE14               	btfss	(___lldiv@divisor+3)^0,7,c
+   535   007EE8  EF78  F03F         	goto	u141
+   536   007EEC  EF7A  F03F         	goto	u140
+   537   007EF0                     u141:
+   538   007EF0  EF6D  F03F         	goto	l795
+   539   007EF4                     u140:
+   540   007EF4                     l799:
+   541   007EF4  90D8               	bcf	status,0,c
+   542   007EF6  3615               	rlcf	___lldiv@quotient^0,f,c
+   543   007EF8  3616               	rlcf	(___lldiv@quotient+1)^0,f,c
+   544   007EFA  3617               	rlcf	(___lldiv@quotient+2)^0,f,c
+   545   007EFC  3618               	rlcf	(___lldiv@quotient+3)^0,f,c
+   546   007EFE  5011               	movf	___lldiv@divisor^0,w,c
+   547   007F00  5C0D               	subwf	___lldiv@dividend^0,w,c
+   548   007F02  5012               	movf	(___lldiv@divisor+1)^0,w,c
+   549   007F04  580E               	subwfb	(___lldiv@dividend+1)^0,w,c
+   550   007F06  5013               	movf	(___lldiv@divisor+2)^0,w,c
+   551   007F08  580F               	subwfb	(___lldiv@dividend+2)^0,w,c
+   552   007F0A  5014               	movf	(___lldiv@divisor+3)^0,w,c
+   553   007F0C  5810               	subwfb	(___lldiv@dividend+3)^0,w,c
+   554   007F0E  A0D8               	btfss	status,0,c
+   555   007F10  EF8C  F03F         	goto	u151
+   556   007F14  EF8E  F03F         	goto	u150
+   557   007F18                     u151:
+   558   007F18  EF97  F03F         	goto	l807
+   559   007F1C                     u150:
+   560   007F1C  5011               	movf	___lldiv@divisor^0,w,c
+   561   007F1E  5E0D               	subwf	___lldiv@dividend^0,f,c
+   562   007F20  5012               	movf	(___lldiv@divisor+1)^0,w,c
+   563   007F22  5A0E               	subwfb	(___lldiv@dividend+1)^0,f,c
+   564   007F24  5013               	movf	(___lldiv@divisor+2)^0,w,c
+   565   007F26  5A0F               	subwfb	(___lldiv@dividend+2)^0,f,c
+   566   007F28  5014               	movf	(___lldiv@divisor+3)^0,w,c
+   567   007F2A  5A10               	subwfb	(___lldiv@dividend+3)^0,f,c
+   568   007F2C  8015               	bsf	___lldiv@quotient^0,0,c
+   569   007F2E                     l807:
+   570   007F2E  90D8               	bcf	status,0,c
+   571   007F30  3214               	rrcf	(___lldiv@divisor+3)^0,f,c
+   572   007F32  3213               	rrcf	(___lldiv@divisor+2)^0,f,c
+   573   007F34  3212               	rrcf	(___lldiv@divisor+1)^0,f,c
+   574   007F36  3211               	rrcf	___lldiv@divisor^0,f,c
+   575   007F38  2E19               	decfsz	___lldiv@counter^0,f,c
+   576   007F3A  EF7A  F03F         	goto	l799
+   577   007F3E                     l59:
+   578   007F3E  C015  F00D         	movff	___lldiv@quotient,?___lldiv
+   579   007F42  C016  F00E         	movff	___lldiv@quotient+1,?___lldiv+1
+   580   007F46  C017  F00F         	movff	___lldiv@quotient+2,?___lldiv+2
+   581   007F4A  C018  F010         	movff	___lldiv@quotient+3,?___lldiv+3
+   582   007F4E  0012               	return		;funcret
+   583   007F50                     __end_of___lldiv:
+   584                           	callstack 0
+   585                           
+   586 ;; *************** function _VDelay_us *****************
+   587 ;; Defined at:
+   588 ;;		line 8 in file "main.c"
+   589 ;; Parameters:    Size  Location     Type
+   590 ;;  time_us         4    0[COMRAM] unsigned long 
+   591 ;; Auto vars:     Size  Location     Type
+   592 ;;		None
+   593 ;; Return value:  Size  Location     Type
+   594 ;;                  1    wreg      void 
+   595 ;; Registers used:
+   596 ;;		wreg, status,2, status,0
+   597 ;; Tracked objects:
+   598 ;;		On entry : 0/0
+   599 ;;		On exit  : 0/0
+   600 ;;		Unchanged: 0/0
+   601 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   602 ;;      Params:         4       0       0       0       0       0       0       0       0
+   603 ;;      Locals:         0       0       0       0       0       0       0       0       0
+   604 ;;      Temps:          1       0       0       0       0       0       0       0       0
+   605 ;;      Totals:         5       0       0       0       0       0       0       0       0
+   606 ;;Total ram usage:        5 bytes
+   607 ;; Hardware stack levels used: 1
+   608 ;; This function calls:
+   609 ;;		Nothing
+   610 ;; This function is called by:
+   611 ;;		_servoWrite
+   612 ;; This function uses a non-reentrant model
+   613 ;;
+   614                           
+   615                           	psect	text4
+   616   007D8E                     __ptext4:
+   617                           	callstack 0
+   618   007D8E                     _VDelay_us:
+   619                           	callstack 29
+   620   007D8E                     
+   621                           ;main.c: 14:       time_us/=8;
+   622   007D8E  0E03               	movlw	3
+   623   007D90  6E05               	movwf	??_VDelay_us^0,c
+   624   007D92                     u95:
+   625   007D92  90D8               	bcf	status,0,c
+   626   007D94  3204               	rrcf	(VDelay_us@time_us+3)^0,f,c
+   627   007D96  3203               	rrcf	(VDelay_us@time_us+2)^0,f,c
+   628   007D98  3202               	rrcf	(VDelay_us@time_us+1)^0,f,c
+   629   007D9A  3201               	rrcf	VDelay_us@time_us^0,f,c
+   630   007D9C  2E05               	decfsz	??_VDelay_us^0,f,c
+   631   007D9E  EFC9  F03E         	goto	u95
+   632                           
+   633                           ;main.c: 15:       while(time_us--){
+   634   007DA2  EFD9  F03E         	goto	l777
+   635   007DA6                     l14:
+   636                           
+   637                           ;main.c: 16:          __nop();
+   638   007DA6  F000               	nop	
+   639                           
+   640                           ;main.c: 17:          __nop();
+   641   007DA8  F000               	nop	
+   642                           
+   643                           ;main.c: 18:          __nop();
+   644   007DAA  F000               	nop	
+   645                           
+   646                           ;main.c: 19:          __nop();
+   647   007DAC  F000               	nop	
+   648                           
+   649                           ;main.c: 20:          __nop();
+   650   007DAE  F000               	nop	
+   651                           
+   652                           ;main.c: 21:          __nop();
+   653   007DB0  F000               	nop	
+   654   007DB2                     l777:
+   655                           
+   656                           ;main.c: 15:       while(time_us--){
+   657   007DB2  0601               	decf	VDelay_us@time_us^0,f,c
+   658   007DB4  0E00               	movlw	0
+   659   007DB6  5A02               	subwfb	(VDelay_us@time_us+1)^0,f,c
+   660   007DB8  5A03               	subwfb	(VDelay_us@time_us+2)^0,f,c
+   661   007DBA  5A04               	subwfb	(VDelay_us@time_us+3)^0,f,c
+   662   007DBC  2801               	incf	VDelay_us@time_us^0,w,c
+   663   007DBE  E10A               	bnz	u101
+   664   007DC0  2802               	incf	(VDelay_us@time_us+1)^0,w,c
+   665   007DC2  E108               	bnz	u101
+   666   007DC4  2803               	incf	(VDelay_us@time_us+2)^0,w,c
+   667   007DC6  E106               	bnz	u101
+   668   007DC8  2804               	incf	(VDelay_us@time_us+3)^0,w,c
+   669   007DCA  A4D8               	btfss	status,2,c
+   670   007DCC  EFEA  F03E         	goto	u101
+   671   007DD0  EFEC  F03E         	goto	u100
+   672   007DD4                     u101:
+   673   007DD4  EFD3  F03E         	goto	l14
+   674   007DD8                     u100:
+   675   007DD8  0012               	return		;funcret
+   676   007DDA                     __end_of_VDelay_us:
+   677                           	callstack 0
+   678   000000                     
+   679                           	psect	rparam
+   680   000000                     
+   681                           	psect	idloc
+   682                           
+   683                           ;Config register IDLOC0 @ 0x200000
+   684                           ;	unspecified, using default values
+   685   200000                     	org	2097152
+   686   200000  FF                 	db	255
+   687                           
+   688                           ;Config register IDLOC1 @ 0x200001
+   689                           ;	unspecified, using default values
+   690   200001                     	org	2097153
+   691   200001  FF                 	db	255
+   692                           
+   693                           ;Config register IDLOC2 @ 0x200002
+   694                           ;	unspecified, using default values
+   695   200002                     	org	2097154
+   696   200002  FF                 	db	255
+   697                           
+   698                           ;Config register IDLOC3 @ 0x200003
+   699                           ;	unspecified, using default values
+   700   200003                     	org	2097155
+   701   200003  FF                 	db	255
+   702                           
+   703                           ;Config register IDLOC4 @ 0x200004
+   704                           ;	unspecified, using default values
+   705   200004                     	org	2097156
+   706   200004  FF                 	db	255
+   707                           
+   708                           ;Config register IDLOC5 @ 0x200005
+   709                           ;	unspecified, using default values
+   710   200005                     	org	2097157
+   711   200005  FF                 	db	255
+   712                           
+   713                           ;Config register IDLOC6 @ 0x200006
+   714                           ;	unspecified, using default values
+   715   200006                     	org	2097158
+   716   200006  FF                 	db	255
+   717                           
+   718                           ;Config register IDLOC7 @ 0x200007
+   719                           ;	unspecified, using default values
+   720   200007                     	org	2097159
+   721   200007  FF                 	db	255
+   722                           
+   723                           	psect	config
+   724                           
+   725                           ;Config register CONFIG1L @ 0x300000
+   726                           ;	PLL Prescaler Selection bits
+   727                           ;	PLLDIV = 1, No prescale (4 MHz oscillator input drives PLL directly)
+   728                           ;	System Clock Postscaler Selection bits
+   729                           ;	CPUDIV = OSC1_PLL2, [Primary Oscillator Src: /1][96 MHz PLL Src: /2]
+   730                           ;	USB Clock Selection bit (used in Full-Speed USB mode only; UCFG:FSEN = 1)
+   731                           ;	USBDIV = 1, USB clock source comes directly from the primary oscillator block with no 
+      +                          postscale
+   732   300000                     	org	3145728
+   733   300000  00                 	db	0
+   734                           
+   735                           ;Config register CONFIG1H @ 0x300001
+   736                           ;	Oscillator Selection bits
+   737                           ;	FOSC = INTOSC_HS, Internal oscillator, HS oscillator used by USB (INTHS)
+   738                           ;	Fail-Safe Clock Monitor Enable bit
+   739                           ;	FCMEN = OFF, Fail-Safe Clock Monitor disabled
+   740                           ;	Internal/External Oscillator Switchover bit
+   741                           ;	IESO = OFF, Oscillator Switchover mode disabled
+   742   300001                     	org	3145729
+   743   300001  0B                 	db	11
+   744                           
+   745                           ;Config register CONFIG2L @ 0x300002
+   746                           ;	Power-up Timer Enable bit
+   747                           ;	PWRT = ON, PWRT enabled
+   748                           ;	Brown-out Reset Enable bits
+   749                           ;	BOR = ON, Brown-out Reset enabled in hardware only (SBOREN is disabled)
+   750                           ;	Brown-out Reset Voltage bits
+   751                           ;	BORV = 3, Minimum setting 2.05V
+   752                           ;	USB Voltage Regulator Enable bit
+   753                           ;	VREGEN = OFF, USB voltage regulator disabled
+   754   300002                     	org	3145730
+   755   300002  1E                 	db	30
+   756                           
+   757                           ;Config register CONFIG2H @ 0x300003
+   758                           ;	Watchdog Timer Enable bit
+   759                           ;	WDT = OFF, WDT disabled (control is placed on the SWDTEN bit)
+   760                           ;	Watchdog Timer Postscale Select bits
+   761                           ;	WDTPS = 32768, 1:32768
+   762   300003                     	org	3145731
+   763   300003  1E                 	db	30
+   764                           
+   765                           ; Padding undefined space
+   766   300004                     	org	3145732
+   767   300004  FF                 	db	255
+   768                           
+   769                           ;Config register CONFIG3H @ 0x300005
+   770                           ;	CCP2 MUX bit
+   771                           ;	CCP2MX = ON, CCP2 input/output is multiplexed with RC1
+   772                           ;	PORTB A/D Enable bit
+   773                           ;	PBADEN = ON, PORTB<4:0> pins are configured as analog input channels on Reset
+   774                           ;	Low-Power Timer 1 Oscillator Enable bit
+   775                           ;	LPT1OSC = OFF, Timer1 configured for higher power operation
+   776                           ;	MCLR Pin Enable bit
+   777                           ;	MCLRE = ON, MCLR pin enabled; RE3 input pin disabled
+   778   300005                     	org	3145733
+   779   300005  83                 	db	131
+   780                           
+   781                           ;Config register CONFIG4L @ 0x300006
+   782                           ;	Stack Full/Underflow Reset Enable bit
+   783                           ;	STVREN = ON, Stack full/underflow will cause Reset
+   784                           ;	Single-Supply ICSP Enable bit
+   785                           ;	LVP = OFF, Single-Supply ICSP disabled
+   786                           ;	Extended Instruction Set Enable bit
+   787                           ;	XINST = OFF, Instruction set extension and Indexed Addressing mode disabled (Legacy mo
+      +                          de)
+   788                           ;	Background Debugger Enable bit
+   789                           ;	DEBUG = 0x1, unprogrammed default
+   790   300006                     	org	3145734
+   791   300006  81                 	db	129
+   792                           
+   793                           ; Padding undefined space
+   794   300007                     	org	3145735
+   795   300007  FF                 	db	255
+   796                           
+   797                           ;Config register CONFIG5L @ 0x300008
+   798                           ;	Code Protection bit
+   799                           ;	CP0 = OFF, Block 0 (000800-001FFFh) is not code-protected
+   800                           ;	Code Protection bit
+   801                           ;	CP1 = OFF, Block 1 (002000-003FFFh) is not code-protected
+   802                           ;	Code Protection bit
+   803                           ;	CP2 = OFF, Block 2 (004000-005FFFh) is not code-protected
+   804                           ;	Code Protection bit
+   805                           ;	CP3 = OFF, Block 3 (006000-007FFFh) is not code-protected
+   806   300008                     	org	3145736
+   807   300008  0F                 	db	15
+   808                           
+   809                           ;Config register CONFIG5H @ 0x300009
+   810                           ;	Boot Block Code Protection bit
+   811                           ;	CPB = OFF, Boot block (000000-0007FFh) is not code-protected
+   812                           ;	Data EEPROM Code Protection bit
+   813                           ;	CPD = OFF, Data EEPROM is not code-protected
+   814   300009                     	org	3145737
+   815   300009  C0                 	db	192
+   816                           
+   817                           ;Config register CONFIG6L @ 0x30000A
+   818                           ;	Write Protection bit
+   819                           ;	WRT0 = OFF, Block 0 (000800-001FFFh) is not write-protected
+   820                           ;	Write Protection bit
+   821                           ;	WRT1 = OFF, Block 1 (002000-003FFFh) is not write-protected
+   822                           ;	Write Protection bit
+   823                           ;	WRT2 = OFF, Block 2 (004000-005FFFh) is not write-protected
+   824                           ;	Write Protection bit
+   825                           ;	WRT3 = OFF, Block 3 (006000-007FFFh) is not write-protected
+   826   30000A                     	org	3145738
+   827   30000A  0F                 	db	15
+   828                           
+   829                           ;Config register CONFIG6H @ 0x30000B
+   830                           ;	Configuration Register Write Protection bit
+   831                           ;	WRTC = OFF, Configuration registers (300000-3000FFh) are not write-protected
+   832                           ;	Boot Block Write Protection bit
+   833                           ;	WRTB = OFF, Boot block (000000-0007FFh) is not write-protected
+   834                           ;	Data EEPROM Write Protection bit
+   835                           ;	WRTD = OFF, Data EEPROM is not write-protected
+   836   30000B                     	org	3145739
+   837   30000B  E0                 	db	224
+   838                           
+   839                           ;Config register CONFIG7L @ 0x30000C
+   840                           ;	Table Read Protection bit
+   841                           ;	EBTR0 = OFF, Block 0 (000800-001FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+   842                           ;	Table Read Protection bit
+   843                           ;	EBTR1 = OFF, Block 1 (002000-003FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+   844                           ;	Table Read Protection bit
+   845                           ;	EBTR2 = OFF, Block 2 (004000-005FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+   846                           ;	Table Read Protection bit
+   847                           ;	EBTR3 = OFF, Block 3 (006000-007FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+   848   30000C                     	org	3145740
+   849   30000C  0F                 	db	15
+   850                           
+   851                           ;Config register CONFIG7H @ 0x30000D
+   852                           ;	Boot Block Table Read Protection bit
+   853                           ;	EBTRB = OFF, Boot block (000000-0007FFh) is not protected from table reads executed in
+      +                           other blocks
+   854   30000D                     	org	3145741
+   855   30000D  40                 	db	64
+   856                           tosu	equ	0xFFF
+   857                           tosh	equ	0xFFE
+   858                           tosl	equ	0xFFD
+   859                           stkptr	equ	0xFFC
+   860                           pclatu	equ	0xFFB
+   861                           pclath	equ	0xFFA
+   862                           pcl	equ	0xFF9
+   863                           tblptru	equ	0xFF8
+   864                           tblptrh	equ	0xFF7
+   865                           tblptrl	equ	0xFF6
+   866                           tablat	equ	0xFF5
+   867                           prodh	equ	0xFF4
+   868                           prodl	equ	0xFF3
+   869                           indf0	equ	0xFEF
+   870                           postinc0	equ	0xFEE
+   871                           postdec0	equ	0xFED
+   872                           preinc0	equ	0xFEC
+   873                           plusw0	equ	0xFEB
+   874                           fsr0h	equ	0xFEA
+   875                           fsr0l	equ	0xFE9
+   876                           wreg	equ	0xFE8
+   877                           indf1	equ	0xFE7
+   878                           postinc1	equ	0xFE6
+   879                           postdec1	equ	0xFE5
+   880                           preinc1	equ	0xFE4
+   881                           plusw1	equ	0xFE3
+   882                           fsr1h	equ	0xFE2
+   883                           fsr1l	equ	0xFE1
+   884                           bsr	equ	0xFE0
+   885                           indf2	equ	0xFDF
+   886                           postinc2	equ	0xFDE
+   887                           postdec2	equ	0xFDD
+   888                           preinc2	equ	0xFDC
+   889                           plusw2	equ	0xFDB
+   890                           fsr2h	equ	0xFDA
+   891                           fsr2l	equ	0xFD9
+   892                           status	equ	0xFD8
+
+Data Sizes:
+    Strings     0
+    Constant    0
+    Data        0
+    BSS         0
+    Persistent  0
+    Stack       0
+
+Auto Spaces:
+    Space          Size  Autos    Used
+    COMRAM           95     35      35
+    BANK0           160      0       0
+    BANK1           256      0       0
+    BANK2           256      0       0
+    BANK3           256      0       0
+    BANK4           256      0       0
+    BANK5           256      0       0
+    BANK6           256      0       0
+    BANK7           256      0       0
+
+Pointer List with Targets:
+
+    None.
+
+Critical Paths under _main in COMRAM
+
+    _main->_servoWrite
+    _servoWrite->___lldiv
+    ___lldiv->___lmul
+
+Critical Paths under _main in BANK0
+
+    None.
+
+Critical Paths under _main in BANK1
+
+    None.
+
+Critical Paths under _main in BANK2
+
+    None.
+
+Critical Paths under _main in BANK3
+
+    None.
+
+Critical Paths under _main in BANK4
+
+    None.
+
+Critical Paths under _main in BANK5
+
+    None.
+
+Critical Paths under _main in BANK6
+
+    None.
+
+Critical Paths under _main in BANK7
+
+    None.
+
+Call Graph Tables:
+
+ ---------------------------------------------------------------------------------
+ (Depth) Function   	        Calls       Base Space   Used Autos Params    Refs
+ ---------------------------------------------------------------------------------
+ (0) _main                                                 2     2      0    1040
+                                             33 COMRAM     2     2      0
+                         _servoWrite
+ ---------------------------------------------------------------------------------
+ (1) _servoWrite                                          10    10      0    1040
+                                             25 COMRAM     8     8      0
+                          _VDelay_us
+                            ___lldiv
+                             ___lmul
+ ---------------------------------------------------------------------------------
+ (2) ___lmul                                              12     4      8     370
+                                              0 COMRAM    12     4      8
+ ---------------------------------------------------------------------------------
+ (2) ___lldiv                                             13     5      8     314
+                                             12 COMRAM    13     5      8
+                             ___lmul (ARG)
+ ---------------------------------------------------------------------------------
+ (2) _VDelay_us                                            5     1      4     175
+                                              0 COMRAM     5     1      4
+ ---------------------------------------------------------------------------------
+ Estimated maximum stack depth 2
+ ---------------------------------------------------------------------------------
+
+ Call Graph Graphs:
+
+ _main (ROOT)
+   _servoWrite
+     _VDelay_us
+     ___lldiv
+       ___lmul (ARG)
+     ___lmul
+
+ Address spaces:
+Name               Size   Autos  Total    Cost      Usage
+BITCOMRAM           5F      0       0       0        0.0%
+EEDATA             100      0       0       0        0.0%
+NULL                 0      0       0       0        0.0%
+CODE                 0      0       0       0        0.0%
+COMRAM              5F     23      23       1       36.8%
+STACK                0      0       0       2        0.0%
+DATA                 0      0       0       3        0.0%
+BITBANK0            A0      0       0       4        0.0%
+BANK0               A0      0       0       5        0.0%
+BITBANK1           100      0       0       6        0.0%
+BANK1              100      0       0       7        0.0%
+BITBANK2           100      0       0       8        0.0%
+BANK2              100      0       0       9        0.0%
+BITBANK3           100      0       0      10        0.0%
+BANK3              100      0       0      11        0.0%
+BITBANK4           100      0       0      12        0.0%
+BANK4              100      0       0      13        0.0%
+BITBANK5           100      0       0      14        0.0%
+BANK5              100      0       0      15        0.0%
+BITBANK6           100      0       0      16        0.0%
+BANK6              100      0       0      17        0.0%
+BITBANK7           100      0       0      18        0.0%
+BANK7              100      0       0      19        0.0%
+BITBIGSFRhh         2C      0       0      20        0.0%
+BITBIGSFRhlh        3E      0       0      21        0.0%
+BITBIGSFRhll         8      0       0      22        0.0%
+BITBIGSFRl          2B      0       0      23        0.0%
+ABS                  0      0       0      24        0.0%
+BIGRAM             7FF      0       0      25        0.0%
+BIGSFR               0      0       0     200        0.0%
+BITSFR               0      0       0     200        0.0%
+SFR                  0      0       0     200        0.0%
+
+
+Microchip Technology PIC18 Macro Assembler V2.40 build 20220703182018 
+Symbol Table                                                                                   Wed Jul 26 01:03:50 2023
+
+                     l21 7FFE                       l14 7DA6                       l16 7DD8  
+                     l43 7E9A                       l19 7FB8                       l44 7EAA  
+                     l66 7F4E                       l59 7F3E                       u95 7D92  
+                    l801 7EFE                      l803 7F1C                      l811 7F52  
+                    l805 7F2C                      l821 7FBA                      l813 7F5A  
+                    l807 7F2E                      l823 7FCE                      l815 7FB4  
+                    l831 7DDE                      l809 7F38                      l825 7FEC  
+                    l841 7E1C                      l833 7DE0                      l827 7FEE  
+                    l843 7E22                      l835 7DE6                      l781 7E52  
+                    l837 7DFE                      l829 7DDA                      l775 7D8E  
+                    l791 7EBC                      l783 7E60                      l839 7E04  
+                    l777 7DB2                      l793 7ED2                      l785 7E70  
+                    l795 7EDA                      l787 7E7A                      l779 7E42  
+                    l797 7EE6                      l789 7EAC                      l799 7EF4  
+                    u100 7DD8                      u101 7DD4                      u110 7E60  
+                    u111 7E5C                      u120 7E9A                      u121 7E96  
+                    u130 7ED2                      u131 7ECE                      u140 7EF4  
+                    u141 7EF0                      u150 7F1C                      u151 7F18  
+                    u160 7FFE                      u161 7FFA                      u177 7DF0  
+                    u187 7E0E                      u197 7E2C                      wreg 000FE8  
+                   _main 7DDA                     start 0000             ___param_bank 000000  
+                  ?_main 0001          __end_of___lldiv 7F50      ___lmul@multiplicand 0005  
+       VDelay_us@time_us 0001                    status 000FD8          __initialization 7D88  
+           __end_of_main 7E42                   ??_main 0022            __activetblptr 000000  
+        servoWrite@valor 001D                   _OSCCON 000FD3                   ___lmul 7E42  
+              ??___lldiv 0015                   isa$std 000001               __accesstop 0060  
+__end_of__initialization 7D88        __end_of_VDelay_us 7DDA            ___rparam_used 000001  
+         __pcstackCOMRAM 0001         servoWrite@grados 001C         servoWrite@maximo 001A  
+                ?___lmul 0001           ___lmul@product 0009                  __Hparam 0000  
+                __Lparam 0000                  ___lldiv 7EAC                  __pcinit 7D88  
+                __ramtop 0800                  __ptext0 7DDA                  __ptext1 7F50  
+                __ptext2 7E42                  __ptext3 7EAC                  __ptext4 7D8E  
+   end_of_initialization 7D88          ___lldiv@divisor 0011          ___lldiv@counter 0019  
+             _servoWrite 7F50                _TRISCbits 000F94              servoWrite@i 0021  
+              _VDelay_us 7D8E           __end_of___lmul 7EAC      start_initialization 7D88  
+             ?_VDelay_us 0001                 ??___lmul 0009              ?_servoWrite 0001  
+               ?___lldiv 000D                 _LATCbits 000F8B              ??_VDelay_us 0005  
+      ___lmul@multiplier 0001                 __Hrparam 0000                 __Lrparam 0000  
+               isa$xinst 000000             ??_servoWrite 001A         ___lldiv@dividend 000D  
+     __end_of_servoWrite 8000         ___lldiv@quotient 0015  

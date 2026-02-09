@@ -1,0 +1,196 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F2550 ]
+[d frameptr 4065 ]
+"4 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"86 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"10 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"32 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\YOUTUBE\GLCD128X64_ST7920_4_BIT_INTERFACE.X\GLCD128x64_ST7920.c
+[v _GLCD_Send_Byte GLCD_Send_Byte `(v  1 e 1 0 ]
+"55
+[v _GLCD_WriteCommand GLCD_WriteCommand `(v  1 e 1 0 ]
+"61
+[v _GLCD_WriteData GLCD_WriteData `(v  1 e 1 0 ]
+"67
+[v _GLCD_Init GLCD_Init `(v  1 e 1 0 ]
+"100
+[v _GLCD_ClearText GLCD_ClearText `(v  1 e 1 0 ]
+"107
+[v _GLCD_WriteText GLCD_WriteText `(v  1 e 1 0 ]
+"133
+[v _GLCD_EnableGraphics GLCD_EnableGraphics `(v  1 e 1 0 ]
+"143
+[v _GLCD_DisableGraphics GLCD_DisableGraphics `(v  1 e 1 0 ]
+"154
+[v _GLCD_FillScreenGraphics GLCD_FillScreenGraphics `(v  1 e 1 0 ]
+"185
+[v _GLCD_FillScreenGraphics_Invert GLCD_FillScreenGraphics_Invert `(v  1 e 1 0 ]
+"216
+[v _GLCD_ClearGraphics GLCD_ClearGraphics `(v  1 e 1 0 ]
+"15 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\YOUTUBE\GLCD128X64_ST7920_4_BIT_INTERFACE.X\main.c
+[v _main main `(v  1 e 1 0 ]
+"71 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\YOUTUBE\GLCD128X64_ST7920_4_BIT_INTERFACE.X/IMAGENES.h
+[v _microchip microchip `C[1024]uc  1 e 1024 0 ]
+"138
+[v _mplab mplab `C[1024]uc  1 e 1024 0 ]
+"205
+[v _tool tool `C[1024]uc  1 e 1024 0 ]
+"272
+[v _car car `C[1024]uc  1 e 1024 0 ]
+"340
+[v _fry fry `C[1024]uc  1 e 1024 0 ]
+[s S24 . 1 `uc 1 LATB0 1 0 :1:0 
+`uc 1 LATB1 1 0 :1:1 
+`uc 1 LATB2 1 0 :1:2 
+`uc 1 LATB3 1 0 :1:3 
+`uc 1 LATB4 1 0 :1:4 
+`uc 1 LATB5 1 0 :1:5 
+`uc 1 LATB6 1 0 :1:6 
+`uc 1 LATB7 1 0 :1:7 
+]
+"2674 C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f2550.h
+[s S33 . 1 `uc 1 LB0 1 0 :1:0 
+`uc 1 LB1 1 0 :1:1 
+`uc 1 LB2 1 0 :1:2 
+`uc 1 LB3 1 0 :1:3 
+`uc 1 LB4 1 0 :1:4 
+`uc 1 LB5 1 0 :1:5 
+`uc 1 LB6 1 0 :1:6 
+`uc 1 LB7 1 0 :1:7 
+]
+[u S42 . 1 `S24 1 . 1 0 `S33 1 . 1 0 ]
+[v _LATBbits LATBbits `VES42  1 e 1 @3978 ]
+[s S70 . 1 `uc 1 TRISB0 1 0 :1:0 
+`uc 1 TRISB1 1 0 :1:1 
+`uc 1 TRISB2 1 0 :1:2 
+`uc 1 TRISB3 1 0 :1:3 
+`uc 1 TRISB4 1 0 :1:4 
+`uc 1 TRISB5 1 0 :1:5 
+`uc 1 TRISB6 1 0 :1:6 
+`uc 1 TRISB7 1 0 :1:7 
+]
+"3067
+[s S79 . 1 `uc 1 RB0 1 0 :1:0 
+`uc 1 RB1 1 0 :1:1 
+`uc 1 RB2 1 0 :1:2 
+`uc 1 RB3 1 0 :1:3 
+`uc 1 RB4 1 0 :1:4 
+`uc 1 RB5 1 0 :1:5 
+`uc 1 RB6 1 0 :1:6 
+`uc 1 RB7 1 0 :1:7 
+]
+[u S88 . 1 `S70 1 . 1 0 `S79 1 . 1 0 ]
+[v _TRISBbits TRISBbits `VES88  1 e 1 @3987 ]
+"5400
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @4033 ]
+"6805
+[v _OSCCON OSCCON `VEuc  1 e 1 @4051 ]
+"15 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\YOUTUBE\GLCD128X64_ST7920_4_BIT_INTERFACE.X\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"53
+} 0
+"107 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\YOUTUBE\GLCD128X64_ST7920_4_BIT_INTERFACE.X\GLCD128x64_ST7920.c
+[v _GLCD_WriteText GLCD_WriteText `(v  1 e 1 0 ]
+{
+[v GLCD_WriteText@row row `uc  1 a 1 wreg ]
+[v GLCD_WriteText@row row `uc  1 a 1 wreg ]
+[v GLCD_WriteText@col col `uc  1 p 1 4 ]
+[v GLCD_WriteText@string string `*.25uc  1 p 2 5 ]
+[v GLCD_WriteText@row row `uc  1 a 1 9 ]
+"122
+} 0
+"67
+[v _GLCD_Init GLCD_Init `(v  1 e 1 0 ]
+{
+"97
+} 0
+"185
+[v _GLCD_FillScreenGraphics_Invert GLCD_FillScreenGraphics_Invert `(v  1 e 1 0 ]
+{
+"188
+[v GLCD_FillScreenGraphics_Invert@x x `uc  1 a 1 10 ]
+[v GLCD_FillScreenGraphics_Invert@y y `uc  1 a 1 9 ]
+"185
+[v GLCD_FillScreenGraphics_Invert@graphic graphic `*.25Cuc  1 p 2 5 ]
+"213
+} 0
+"154
+[v _GLCD_FillScreenGraphics GLCD_FillScreenGraphics `(v  1 e 1 0 ]
+{
+"157
+[v GLCD_FillScreenGraphics@x x `uc  1 a 1 10 ]
+[v GLCD_FillScreenGraphics@y y `uc  1 a 1 9 ]
+"154
+[v GLCD_FillScreenGraphics@graphic graphic `*.25Cuc  1 p 2 5 ]
+"182
+} 0
+"100
+[v _GLCD_ClearText GLCD_ClearText `(v  1 e 1 0 ]
+{
+"103
+} 0
+"216
+[v _GLCD_ClearGraphics GLCD_ClearGraphics `(v  1 e 1 0 ]
+{
+"221
+[v GLCD_ClearGraphics@y y `uc  1 a 1 6 ]
+[v GLCD_ClearGraphics@x x `uc  1 a 1 5 ]
+"241
+} 0
+"61
+[v _GLCD_WriteData GLCD_WriteData `(v  1 e 1 0 ]
+{
+[v GLCD_WriteData@data data `uc  1 a 1 wreg ]
+[v GLCD_WriteData@data data `uc  1 a 1 wreg ]
+[v GLCD_WriteData@data data `uc  1 a 1 3 ]
+"64
+} 0
+"133
+[v _GLCD_EnableGraphics GLCD_EnableGraphics `(v  1 e 1 0 ]
+{
+"140
+} 0
+"143
+[v _GLCD_DisableGraphics GLCD_DisableGraphics `(v  1 e 1 0 ]
+{
+"150
+} 0
+"55
+[v _GLCD_WriteCommand GLCD_WriteCommand `(v  1 e 1 0 ]
+{
+[v GLCD_WriteCommand@command command `uc  1 a 1 wreg ]
+[v GLCD_WriteCommand@command command `uc  1 a 1 wreg ]
+[v GLCD_WriteCommand@command command `uc  1 a 1 3 ]
+"58
+} 0
+"32
+[v _GLCD_Send_Byte GLCD_Send_Byte `(v  1 e 1 0 ]
+{
+[v GLCD_Send_Byte@byte byte `uc  1 a 1 wreg ]
+[v GLCD_Send_Byte@byte byte `uc  1 a 1 wreg ]
+[v GLCD_Send_Byte@byte byte `uc  1 a 1 2 ]
+"52
+} 0

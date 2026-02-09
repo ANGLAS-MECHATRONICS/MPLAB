@@ -1,0 +1,3 @@
+build/default/production/DISPLAY_7_SEG.o:  \
+	E:/GIOVANNY\ TODO/SKETCHS/MPLAB\ X\ IDE/ASEMBLER/DISPLAY_7_SEG.X/DISPLAY_7_SEG.asm  \
+

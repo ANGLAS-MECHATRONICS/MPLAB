@@ -1,0 +1,754 @@
+Microchip MPLAB XC8 Compiler V2.32
+
+Linker command line:
+
+-W-3 --edf=C:\Program Files\Microchip\xc8\v2.32\pic\dat\en_msgs.txt -cn \
+  -h+dist/default/production\3_TM1637_PASAR_4550.X.production.sym \
+  --cmf=dist/default/production\3_TM1637_PASAR_4550.X.production.cmf -z \
+  -Q18F2550 -oC:\Users\PC\AppData\Local\Temp\xcAsa58.4 \
+  --defsym=__MPLAB_BUILD=1 \
+  -Mdist/default/production/3_TM1637_PASAR_4550.X.production.map -E1 \
+  -ver=XC8 Compiler --acfsm=1493 -ASTACK=03C8h-07FFh -pstack=STACK \
+  -ACODE=00h-07FFFh -ACONST=00h-07FFFh -ASMALLCONST=0800h-08FFhx120 \
+  -AMEDIUMCONST=0800h-07FFFh -ACOMRAM=01h-05Fh -AABS1=00h-07FFh \
+  -ABIGRAM=01h-07FFh -ARAM=060h-0FFh,0100h-01FFhx7 -ABANK0=060h-0FFh \
+  -ABANK1=0100h-01FFh -ABANK2=0200h-02FFh -ABANK3=0300h-03FFh \
+  -ABANK4=0400h-04FFh -ABANK5=0500h-05FFh -ABANK6=0600h-06FFh \
+  -ABANK7=0700h-07FFh -ASFR=0F60h-0FFFh -ACONFIG=0300000h-030000Dh \
+  -AIDLOC=0200000h-0200007h -AEEDATA=0F00000h-0F000FFh -peeprom_data=EEDATA \
+  -preset_vec=00h,intcode,intcodelo,powerup,init -pramtop=0800h \
+  -psmallconst=SMALLCONST -pmediumconst=MEDIUMCONST -pconst=CONST \
+  -AFARRAM=00h-00h \
+  -prdata=COMRAM,nvrram=COMRAM,nvbit=COMRAM,rbss=COMRAM,rbit=COMRAM \
+  -pfarbss=FARRAM,fardata=FARRAM,nvFARRAM=FARRAM \
+  -pintsave_regs=BIGRAM,bigbss=BIGRAM,bigdata=BIGRAM -pbss=RAM \
+  -pidata=CODE,irdata=CODE,ibigdata=CODE,ifardata=CODE -prparam=COMRAM \
+  C:\Users\PC\AppData\Local\Temp\xcAsa58.o \
+  dist/default/production\3_TM1637_PASAR_4550.X.production.o 
+
+Object code version is 3.11
+
+Machine type is 18F2550
+
+
+
+                Name                               Link     Load   Length Selector   Space Scale
+C:\Users\PC\AppData\Local\Temp\xcAsa58.o
+                idloc                            200000   200000        8        0       5
+                config                           300000   300000        E        0       4
+                init                                  0        0        4        0       0
+dist/default/production\3_TM1637_PASAR_4550.X.production.o
+                idloc                            200000   200000        8        0       5
+                config                           300000   300000        E        0       4
+                text32                             7418     7418       26     3A0C       0
+                text31                             72FE     72FE       10     397F       0
+                text30                             73B2     73B2       22     39D9       0
+                text29                             7506     7506       4E     3A83       0
+                text28                             7B0A     7B0A       D4     3D85       0
+                text27                             75F0     75F0       60     3AF8       0
+                text26                             7A46     7A46       C4     3D23       0
+                text25                             7996     7996       B0     3CCB       0
+                text24                             74C4     74C4       42     3A62       0
+                text23                             743E     743E       26     3A1F       0
+                text22                             730E     730E       10     3987       0
+                text21                             73D4     73D4       22     39EA       0
+                text20                             7554     7554       4E     3AAA       0
+                text19                             7BDE     7BDE       D4     3DEF       0
+                text18                             7650     7650       60     3B28       0
+                text17                             7774     7774       74     3BBA       0
+                text16                             7710     7710       64     3B88       0
+                text15                             785E     785E       9C     3C2F       0
+                text14                             7464     7464       26     3A32       0
+                text13                             731E     731E       10     398F       0
+                text12                             73F6     73F6       22     39FB       0
+                text11                             75A2     75A2       4E     3AD1       0
+                text10                             7CB2     7CB2       D4     3E59       0
+                text9                              76B0     76B0       60     3B58       0
+                text8                              78FA     78FA       9C     3C7D       0
+                text7                              732E     732E       14     3997       0
+                text6                              7342     7342       14     39A1       0
+                text5                              7356     7356       14     39AB       0
+                text4                              736A     736A       18     39B5       0
+                text3                              7382     7382       18     39C1       0
+                text2                              739A     739A       18     39CD       0
+                text1                              77E8     77E8       76     3BF4       0
+                text0                              7D86     7D86      27A     3EC3       0
+                cstackCOMRAM                          1        1       14        1       1
+                bssBANK3                            300      300       C8      300       1
+                bssBANK2                            200      200       C8      200       1
+                bssBANK1                            100      100       C8      100       1
+                bssCOMRAM                            15       15        A        1       1
+                cinit                              748A     748A       3A     3A45       0
+
+TOTAL           Name                               Link     Load   Length     Space
+        CLASS   STACK          
+
+        CLASS   CODE           
+                init                                  0        0        4         0
+                text32                             7418     7418       26         0
+                text31                             72FE     72FE       10         0
+                text30                             73B2     73B2       22         0
+                text29                             7506     7506       4E         0
+                text28                             7B0A     7B0A       D4         0
+                text27                             75F0     75F0       60         0
+                text26                             7A46     7A46       C4         0
+                text25                             7996     7996       B0         0
+                text24                             74C4     74C4       42         0
+                text23                             743E     743E       26         0
+                text22                             730E     730E       10         0
+                text21                             73D4     73D4       22         0
+                text20                             7554     7554       4E         0
+                text19                             7BDE     7BDE       D4         0
+                text18                             7650     7650       60         0
+                text17                             7774     7774       74         0
+                text16                             7710     7710       64         0
+                text15                             785E     785E       9C         0
+                text14                             7464     7464       26         0
+                text13                             731E     731E       10         0
+                text12                             73F6     73F6       22         0
+                text11                             75A2     75A2       4E         0
+                text10                             7CB2     7CB2       D4         0
+                text9                              76B0     76B0       60         0
+                text8                              78FA     78FA       9C         0
+                text7                              732E     732E       14         0
+                text6                              7342     7342       14         0
+                text5                              7356     7356       14         0
+                text4                              736A     736A       18         0
+                text3                              7382     7382       18         0
+                text2                              739A     739A       18         0
+                text1                              77E8     77E8       76         0
+                text0                              7D86     7D86      27A         0
+                cinit                              748A     748A       3A         0
+
+        CLASS   CONST          
+
+        CLASS   SMALLCONST     
+
+        CLASS   MEDIUMCONST    
+
+        CLASS   COMRAM         
+                cstackCOMRAM                          1        1       14         1
+                bssCOMRAM                            15       15        A         1
+
+        CLASS   ABS1           
+
+        CLASS   BIGRAM         
+
+        CLASS   RAM            
+
+        CLASS   BANK0          
+
+        CLASS   BANK1          
+                bssBANK1                            100      100       C8         1
+
+        CLASS   BANK2          
+                bssBANK2                            200      200       C8         1
+
+        CLASS   BANK3          
+                bssBANK3                            300      300       C8         1
+
+        CLASS   BANK4          
+
+        CLASS   BANK5          
+
+        CLASS   BANK6          
+
+        CLASS   BANK7          
+
+        CLASS   SFR            
+
+        CLASS   CONFIG         
+                config                           300000   300000        E         4
+
+        CLASS   IDLOC          
+                idloc                            200000   200000        8         5
+
+        CLASS   EEDATA         
+
+        CLASS   FARRAM         
+
+
+
+SEGMENTS        Name                           Load    Length   Top    Selector   Space  Class
+
+                reset_vec                      000000  000004  000004         0       0  CODE    
+                cstackCOMRAM                   000001  00001E  00001F         1       1  COMRAM  
+                bssBANK1                       000100  0000C8  0001C8       100       1  BANK1   
+                bssBANK2                       000200  0000C8  0002C8       200       1  BANK2   
+                bssBANK3                       000300  0000C8  0003C8       300       1  BANK3   
+                text31                         0072FE  000010  00730E      397F       0  CODE    
+                text22                         00730E  000010  00731E      3987       0  CODE    
+                text13                         00731E  000010  00732E      398F       0  CODE    
+                text7                          00732E  000014  007342      3997       0  CODE    
+                text6                          007342  000014  007356      39A1       0  CODE    
+                text5                          007356  000014  00736A      39AB       0  CODE    
+                text4                          00736A  000018  007382      39B5       0  CODE    
+                text3                          007382  000018  00739A      39C1       0  CODE    
+                text2                          00739A  000018  0073B2      39CD       0  CODE    
+                text30                         0073B2  000022  0073D4      39D9       0  CODE    
+                text21                         0073D4  000022  0073F6      39EA       0  CODE    
+                text12                         0073F6  000022  007418      39FB       0  CODE    
+                text32                         007418  000026  00743E      3A0C       0  CODE    
+                text23                         00743E  000026  007464      3A1F       0  CODE    
+                text14                         007464  000026  00748A      3A32       0  CODE    
+                cinit                          00748A  00003A  0074C4      3A45       0  CODE    
+                text24                         0074C4  000042  007506      3A62       0  CODE    
+                text29                         007506  00004E  007554      3A83       0  CODE    
+                text20                         007554  00004E  0075A2      3AAA       0  CODE    
+                text11                         0075A2  00004E  0075F0      3AD1       0  CODE    
+                text27                         0075F0  000060  007650      3AF8       0  CODE    
+                text18                         007650  000060  0076B0      3B28       0  CODE    
+                text9                          0076B0  000060  007710      3B58       0  CODE    
+                text16                         007710  000064  007774      3B88       0  CODE    
+                text17                         007774  000074  0077E8      3BBA       0  CODE    
+                text1                          0077E8  000076  00785E      3BF4       0  CODE    
+                text15                         00785E  00009C  0078FA      3C2F       0  CODE    
+                text8                          0078FA  00009C  007996      3C7D       0  CODE    
+                text25                         007996  0000B0  007A46      3CCB       0  CODE    
+                text26                         007A46  0000C4  007B0A      3D23       0  CODE    
+                text28                         007B0A  0000D4  007BDE      3D85       0  CODE    
+                text19                         007BDE  0000D4  007CB2      3DEF       0  CODE    
+                text10                         007CB2  0000D4  007D86      3E59       0  CODE    
+                text0                          007D86  00027A  008000      3EC3       0  CODE    
+
+
+UNUSED ADDRESS RANGES
+
+        Name                Unused          Largest block    Delta
+        BANK0            000060-0000FF               A0
+        BANK1            0001C8-0001FF               38
+        BANK2            0002C8-0002FF               38
+        BANK3            0003C8-0003FF               38
+        BANK4            000400-0004FF              100
+        BANK5            000500-0005FF              100
+        BANK6            000600-0006FF              100
+        BANK7            000700-0007FF              100
+        BIGRAM           00001F-0000FF               E1
+                         0001C8-0001FF               38
+                         0002C8-0002FF               38
+                         0003C8-0007FF              438
+        CODE             000004-0072FD             72FA
+        COMRAM           00001F-00005F               41
+        CONST            000004-0072FD             72FA
+        EEDATA           F00000-F000FF              100
+        MEDIUMCONST      000800-0072FD             6AFE
+        RAM              000060-0000FF               A0
+                         0001C8-0001FF               38
+                         0002C8-0002FF               38
+                         0003C8-0007FF              100
+        SFR              000F60-000FFF               A0
+        SMALLCONST       000800-0072FD              100
+        STACK            0003C8-0007FF              438
+
+                                  Symbol Table
+
+?___awdiv                  cstackCOMRAM 000001
+?___awmod                  cstackCOMRAM 000001
+?___lwdiv                  cstackCOMRAM 000001
+?___lwmod                  cstackCOMRAM 000008
+TM1637_1@dig3              cstackCOMRAM 000009
+TM1637_1@dig4              cstackCOMRAM 00000A
+TM1637_1@numero            cstackCOMRAM 00000B
+TM1637_2@dig1              cstackCOMRAM 00000F
+TM1637_2@dig2              cstackCOMRAM 000010
+TM1637_2@dig3              cstackCOMRAM 000011
+TM1637_2@dig4              cstackCOMRAM 000012
+TM1637_2@numero            cstackCOMRAM 00000D
+TM1637_3@dig1              cstackCOMRAM 00000F
+TM1637_3@dig2              cstackCOMRAM 000010
+TM1637_3@dig3              cstackCOMRAM 000011
+TM1637_3@dig4              cstackCOMRAM 000012
+TM1637_3@numero            cstackCOMRAM 00000D
+TM1637_Init_1@BRIGHT       cstackCOMRAM 000003
+TM1637_Init_2@BRIGHT       cstackCOMRAM 000003
+TM1637_Init_3@BRIGHT       cstackCOMRAM 000003
+TM1637_Numeros_1@segD0     cstackCOMRAM 000007
+TM1637_Numeros_1@segD1     cstackCOMRAM 000004
+TM1637_Numeros_1@segD2     cstackCOMRAM 000005
+TM1637_Numeros_1@segD3     cstackCOMRAM 000006
+TM1637_Numeros_2@segD0     cstackCOMRAM 000007
+TM1637_Numeros_2@segD1     cstackCOMRAM 000004
+TM1637_Numeros_2@segD2     cstackCOMRAM 000005
+TM1637_Numeros_2@segD3     cstackCOMRAM 000006
+TM1637_Numeros_3@segD0     cstackCOMRAM 000007
+TM1637_Numeros_3@segD1     cstackCOMRAM 000004
+TM1637_Numeros_3@segD2     cstackCOMRAM 000005
+TM1637_Numeros_3@segD3     cstackCOMRAM 000006
+Write_Byte_1@i             cstackCOMRAM 000002
+Write_Byte_1@oneByte       cstackCOMRAM 000001
+Write_Byte_2@i             cstackCOMRAM 000002
+Write_Byte_2@oneByte       cstackCOMRAM 000001
+Write_Byte_3@i             cstackCOMRAM 000002
+Write_Byte_3@oneByte       cstackCOMRAM 000001
+_ADCON1                    (abs)        000FC1
+_Ack_1                     text32       007418
+_Ack_2                     text23       00743E
+_Ack_3                     text14       007464
+_ENABLE                    bssCOMRAM    00001A
+_LATBbits                  (abs)        000F8A
+_OSCCON                    (abs)        000FD3
+_PORTBbits                 (abs)        000F81
+_PORTCbits                 (abs)        000F82
+_Start_1                   text31       0072FE
+_Start_2                   text22       00730E
+_Start_3                   text13       00731E
+_Stop_1                    text30       0073B2
+_Stop_2                    text21       0073D4
+_Stop_3                    text12       0073F6
+_TM1637_1                  text24       0074C4
+_TM1637_2                  text15       00785E
+_TM1637_3                  text8        0078FA
+_TM1637_Clear_1            text7        00732E
+_TM1637_Clear_2            text6        007342
+_TM1637_Clear_3            text5        007356
+_TM1637_Init_1             text4        00736A
+_TM1637_Init_2             text3        007382
+_TM1637_Init_3             text2        00739A
+_TM1637_Numeros_1          text27       0075F0
+_TM1637_Numeros_2          text18       007650
+_TM1637_Numeros_3          text9        0076B0
+_TRISBbits                 (abs)        000F93
+_TRISCbits                 (abs)        000F94
+_UCFGbits                  (abs)        000F6F
+_UCONbits                  (abs)        000F6D
+_Write_Byte_1              text29       007506
+_Write_Byte_2              text20       007554
+_Write_Byte_3              text11       0075A2
+__HRAM                     (abs)        000000
+__Habs1                    abs1         000000
+__Hbank0                   bank0        000000
+__Hbank1                   bank1        000000
+__Hbank2                   bank2        000000
+__Hbank3                   bank3        000000
+__Hbank4                   bank4        000000
+__Hbank5                   bank5        000000
+__Hbank6                   bank6        000000
+__Hbank7                   bank7        000000
+__Hbigbss                  bigbss       000000
+__Hbigdata                 bigdata      000000
+__Hbigram                  bigram       000000
+__Hbss                     bss          000000
+__HbssBANK1                bssBANK1     000000
+__HbssBANK2                bssBANK2     000000
+__HbssBANK3                bssBANK3     000000
+__HbssCOMRAM               bssCOMRAM    000000
+__Hcinit                   cinit        000000
+__Hclrtext                 clrtext      000000
+__Hcomram                  comram       000000
+__Hconfig                  config       30000E
+__Hconst                   const        000000
+__HcstackCOMRAM            cstackCOMRAM 000000
+__Hdata                    data         000000
+__Heeprom_data             eeprom_data  000000
+__Hfarbss                  farbss       000000
+__Hfardata                 fardata      000000
+__Hibigdata                ibigdata     000000
+__Hidata                   idata        000000
+__Hidloc                   idloc        200008
+__Hifardata                ifardata     000000
+__Hinit                    init         000004
+__Hintcode                 intcode      000000
+__Hintcode_body            intcode_body 000000
+__Hintcodelo               intcodelo    000000
+__Hintentry                intentry     000000
+__Hintret                  intret       000000
+__Hintsave_regs            intsave_regs 000000
+__Hirdata                  irdata       000000
+__Hmediumconst             mediumconst  000000
+__HnvFARRAM                nvFARRAM     000000
+__Hnvbit                   nvbit        000000
+__Hnvrram                  nvrram       000000
+__Hparam                   rparam       000000
+__Hpowerup                 powerup      000000
+__Hram                     ram          000000
+__Hramtop                  ramtop       000800
+__Hrbit                    rbit         000000
+__Hrbss                    rbss         000000
+__Hrdata                   rdata        000000
+__Hreset_vec               reset_vec    000000
+__Hrparam                  rparam       000000
+__Hsfr                     sfr          000000
+__Hsmallconst              smallconst   000000
+__Hspace_0                 (abs)        008000
+__Hspace_1                 (abs)        0003C8
+__Hspace_2                 (abs)        000000
+__Hspace_4                 (abs)        60000E
+__Hstack                   stack        000000
+__Hstruct                  struct       000000
+__Htemp                    temp         000000
+__Htext                    text         000000
+__Htext0                   text0        000000
+__Htext1                   text1        000000
+__Htext10                  text10       000000
+__Htext11                  text11       000000
+__Htext12                  text12       000000
+__Htext13                  text13       000000
+__Htext14                  text14       000000
+__Htext15                  text15       000000
+__Htext16                  text16       000000
+__Htext17                  text17       000000
+__Htext18                  text18       000000
+__Htext19                  text19       000000
+__Htext2                   text2        000000
+__Htext20                  text20       000000
+__Htext21                  text21       000000
+__Htext22                  text22       000000
+__Htext23                  text23       000000
+__Htext24                  text24       000000
+__Htext25                  text25       000000
+__Htext26                  text26       000000
+__Htext27                  text27       000000
+__Htext28                  text28       000000
+__Htext29                  text29       000000
+__Htext3                   text3        000000
+__Htext30                  text30       000000
+__Htext31                  text31       000000
+__Htext32                  text32       000000
+__Htext4                   text4        000000
+__Htext5                   text5        000000
+__Htext6                   text6        000000
+__Htext7                   text7        000000
+__Htext8                   text8        000000
+__Htext9                   text9        000000
+__LRAM                     (abs)        000001
+__Labs1                    abs1         000000
+__Lbank0                   bank0        000000
+__Lbank1                   bank1        000000
+__Lbank2                   bank2        000000
+__Lbank3                   bank3        000000
+__Lbank4                   bank4        000000
+__Lbank5                   bank5        000000
+__Lbank6                   bank6        000000
+__Lbank7                   bank7        000000
+__Lbigbss                  bigbss       000000
+__Lbigdata                 bigdata      000000
+__Lbigram                  bigram       000000
+__Lbss                     bss          000000
+__LbssBANK1                bssBANK1     000000
+__LbssBANK2                bssBANK2     000000
+__LbssBANK3                bssBANK3     000000
+__LbssCOMRAM               bssCOMRAM    000000
+__Lcinit                   cinit        000000
+__Lclrtext                 clrtext      000000
+__Lcomram                  comram       000000
+__Lconfig                  config       000000
+__Lconst                   const        000000
+__LcstackCOMRAM            cstackCOMRAM 000000
+__Ldata                    data         000000
+__Leeprom_data             eeprom_data  000000
+__Lfarbss                  farbss       000000
+__Lfardata                 fardata      000000
+__Libigdata                ibigdata     000000
+__Lidata                   idata        000000
+__Lidloc                   idloc        000000
+__Lifardata                ifardata     000000
+__Linit                    init         000000
+__Lintcode                 intcode      000000
+__Lintcode_body            intcode_body 000000
+__Lintcodelo               intcodelo    000000
+__Lintentry                intentry     000000
+__Lintret                  intret       000000
+__Lintsave_regs            intsave_regs 000000
+__Lirdata                  irdata       000000
+__Lmediumconst             mediumconst  000000
+__LnvFARRAM                nvFARRAM     000000
+__Lnvbit                   nvbit        000000
+__Lnvrram                  nvrram       000000
+__Lparam                   rparam       000000
+__Lpowerup                 powerup      000000
+__Lram                     ram          000000
+__Lramtop                  ramtop       000800
+__Lrbit                    rbit         000000
+__Lrbss                    rbss         000000
+__Lrdata                   rdata        000000
+__Lreset_vec               reset_vec    000000
+__Lrparam                  rparam       000000
+__Lsfr                     sfr          000000
+__Lsmallconst              smallconst   000000
+__Lspace_0                 (abs)        000000
+__Lspace_1                 (abs)        000000
+__Lspace_2                 (abs)        000000
+__Lspace_4                 (abs)        000000
+__Lstack                   stack        000000
+__Lstruct                  struct       000000
+__Ltemp                    temp         000000
+__Ltext                    text         000000
+__Ltext0                   text0        000000
+__Ltext1                   text1        000000
+__Ltext10                  text10       000000
+__Ltext11                  text11       000000
+__Ltext12                  text12       000000
+__Ltext13                  text13       000000
+__Ltext14                  text14       000000
+__Ltext15                  text15       000000
+__Ltext16                  text16       000000
+__Ltext17                  text17       000000
+__Ltext18                  text18       000000
+__Ltext19                  text19       000000
+__Ltext2                   text2        000000
+__Ltext20                  text20       000000
+__Ltext21                  text21       000000
+__Ltext22                  text22       000000
+__Ltext23                  text23       000000
+__Ltext24                  text24       000000
+__Ltext25                  text25       000000
+__Ltext26                  text26       000000
+__Ltext27                  text27       000000
+__Ltext28                  text28       000000
+__Ltext29                  text29       000000
+__Ltext3                   text3        000000
+__Ltext30                  text30       000000
+__Ltext31                  text31       000000
+__Ltext32                  text32       000000
+__Ltext4                   text4        000000
+__Ltext5                   text5        000000
+__Ltext6                   text6        000000
+__Ltext7                   text7        000000
+__Ltext8                   text8        000000
+__Ltext9                   text9        000000
+__S0                       (abs)        008000
+__S1                       (abs)        0003C8
+__S2                       (abs)        000000
+__S4                       (abs)        000000
+__S5                       (abs)        000000
+___awdiv                   text26       007A46
+___awdiv@counter           cstackCOMRAM 000005
+___awdiv@dividend          cstackCOMRAM 000001
+___awdiv@divisor           cstackCOMRAM 000003
+___awdiv@quotient          cstackCOMRAM 000007
+___awdiv@sign              cstackCOMRAM 000006
+___awmod                   text25       007996
+___awmod@counter           cstackCOMRAM 000005
+___awmod@dividend          cstackCOMRAM 000001
+___awmod@divisor           cstackCOMRAM 000003
+___awmod@sign              cstackCOMRAM 000006
+___inthi_sp                stack        000000
+___intlo_sp                stack        000000
+___lwdiv                   text17       007774
+___lwdiv@counter           cstackCOMRAM 000007
+___lwdiv@dividend          cstackCOMRAM 000001
+___lwdiv@divisor           cstackCOMRAM 000003
+___lwdiv@quotient          cstackCOMRAM 000005
+___lwmod                   text16       007710
+___lwmod@counter           cstackCOMRAM 00000C
+___lwmod@dividend          cstackCOMRAM 000008
+___lwmod@divisor           cstackCOMRAM 00000A
+___param_bank              (abs)        000000
+___rparam_used             (abs)        000001
+___sp                      stack        000000
+__accesstop                (abs)        000060
+__activetblptr             (abs)        000002
+__end_of_Ack_1             text32       00743E
+__end_of_Ack_2             text23       007464
+__end_of_Ack_3             text14       00748A
+__end_of_Start_1           text31       00730E
+__end_of_Start_2           text22       00731E
+__end_of_Start_3           text13       00732E
+__end_of_Stop_1            text30       0073D4
+__end_of_Stop_2            text21       0073F6
+__end_of_Stop_3            text12       007418
+__end_of_TM1637_1          text24       007506
+__end_of_TM1637_2          text15       0078FA
+__end_of_TM1637_3          text8        007996
+__end_of_TM1637_Clear_1    text7        007342
+__end_of_TM1637_Clear_2    text6        007356
+__end_of_TM1637_Clear_3    text5        00736A
+__end_of_TM1637_Init_1     text4        007382
+__end_of_TM1637_Init_2     text3        00739A
+__end_of_TM1637_Init_3     text2        0073B2
+__end_of_TM1637_Numeros_1  text27       007650
+__end_of_TM1637_Numeros_2  text18       0076B0
+__end_of_TM1637_Numeros_3  text9        007710
+__end_of_Write_Byte_1      text29       007554
+__end_of_Write_Byte_2      text20       0075A2
+__end_of_Write_Byte_3      text11       0075F0
+__end_of___awdiv           text26       007B0A
+__end_of___awmod           text25       007A46
+__end_of___lwdiv           text17       0077E8
+__end_of___lwmod           text16       007774
+__end_of__initialization   cinit        0074BA
+__end_of_buttonEnable      text1        00785E
+__end_of_main              text0        008000
+__end_of_segDig_1          text28       007BDE
+__end_of_segDig_2          text19       007CB2
+__end_of_segDig_3          text10       007D86
+__initialization           cinit        00748A
+__mediumconst              mediumconst  000000
+__pbssBANK1                bssBANK1     000100
+__pbssBANK2                bssBANK2     000200
+__pbssBANK3                bssBANK3     000300
+__pbssCOMRAM               bssCOMRAM    000015
+__pcinit                   cinit        00748A
+__pcstackCOMRAM            cstackCOMRAM 000001
+__ptext0                   text0        007D86
+__ptext1                   text1        0077E8
+__ptext10                  text10       007CB2
+__ptext11                  text11       0075A2
+__ptext12                  text12       0073F6
+__ptext13                  text13       00731E
+__ptext14                  text14       007464
+__ptext15                  text15       00785E
+__ptext16                  text16       007710
+__ptext17                  text17       007774
+__ptext18                  text18       007650
+__ptext19                  text19       007BDE
+__ptext2                   text2        00739A
+__ptext20                  text20       007554
+__ptext21                  text21       0073D4
+__ptext22                  text22       00730E
+__ptext23                  text23       00743E
+__ptext24                  text24       0074C4
+__ptext25                  text25       007996
+__ptext26                  text26       007A46
+__ptext27                  text27       0075F0
+__ptext28                  text28       007B0A
+__ptext29                  text29       007506
+__ptext3                   text3        007382
+__ptext30                  text30       0073B2
+__ptext31                  text31       0072FE
+__ptext32                  text32       007418
+__ptext4                   text4        00736A
+__ptext5                   text5        007356
+__ptext6                   text6        007342
+__ptext7                   text7        00732E
+__ptext8                   text8        0078FA
+__ptext9                   text9        0076B0
+__ramtop                   ramtop       000800
+__size_of_Ack_1            (abs)        000000
+__size_of_Ack_2            (abs)        000000
+__size_of_Ack_3            (abs)        000000
+__size_of_Start_1          (abs)        000000
+__size_of_Start_2          (abs)        000000
+__size_of_Start_3          (abs)        000000
+__size_of_Stop_1           (abs)        000000
+__size_of_Stop_2           (abs)        000000
+__size_of_Stop_3           (abs)        000000
+__size_of_TM1637_1         (abs)        000000
+__size_of_TM1637_2         (abs)        000000
+__size_of_TM1637_3         (abs)        000000
+__size_of_TM1637_Clear_1   (abs)        000000
+__size_of_TM1637_Clear_2   (abs)        000000
+__size_of_TM1637_Clear_3   (abs)        000000
+__size_of_TM1637_Init_1    (abs)        000000
+__size_of_TM1637_Init_2    (abs)        000000
+__size_of_TM1637_Init_3    (abs)        000000
+__size_of_TM1637_Numeros_1 (abs)        000000
+__size_of_TM1637_Numeros_2 (abs)        000000
+__size_of_TM1637_Numeros_3 (abs)        000000
+__size_of_Write_Byte_1     (abs)        000000
+__size_of_Write_Byte_2     (abs)        000000
+__size_of_Write_Byte_3     (abs)        000000
+__size_of___awdiv          (abs)        000000
+__size_of___awmod          (abs)        000000
+__size_of___lwdiv          (abs)        000000
+__size_of___lwmod          (abs)        000000
+__size_of_buttonEnable     (abs)        000000
+__size_of_main             (abs)        000000
+__size_of_segDig_1         (abs)        000000
+__size_of_segDig_2         (abs)        000000
+__size_of_segDig_3         (abs)        000000
+__smallconst               smallconst   000000
+_buttonEnable              text1        0077E8
+_contEnable                bssCOMRAM    00001C
+_contPlayer                bssCOMRAM    00001D
+_main                      text0        007D86
+_mem                       bssCOMRAM    00001B
+_n                         bssCOMRAM    000019
+_num1                      bssCOMRAM    00001E
+_num2                      bssCOMRAM    000017
+_num3                      bssCOMRAM    000015
+_puntaje                   bssBANK1     000100
+_puntajeJugador            bssBANK2     000200
+_puntajeTotal              bssBANK3     000300
+_segDig_1                  text28       007B0A
+_segDig_2                  text19       007BDE
+_segDig_3                  text10       007CB2
+end_of_initialization      cinit        0074BA
+intlevel0                  text         000000
+intlevel1                  text         000000
+intlevel2                  text         000000
+intlevel3                  text         000000
+isa$std                    (abs)        000001
+isa$xinst                  (abs)        000000
+segDig_1@segment           cstackCOMRAM 000003
+segDig_2@segment           cstackCOMRAM 000003
+segDig_3@segment           cstackCOMRAM 000003
+stackhi                    (abs)        0007FF
+stacklo                    (abs)        0003C8
+start                      init         000000
+start_initialization       cinit        00748A
+
+
+MODULE INFORMATION
+
+Module		Function		Class		Link	Load	Size
+C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\awdiv.c
+		___awdiv       		CODE           	7A46	0000	196
+
+C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\awdiv.c estimated size: 196
+
+TM1637_2.c
+		_TM1637_Numeros_2		CODE           	7650	0000	96
+		_Ack_2         		CODE           	743E	0000	38
+		_Stop_2        		CODE           	73D4	0000	34
+		_TM1637_2      		CODE           	785E	0000	156
+		_Write_Byte_2  		CODE           	7554	0000	78
+		_Start_2       		CODE           	730E	0000	16
+		_TM1637_Init_2 		CODE           	7382	0000	24
+		_segDig_2      		CODE           	7BDE	0000	212
+		_TM1637_Clear_2		CODE           	7342	0000	20
+
+TM1637_2.c estimated size: 674
+
+C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\lwmod.c
+		___lwmod       		CODE           	7710	0000	100
+
+C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\lwmod.c estimated size: 100
+
+shared
+		__initialization		CODE           	748A	0000	48
+
+shared estimated size: 48
+
+C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\awmod.c
+		___awmod       		CODE           	7996	0000	176
+
+C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\awmod.c estimated size: 176
+
+C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\lwdiv.c
+		___lwdiv       		CODE           	7774	0000	116
+
+C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\lwdiv.c estimated size: 116
+
+TM1637_3.c
+		_Start_3       		CODE           	731E	0000	16
+		_TM1637_Numeros_3		CODE           	76B0	0000	96
+		_TM1637_3      		CODE           	78FA	0000	156
+		_Ack_3         		CODE           	7464	0000	38
+		_Write_Byte_3  		CODE           	75A2	0000	78
+		_TM1637_Init_3 		CODE           	739A	0000	24
+		_segDig_3      		CODE           	7CB2	0000	212
+		_TM1637_Clear_3		CODE           	7356	0000	20
+		_Stop_3        		CODE           	73F6	0000	34
+
+TM1637_3.c estimated size: 674
+
+TM1637_1.c
+		_Stop_1        		CODE           	73B2	0000	34
+		_Ack_1         		CODE           	7418	0000	38
+		_TM1637_Numeros_1		CODE           	75F0	0000	96
+		_TM1637_1      		CODE           	74C4	0000	66
+		_Write_Byte_1  		CODE           	7506	0000	78
+		_TM1637_Init_1 		CODE           	736A	0000	24
+		_segDig_1      		CODE           	7B0A	0000	212
+		_TM1637_Clear_1		CODE           	732E	0000	20
+		_Start_1       		CODE           	72FE	0000	16
+
+TM1637_1.c estimated size: 584
+
+main.c
+		_buttonEnable  		CODE           	77E8	0000	118
+		_main          		CODE           	7D86	0000	634
+
+main.c estimated size: 752
+

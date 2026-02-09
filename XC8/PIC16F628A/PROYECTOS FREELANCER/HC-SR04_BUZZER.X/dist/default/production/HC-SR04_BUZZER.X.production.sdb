@@ -1,0 +1,252 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PICREGULAR PICMID ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F628A ]
+[d frameptr 0 ]
+"43 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+"10 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+"4 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"10 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+"6 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"14 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F628A\PROYECTOS FREELANCER\HC-SR04_BUZZER.X\main.c
+[v _interrupcion interrupcion `II(v  1 e 1 0 ]
+"34
+[v _ObtenerDistancia ObtenerDistancia `(ui  1 e 2 0 ]
+"50
+[v _main main `(v  1 e 1 0 ]
+"59 C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16f628a.h
+[v _TMR0 TMR0 `VEuc  1 e 1 @1 ]
+[s S77 . 1 `uc 1 RA0 1 0 :1:0 
+`uc 1 RA1 1 0 :1:1 
+`uc 1 RA2 1 0 :1:2 
+`uc 1 RA3 1 0 :1:3 
+`uc 1 RA4 1 0 :1:4 
+`uc 1 RA5 1 0 :1:5 
+`uc 1 RA6 1 0 :1:6 
+`uc 1 RA7 1 0 :1:7 
+]
+"183
+[u S86 . 1 `S77 1 . 1 0 ]
+[v _PORTAbits PORTAbits `VES86  1 e 1 @5 ]
+[s S56 . 1 `uc 1 RB0 1 0 :1:0 
+`uc 1 RB1 1 0 :1:1 
+`uc 1 RB2 1 0 :1:2 
+`uc 1 RB3 1 0 :1:3 
+`uc 1 RB4 1 0 :1:4 
+`uc 1 RB5 1 0 :1:5 
+`uc 1 RB6 1 0 :1:6 
+`uc 1 RB7 1 0 :1:7 
+]
+"245
+[u S65 . 1 `S56 1 . 1 0 ]
+[v _PORTBbits PORTBbits `VES65  1 e 1 @6 ]
+"310
+[v _INTCON INTCON `VEuc  1 e 1 @11 ]
+[s S23 . 1 `uc 1 RBIF 1 0 :1:0 
+`uc 1 INTF 1 0 :1:1 
+`uc 1 T0IF 1 0 :1:2 
+`uc 1 RBIE 1 0 :1:3 
+`uc 1 INTE 1 0 :1:4 
+`uc 1 T0IE 1 0 :1:5 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+"333
+[s S32 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 TMR0IF 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 TMR0IE 1 0 :1:5 
+]
+[u S37 . 1 `S23 1 . 1 0 `S32 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES37  1 e 1 @11 ]
+"445
+[v _TMR1 TMR1 `VEus  1 e 2 @14 ]
+"466
+[v _T1CON T1CON `VEuc  1 e 1 @16 ]
+[s S105 . 1 `uc 1 TMR1ON 1 0 :1:0 
+`uc 1 TMR1CS 1 0 :1:1 
+`uc 1 nT1SYNC 1 0 :1:2 
+`uc 1 T1OSCEN 1 0 :1:3 
+`uc 1 T1CKPS 1 0 :2:4 
+]
+"485
+[s S111 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 T1CKPS0 1 0 :1:4 
+`uc 1 T1CKPS1 1 0 :1:5 
+]
+[u S115 . 1 `S105 1 . 1 0 `S111 1 . 1 0 ]
+[v _T1CONbits T1CONbits `VES115  1 e 1 @16 ]
+[s S129 . 1 `uc 1 CM 1 0 :3:0 
+`uc 1 CIS 1 0 :1:3 
+`uc 1 C1INV 1 0 :1:4 
+`uc 1 C2INV 1 0 :1:5 
+`uc 1 C1OUT 1 0 :1:6 
+`uc 1 C2OUT 1 0 :1:7 
+]
+"787
+[s S136 . 1 `uc 1 CM0 1 0 :1:0 
+`uc 1 CM1 1 0 :1:1 
+`uc 1 CM2 1 0 :1:2 
+]
+[u S140 . 1 `S129 1 . 1 0 `S136 1 . 1 0 ]
+[v _CMCONbits CMCONbits `VES140  1 e 1 @31 ]
+"837
+[v _OPTION_REG OPTION_REG `VEuc  1 e 1 @129 ]
+[s S155 . 1 `uc 1 TRISA0 1 0 :1:0 
+`uc 1 TRISA1 1 0 :1:1 
+`uc 1 TRISA2 1 0 :1:2 
+`uc 1 TRISA3 1 0 :1:3 
+`uc 1 TRISA4 1 0 :1:4 
+`uc 1 TRISA5 1 0 :1:5 
+`uc 1 TRISA6 1 0 :1:6 
+`uc 1 TRISA7 1 0 :1:7 
+]
+"924
+[u S164 . 1 `S155 1 . 1 0 ]
+[v _TRISAbits TRISAbits `VES164  1 e 1 @133 ]
+[s S176 . 1 `uc 1 TRISB0 1 0 :1:0 
+`uc 1 TRISB1 1 0 :1:1 
+`uc 1 TRISB2 1 0 :1:2 
+`uc 1 TRISB3 1 0 :1:3 
+`uc 1 TRISB4 1 0 :1:4 
+`uc 1 TRISB5 1 0 :1:5 
+`uc 1 TRISB6 1 0 :1:6 
+`uc 1 TRISB7 1 0 :1:7 
+]
+"986
+[u S185 . 1 `S176 1 . 1 0 ]
+[v _TRISBbits TRISBbits `VES185  1 e 1 @134 ]
+"1572
+[v _TMR0IF TMR0IF `VEb  1 e 0 @90 ]
+"10 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F628A\PROYECTOS FREELANCER\HC-SR04_BUZZER.X\main.c
+[v _distancia distancia `ui  1 e 2 0 ]
+"11
+[v _d d `VEi  1 e 2 0 ]
+"12
+[v _cont cont `ui  1 e 2 0 ]
+"50
+[v _main main `(v  1 e 1 0 ]
+{
+"69
+} 0
+"15 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+{
+"17
+[v ___wmul@product product `ui  1 a 2 6 ]
+"15
+[v ___wmul@multiplier multiplier `ui  1 p 2 2 ]
+[v ___wmul@multiplicand multiplicand `ui  1 p 2 4 ]
+"53
+} 0
+"34 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F628A\PROYECTOS FREELANCER\HC-SR04_BUZZER.X\main.c
+[v _ObtenerDistancia ObtenerDistancia `(ui  1 e 2 0 ]
+{
+"35
+[v ObtenerDistancia@distancia distancia `f  1 a 4 4 ]
+"36
+[v ObtenerDistancia@tiempo tiempo `ui  1 a 2 12 ]
+"48
+} 0
+"10 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+{
+[v ___xxtofl@sign sign `uc  1 a 1 wreg ]
+"13
+[v ___xxtofl@arg arg `ul  1 a 4 15 ]
+"12
+[v ___xxtofl@exp exp `uc  1 a 1 14 ]
+"10
+[v ___xxtofl@sign sign `uc  1 a 1 wreg ]
+[v ___xxtofl@val val `l  1 p 4 5 ]
+"15
+[v ___xxtofl@sign sign `uc  1 a 1 13 ]
+"44
+} 0
+"43 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+{
+"45
+[v ___fltol@exp1 exp1 `uc  1 a 1 7 ]
+[v ___fltol@sign1 sign1 `uc  1 a 1 6 ]
+"43
+[v ___fltol@f1 f1 `d  1 p 4 2 ]
+"70
+} 0
+"8 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+{
+[s S538 . 4 `uc 1 a 1 0 `uc 1 b 1 1 `uc 1 c 1 2 `uc 1 d 1 3 ]
+"13
+[s S543 . 4 `i 1 wordA 2 0 `i 1 wordB 2 2 ]
+[u S546 . 4 `l 1 i 4 0 `d 1 f 4 0 `S538 1 fAsBytes 4 0 `S543 1 fAsWords 4 0 ]
+[v ___flmul@prod prod `S546  1 a 4 39 ]
+"12
+[v ___flmul@grs grs `ul  1 a 4 34 ]
+[s S615 . 2 `uc 1 a 1 0 `uc 1 b 1 1 ]
+"14
+[u S618 . 2 `i 1 i 2 0 `ui 1 n 2 0 `S615 1 nAsBytes 2 0 ]
+[v ___flmul@temp temp `S618  1 a 2 43 ]
+"10
+[v ___flmul@bexp bexp `uc  1 a 1 38 ]
+"11
+[v ___flmul@aexp aexp `uc  1 a 1 33 ]
+"9
+[v ___flmul@sign sign `uc  1 a 1 32 ]
+"8
+[v ___flmul@b b `d  1 p 4 19 ]
+[v ___flmul@a a `d  1 p 4 23 ]
+"205
+} 0
+"4 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+{
+[v __Umul8_16@multiplier multiplier `uc  1 a 1 wreg ]
+"6
+[v __Umul8_16@word_mpld word_mpld `ui  1 a 2 2 ]
+"5
+[v __Umul8_16@product product `ui  1 a 2 0 ]
+"4
+[v __Umul8_16@multiplier multiplier `uc  1 a 1 wreg ]
+[v __Umul8_16@multiplicand multiplicand `uc  1 p 1 2 ]
+[v __Umul8_16@multiplier multiplier `uc  1 a 1 4 ]
+"60
+} 0
+"8 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c90\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+{
+"21
+[v ___fldiv@grs grs `ul  1 a 4 65 ]
+"22
+[v ___fldiv@rem rem `ul  1 a 4 58 ]
+"20
+[v ___fldiv@new_exp new_exp `i  1 a 2 63 ]
+"19
+[v ___fldiv@aexp aexp `uc  1 a 1 70 ]
+"18
+[v ___fldiv@bexp bexp `uc  1 a 1 69 ]
+"16
+[v ___fldiv@sign sign `uc  1 a 1 62 ]
+"8
+[v ___fldiv@a a `d  1 p 4 45 ]
+[v ___fldiv@b b `d  1 p 4 49 ]
+"185
+} 0
+"14 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC16F628A\PROYECTOS FREELANCER\HC-SR04_BUZZER.X\main.c
+[v _interrupcion interrupcion `II(v  1 e 1 0 ]
+{
+"32
+} 0

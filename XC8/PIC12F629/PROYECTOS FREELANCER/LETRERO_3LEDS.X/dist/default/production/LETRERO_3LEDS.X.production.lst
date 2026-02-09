@@ -1,0 +1,1707 @@
+
+
+Microchip MPLAB XC8 Assembler V2.32 build 20210201212658 
+                                                                                               Tue Aug 30 17:39:27 2022
+
+Microchip MPLAB XC8 C Compiler v2.32 (Free license) build 20210201212658 Og1 
+     1                           	processor	12F629
+     2                           	pagewidth 120
+     3                           	opt	flic
+     4                           	psect	strings,global,class=STRING,delta=2,noexec
+     5                           	psect	cinit,global,class=CODE,merge=1,delta=2
+     6                           	psect	cstackCOMMON,global,class=COMMON,space=1,delta=1,noexec
+     7                           	psect	cstackBANK0,global,class=BANK0,space=1,delta=1,noexec
+     8                           	psect	maintext,global,class=CODE,split=1,delta=2
+     9                           	psect	text1,local,class=CODE,merge=1,delta=2
+    10                           	psect	text2,local,class=CODE,merge=1,delta=2
+    11                           	psect	text3,local,class=CODE,merge=1,delta=2
+    12                           	psect	text4,local,class=CODE,merge=1,delta=2
+    13                           	psect	text5,local,class=CODE,merge=1,delta=2
+    14                           	psect	text6,local,class=CODE,merge=1,delta=2
+    15                           	psect	text7,local,class=CODE,merge=1,delta=2
+    16                           	psect	text8,local,class=CODE,merge=1,delta=2
+    17                           	psect	config,global,abs,ovrld,class=CONFIG,space=4,delta=2,noexec
+    18                           	dabs	1,0x5E,2
+    19  0000                     
+    20                           ; Version 2.32
+    21                           ; Generated 23/11/2020 GMT
+    22                           ; 
+    23                           ; Copyright © 2020, Microchip Technology Inc. and its subsidiaries ("Microchip")
+    24                           ; All rights reserved.
+    25                           ; 
+    26                           ; This software is developed by Microchip Technology Inc. and its subsidiaries ("Microch
+      +                          ip").
+    27                           ; 
+    28                           ; Redistribution and use in source and binary forms, with or without modification, are
+    29                           ; permitted provided that the following conditions are met:
+    30                           ; 
+    31                           ;     1. Redistributions of source code must retain the above copyright notice, this lis
+      +                          t of
+    32                           ;        conditions and the following disclaimer.
+    33                           ; 
+    34                           ;     2. Redistributions in binary form must reproduce the above copyright notice, this 
+      +                          list
+    35                           ;        of conditions and the following disclaimer in the documentation and/or other
+    36                           ;        materials provided with the distribution. Publication is not required when
+    37                           ;        this file is used in an embedded application.
+    38                           ; 
+    39                           ;     3. Microchip's name may not be used to endorse or promote products derived from th
+      +                          is
+    40                           ;        software without specific prior written permission.
+    41                           ; 
+    42                           ; THIS SOFTWARE IS PROVIDED BY MICROCHIP "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+    43                           ; INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS F
+      +                          OR
+    44                           ; PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL MICROCHIP BE LIABLE FOR ANY DIRECT, INDIREC
+      +                          T,
+    45                           ; INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING BUT NOT LIMITED TO
+    46                           ; PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS
+    47                           ; INTERRUPTION) HOWSOEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, ST
+      +                          RICT
+    48                           ; LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE U
+      +                          SE OF
+    49                           ; THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    50                           ; 
+    51                           ; 
+    52                           ; Code-generator required, PIC12F629 Definitions
+    53                           ; 
+    54                           ; SFR Addresses
+    55  0000                     	;# 
+    56  0001                     	;# 
+    57  0002                     	;# 
+    58  0003                     	;# 
+    59  0004                     	;# 
+    60  0005                     	;# 
+    61  000A                     	;# 
+    62  000B                     	;# 
+    63  000C                     	;# 
+    64  000E                     	;# 
+    65  000E                     	;# 
+    66  000F                     	;# 
+    67  0010                     	;# 
+    68  0019                     	;# 
+    69  0081                     	;# 
+    70  0085                     	;# 
+    71  008C                     	;# 
+    72  008E                     	;# 
+    73  0090                     	;# 
+    74  0095                     	;# 
+    75  0096                     	;# 
+    76  0096                     	;# 
+    77  0099                     	;# 
+    78  009A                     	;# 
+    79  009A                     	;# 
+    80  009B                     	;# 
+    81  009C                     	;# 
+    82  009D                     	;# 
+    83  0000                     	;# 
+    84  0001                     	;# 
+    85  0002                     	;# 
+    86  0003                     	;# 
+    87  0004                     	;# 
+    88  0005                     	;# 
+    89  000A                     	;# 
+    90  000B                     	;# 
+    91  000C                     	;# 
+    92  000E                     	;# 
+    93  000E                     	;# 
+    94  000F                     	;# 
+    95  0010                     	;# 
+    96  0019                     	;# 
+    97  0081                     	;# 
+    98  0085                     	;# 
+    99  008C                     	;# 
+   100  008E                     	;# 
+   101  0090                     	;# 
+   102  0095                     	;# 
+   103  0096                     	;# 
+   104  0096                     	;# 
+   105  0099                     	;# 
+   106  009A                     	;# 
+   107  009A                     	;# 
+   108  009B                     	;# 
+   109  009C                     	;# 
+   110  009D                     	;# 
+   111  0000                     	;# 
+   112  0001                     	;# 
+   113  0002                     	;# 
+   114  0003                     	;# 
+   115  0004                     	;# 
+   116  0005                     	;# 
+   117  000A                     	;# 
+   118  000B                     	;# 
+   119  000C                     	;# 
+   120  000E                     	;# 
+   121  000E                     	;# 
+   122  000F                     	;# 
+   123  0010                     	;# 
+   124  0019                     	;# 
+   125  0081                     	;# 
+   126  0085                     	;# 
+   127  008C                     	;# 
+   128  008E                     	;# 
+   129  0090                     	;# 
+   130  0095                     	;# 
+   131  0096                     	;# 
+   132  0096                     	;# 
+   133  0099                     	;# 
+   134  009A                     	;# 
+   135  009A                     	;# 
+   136  009B                     	;# 
+   137  009C                     	;# 
+   138  009D                     	;# 
+   139                           
+   140                           	psect	strings
+   141  0001                     __pstrings:
+   142  0001                     stringtab:
+   143  0001                     __stringtab:
+   144  0001                     stringcode:	
+   145                           ;	String table - string pointers are 1 byte each
+   146                           
+   147  0001                     stringdir:
+   148  0001  3000               	movlw	high stringdir
+   149  0002  008A               	movwf	10
+   150  0003  0804               	movf	4,w
+   151  0004  0A84               	incf	4,f
+   152  0005  0782               	addwf	2,f
+   153  0006                     __stringbase:
+   154  0006  3400               	retlw	0
+   155  0007                     __end_of__stringtab:
+   156  0007                     AbrirCerrar1@tiempo:
+   157  0007  3464               	retlw	100
+   158  0008  3400               	retlw	0
+   159  0009                     __end_ofAbrirCerrar1@tiempo:
+   160  0009                     Barrido2_Rapido@tiempo:
+   161  0009  3464               	retlw	100
+   162  000A  3400               	retlw	0
+   163  000B                     __end_ofBarrido2_Rapido@tiempo:
+   164  000B                     Barrido2_Lento@tiempo:
+   165  000B  34AA               	retlw	170
+   166  000C  3400               	retlw	0
+   167  000D                     __end_ofBarrido2_Lento@tiempo:
+   168  000D                     Barrido1_Rapido@tiempo:
+   169  000D  3464               	retlw	100
+   170  000E  3400               	retlw	0
+   171  000F                     __end_ofBarrido1_Rapido@tiempo:
+   172  000F                     Barrido1_Lento@tiempo:
+   173  000F  34AA               	retlw	170
+   174  0010  3400               	retlw	0
+   175  0011                     __end_ofBarrido1_Lento@tiempo:
+   176  0005                     _GPIO	set	5
+   177  0019                     _CMCONbits	set	25
+   178  002A                     _GPIO2	set	42
+   179  0029                     _GPIO1	set	41
+   180  0028                     _GPIO0	set	40
+   181  0085                     _TRISIO	set	133
+   182                           
+   183                           	psect	cinit
+   184  03FD                     start_initialization:	
+   185                           ; #config settings
+   186                           
+   187  03FD                     __initialization:
+   188  03FD                     end_of_initialization:	
+   189                           ;End of C runtime variable initialization code
+   190                           
+   191  03FD                     __end_of__initialization:
+   192  03FD  0183               	clrf	3
+   193  03FE  29DB               	ljmp	_main	;jump to C main() function
+   194                           
+   195                           	psect	cstackCOMMON
+   196  0000                     __pcstackCOMMON:
+   197  0000                     ??_EncenderTodo:
+   198  0000                     ??_ApagarTodo:	
+   199                           ; 1 bytes @ 0x0
+   200                           
+   201  0000                     ??_main:	
+   202                           ; 1 bytes @ 0x0
+   203                           
+   204                           
+   205                           	psect	cstackBANK0
+   206  0020                     __pcstackBANK0:	
+   207                           ; 1 bytes @ 0x0
+   208                           
+   209  0020                     ?_EncenderTodo:
+   210  0020                     ?_ApagarTodo:	
+   211                           ; 1 bytes @ 0x0
+   212                           
+   213  0020                     ?_Blink:	
+   214                           ; 1 bytes @ 0x0
+   215                           
+   216  0020                     ??_Blink:	
+   217                           ; 1 bytes @ 0x0
+   218                           
+   219  0020                     ?_Barrido1_Lento:	
+   220                           ; 1 bytes @ 0x0
+   221                           
+   222  0020                     ??_Barrido1_Lento:	
+   223                           ; 1 bytes @ 0x0
+   224                           
+   225  0020                     ?_Barrido1_Rapido:	
+   226                           ; 1 bytes @ 0x0
+   227                           
+   228  0020                     ??_Barrido1_Rapido:	
+   229                           ; 1 bytes @ 0x0
+   230                           
+   231  0020                     ?_Barrido2_Lento:	
+   232                           ; 1 bytes @ 0x0
+   233                           
+   234  0020                     ??_Barrido2_Lento:	
+   235                           ; 1 bytes @ 0x0
+   236                           
+   237  0020                     ?_Barrido2_Rapido:	
+   238                           ; 1 bytes @ 0x0
+   239                           
+   240  0020                     ??_Barrido2_Rapido:	
+   241                           ; 1 bytes @ 0x0
+   242                           
+   243  0020                     ?_AbrirCerrar1:	
+   244                           ; 1 bytes @ 0x0
+   245                           
+   246  0020                     ??_AbrirCerrar1:	
+   247                           ; 1 bytes @ 0x0
+   248                           
+   249  0020                     ?_main:	
+   250                           ; 1 bytes @ 0x0
+   251                           
+   252                           
+   253                           ; 1 bytes @ 0x0
+   254  0020                     	ds	2
+   255  0022                     Barrido1_Lento@veces:
+   256  0022                     Barrido1_Rapido@veces:	
+   257                           ; 1 bytes @ 0x2
+   258                           
+   259  0022                     Barrido2_Lento@veces:	
+   260                           ; 1 bytes @ 0x2
+   261                           
+   262  0022                     Barrido2_Rapido@veces:	
+   263                           ; 1 bytes @ 0x2
+   264                           
+   265  0022                     AbrirCerrar1@veces:	
+   266                           ; 1 bytes @ 0x2
+   267                           
+   268                           
+   269                           ; 1 bytes @ 0x2
+   270  0022                     	ds	1
+   271  0023                     Blink@veces:
+   272  0023                     Barrido1_Lento@i:	
+   273                           ; 1 bytes @ 0x3
+   274                           
+   275  0023                     Barrido1_Rapido@i:	
+   276                           ; 1 bytes @ 0x3
+   277                           
+   278  0023                     Barrido2_Lento@i:	
+   279                           ; 1 bytes @ 0x3
+   280                           
+   281  0023                     Barrido2_Rapido@i:	
+   282                           ; 1 bytes @ 0x3
+   283                           
+   284  0023                     AbrirCerrar1@i:	
+   285                           ; 1 bytes @ 0x3
+   286                           
+   287                           
+   288                           ; 1 bytes @ 0x3
+   289  0023                     	ds	1
+   290  0024                     Blink@i:
+   291                           
+   292                           ; 1 bytes @ 0x4
+   293  0024                     	ds	1
+   294                           
+   295                           	psect	maintext
+   296  01DB                     __pmaintext:	
+   297 ;;
+   298 ;;Main: autosize = 0, tempsize = 0, incstack = 0, save=0
+   299 ;;
+   300 ;; *************** function _main *****************
+   301 ;; Defined at:
+   302 ;;		line 108 in file "main.c"
+   303 ;; Parameters:    Size  Location     Type
+   304 ;;		None
+   305 ;; Auto vars:     Size  Location     Type
+   306 ;;		None
+   307 ;; Return value:  Size  Location     Type
+   308 ;;                  1    wreg      void 
+   309 ;; Registers used:
+   310 ;;		wreg, status,2, status,0, pclath, cstack
+   311 ;; Tracked objects:
+   312 ;;		On entry : B00/0
+   313 ;;		On exit  : 0/0
+   314 ;;		Unchanged: 0/0
+   315 ;; Data sizes:     COMMON   BANK0
+   316 ;;      Params:         0       0
+   317 ;;      Locals:         0       0
+   318 ;;      Temps:          0       0
+   319 ;;      Totals:         0       0
+   320 ;;Total ram usage:        0 bytes
+   321 ;; Hardware stack levels required when called: 2
+   322 ;; This function calls:
+   323 ;;		_AbrirCerrar1
+   324 ;;		_Barrido1_Lento
+   325 ;;		_Barrido1_Rapido
+   326 ;;		_Barrido2_Lento
+   327 ;;		_Barrido2_Rapido
+   328 ;;		_Blink
+   329 ;; This function is called by:
+   330 ;;		Startup code after reset
+   331 ;; This function uses a non-reentrant model
+   332 ;;
+   333                           
+   334                           
+   335                           ;psect for function _main
+   336  01DB                     _main:
+   337  01DB                     l928:	
+   338                           ;incstack = 0
+   339                           ; Regs used in _main: [wreg+status,2+status,0+pclath+cstack]
+   340                           
+   341                           
+   342                           ;main.c: 109:     CMCONbits.CM = 0b111;
+   343  01DB  3007               	movlw	7
+   344  01DC  1283               	bcf	3,5	;RP0=0, select bank0
+   345  01DD  0499               	iorwf	25,f	;volatile
+   346  01DE                     l930:
+   347                           
+   348                           ;main.c: 110:     TRISIO = 0;
+   349  01DE  1683               	bsf	3,5	;RP0=1, select bank1
+   350  01DF  0185               	clrf	5	;volatile
+   351  01E0                     l932:
+   352                           
+   353                           ;main.c: 111:     GPIO = 0;
+   354  01E0  1283               	bcf	3,5	;RP0=0, select bank0
+   355  01E1  0185               	clrf	5	;volatile
+   356  01E2                     l934:
+   357                           
+   358                           ;main.c: 114:         Barrido1_Lento(4);
+   359  01E2  3004               	movlw	4
+   360  01E3  2226               	fcall	_Barrido1_Lento
+   361  01E4                     l936:
+   362                           
+   363                           ;main.c: 115:         Blink(2);
+   364  01E4  3002               	movlw	2
+   365  01E5  21F8               	fcall	_Blink
+   366  01E6                     l938:
+   367                           
+   368                           ;main.c: 116:         Barrido1_Rapido(8);
+   369  01E6  3008               	movlw	8
+   370  01E7  2277               	fcall	_Barrido1_Rapido
+   371  01E8                     l940:
+   372                           
+   373                           ;main.c: 117:         Blink(3);
+   374  01E8  3003               	movlw	3
+   375  01E9  21F8               	fcall	_Blink
+   376  01EA                     l942:
+   377                           
+   378                           ;main.c: 118:         AbrirCerrar1(8);
+   379  01EA  3008               	movlw	8
+   380  01EB  236A               	fcall	_AbrirCerrar1
+   381  01EC                     l944:
+   382                           
+   383                           ;main.c: 119:         Blink(2);
+   384  01EC  3002               	movlw	2
+   385  01ED  21F8               	fcall	_Blink
+   386  01EE                     l946:
+   387                           
+   388                           ;main.c: 120:         Barrido2_Lento(4);
+   389  01EE  3004               	movlw	4
+   390  01EF  22C8               	fcall	_Barrido2_Lento
+   391  01F0                     l948:
+   392                           
+   393                           ;main.c: 121:         Blink(3);
+   394  01F0  3003               	movlw	3
+   395  01F1  21F8               	fcall	_Blink
+   396  01F2                     l950:
+   397                           
+   398                           ;main.c: 122:         Barrido2_Rapido(8);
+   399  01F2  3008               	movlw	8
+   400  01F3  2319               	fcall	_Barrido2_Rapido
+   401  01F4                     l952:
+   402                           
+   403                           ;main.c: 123:         Blink(2);
+   404  01F4  3002               	movlw	2
+   405  01F5  21F8               	fcall	_Blink
+   406  01F6  29E2               	goto	l934
+   407  01F7  2800               	ljmp	start
+   408  01F8                     __end_of_main:
+   409                           
+   410                           	psect	text1
+   411  01F8                     __ptext1:	
+   412 ;; *************** function _Blink *****************
+   413 ;; Defined at:
+   414 ;;		line 24 in file "main.c"
+   415 ;; Parameters:    Size  Location     Type
+   416 ;;  veces           1    wreg     unsigned char 
+   417 ;; Auto vars:     Size  Location     Type
+   418 ;;  veces           1    3[BANK0 ] unsigned char 
+   419 ;;  i               1    4[BANK0 ] unsigned char 
+   420 ;; Return value:  Size  Location     Type
+   421 ;;                  1    wreg      void 
+   422 ;; Registers used:
+   423 ;;		wreg, status,2, status,0, pclath, cstack
+   424 ;; Tracked objects:
+   425 ;;		On entry : 0/0
+   426 ;;		On exit  : 0/0
+   427 ;;		Unchanged: 0/0
+   428 ;; Data sizes:     COMMON   BANK0
+   429 ;;      Params:         0       0
+   430 ;;      Locals:         0       2
+   431 ;;      Temps:          0       3
+   432 ;;      Totals:         0       5
+   433 ;;Total ram usage:        5 bytes
+   434 ;; Hardware stack levels used: 1
+   435 ;; Hardware stack levels required when called: 1
+   436 ;; This function calls:
+   437 ;;		_ApagarTodo
+   438 ;;		_EncenderTodo
+   439 ;; This function is called by:
+   440 ;;		_main
+   441 ;; This function uses a non-reentrant model
+   442 ;;
+   443                           
+   444                           
+   445                           ;psect for function _Blink
+   446  01F8                     _Blink:
+   447                           
+   448                           ;incstack = 0
+   449                           ; Regs used in _Blink: [wreg+status,2+status,0+pclath+cstack]
+   450                           ;Blink@veces stored from wreg
+   451  01F8  1283               	bcf	3,5	;RP0=0, select bank0
+   452  01F9  00A3               	movwf	Blink@veces
+   453  01FA                     l814:
+   454                           
+   455                           ;main.c: 25:     for(uint8_t i=0;i<veces;i++){
+   456  01FA  01A4               	clrf	Blink@i
+   457  01FB  2A1F               	goto	l824
+   458  01FC                     l816:
+   459                           
+   460                           ;main.c: 26:         EncenderTodo();_delay((unsigned long)((1500)*(4000000L/4000.0)));Ap
+      +                          agarTodo();_delay((unsigned long)((250)*(4000000L/4000.0)));
+   461  01FC  21D6               	fcall	_EncenderTodo
+   462  01FD                     l818:
+   463  01FD  3008               	movlw	8
+   464  01FE  1283               	bcf	3,5	;RP0=0, select bank0
+   465  01FF  00A2               	movwf	??_Blink+2
+   466  0200  309D               	movlw	157
+   467  0201  00A1               	movwf	??_Blink+1
+   468  0202  3005               	movlw	5
+   469  0203  00A0               	movwf	??_Blink
+   470  0204                     u137:
+   471  0204  0BA0               	decfsz	??_Blink,f
+   472  0205  2A04               	goto	u137
+   473  0206  0BA1               	decfsz	??_Blink+1,f
+   474  0207  2A04               	goto	u137
+   475  0208  0BA2               	decfsz	??_Blink+2,f
+   476  0209  2A04               	goto	u137
+   477  020A  2A0B               	nop2
+   478  020B                     l820:
+   479  020B  21D1               	fcall	_ApagarTodo
+   480  020C  3002               	movlw	2
+   481  020D  1283               	bcf	3,5	;RP0=0, select bank0
+   482  020E  00A2               	movwf	??_Blink+2
+   483  020F  3045               	movlw	69
+   484  0210  00A1               	movwf	??_Blink+1
+   485  0211  30A9               	movlw	169
+   486  0212  00A0               	movwf	??_Blink
+   487  0213                     u147:
+   488  0213  0BA0               	decfsz	??_Blink,f
+   489  0214  2A13               	goto	u147
+   490  0215  0BA1               	decfsz	??_Blink+1,f
+   491  0216  2A13               	goto	u147
+   492  0217  0BA2               	decfsz	??_Blink+2,f
+   493  0218  2A13               	goto	u147
+   494  0219  2A1A               	nop2
+   495  021A                     l822:
+   496                           
+   497                           ;main.c: 27:     }
+   498  021A  3001               	movlw	1
+   499  021B  1283               	bcf	3,5	;RP0=0, select bank0
+   500  021C  00A0               	movwf	??_Blink
+   501  021D  0820               	movf	??_Blink,w
+   502  021E  07A4               	addwf	Blink@i,f
+   503  021F                     l824:
+   504  021F  0823               	movf	Blink@veces,w
+   505  0220  0224               	subwf	Blink@i,w
+   506  0221  1C03               	skipc
+   507  0222  2A24               	goto	u71
+   508  0223  2A25               	goto	u70
+   509  0224                     u71:
+   510  0224  29FC               	goto	l816
+   511  0225                     u70:
+   512  0225                     l26:
+   513  0225  0008               	return
+   514  0226                     __end_of_Blink:
+   515                           
+   516                           	psect	text2
+   517  01D6                     __ptext2:	
+   518 ;; *************** function _EncenderTodo *****************
+   519 ;; Defined at:
+   520 ;;		line 16 in file "main.c"
+   521 ;; Parameters:    Size  Location     Type
+   522 ;;		None
+   523 ;; Auto vars:     Size  Location     Type
+   524 ;;		None
+   525 ;; Return value:  Size  Location     Type
+   526 ;;                  1    wreg      void 
+   527 ;; Registers used:
+   528 ;;		None
+   529 ;; Tracked objects:
+   530 ;;		On entry : 0/0
+   531 ;;		On exit  : 0/0
+   532 ;;		Unchanged: 0/0
+   533 ;; Data sizes:     COMMON   BANK0
+   534 ;;      Params:         0       0
+   535 ;;      Locals:         0       0
+   536 ;;      Temps:          0       0
+   537 ;;      Totals:         0       0
+   538 ;;Total ram usage:        0 bytes
+   539 ;; Hardware stack levels used: 1
+   540 ;; This function calls:
+   541 ;;		Nothing
+   542 ;; This function is called by:
+   543 ;;		_Blink
+   544 ;; This function uses a non-reentrant model
+   545 ;;
+   546                           
+   547                           
+   548                           ;psect for function _EncenderTodo
+   549  01D6                     _EncenderTodo:
+   550  01D6                     l810:	
+   551                           ;incstack = 0
+   552                           ; Regs used in _EncenderTodo: []
+   553                           
+   554                           
+   555                           ;main.c: 17:     GPIO0=1;GPIO1=1;GPIO2=1;
+   556  01D6  1283               	bcf	3,5	;RP0=0, select bank0
+   557  01D7  1405               	bsf	5,0	;volatile
+   558  01D8  1485               	bsf	5,1	;volatile
+   559  01D9  1505               	bsf	5,2	;volatile
+   560  01DA                     l17:
+   561  01DA  0008               	return
+   562  01DB                     __end_of_EncenderTodo:
+   563                           
+   564                           	psect	text3
+   565  01D1                     __ptext3:	
+   566 ;; *************** function _ApagarTodo *****************
+   567 ;; Defined at:
+   568 ;;		line 20 in file "main.c"
+   569 ;; Parameters:    Size  Location     Type
+   570 ;;		None
+   571 ;; Auto vars:     Size  Location     Type
+   572 ;;		None
+   573 ;; Return value:  Size  Location     Type
+   574 ;;                  1    wreg      void 
+   575 ;; Registers used:
+   576 ;;		None
+   577 ;; Tracked objects:
+   578 ;;		On entry : 0/0
+   579 ;;		On exit  : 0/0
+   580 ;;		Unchanged: 0/0
+   581 ;; Data sizes:     COMMON   BANK0
+   582 ;;      Params:         0       0
+   583 ;;      Locals:         0       0
+   584 ;;      Temps:          0       0
+   585 ;;      Totals:         0       0
+   586 ;;Total ram usage:        0 bytes
+   587 ;; Hardware stack levels used: 1
+   588 ;; This function calls:
+   589 ;;		Nothing
+   590 ;; This function is called by:
+   591 ;;		_Blink
+   592 ;; This function uses a non-reentrant model
+   593 ;;
+   594                           
+   595                           
+   596                           ;psect for function _ApagarTodo
+   597  01D1                     _ApagarTodo:
+   598  01D1                     l812:	
+   599                           ;incstack = 0
+   600                           ; Regs used in _ApagarTodo: []
+   601                           
+   602                           
+   603                           ;main.c: 21:     GPIO0=0;GPIO1=0;GPIO2=0;
+   604  01D1  1283               	bcf	3,5	;RP0=0, select bank0
+   605  01D2  1005               	bcf	5,0	;volatile
+   606  01D3  1085               	bcf	5,1	;volatile
+   607  01D4  1105               	bcf	5,2	;volatile
+   608  01D5                     l20:
+   609  01D5  0008               	return
+   610  01D6                     __end_of_ApagarTodo:
+   611                           
+   612                           	psect	text4
+   613  0319                     __ptext4:	
+   614 ;; *************** function _Barrido2_Rapido *****************
+   615 ;; Defined at:
+   616 ;;		line 72 in file "main.c"
+   617 ;; Parameters:    Size  Location     Type
+   618 ;;  veces           1    wreg     unsigned char 
+   619 ;; Auto vars:     Size  Location     Type
+   620 ;;  veces           1    2[BANK0 ] unsigned char 
+   621 ;;  i               1    3[BANK0 ] unsigned char 
+   622 ;; Return value:  Size  Location     Type
+   623 ;;                  1    wreg      void 
+   624 ;; Registers used:
+   625 ;;		wreg, status,2, status,0
+   626 ;; Tracked objects:
+   627 ;;		On entry : 0/0
+   628 ;;		On exit  : 0/0
+   629 ;;		Unchanged: 0/0
+   630 ;; Data sizes:     COMMON   BANK0
+   631 ;;      Params:         0       0
+   632 ;;      Locals:         0       2
+   633 ;;      Temps:          0       2
+   634 ;;      Totals:         0       4
+   635 ;;Total ram usage:        4 bytes
+   636 ;; Hardware stack levels used: 1
+   637 ;; This function calls:
+   638 ;;		Nothing
+   639 ;; This function is called by:
+   640 ;;		_main
+   641 ;; This function uses a non-reentrant model
+   642 ;;
+   643                           
+   644                           
+   645                           ;psect for function _Barrido2_Rapido
+   646  0319                     _Barrido2_Rapido:
+   647                           
+   648                           ;incstack = 0
+   649                           ; Regs used in _Barrido2_Rapido: [wreg+status,2+status,0]
+   650                           ;Barrido2_Rapido@veces stored from wreg
+   651  0319  1283               	bcf	3,5	;RP0=0, select bank0
+   652  031A  00A2               	movwf	Barrido2_Rapido@veces
+   653  031B                     l880:
+   654                           
+   655                           ;main.c: 73:     const uint16_t tiempo=100;;main.c: 75:     for(uint8_t i=0;i<veces;i++)
+      +                          {
+   656  031B  01A3               	clrf	Barrido2_Rapido@i
+   657  031C  2B63               	goto	l896
+   658  031D                     l56:
+   659                           
+   660                           ;main.c: 76:         GPIO2=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   661  031D  1505               	bsf	5,2	;volatile
+   662  031E                     l882:
+   663  031E  3082               	movlw	130
+   664  031F  00A1               	movwf	??_Barrido2_Rapido+1
+   665  0320  30DD               	movlw	221
+   666  0321  00A0               	movwf	??_Barrido2_Rapido
+   667  0322                     u157:
+   668  0322  0BA0               	decfsz	??_Barrido2_Rapido,f
+   669  0323  2B22               	goto	u157
+   670  0324  0BA1               	decfsz	??_Barrido2_Rapido+1,f
+   671  0325  2B22               	goto	u157
+   672  0326  2B27               	nop2
+   673  0327                     l884:
+   674                           
+   675                           ;main.c: 77:         GPIO1=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   676  0327  1283               	bcf	3,5	;RP0=0, select bank0
+   677  0328  1485               	bsf	5,1	;volatile
+   678  0329  3082               	movlw	130
+   679  032A  00A1               	movwf	??_Barrido2_Rapido+1
+   680  032B  30DD               	movlw	221
+   681  032C  00A0               	movwf	??_Barrido2_Rapido
+   682  032D                     u167:
+   683  032D  0BA0               	decfsz	??_Barrido2_Rapido,f
+   684  032E  2B2D               	goto	u167
+   685  032F  0BA1               	decfsz	??_Barrido2_Rapido+1,f
+   686  0330  2B2D               	goto	u167
+   687  0331  2B32               	nop2
+   688  0332                     l886:
+   689                           
+   690                           ;main.c: 78:         GPIO0=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   691  0332  1283               	bcf	3,5	;RP0=0, select bank0
+   692  0333  1405               	bsf	5,0	;volatile
+   693  0334  3082               	movlw	130
+   694  0335  00A1               	movwf	??_Barrido2_Rapido+1
+   695  0336  30DD               	movlw	221
+   696  0337  00A0               	movwf	??_Barrido2_Rapido
+   697  0338                     u177:
+   698  0338  0BA0               	decfsz	??_Barrido2_Rapido,f
+   699  0339  2B38               	goto	u177
+   700  033A  0BA1               	decfsz	??_Barrido2_Rapido+1,f
+   701  033B  2B38               	goto	u177
+   702  033C  2B3D               	nop2
+   703  033D                     l888:
+   704                           
+   705                           ;main.c: 80:         GPIO2=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   706  033D  1283               	bcf	3,5	;RP0=0, select bank0
+   707  033E  1105               	bcf	5,2	;volatile
+   708  033F  3082               	movlw	130
+   709  0340  00A1               	movwf	??_Barrido2_Rapido+1
+   710  0341  30DD               	movlw	221
+   711  0342  00A0               	movwf	??_Barrido2_Rapido
+   712  0343                     u187:
+   713  0343  0BA0               	decfsz	??_Barrido2_Rapido,f
+   714  0344  2B43               	goto	u187
+   715  0345  0BA1               	decfsz	??_Barrido2_Rapido+1,f
+   716  0346  2B43               	goto	u187
+   717  0347  2B48               	nop2
+   718  0348                     l890:
+   719                           
+   720                           ;main.c: 81:         GPIO1=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   721  0348  1283               	bcf	3,5	;RP0=0, select bank0
+   722  0349  1085               	bcf	5,1	;volatile
+   723  034A  3082               	movlw	130
+   724  034B  00A1               	movwf	??_Barrido2_Rapido+1
+   725  034C  30DD               	movlw	221
+   726  034D  00A0               	movwf	??_Barrido2_Rapido
+   727  034E                     u197:
+   728  034E  0BA0               	decfsz	??_Barrido2_Rapido,f
+   729  034F  2B4E               	goto	u197
+   730  0350  0BA1               	decfsz	??_Barrido2_Rapido+1,f
+   731  0351  2B4E               	goto	u197
+   732  0352  2B53               	nop2
+   733  0353                     l892:
+   734                           
+   735                           ;main.c: 82:         GPIO0=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   736  0353  1283               	bcf	3,5	;RP0=0, select bank0
+   737  0354  1005               	bcf	5,0	;volatile
+   738  0355  3082               	movlw	130
+   739  0356  00A1               	movwf	??_Barrido2_Rapido+1
+   740  0357  30DD               	movlw	221
+   741  0358  00A0               	movwf	??_Barrido2_Rapido
+   742  0359                     u207:
+   743  0359  0BA0               	decfsz	??_Barrido2_Rapido,f
+   744  035A  2B59               	goto	u207
+   745  035B  0BA1               	decfsz	??_Barrido2_Rapido+1,f
+   746  035C  2B59               	goto	u207
+   747  035D  2B5E               	nop2
+   748  035E                     l894:
+   749                           
+   750                           ;main.c: 83:     }
+   751  035E  3001               	movlw	1
+   752  035F  1283               	bcf	3,5	;RP0=0, select bank0
+   753  0360  00A0               	movwf	??_Barrido2_Rapido
+   754  0361  0820               	movf	??_Barrido2_Rapido,w
+   755  0362  07A3               	addwf	Barrido2_Rapido@i,f
+   756  0363                     l896:
+   757  0363  0822               	movf	Barrido2_Rapido@veces,w
+   758  0364  0223               	subwf	Barrido2_Rapido@i,w
+   759  0365  1C03               	skipc
+   760  0366  2B68               	goto	u111
+   761  0367  2B69               	goto	u110
+   762  0368                     u111:
+   763  0368  2B1D               	goto	l56
+   764  0369                     u110:
+   765  0369                     l58:
+   766  0369  0008               	return
+   767  036A                     __end_of_Barrido2_Rapido:
+   768                           
+   769                           	psect	text5
+   770  02C8                     __ptext5:	
+   771 ;; *************** function _Barrido2_Lento *****************
+   772 ;; Defined at:
+   773 ;;		line 58 in file "main.c"
+   774 ;; Parameters:    Size  Location     Type
+   775 ;;  veces           1    wreg     unsigned char 
+   776 ;; Auto vars:     Size  Location     Type
+   777 ;;  veces           1    2[BANK0 ] unsigned char 
+   778 ;;  i               1    3[BANK0 ] unsigned char 
+   779 ;; Return value:  Size  Location     Type
+   780 ;;                  1    wreg      void 
+   781 ;; Registers used:
+   782 ;;		wreg, status,2, status,0
+   783 ;; Tracked objects:
+   784 ;;		On entry : 0/0
+   785 ;;		On exit  : 0/0
+   786 ;;		Unchanged: 0/0
+   787 ;; Data sizes:     COMMON   BANK0
+   788 ;;      Params:         0       0
+   789 ;;      Locals:         0       2
+   790 ;;      Temps:          0       2
+   791 ;;      Totals:         0       4
+   792 ;;Total ram usage:        4 bytes
+   793 ;; Hardware stack levels used: 1
+   794 ;; This function calls:
+   795 ;;		Nothing
+   796 ;; This function is called by:
+   797 ;;		_main
+   798 ;; This function uses a non-reentrant model
+   799 ;;
+   800                           
+   801                           
+   802                           ;psect for function _Barrido2_Lento
+   803  02C8                     _Barrido2_Lento:
+   804                           
+   805                           ;incstack = 0
+   806                           ; Regs used in _Barrido2_Lento: [wreg+status,2+status,0]
+   807                           ;Barrido2_Lento@veces stored from wreg
+   808  02C8  1283               	bcf	3,5	;RP0=0, select bank0
+   809  02C9  00A2               	movwf	Barrido2_Lento@veces
+   810  02CA                     l862:
+   811                           
+   812                           ;main.c: 59:     const uint16_t tiempo=170;;main.c: 61:     for(uint8_t i=0;i<veces;i++)
+      +                          {
+   813  02CA  01A3               	clrf	Barrido2_Lento@i
+   814  02CB  2B12               	goto	l878
+   815  02CC                     l48:
+   816                           
+   817                           ;main.c: 62:         GPIO2=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   818  02CC  1505               	bsf	5,2	;volatile
+   819  02CD                     l864:
+   820  02CD  30DD               	movlw	221
+   821  02CE  00A1               	movwf	??_Barrido2_Lento+1
+   822  02CF  30C6               	movlw	198
+   823  02D0  00A0               	movwf	??_Barrido2_Lento
+   824  02D1                     u217:
+   825  02D1  0BA0               	decfsz	??_Barrido2_Lento,f
+   826  02D2  2AD1               	goto	u217
+   827  02D3  0BA1               	decfsz	??_Barrido2_Lento+1,f
+   828  02D4  2AD1               	goto	u217
+   829  02D5  0000               	nop
+   830  02D6                     l866:
+   831                           
+   832                           ;main.c: 63:         GPIO1=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   833  02D6  1283               	bcf	3,5	;RP0=0, select bank0
+   834  02D7  1485               	bsf	5,1	;volatile
+   835  02D8  30DD               	movlw	221
+   836  02D9  00A1               	movwf	??_Barrido2_Lento+1
+   837  02DA  30C6               	movlw	198
+   838  02DB  00A0               	movwf	??_Barrido2_Lento
+   839  02DC                     u227:
+   840  02DC  0BA0               	decfsz	??_Barrido2_Lento,f
+   841  02DD  2ADC               	goto	u227
+   842  02DE  0BA1               	decfsz	??_Barrido2_Lento+1,f
+   843  02DF  2ADC               	goto	u227
+   844  02E0  0000               	nop
+   845  02E1                     l868:
+   846                           
+   847                           ;main.c: 64:         GPIO0=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   848  02E1  1283               	bcf	3,5	;RP0=0, select bank0
+   849  02E2  1405               	bsf	5,0	;volatile
+   850  02E3  30DD               	movlw	221
+   851  02E4  00A1               	movwf	??_Barrido2_Lento+1
+   852  02E5  30C6               	movlw	198
+   853  02E6  00A0               	movwf	??_Barrido2_Lento
+   854  02E7                     u237:
+   855  02E7  0BA0               	decfsz	??_Barrido2_Lento,f
+   856  02E8  2AE7               	goto	u237
+   857  02E9  0BA1               	decfsz	??_Barrido2_Lento+1,f
+   858  02EA  2AE7               	goto	u237
+   859  02EB  0000               	nop
+   860  02EC                     l870:
+   861                           
+   862                           ;main.c: 66:         GPIO2=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   863  02EC  1283               	bcf	3,5	;RP0=0, select bank0
+   864  02ED  1105               	bcf	5,2	;volatile
+   865  02EE  30DD               	movlw	221
+   866  02EF  00A1               	movwf	??_Barrido2_Lento+1
+   867  02F0  30C6               	movlw	198
+   868  02F1  00A0               	movwf	??_Barrido2_Lento
+   869  02F2                     u247:
+   870  02F2  0BA0               	decfsz	??_Barrido2_Lento,f
+   871  02F3  2AF2               	goto	u247
+   872  02F4  0BA1               	decfsz	??_Barrido2_Lento+1,f
+   873  02F5  2AF2               	goto	u247
+   874  02F6  0000               	nop
+   875  02F7                     l872:
+   876                           
+   877                           ;main.c: 67:         GPIO1=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   878  02F7  1283               	bcf	3,5	;RP0=0, select bank0
+   879  02F8  1085               	bcf	5,1	;volatile
+   880  02F9  30DD               	movlw	221
+   881  02FA  00A1               	movwf	??_Barrido2_Lento+1
+   882  02FB  30C6               	movlw	198
+   883  02FC  00A0               	movwf	??_Barrido2_Lento
+   884  02FD                     u257:
+   885  02FD  0BA0               	decfsz	??_Barrido2_Lento,f
+   886  02FE  2AFD               	goto	u257
+   887  02FF  0BA1               	decfsz	??_Barrido2_Lento+1,f
+   888  0300  2AFD               	goto	u257
+   889  0301  0000               	nop
+   890  0302                     l874:
+   891                           
+   892                           ;main.c: 68:         GPIO0=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   893  0302  1283               	bcf	3,5	;RP0=0, select bank0
+   894  0303  1005               	bcf	5,0	;volatile
+   895  0304  30DD               	movlw	221
+   896  0305  00A1               	movwf	??_Barrido2_Lento+1
+   897  0306  30C6               	movlw	198
+   898  0307  00A0               	movwf	??_Barrido2_Lento
+   899  0308                     u267:
+   900  0308  0BA0               	decfsz	??_Barrido2_Lento,f
+   901  0309  2B08               	goto	u267
+   902  030A  0BA1               	decfsz	??_Barrido2_Lento+1,f
+   903  030B  2B08               	goto	u267
+   904  030C  0000               	nop
+   905  030D                     l876:
+   906                           
+   907                           ;main.c: 69:     }
+   908  030D  3001               	movlw	1
+   909  030E  1283               	bcf	3,5	;RP0=0, select bank0
+   910  030F  00A0               	movwf	??_Barrido2_Lento
+   911  0310  0820               	movf	??_Barrido2_Lento,w
+   912  0311  07A3               	addwf	Barrido2_Lento@i,f
+   913  0312                     l878:
+   914  0312  0822               	movf	Barrido2_Lento@veces,w
+   915  0313  0223               	subwf	Barrido2_Lento@i,w
+   916  0314  1C03               	skipc
+   917  0315  2B17               	goto	u101
+   918  0316  2B18               	goto	u100
+   919  0317                     u101:
+   920  0317  2ACC               	goto	l48
+   921  0318                     u100:
+   922  0318                     l50:
+   923  0318  0008               	return
+   924  0319                     __end_of_Barrido2_Lento:
+   925                           
+   926                           	psect	text6
+   927  0277                     __ptext6:	
+   928 ;; *************** function _Barrido1_Rapido *****************
+   929 ;; Defined at:
+   930 ;;		line 44 in file "main.c"
+   931 ;; Parameters:    Size  Location     Type
+   932 ;;  veces           1    wreg     unsigned char 
+   933 ;; Auto vars:     Size  Location     Type
+   934 ;;  veces           1    2[BANK0 ] unsigned char 
+   935 ;;  i               1    3[BANK0 ] unsigned char 
+   936 ;; Return value:  Size  Location     Type
+   937 ;;                  1    wreg      void 
+   938 ;; Registers used:
+   939 ;;		wreg, status,2, status,0
+   940 ;; Tracked objects:
+   941 ;;		On entry : 0/0
+   942 ;;		On exit  : 0/0
+   943 ;;		Unchanged: 0/0
+   944 ;; Data sizes:     COMMON   BANK0
+   945 ;;      Params:         0       0
+   946 ;;      Locals:         0       2
+   947 ;;      Temps:          0       2
+   948 ;;      Totals:         0       4
+   949 ;;Total ram usage:        4 bytes
+   950 ;; Hardware stack levels used: 1
+   951 ;; This function calls:
+   952 ;;		Nothing
+   953 ;; This function is called by:
+   954 ;;		_main
+   955 ;; This function uses a non-reentrant model
+   956 ;;
+   957                           
+   958                           
+   959                           ;psect for function _Barrido1_Rapido
+   960  0277                     _Barrido1_Rapido:
+   961                           
+   962                           ;incstack = 0
+   963                           ; Regs used in _Barrido1_Rapido: [wreg+status,2+status,0]
+   964                           ;Barrido1_Rapido@veces stored from wreg
+   965  0277  1283               	bcf	3,5	;RP0=0, select bank0
+   966  0278  00A2               	movwf	Barrido1_Rapido@veces
+   967  0279                     l844:
+   968                           
+   969                           ;main.c: 45:     const uint16_t tiempo=100;;main.c: 47:     for(uint8_t i=0;i<veces;i++)
+      +                          {
+   970  0279  01A3               	clrf	Barrido1_Rapido@i
+   971  027A  2AC1               	goto	l860
+   972  027B                     l40:
+   973                           
+   974                           ;main.c: 48:         GPIO0=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   975  027B  1405               	bsf	5,0	;volatile
+   976  027C                     l846:
+   977  027C  3082               	movlw	130
+   978  027D  00A1               	movwf	??_Barrido1_Rapido+1
+   979  027E  30DD               	movlw	221
+   980  027F  00A0               	movwf	??_Barrido1_Rapido
+   981  0280                     u277:
+   982  0280  0BA0               	decfsz	??_Barrido1_Rapido,f
+   983  0281  2A80               	goto	u277
+   984  0282  0BA1               	decfsz	??_Barrido1_Rapido+1,f
+   985  0283  2A80               	goto	u277
+   986  0284  2A85               	nop2
+   987  0285                     l848:
+   988                           
+   989                           ;main.c: 49:         GPIO1=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+   990  0285  1283               	bcf	3,5	;RP0=0, select bank0
+   991  0286  1485               	bsf	5,1	;volatile
+   992  0287  3082               	movlw	130
+   993  0288  00A1               	movwf	??_Barrido1_Rapido+1
+   994  0289  30DD               	movlw	221
+   995  028A  00A0               	movwf	??_Barrido1_Rapido
+   996  028B                     u287:
+   997  028B  0BA0               	decfsz	??_Barrido1_Rapido,f
+   998  028C  2A8B               	goto	u287
+   999  028D  0BA1               	decfsz	??_Barrido1_Rapido+1,f
+  1000  028E  2A8B               	goto	u287
+  1001  028F  2A90               	nop2
+  1002  0290                     l850:
+  1003                           
+  1004                           ;main.c: 50:         GPIO2=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1005  0290  1283               	bcf	3,5	;RP0=0, select bank0
+  1006  0291  1505               	bsf	5,2	;volatile
+  1007  0292  3082               	movlw	130
+  1008  0293  00A1               	movwf	??_Barrido1_Rapido+1
+  1009  0294  30DD               	movlw	221
+  1010  0295  00A0               	movwf	??_Barrido1_Rapido
+  1011  0296                     u297:
+  1012  0296  0BA0               	decfsz	??_Barrido1_Rapido,f
+  1013  0297  2A96               	goto	u297
+  1014  0298  0BA1               	decfsz	??_Barrido1_Rapido+1,f
+  1015  0299  2A96               	goto	u297
+  1016  029A  2A9B               	nop2
+  1017  029B                     l852:
+  1018                           
+  1019                           ;main.c: 52:         GPIO0=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1020  029B  1283               	bcf	3,5	;RP0=0, select bank0
+  1021  029C  1005               	bcf	5,0	;volatile
+  1022  029D  3082               	movlw	130
+  1023  029E  00A1               	movwf	??_Barrido1_Rapido+1
+  1024  029F  30DD               	movlw	221
+  1025  02A0  00A0               	movwf	??_Barrido1_Rapido
+  1026  02A1                     u307:
+  1027  02A1  0BA0               	decfsz	??_Barrido1_Rapido,f
+  1028  02A2  2AA1               	goto	u307
+  1029  02A3  0BA1               	decfsz	??_Barrido1_Rapido+1,f
+  1030  02A4  2AA1               	goto	u307
+  1031  02A5  2AA6               	nop2
+  1032  02A6                     l854:
+  1033                           
+  1034                           ;main.c: 53:         GPIO1=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1035  02A6  1283               	bcf	3,5	;RP0=0, select bank0
+  1036  02A7  1085               	bcf	5,1	;volatile
+  1037  02A8  3082               	movlw	130
+  1038  02A9  00A1               	movwf	??_Barrido1_Rapido+1
+  1039  02AA  30DD               	movlw	221
+  1040  02AB  00A0               	movwf	??_Barrido1_Rapido
+  1041  02AC                     u317:
+  1042  02AC  0BA0               	decfsz	??_Barrido1_Rapido,f
+  1043  02AD  2AAC               	goto	u317
+  1044  02AE  0BA1               	decfsz	??_Barrido1_Rapido+1,f
+  1045  02AF  2AAC               	goto	u317
+  1046  02B0  2AB1               	nop2
+  1047  02B1                     l856:
+  1048                           
+  1049                           ;main.c: 54:         GPIO2=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1050  02B1  1283               	bcf	3,5	;RP0=0, select bank0
+  1051  02B2  1105               	bcf	5,2	;volatile
+  1052  02B3  3082               	movlw	130
+  1053  02B4  00A1               	movwf	??_Barrido1_Rapido+1
+  1054  02B5  30DD               	movlw	221
+  1055  02B6  00A0               	movwf	??_Barrido1_Rapido
+  1056  02B7                     u327:
+  1057  02B7  0BA0               	decfsz	??_Barrido1_Rapido,f
+  1058  02B8  2AB7               	goto	u327
+  1059  02B9  0BA1               	decfsz	??_Barrido1_Rapido+1,f
+  1060  02BA  2AB7               	goto	u327
+  1061  02BB  2ABC               	nop2
+  1062  02BC                     l858:
+  1063                           
+  1064                           ;main.c: 55:     }
+  1065  02BC  3001               	movlw	1
+  1066  02BD  1283               	bcf	3,5	;RP0=0, select bank0
+  1067  02BE  00A0               	movwf	??_Barrido1_Rapido
+  1068  02BF  0820               	movf	??_Barrido1_Rapido,w
+  1069  02C0  07A3               	addwf	Barrido1_Rapido@i,f
+  1070  02C1                     l860:
+  1071  02C1  0822               	movf	Barrido1_Rapido@veces,w
+  1072  02C2  0223               	subwf	Barrido1_Rapido@i,w
+  1073  02C3  1C03               	skipc
+  1074  02C4  2AC6               	goto	u91
+  1075  02C5  2AC7               	goto	u90
+  1076  02C6                     u91:
+  1077  02C6  2A7B               	goto	l40
+  1078  02C7                     u90:
+  1079  02C7                     l42:
+  1080  02C7  0008               	return
+  1081  02C8                     __end_of_Barrido1_Rapido:
+  1082                           
+  1083                           	psect	text7
+  1084  0226                     __ptext7:	
+  1085 ;; *************** function _Barrido1_Lento *****************
+  1086 ;; Defined at:
+  1087 ;;		line 30 in file "main.c"
+  1088 ;; Parameters:    Size  Location     Type
+  1089 ;;  veces           1    wreg     unsigned char 
+  1090 ;; Auto vars:     Size  Location     Type
+  1091 ;;  veces           1    2[BANK0 ] unsigned char 
+  1092 ;;  i               1    3[BANK0 ] unsigned char 
+  1093 ;; Return value:  Size  Location     Type
+  1094 ;;                  1    wreg      void 
+  1095 ;; Registers used:
+  1096 ;;		wreg, status,2, status,0
+  1097 ;; Tracked objects:
+  1098 ;;		On entry : 0/0
+  1099 ;;		On exit  : 0/0
+  1100 ;;		Unchanged: 0/0
+  1101 ;; Data sizes:     COMMON   BANK0
+  1102 ;;      Params:         0       0
+  1103 ;;      Locals:         0       2
+  1104 ;;      Temps:          0       2
+  1105 ;;      Totals:         0       4
+  1106 ;;Total ram usage:        4 bytes
+  1107 ;; Hardware stack levels used: 1
+  1108 ;; This function calls:
+  1109 ;;		Nothing
+  1110 ;; This function is called by:
+  1111 ;;		_main
+  1112 ;; This function uses a non-reentrant model
+  1113 ;;
+  1114                           
+  1115                           
+  1116                           ;psect for function _Barrido1_Lento
+  1117  0226                     _Barrido1_Lento:
+  1118                           
+  1119                           ;incstack = 0
+  1120                           ; Regs used in _Barrido1_Lento: [wreg+status,2+status,0]
+  1121                           ;Barrido1_Lento@veces stored from wreg
+  1122  0226  1283               	bcf	3,5	;RP0=0, select bank0
+  1123  0227  00A2               	movwf	Barrido1_Lento@veces
+  1124  0228                     l826:
+  1125                           
+  1126                           ;main.c: 31:     const uint16_t tiempo=170;;main.c: 33:     for(uint8_t i=0;i<veces;i++)
+      +                          {
+  1127  0228  01A3               	clrf	Barrido1_Lento@i
+  1128  0229  2A70               	goto	l842
+  1129  022A                     l32:
+  1130                           
+  1131                           ;main.c: 34:         GPIO0=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1132  022A  1405               	bsf	5,0	;volatile
+  1133  022B                     l828:
+  1134  022B  30DD               	movlw	221
+  1135  022C  00A1               	movwf	??_Barrido1_Lento+1
+  1136  022D  30C6               	movlw	198
+  1137  022E  00A0               	movwf	??_Barrido1_Lento
+  1138  022F                     u337:
+  1139  022F  0BA0               	decfsz	??_Barrido1_Lento,f
+  1140  0230  2A2F               	goto	u337
+  1141  0231  0BA1               	decfsz	??_Barrido1_Lento+1,f
+  1142  0232  2A2F               	goto	u337
+  1143  0233  0000               	nop
+  1144  0234                     l830:
+  1145                           
+  1146                           ;main.c: 35:         GPIO1=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1147  0234  1283               	bcf	3,5	;RP0=0, select bank0
+  1148  0235  1485               	bsf	5,1	;volatile
+  1149  0236  30DD               	movlw	221
+  1150  0237  00A1               	movwf	??_Barrido1_Lento+1
+  1151  0238  30C6               	movlw	198
+  1152  0239  00A0               	movwf	??_Barrido1_Lento
+  1153  023A                     u347:
+  1154  023A  0BA0               	decfsz	??_Barrido1_Lento,f
+  1155  023B  2A3A               	goto	u347
+  1156  023C  0BA1               	decfsz	??_Barrido1_Lento+1,f
+  1157  023D  2A3A               	goto	u347
+  1158  023E  0000               	nop
+  1159  023F                     l832:
+  1160                           
+  1161                           ;main.c: 36:         GPIO2=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1162  023F  1283               	bcf	3,5	;RP0=0, select bank0
+  1163  0240  1505               	bsf	5,2	;volatile
+  1164  0241  30DD               	movlw	221
+  1165  0242  00A1               	movwf	??_Barrido1_Lento+1
+  1166  0243  30C6               	movlw	198
+  1167  0244  00A0               	movwf	??_Barrido1_Lento
+  1168  0245                     u357:
+  1169  0245  0BA0               	decfsz	??_Barrido1_Lento,f
+  1170  0246  2A45               	goto	u357
+  1171  0247  0BA1               	decfsz	??_Barrido1_Lento+1,f
+  1172  0248  2A45               	goto	u357
+  1173  0249  0000               	nop
+  1174  024A                     l834:
+  1175                           
+  1176                           ;main.c: 38:         GPIO0=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1177  024A  1283               	bcf	3,5	;RP0=0, select bank0
+  1178  024B  1005               	bcf	5,0	;volatile
+  1179  024C  30DD               	movlw	221
+  1180  024D  00A1               	movwf	??_Barrido1_Lento+1
+  1181  024E  30C6               	movlw	198
+  1182  024F  00A0               	movwf	??_Barrido1_Lento
+  1183  0250                     u367:
+  1184  0250  0BA0               	decfsz	??_Barrido1_Lento,f
+  1185  0251  2A50               	goto	u367
+  1186  0252  0BA1               	decfsz	??_Barrido1_Lento+1,f
+  1187  0253  2A50               	goto	u367
+  1188  0254  0000               	nop
+  1189  0255                     l836:
+  1190                           
+  1191                           ;main.c: 39:         GPIO1=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1192  0255  1283               	bcf	3,5	;RP0=0, select bank0
+  1193  0256  1085               	bcf	5,1	;volatile
+  1194  0257  30DD               	movlw	221
+  1195  0258  00A1               	movwf	??_Barrido1_Lento+1
+  1196  0259  30C6               	movlw	198
+  1197  025A  00A0               	movwf	??_Barrido1_Lento
+  1198  025B                     u377:
+  1199  025B  0BA0               	decfsz	??_Barrido1_Lento,f
+  1200  025C  2A5B               	goto	u377
+  1201  025D  0BA1               	decfsz	??_Barrido1_Lento+1,f
+  1202  025E  2A5B               	goto	u377
+  1203  025F  0000               	nop
+  1204  0260                     l838:
+  1205                           
+  1206                           ;main.c: 40:         GPIO2=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1207  0260  1283               	bcf	3,5	;RP0=0, select bank0
+  1208  0261  1105               	bcf	5,2	;volatile
+  1209  0262  30DD               	movlw	221
+  1210  0263  00A1               	movwf	??_Barrido1_Lento+1
+  1211  0264  30C6               	movlw	198
+  1212  0265  00A0               	movwf	??_Barrido1_Lento
+  1213  0266                     u387:
+  1214  0266  0BA0               	decfsz	??_Barrido1_Lento,f
+  1215  0267  2A66               	goto	u387
+  1216  0268  0BA1               	decfsz	??_Barrido1_Lento+1,f
+  1217  0269  2A66               	goto	u387
+  1218  026A  0000               	nop
+  1219  026B                     l840:
+  1220                           
+  1221                           ;main.c: 41:     }
+  1222  026B  3001               	movlw	1
+  1223  026C  1283               	bcf	3,5	;RP0=0, select bank0
+  1224  026D  00A0               	movwf	??_Barrido1_Lento
+  1225  026E  0820               	movf	??_Barrido1_Lento,w
+  1226  026F  07A3               	addwf	Barrido1_Lento@i,f
+  1227  0270                     l842:
+  1228  0270  0822               	movf	Barrido1_Lento@veces,w
+  1229  0271  0223               	subwf	Barrido1_Lento@i,w
+  1230  0272  1C03               	skipc
+  1231  0273  2A75               	goto	u81
+  1232  0274  2A76               	goto	u80
+  1233  0275                     u81:
+  1234  0275  2A2A               	goto	l32
+  1235  0276                     u80:
+  1236  0276                     l34:
+  1237  0276  0008               	return
+  1238  0277                     __end_of_Barrido1_Lento:
+  1239                           
+  1240                           	psect	text8
+  1241  036A                     __ptext8:	
+  1242 ;; *************** function _AbrirCerrar1 *****************
+  1243 ;; Defined at:
+  1244 ;;		line 87 in file "main.c"
+  1245 ;; Parameters:    Size  Location     Type
+  1246 ;;  veces           1    wreg     unsigned char 
+  1247 ;; Auto vars:     Size  Location     Type
+  1248 ;;  veces           1    2[BANK0 ] unsigned char 
+  1249 ;;  i               1    3[BANK0 ] unsigned char 
+  1250 ;; Return value:  Size  Location     Type
+  1251 ;;                  1    wreg      void 
+  1252 ;; Registers used:
+  1253 ;;		wreg, status,2, status,0
+  1254 ;; Tracked objects:
+  1255 ;;		On entry : 0/0
+  1256 ;;		On exit  : 0/0
+  1257 ;;		Unchanged: 0/0
+  1258 ;; Data sizes:     COMMON   BANK0
+  1259 ;;      Params:         0       0
+  1260 ;;      Locals:         0       2
+  1261 ;;      Temps:          0       2
+  1262 ;;      Totals:         0       4
+  1263 ;;Total ram usage:        4 bytes
+  1264 ;; Hardware stack levels used: 1
+  1265 ;; This function calls:
+  1266 ;;		Nothing
+  1267 ;; This function is called by:
+  1268 ;;		_main
+  1269 ;; This function uses a non-reentrant model
+  1270 ;;
+  1271                           
+  1272                           
+  1273                           ;psect for function _AbrirCerrar1
+  1274  036A                     _AbrirCerrar1:
+  1275                           
+  1276                           ;incstack = 0
+  1277                           ; Regs used in _AbrirCerrar1: [wreg+status,2+status,0]
+  1278                           ;AbrirCerrar1@veces stored from wreg
+  1279  036A  1283               	bcf	3,5	;RP0=0, select bank0
+  1280  036B  00A2               	movwf	AbrirCerrar1@veces
+  1281  036C                     l898:
+  1282                           
+  1283                           ;main.c: 88:     const uint16_t tiempo=100;;main.c: 89:     for(uint8_t i=0;i<veces;i++)
+      +                          {
+  1284  036C  01A3               	clrf	AbrirCerrar1@i
+  1285  036D  2BF6               	goto	l926
+  1286  036E                     l64:
+  1287                           
+  1288                           ;main.c: 90:         GPIO0=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1289  036E  1405               	bsf	5,0	;volatile
+  1290  036F                     l900:
+  1291  036F  3082               	movlw	130
+  1292  0370  00A1               	movwf	??_AbrirCerrar1+1
+  1293  0371  30DD               	movlw	221
+  1294  0372  00A0               	movwf	??_AbrirCerrar1
+  1295  0373                     u397:
+  1296  0373  0BA0               	decfsz	??_AbrirCerrar1,f
+  1297  0374  2B73               	goto	u397
+  1298  0375  0BA1               	decfsz	??_AbrirCerrar1+1,f
+  1299  0376  2B73               	goto	u397
+  1300  0377  2B78               	nop2
+  1301  0378                     l902:
+  1302                           
+  1303                           ;main.c: 91:         GPIO1=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1304  0378  1283               	bcf	3,5	;RP0=0, select bank0
+  1305  0379  1485               	bsf	5,1	;volatile
+  1306  037A  3082               	movlw	130
+  1307  037B  00A1               	movwf	??_AbrirCerrar1+1
+  1308  037C  30DD               	movlw	221
+  1309  037D  00A0               	movwf	??_AbrirCerrar1
+  1310  037E                     u407:
+  1311  037E  0BA0               	decfsz	??_AbrirCerrar1,f
+  1312  037F  2B7E               	goto	u407
+  1313  0380  0BA1               	decfsz	??_AbrirCerrar1+1,f
+  1314  0381  2B7E               	goto	u407
+  1315  0382  2B83               	nop2
+  1316  0383                     l904:
+  1317                           
+  1318                           ;main.c: 92:         GPIO2=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1319  0383  1283               	bcf	3,5	;RP0=0, select bank0
+  1320  0384  1505               	bsf	5,2	;volatile
+  1321  0385  3082               	movlw	130
+  1322  0386  00A1               	movwf	??_AbrirCerrar1+1
+  1323  0387  30DD               	movlw	221
+  1324  0388  00A0               	movwf	??_AbrirCerrar1
+  1325  0389                     u417:
+  1326  0389  0BA0               	decfsz	??_AbrirCerrar1,f
+  1327  038A  2B89               	goto	u417
+  1328  038B  0BA1               	decfsz	??_AbrirCerrar1+1,f
+  1329  038C  2B89               	goto	u417
+  1330  038D  2B8E               	nop2
+  1331  038E                     l906:
+  1332                           
+  1333                           ;main.c: 94:         GPIO0=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1334  038E  1283               	bcf	3,5	;RP0=0, select bank0
+  1335  038F  1005               	bcf	5,0	;volatile
+  1336  0390  3082               	movlw	130
+  1337  0391  00A1               	movwf	??_AbrirCerrar1+1
+  1338  0392  30DD               	movlw	221
+  1339  0393  00A0               	movwf	??_AbrirCerrar1
+  1340  0394                     u427:
+  1341  0394  0BA0               	decfsz	??_AbrirCerrar1,f
+  1342  0395  2B94               	goto	u427
+  1343  0396  0BA1               	decfsz	??_AbrirCerrar1+1,f
+  1344  0397  2B94               	goto	u427
+  1345  0398  2B99               	nop2
+  1346  0399                     l908:
+  1347                           
+  1348                           ;main.c: 95:         GPIO1=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1349  0399  1283               	bcf	3,5	;RP0=0, select bank0
+  1350  039A  1085               	bcf	5,1	;volatile
+  1351  039B  3082               	movlw	130
+  1352  039C  00A1               	movwf	??_AbrirCerrar1+1
+  1353  039D  30DD               	movlw	221
+  1354  039E  00A0               	movwf	??_AbrirCerrar1
+  1355  039F                     u437:
+  1356  039F  0BA0               	decfsz	??_AbrirCerrar1,f
+  1357  03A0  2B9F               	goto	u437
+  1358  03A1  0BA1               	decfsz	??_AbrirCerrar1+1,f
+  1359  03A2  2B9F               	goto	u437
+  1360  03A3  2BA4               	nop2
+  1361  03A4                     l910:
+  1362                           
+  1363                           ;main.c: 96:         GPIO2=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1364  03A4  1283               	bcf	3,5	;RP0=0, select bank0
+  1365  03A5  1105               	bcf	5,2	;volatile
+  1366  03A6  3082               	movlw	130
+  1367  03A7  00A1               	movwf	??_AbrirCerrar1+1
+  1368  03A8  30DD               	movlw	221
+  1369  03A9  00A0               	movwf	??_AbrirCerrar1
+  1370  03AA                     u447:
+  1371  03AA  0BA0               	decfsz	??_AbrirCerrar1,f
+  1372  03AB  2BAA               	goto	u447
+  1373  03AC  0BA1               	decfsz	??_AbrirCerrar1+1,f
+  1374  03AD  2BAA               	goto	u447
+  1375  03AE  2BAF               	nop2
+  1376  03AF                     l912:
+  1377                           
+  1378                           ;main.c: 98:         GPIO2=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1379  03AF  1283               	bcf	3,5	;RP0=0, select bank0
+  1380  03B0  1505               	bsf	5,2	;volatile
+  1381  03B1  3082               	movlw	130
+  1382  03B2  00A1               	movwf	??_AbrirCerrar1+1
+  1383  03B3  30DD               	movlw	221
+  1384  03B4  00A0               	movwf	??_AbrirCerrar1
+  1385  03B5                     u457:
+  1386  03B5  0BA0               	decfsz	??_AbrirCerrar1,f
+  1387  03B6  2BB5               	goto	u457
+  1388  03B7  0BA1               	decfsz	??_AbrirCerrar1+1,f
+  1389  03B8  2BB5               	goto	u457
+  1390  03B9  2BBA               	nop2
+  1391  03BA                     l914:
+  1392                           
+  1393                           ;main.c: 99:         GPIO1=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1394  03BA  1283               	bcf	3,5	;RP0=0, select bank0
+  1395  03BB  1485               	bsf	5,1	;volatile
+  1396  03BC  3082               	movlw	130
+  1397  03BD  00A1               	movwf	??_AbrirCerrar1+1
+  1398  03BE  30DD               	movlw	221
+  1399  03BF  00A0               	movwf	??_AbrirCerrar1
+  1400  03C0                     u467:
+  1401  03C0  0BA0               	decfsz	??_AbrirCerrar1,f
+  1402  03C1  2BC0               	goto	u467
+  1403  03C2  0BA1               	decfsz	??_AbrirCerrar1+1,f
+  1404  03C3  2BC0               	goto	u467
+  1405  03C4  2BC5               	nop2
+  1406  03C5                     l916:
+  1407                           
+  1408                           ;main.c: 100:         GPIO0=1;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1409  03C5  1283               	bcf	3,5	;RP0=0, select bank0
+  1410  03C6  1405               	bsf	5,0	;volatile
+  1411  03C7  3082               	movlw	130
+  1412  03C8  00A1               	movwf	??_AbrirCerrar1+1
+  1413  03C9  30DD               	movlw	221
+  1414  03CA  00A0               	movwf	??_AbrirCerrar1
+  1415  03CB                     u477:
+  1416  03CB  0BA0               	decfsz	??_AbrirCerrar1,f
+  1417  03CC  2BCB               	goto	u477
+  1418  03CD  0BA1               	decfsz	??_AbrirCerrar1+1,f
+  1419  03CE  2BCB               	goto	u477
+  1420  03CF  2BD0               	nop2
+  1421  03D0                     l918:
+  1422                           
+  1423                           ;main.c: 102:         GPIO2=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1424  03D0  1283               	bcf	3,5	;RP0=0, select bank0
+  1425  03D1  1105               	bcf	5,2	;volatile
+  1426  03D2  3082               	movlw	130
+  1427  03D3  00A1               	movwf	??_AbrirCerrar1+1
+  1428  03D4  30DD               	movlw	221
+  1429  03D5  00A0               	movwf	??_AbrirCerrar1
+  1430  03D6                     u487:
+  1431  03D6  0BA0               	decfsz	??_AbrirCerrar1,f
+  1432  03D7  2BD6               	goto	u487
+  1433  03D8  0BA1               	decfsz	??_AbrirCerrar1+1,f
+  1434  03D9  2BD6               	goto	u487
+  1435  03DA  2BDB               	nop2
+  1436  03DB                     l920:
+  1437                           
+  1438                           ;main.c: 103:         GPIO1=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1439  03DB  1283               	bcf	3,5	;RP0=0, select bank0
+  1440  03DC  1085               	bcf	5,1	;volatile
+  1441  03DD  3082               	movlw	130
+  1442  03DE  00A1               	movwf	??_AbrirCerrar1+1
+  1443  03DF  30DD               	movlw	221
+  1444  03E0  00A0               	movwf	??_AbrirCerrar1
+  1445  03E1                     u497:
+  1446  03E1  0BA0               	decfsz	??_AbrirCerrar1,f
+  1447  03E2  2BE1               	goto	u497
+  1448  03E3  0BA1               	decfsz	??_AbrirCerrar1+1,f
+  1449  03E4  2BE1               	goto	u497
+  1450  03E5  2BE6               	nop2
+  1451  03E6                     l922:
+  1452                           
+  1453                           ;main.c: 104:         GPIO0=0;_delay((unsigned long)((tiempo)*(4000000L/4000.0)));
+  1454  03E6  1283               	bcf	3,5	;RP0=0, select bank0
+  1455  03E7  1005               	bcf	5,0	;volatile
+  1456  03E8  3082               	movlw	130
+  1457  03E9  00A1               	movwf	??_AbrirCerrar1+1
+  1458  03EA  30DD               	movlw	221
+  1459  03EB  00A0               	movwf	??_AbrirCerrar1
+  1460  03EC                     u507:
+  1461  03EC  0BA0               	decfsz	??_AbrirCerrar1,f
+  1462  03ED  2BEC               	goto	u507
+  1463  03EE  0BA1               	decfsz	??_AbrirCerrar1+1,f
+  1464  03EF  2BEC               	goto	u507
+  1465  03F0  2BF1               	nop2
+  1466  03F1                     l924:
+  1467                           
+  1468                           ;main.c: 105:     }
+  1469  03F1  3001               	movlw	1
+  1470  03F2  1283               	bcf	3,5	;RP0=0, select bank0
+  1471  03F3  00A0               	movwf	??_AbrirCerrar1
+  1472  03F4  0820               	movf	??_AbrirCerrar1,w
+  1473  03F5  07A3               	addwf	AbrirCerrar1@i,f
+  1474  03F6                     l926:
+  1475  03F6  0822               	movf	AbrirCerrar1@veces,w
+  1476  03F7  0223               	subwf	AbrirCerrar1@i,w
+  1477  03F8  1C03               	skipc
+  1478  03F9  2BFB               	goto	u121
+  1479  03FA  2BFC               	goto	u120
+  1480  03FB                     u121:
+  1481  03FB  2B6E               	goto	l64
+  1482  03FC                     u120:
+  1483  03FC                     l66:
+  1484  03FC  0008               	return
+  1485  03FD                     __end_of_AbrirCerrar1:
+  1486  005E                     btemp	set	94	;btemp
+  1487  005E                     wtemp0	set	94
+  1488                           
+  1489                           	psect	config
+  1490                           
+  1491                           ;Config register CONFIG @ 0x2007
+  1492                           ;	Oscillator Selection bits
+  1493                           ;	FOSC = INTRCIO, INTOSC oscillator: I/O function on GP4/OSC2/CLKOUT pin, I/O function o
+      +                          n GP5/OSC1/CLKIN
+  1494                           ;	Watchdog Timer Enable bit
+  1495                           ;	WDTE = OFF, WDT disabled
+  1496                           ;	Power-Up Timer Enable bit
+  1497                           ;	PWRTE = ON, PWRT enabled
+  1498                           ;	GP3/MCLR pin function select
+  1499                           ;	MCLRE = OFF, GP3/MCLR pin function is digital I/O, MCLR internally tied to VDD
+  1500                           ;	Brown-out Detect Enable bit
+  1501                           ;	BOREN = ON, BOD enabled
+  1502                           ;	Code Protection bit
+  1503                           ;	CP = OFF, Program Memory code protection is disabled
+  1504                           ;	Data Code Protection bit
+  1505                           ;	CPD = OFF, Data memory code protection is disabled
+  1506  2007                     	org	8199
+  1507  2007  31C4               	dw	12740
+
+Data Sizes:
+    Strings     0
+    Constant    10
+    Data        0
+    BSS         0
+    Persistent  0
+    Stack       0
+
+Auto Spaces:
+    Space          Size  Autos    Used
+    COMMON            0      0       0
+    BANK0            62      5       5
+
+Pointer List with Targets:
+
+    None.
+
+Critical Paths under _main in COMMON
+
+    None.
+
+Critical Paths under _main in BANK0
+
+    _main->_Blink
+
+Call Graph Tables:
+
+ ---------------------------------------------------------------------------------
+ (Depth) Function   	        Calls       Base Space   Used Autos Params    Refs
+ ---------------------------------------------------------------------------------
+ (0) _main                                                 0     0      0     276
+                       _AbrirCerrar1
+                     _Barrido1_Lento
+                    _Barrido1_Rapido
+                     _Barrido2_Lento
+                    _Barrido2_Rapido
+                              _Blink
+ ---------------------------------------------------------------------------------
+ (1) _Blink                                                5     5      0      46
+                                              0 BANK0      5     5      0
+                         _ApagarTodo
+                       _EncenderTodo
+ ---------------------------------------------------------------------------------
+ (2) _EncenderTodo                                         0     0      0       0
+ ---------------------------------------------------------------------------------
+ (2) _ApagarTodo                                           0     0      0       0
+ ---------------------------------------------------------------------------------
+ (1) _Barrido2_Rapido                                      4     4      0      46
+                                              0 BANK0      4     4      0
+ ---------------------------------------------------------------------------------
+ (1) _Barrido2_Lento                                       4     4      0      46
+                                              0 BANK0      4     4      0
+ ---------------------------------------------------------------------------------
+ (1) _Barrido1_Rapido                                      4     4      0      46
+                                              0 BANK0      4     4      0
+ ---------------------------------------------------------------------------------
+ (1) _Barrido1_Lento                                       4     4      0      46
+                                              0 BANK0      4     4      0
+ ---------------------------------------------------------------------------------
+ (1) _AbrirCerrar1                                         4     4      0      46
+                                              0 BANK0      4     4      0
+ ---------------------------------------------------------------------------------
+ Estimated maximum stack depth 2
+ ---------------------------------------------------------------------------------
+
+ Call Graph Graphs:
+
+ _main (ROOT)
+   _AbrirCerrar1
+   _Barrido1_Lento
+   _Barrido1_Rapido
+   _Barrido2_Lento
+   _Barrido2_Rapido
+   _Blink
+     _ApagarTodo
+     _EncenderTodo
+
+ Address spaces:
+Name               Size   Autos  Total    Cost      Usage
+BITCOMMON            0      0       0       0        0.0%
+EEDATA              80      0       0       0        0.0%
+NULL                 0      0       0       0        0.0%
+CODE                 0      0       0       0        0.0%
+BITSFR0              0      0       0       1        0.0%
+SFR0                 0      0       0       1        0.0%
+COMMON               0      0       0       1        0.0%
+BITSFR1              0      0       0       2        0.0%
+SFR1                 0      0       0       2        0.0%
+STACK                0      0       0       2        0.0%
+BITBANK0            3E      0       0       3        0.0%
+BANK0               3E      5       5       4        8.1%
+ABS                  0      0       0       5        0.0%
+DATA                 0      0       0       6        0.0%
+
+
+Microchip Technology PIC Macro Assembler V2.32 build 20210201212658 
+Symbol Table                                                                                   Tue Aug 30 17:39:27 2022
+
+                            pc 0002                             l20 01D5                             l32 022A  
+                           l40 027B                             l17 01DA                             l34 0276  
+                           l42 02C7                             l50 0318                             l26 0225  
+                           l64 036E                             l48 02CC                             l56 031D  
+                           l66 03FC                             l58 0369                             u70 0225  
+                           u71 0224                             u80 0276                             u81 0275  
+                           u90 02C7                             u91 02C6                             fsr 0004  
+                          l810 01D6                            l900 036F                            l812 01D1  
+                          l820 020B                            l910 03A4                            l902 0378  
+                          l830 0234                            l822 021A                            l814 01FA  
+                          l920 03DB                            l912 03AF                            l904 0383  
+                          l840 026B                            l832 023F                            l816 01FC  
+                          l824 021F                            l922 03E6                            l914 03BA  
+                          l906 038E                            l834 024A                            l842 0270  
+                          l826 0228                            l850 0290                            l818 01FD  
+                          l930 01DE                            l924 03F1                            l916 03C5  
+                          l908 0399                            l836 0255                            l828 022B  
+                          l852 029B                            l860 02C1                            l844 0279  
+                          l940 01E8                            l932 01E0                            l918 03D0  
+                          l926 03F6                            l838 0260                            l854 02A6  
+                          l846 027C                            l870 02EC                            l862 02CA  
+                          l950 01F2                            l942 01EA                            l934 01E2  
+                          l856 02B1                            l848 0285                            l872 02F7  
+                          l864 02CD                            l880 031B                            l952 01F4  
+                          l944 01EC                            l936 01E4                            l928 01DB  
+                          l858 02BC                            l874 0302                            l866 02D6  
+                          l890 0348                            l882 031E                            l946 01EE  
+                          l938 01E6                            l876 030D                            l868 02E1  
+                          l892 0353                            l884 0327                            l948 01F0  
+                          l878 0312                            l894 035E                            l886 0332  
+                          l888 033D                            l896 0363                            l898 036C  
+                          u100 0318                            u101 0317                            u110 0369  
+                          u111 0368                            u120 03FC                            u121 03FB  
+                          u207 0359                            u217 02D1                            u137 0204  
+                          u307 02A1                            u227 02DC                            u147 0213  
+                          u317 02AC                            u237 02E7                            u157 0322  
+                          u407 037E                            u327 02B7                            u247 02F2  
+                          u167 032D                            u417 0389                            u337 022F  
+                          u257 02FD                            u177 0338                            u507 03EC  
+                          u427 0394                            u347 023A                            u267 0308  
+                          u187 0343                            u437 039F                            u357 0245  
+                          u277 0280                            u197 034E                            u447 03AA  
+                          u367 0250                            u287 028B                            u457 03B5  
+                          u377 025B                            u297 0296                            u467 03C0  
+                          u387 0266                            u477 03CB                            u397 0373  
+                          u487 03D6                            u497 03E1           Barrido1_Rapido@veces 0022  
+                         _GPIO 0005       __size_of_Barrido1_Rapido 0051       __size_of_Barrido2_Rapido 0051  
+                         _main 01DB                     _ApagarTodo 01D1                           btemp 005E  
+         Barrido2_Lento@tiempo 000B                           start 0000          Barrido1_Rapido@tiempo 000D  
+        __size_of_AbrirCerrar1 0093                          ?_main 0020                          _GPIO0 0028  
+                        _GPIO1 0029                          _GPIO2 002A                          _Blink 01F8  
+             ??_Barrido1_Lento 0020               ??_Barrido2_Lento 0020           __end_of_EncenderTodo 01DB  
+                        pclath 000A                          status 0003                          wtemp0 005E  
+                 _AbrirCerrar1 036A                __initialization 03FD                   __end_of_main 01F8  
+                       ??_main 0000                         ?_Blink 0020           Barrido2_Rapido@veces 0022  
+                       Blink@i 0024                    ?_ApagarTodo 0020                         _TRISIO 0085  
+            ??_Barrido1_Rapido 0020              ??_Barrido2_Rapido 0020        __end_of__initialization 03FD  
+                __end_of_Blink 0226                 __pcstackCOMMON 0000     __end_ofAbrirCerrar1@tiempo 0009  
+            AbrirCerrar1@veces 0022            __size_of_ApagarTodo 0005          __size_of_EncenderTodo 0005  
+                      ??_Blink 0020          Barrido2_Rapido@tiempo 0009                     __pmaintext 01DB  
+                 _EncenderTodo 01D6                     __stringtab 0001                      _CMCONbits 0019  
+                      __ptext1 01F8                        __ptext2 01D6                        __ptext3 01D1  
+                      __ptext4 0319                        __ptext5 02C8                        __ptext6 0277  
+                      __ptext7 0226                        __ptext8 036A           end_of_initialization 03FD  
+              _Barrido1_Rapido 0277                _Barrido2_Rapido 0319                   ??_ApagarTodo 0000  
+          Barrido1_Lento@veces 0022             __end_of_ApagarTodo 01D6        __size_of_Barrido1_Lento 0051  
+      __size_of_Barrido2_Lento 0051            Barrido2_Lento@veces 0022        __end_of_Barrido1_Rapido 02C8  
+          start_initialization 03FD             AbrirCerrar1@tiempo 0007        __end_of_Barrido2_Rapido 036A  
+                    ___latbits 0000                  __pcstackBANK0 0020                  ?_AbrirCerrar1 0020  
+                    __pstrings 0001               ?_Barrido1_Rapido 0020                 __size_of_Blink 002E  
+             ?_Barrido2_Rapido 0020                 ??_AbrirCerrar1 0020  __end_ofBarrido1_Rapido@tiempo 000F  
+               _Barrido1_Lento 0226                 _Barrido2_Lento 02C8   __end_ofBarrido1_Lento@tiempo 0011  
+                  __stringbase 0006                  AbrirCerrar1@i 0023         __end_of_Barrido1_Lento 0277  
+       __end_of_Barrido2_Lento 0319             __end_of__stringtab 0007                ?_Barrido1_Lento 0020  
+              ?_Barrido2_Lento 0020                  __size_of_main 001D                  ?_EncenderTodo 0020  
+ __end_ofBarrido2_Lento@tiempo 000D           __end_of_AbrirCerrar1 03FD                     Blink@veces 0023  
+         Barrido1_Lento@tiempo 000F                      stringcode 0001                 ??_EncenderTodo 0000  
+             Barrido1_Rapido@i 0023               Barrido2_Rapido@i 0023                       stringdir 0001  
+                     stringtab 0001                Barrido1_Lento@i 0023                Barrido2_Lento@i 0023  
+__end_ofBarrido2_Rapido@tiempo 000B  

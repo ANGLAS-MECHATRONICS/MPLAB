@@ -1,0 +1,881 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"173 F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 173:     struct {
+[s S6 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S6 . RA0 RA1 RA2 RA3 RA4 RA5 RA6 RA7 ]
+"172
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 172: typedef union {
+[u S5 `S6 1 ]
+[n S5 . . ]
+"184
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 184: extern volatile PORTAbits_t PORTAbits __attribute__((address(0x005)));
+[v _PORTAbits `VS5 ~T0 @X0 0 e@5 ]
+"235
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 235:     struct {
+[s S8 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S8 . RB0 RB1 RB2 RB3 RB4 RB5 RB6 RB7 ]
+"234
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 234: typedef union {
+[u S7 `S8 1 ]
+[n S7 . . ]
+"246
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 246: extern volatile PORTBbits_t PORTBbits __attribute__((address(0x006)));
+[v _PORTBbits `VS7 ~T0 @X0 0 e@6 ]
+[v F36 `(v ~T0 @X0 1 tf1`ul ]
+"12 F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\builtins.h
+[v __delay `JF36 ~T0 @X0 0 e ]
+[p i __delay ]
+[p mainexit ]
+"774 F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 774:     struct {
+[s S29 :3 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S29 . CM CIS C1INV C2INV C1OUT C2OUT ]
+"782
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 782:     struct {
+[s S30 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S30 . CM0 CM1 CM2 ]
+"773
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 773: typedef union {
+[u S28 `S29 1 `S30 1 ]
+[n S28 . . . ]
+"788
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 788: extern volatile CMCONbits_t CMCONbits __attribute__((address(0x01F)));
+[v _CMCONbits `VS28 ~T0 @X0 0 e@31 ]
+"908
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 908: extern volatile unsigned char TRISA __attribute__((address(0x085)));
+[v _TRISA `Vuc ~T0 @X0 0 e@133 ]
+"970
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 970: extern volatile unsigned char TRISB __attribute__((address(0x086)));
+[v _TRISB `Vuc ~T0 @X0 0 e@134 ]
+"167
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 167: extern volatile unsigned char PORTA __attribute__((address(0x005)));
+[v _PORTA `Vuc ~T0 @X0 0 e@5 ]
+"229
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 229: extern volatile unsigned char PORTB __attribute__((address(0x006)));
+[v _PORTB `Vuc ~T0 @X0 0 e@6 ]
+"55 F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 55: __asm("INDF equ 00h");
+[; <" INDF equ 00h ;# ">
+"62
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 62: __asm("TMR0 equ 01h");
+[; <" TMR0 equ 01h ;# ">
+"69
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 69: __asm("PCL equ 02h");
+[; <" PCL equ 02h ;# ">
+"76
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 76: __asm("STATUS equ 03h");
+[; <" STATUS equ 03h ;# ">
+"162
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 162: __asm("FSR equ 04h");
+[; <" FSR equ 04h ;# ">
+"169
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 169: __asm("PORTA equ 05h");
+[; <" PORTA equ 05h ;# ">
+"231
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 231: __asm("PORTB equ 06h");
+[; <" PORTB equ 06h ;# ">
+"293
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 293: __asm("PCLATH equ 0Ah");
+[; <" PCLATH equ 0Ah ;# ">
+"313
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 313: __asm("INTCON equ 0Bh");
+[; <" INTCON equ 0Bh ;# ">
+"391
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 391: __asm("PIR1 equ 0Ch");
+[; <" PIR1 equ 0Ch ;# ">
+"448
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 448: __asm("TMR1 equ 0Eh");
+[; <" TMR1 equ 0Eh ;# ">
+"455
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 455: __asm("TMR1L equ 0Eh");
+[; <" TMR1L equ 0Eh ;# ">
+"462
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 462: __asm("TMR1H equ 0Fh");
+[; <" TMR1H equ 0Fh ;# ">
+"469
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 469: __asm("T1CON equ 010h");
+[; <" T1CON equ 010h ;# ">
+"528
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 528: __asm("TMR2 equ 011h");
+[; <" TMR2 equ 011h ;# ">
+"535
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 535: __asm("T2CON equ 012h");
+[; <" T2CON equ 012h ;# ">
+"606
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 606: __asm("CCPR1 equ 015h");
+[; <" CCPR1 equ 015h ;# ">
+"613
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 613: __asm("CCPR1L equ 015h");
+[; <" CCPR1L equ 015h ;# ">
+"620
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 620: __asm("CCPR1H equ 016h");
+[; <" CCPR1H equ 016h ;# ">
+"627
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 627: __asm("CCP1CON equ 017h");
+[; <" CCP1CON equ 017h ;# ">
+"685
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 685: __asm("RCSTA equ 018h");
+[; <" RCSTA equ 018h ;# ">
+"756
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 756: __asm("TXREG equ 019h");
+[; <" TXREG equ 019h ;# ">
+"763
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 763: __asm("RCREG equ 01Ah");
+[; <" RCREG equ 01Ah ;# ">
+"770
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 770: __asm("CMCON equ 01Fh");
+[; <" CMCON equ 01Fh ;# ">
+"840
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 840: __asm("OPTION_REG equ 081h");
+[; <" OPTION_REG equ 081h ;# ">
+"910
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 910: __asm("TRISA equ 085h");
+[; <" TRISA equ 085h ;# ">
+"972
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 972: __asm("TRISB equ 086h");
+[; <" TRISB equ 086h ;# ">
+"1034
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 1034: __asm("PIE1 equ 08Ch");
+[; <" PIE1 equ 08Ch ;# ">
+"1091
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 1091: __asm("PCON equ 08Eh");
+[; <" PCON equ 08Eh ;# ">
+"1140
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 1140: __asm("PR2 equ 092h");
+[; <" PR2 equ 092h ;# ">
+"1147
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 1147: __asm("TXSTA equ 098h");
+[; <" TXSTA equ 098h ;# ">
+"1204
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 1204: __asm("SPBRG equ 099h");
+[; <" SPBRG equ 099h ;# ">
+"1211
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 1211: __asm("EEDATA equ 09Ah");
+[; <" EEDATA equ 09Ah ;# ">
+"1218
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 1218: __asm("EEADR equ 09Bh");
+[; <" EEADR equ 09Bh ;# ">
+"1225
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 1225: __asm("EECON1 equ 09Ch");
+[; <" EECON1 equ 09Ch ;# ">
+"1263
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 1263: __asm("EECON2 equ 09Dh");
+[; <" EECON2 equ 09Dh ;# ">
+"1270
+[; ;F:/Program Files/Microchip/MPLABX/v6.05/packs/Microchip/PIC16Fxxx_DFP/1.3.42/xc8\pic\include\proc\pic16f628a.h: 1270: __asm("VRCON equ 09Fh");
+[; <" VRCON equ 09Fh ;# ">
+"25 main.c
+[; ;main.c: 25: void EncenderTodo(){
+[v _EncenderTodo `(v ~T0 @X0 1 ef ]
+{
+[e :U _EncenderTodo ]
+[f ]
+"26
+[; ;main.c: 26:     PORTAbits.RA1=1;PORTAbits.RA0=1;PORTAbits.RA7=1;PORTAbits.RA6=1;PORTBbits.RB7=1;PORTBbits.RB6=1;
+[e = . . _PORTAbits 0 1 -> -> 1 `i `uc ]
+[e = . . _PORTAbits 0 0 -> -> 1 `i `uc ]
+[e = . . _PORTAbits 0 7 -> -> 1 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+"27
+[; ;main.c: 27: }
+[e :UE 51 ]
+}
+"29
+[; ;main.c: 29: void ApagarTodo(){
+[v _ApagarTodo `(v ~T0 @X0 1 ef ]
+{
+[e :U _ApagarTodo ]
+[f ]
+"30
+[; ;main.c: 30:     PORTAbits.RA1=0;PORTAbits.RA0=0;PORTAbits.RA7=0;PORTAbits.RA6=0;PORTBbits.RB7=0;PORTBbits.RB6=0;
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 0 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+"31
+[; ;main.c: 31: }
+[e :UE 52 ]
+}
+"33
+[; ;main.c: 33: void Barrido1_Lento(uint8_t veces){
+[v _Barrido1_Lento `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _Barrido1_Lento ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"34
+[; ;main.c: 34:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 57  ]
+[e :U 54 ]
+{
+"35
+[; ;main.c: 35:         PORTAbits.RA1=1;_delay((unsigned long)((50)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"36
+[; ;main.c: 36:         PORTAbits.RA0=1;_delay((unsigned long)((50)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 0 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"37
+[; ;main.c: 37:         PORTAbits.RA7=1;_delay((unsigned long)((50)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"38
+[; ;main.c: 38:         PORTAbits.RA6=1;_delay((unsigned long)((50)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"39
+[; ;main.c: 39:         PORTBbits.RB7=1;_delay((unsigned long)((50)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"40
+[; ;main.c: 40:         PORTBbits.RB6=1;_delay((unsigned long)((50)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"42
+[; ;main.c: 42:         PORTAbits.RA1=0;_delay((unsigned long)((50)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"43
+[; ;main.c: 43:         PORTAbits.RA0=0;_delay((unsigned long)((50)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 0 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"44
+[; ;main.c: 44:         PORTAbits.RA7=0;_delay((unsigned long)((50)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"45
+[; ;main.c: 45:         PORTAbits.RA6=0;_delay((unsigned long)((50)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"46
+[; ;main.c: 46:         PORTBbits.RB7=0;_delay((unsigned long)((50)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"47
+[; ;main.c: 47:         PORTBbits.RB6=0;_delay((unsigned long)((50)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"48
+[; ;main.c: 48:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 57 ]
+[e $ < -> _i `i -> _veces `i 54  ]
+[e :U 55 ]
+}
+"49
+[; ;main.c: 49: }
+[e :UE 53 ]
+}
+"51
+[; ;main.c: 51: void Barrido1_Rapido(uint8_t veces){
+[v _Barrido1_Rapido `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _Barrido1_Rapido ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"52
+[; ;main.c: 52:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 62  ]
+[e :U 59 ]
+{
+"53
+[; ;main.c: 53:         PORTAbits.RA1=1;_delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"54
+[; ;main.c: 54:         PORTAbits.RA0=1;_delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 0 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"55
+[; ;main.c: 55:         PORTAbits.RA7=1;_delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"56
+[; ;main.c: 56:         PORTAbits.RA6=1;_delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"57
+[; ;main.c: 57:         PORTBbits.RB7=1;_delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"58
+[; ;main.c: 58:         PORTBbits.RB6=1;_delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"60
+[; ;main.c: 60:         PORTAbits.RA1=0;_delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"61
+[; ;main.c: 61:         PORTAbits.RA0=0;_delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 0 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"62
+[; ;main.c: 62:         PORTAbits.RA7=0;_delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"63
+[; ;main.c: 63:         PORTAbits.RA6=0;_delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"64
+[; ;main.c: 64:         PORTBbits.RB7=0;_delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"65
+[; ;main.c: 65:         PORTBbits.RB6=0;_delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"66
+[; ;main.c: 66:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 62 ]
+[e $ < -> _i `i -> _veces `i 59  ]
+[e :U 60 ]
+}
+"67
+[; ;main.c: 67: }
+[e :UE 58 ]
+}
+"69
+[; ;main.c: 69: void Barrido2_Lento(uint8_t veces){
+[v _Barrido2_Lento `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _Barrido2_Lento ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"70
+[; ;main.c: 70:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 67  ]
+[e :U 64 ]
+{
+"71
+[; ;main.c: 71:         PORTAbits.RA1=1; _delay((unsigned long)((20)*(4000000L/4000.0)));PORTAbits.RA0=1; _delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 0 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"72
+[; ;main.c: 72:         PORTAbits.RA7=1; _delay((unsigned long)((20)*(4000000L/4000.0)));PORTAbits.RA6=1; _delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"73
+[; ;main.c: 73:         PORTBbits.RB7=1; _delay((unsigned long)((20)*(4000000L/4000.0)));PORTBbits.RB6=1; _delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"75
+[; ;main.c: 75:         PORTAbits.RA1=0; _delay((unsigned long)((20)*(4000000L/4000.0)));PORTAbits.RA0=0; _delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 0 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"76
+[; ;main.c: 76:         PORTAbits.RA7=0; _delay((unsigned long)((20)*(4000000L/4000.0)));PORTAbits.RA6=0; _delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"77
+[; ;main.c: 77:         PORTBbits.RB7=0; _delay((unsigned long)((20)*(4000000L/4000.0)));PORTBbits.RB6=0; _delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"79
+[; ;main.c: 79:         PORTBbits.RB6=1;_delay((unsigned long)((20)*(4000000L/4000.0)));PORTBbits.RB7=1; _delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"80
+[; ;main.c: 80:         PORTAbits.RA6=1;_delay((unsigned long)((20)*(4000000L/4000.0)));PORTAbits.RA7=1; _delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"81
+[; ;main.c: 81:         PORTAbits.RA0=1;_delay((unsigned long)((20)*(4000000L/4000.0)));PORTAbits.RA1=1; _delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 0 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 1 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"83
+[; ;main.c: 83:         PORTBbits.RB6=0;_delay((unsigned long)((20)*(4000000L/4000.0)));PORTBbits.RB7=0; _delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"84
+[; ;main.c: 84:         PORTAbits.RA6=0;_delay((unsigned long)((20)*(4000000L/4000.0)));PORTAbits.RA7=0; _delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"85
+[; ;main.c: 85:         PORTAbits.RA0=0;_delay((unsigned long)((20)*(4000000L/4000.0)));PORTAbits.RA1=0; _delay((unsigned long)((20)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 0 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"87
+[; ;main.c: 87:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 67 ]
+[e $ < -> _i `i -> _veces `i 64  ]
+[e :U 65 ]
+}
+"88
+[; ;main.c: 88: }
+[e :UE 63 ]
+}
+"90
+[; ;main.c: 90: void Barrido2_Rapido(uint8_t veces){
+[v _Barrido2_Rapido `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _Barrido2_Rapido ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"91
+[; ;main.c: 91:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 72  ]
+[e :U 69 ]
+{
+"92
+[; ;main.c: 92:         PORTAbits.RA1=1; _delay((unsigned long)((10)*(4000000L/4000.0)));PORTAbits.RA0=1; _delay((unsigned long)((10)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 0 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"93
+[; ;main.c: 93:         PORTAbits.RA7=1; _delay((unsigned long)((10)*(4000000L/4000.0)));PORTAbits.RA6=1; _delay((unsigned long)((10)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"94
+[; ;main.c: 94:         PORTBbits.RB7=1; _delay((unsigned long)((10)*(4000000L/4000.0)));PORTBbits.RB6=1; _delay((unsigned long)((10)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"96
+[; ;main.c: 96:         PORTAbits.RA1=0; _delay((unsigned long)((10)*(4000000L/4000.0)));PORTAbits.RA0=0; _delay((unsigned long)((10)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 0 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"97
+[; ;main.c: 97:         PORTAbits.RA7=0; _delay((unsigned long)((10)*(4000000L/4000.0)));PORTAbits.RA6=0; _delay((unsigned long)((10)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"98
+[; ;main.c: 98:         PORTBbits.RB7=0; _delay((unsigned long)((10)*(4000000L/4000.0)));PORTBbits.RB6=0; _delay((unsigned long)((10)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"100
+[; ;main.c: 100:         PORTBbits.RB6=1;_delay((unsigned long)((10)*(4000000L/4000.0)));PORTBbits.RB7=1; _delay((unsigned long)((10)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"101
+[; ;main.c: 101:         PORTAbits.RA6=1;_delay((unsigned long)((10)*(4000000L/4000.0)));PORTAbits.RA7=1; _delay((unsigned long)((10)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"102
+[; ;main.c: 102:         PORTAbits.RA0=1;_delay((unsigned long)((10)*(4000000L/4000.0)));PORTAbits.RA1=1; _delay((unsigned long)((10)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 0 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 1 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"104
+[; ;main.c: 104:         PORTBbits.RB6=0;_delay((unsigned long)((10)*(4000000L/4000.0)));PORTBbits.RB7=0; _delay((unsigned long)((10)*(4000000L/4000.0)));
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"105
+[; ;main.c: 105:         PORTAbits.RA6=0;_delay((unsigned long)((10)*(4000000L/4000.0)));PORTAbits.RA7=0; _delay((unsigned long)((10)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"106
+[; ;main.c: 106:         PORTAbits.RA0=0;_delay((unsigned long)((10)*(4000000L/4000.0)));PORTAbits.RA1=0; _delay((unsigned long)((10)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 0 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"107
+[; ;main.c: 107:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 72 ]
+[e $ < -> _i `i -> _veces `i 69  ]
+[e :U 70 ]
+}
+"108
+[; ;main.c: 108: }
+[e :UE 68 ]
+}
+"110
+[; ;main.c: 110: void AbrirCerrar1(uint8_t veces){
+[v _AbrirCerrar1 `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _AbrirCerrar1 ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"111
+[; ;main.c: 111:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 77  ]
+[e :U 74 ]
+{
+"112
+[; ;main.c: 112:         PORTAbits.RA1=1;PORTBbits.RB6=1; _delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"113
+[; ;main.c: 113:         PORTAbits.RA0=1;PORTBbits.RB7=1; _delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 0 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"114
+[; ;main.c: 114:         PORTAbits.RA7=1;PORTAbits.RA6=1; _delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 7 -> -> 1 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"116
+[; ;main.c: 116:         PORTAbits.RA1=0;PORTBbits.RB6=0; _delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"117
+[; ;main.c: 117:         PORTAbits.RA0=0;PORTBbits.RB7=0; _delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 0 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"118
+[; ;main.c: 118:         PORTAbits.RA7=0;PORTAbits.RA6=0; _delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"120
+[; ;main.c: 120:         PORTAbits.RA7=1;PORTAbits.RA6=1; _delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 7 -> -> 1 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"121
+[; ;main.c: 121:         PORTAbits.RA0=1;PORTBbits.RB7=1; _delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 0 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"122
+[; ;main.c: 122:         PORTAbits.RA1=1;PORTBbits.RB6=1; _delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"124
+[; ;main.c: 124:         PORTAbits.RA7=0;PORTAbits.RA6=0; _delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"125
+[; ;main.c: 125:         PORTAbits.RA0=0;PORTBbits.RB7=0; _delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 0 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"126
+[; ;main.c: 126:         PORTAbits.RA1=0;PORTBbits.RB6=0; _delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"127
+[; ;main.c: 127:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 77 ]
+[e $ < -> _i `i -> _veces `i 74  ]
+[e :U 75 ]
+}
+"128
+[; ;main.c: 128: }
+[e :UE 73 ]
+}
+"130
+[; ;main.c: 130: void AbrirCerrar2_Lento(uint8_t veces){
+[v _AbrirCerrar2_Lento `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _AbrirCerrar2_Lento ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"131
+[; ;main.c: 131:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 82  ]
+[e :U 79 ]
+{
+"132
+[; ;main.c: 132:         PORTAbits.RA1=1;PORTAbits.RA0=0;PORTAbits.RA7=0;PORTAbits.RA6=0;PORTBbits.RB7=0;PORTBbits.RB6=1;_delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 1 `i `uc ]
+[e = . . _PORTAbits 0 0 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"133
+[; ;main.c: 133:         PORTAbits.RA1=0;PORTAbits.RA0=1;PORTAbits.RA7=0;PORTAbits.RA6=0;PORTBbits.RB7=1;PORTBbits.RB6=0;_delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 0 -> -> 1 `i `uc ]
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"134
+[; ;main.c: 134:         PORTAbits.RA1=0;PORTAbits.RA0=0;PORTAbits.RA7=1;PORTAbits.RA6=1;PORTBbits.RB7=0;PORTBbits.RB6=0;_delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 0 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 7 -> -> 1 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"135
+[; ;main.c: 135:         PORTAbits.RA1=0;PORTAbits.RA0=1;PORTAbits.RA7=0;PORTAbits.RA6=0;PORTBbits.RB7=1;PORTBbits.RB6=0;_delay((unsigned long)((120)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 0 -> -> 1 `i `uc ]
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 120 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"136
+[; ;main.c: 136:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 82 ]
+[e $ < -> _i `i -> _veces `i 79  ]
+[e :U 80 ]
+}
+"137
+[; ;main.c: 137: }
+[e :UE 78 ]
+}
+"139
+[; ;main.c: 139: void AbrirCerrar2_Rapido(uint8_t veces){
+[v _AbrirCerrar2_Rapido `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _AbrirCerrar2_Rapido ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"140
+[; ;main.c: 140:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 87  ]
+[e :U 84 ]
+{
+"141
+[; ;main.c: 141:         PORTAbits.RA1=1;PORTAbits.RA0=0;PORTAbits.RA7=0;PORTAbits.RA6=0;PORTBbits.RB7=0;PORTBbits.RB6=1;_delay((unsigned long)((60)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 1 `i `uc ]
+[e = . . _PORTAbits 0 0 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+[e ( __delay (1 -> * -> -> 60 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"142
+[; ;main.c: 142:         PORTAbits.RA1=0;PORTAbits.RA0=1;PORTAbits.RA7=0;PORTAbits.RA6=0;PORTBbits.RB7=1;PORTBbits.RB6=0;_delay((unsigned long)((60)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 0 -> -> 1 `i `uc ]
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 60 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"143
+[; ;main.c: 143:         PORTAbits.RA1=0;PORTAbits.RA0=0;PORTAbits.RA7=1;PORTAbits.RA6=1;PORTBbits.RB7=0;PORTBbits.RB6=0;_delay((unsigned long)((60)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 0 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 7 -> -> 1 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 60 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"144
+[; ;main.c: 144:         PORTAbits.RA1=0;PORTAbits.RA0=1;PORTAbits.RA7=0;PORTAbits.RA6=0;PORTBbits.RB7=1;PORTBbits.RB6=0;_delay((unsigned long)((60)*(4000000L/4000.0)));
+[e = . . _PORTAbits 0 1 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 0 -> -> 1 `i `uc ]
+[e = . . _PORTAbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTAbits 0 6 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e ( __delay (1 -> * -> -> 60 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"145
+[; ;main.c: 145:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 87 ]
+[e $ < -> _i `i -> _veces `i 84  ]
+[e :U 85 ]
+}
+"146
+[; ;main.c: 146: }
+[e :UE 83 ]
+}
+"148
+[; ;main.c: 148: void Blink(uint8_t veces){
+[v _Blink `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _Blink ]
+[v _veces `uc ~T0 @X0 1 r1 ]
+[f ]
+"149
+[; ;main.c: 149:     for(uint8_t i=0;i<veces;i++){
+{
+[v _i `uc ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `uc ]
+[e $U 92  ]
+[e :U 89 ]
+{
+"150
+[; ;main.c: 150:         EncenderTodo();_delay((unsigned long)((1500)*(4000000L/4000.0)));ApagarTodo();_delay((unsigned long)((250)*(4000000L/4000.0)));
+[e ( _EncenderTodo ..  ]
+[e ( __delay (1 -> * -> -> 1500 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e ( _ApagarTodo ..  ]
+[e ( __delay (1 -> * -> -> 250 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"151
+[; ;main.c: 151:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 92 ]
+[e $ < -> _i `i -> _veces `i 89  ]
+[e :U 90 ]
+}
+"152
+[; ;main.c: 152: }
+[e :UE 88 ]
+}
+[v $root$_main `(v ~T0 @X0 0 e ]
+"153
+[; ;main.c: 153: void main(void){
+[v _main `(v ~T0 @X0 1 ef ]
+{
+[e :U _main ]
+[f ]
+"154
+[; ;main.c: 154:     CMCONbits.CM = 0b111;
+[e = . . _CMCONbits 0 0 -> -> 7 `i `uc ]
+"155
+[; ;main.c: 155:     TRISA=0;TRISB=0;
+[e = _TRISA -> -> 0 `i `uc ]
+[e = _TRISB -> -> 0 `i `uc ]
+"156
+[; ;main.c: 156:     PORTA=0;PORTB=0;
+[e = _PORTA -> -> 0 `i `uc ]
+[e = _PORTB -> -> 0 `i `uc ]
+"158
+[; ;main.c: 158:     while(1){
+[e :U 95 ]
+{
+"159
+[; ;main.c: 159:         AbrirCerrar2_Rapido(20);
+[e ( _AbrirCerrar2_Rapido (1 -> -> 20 `i `uc ]
+"160
+[; ;main.c: 160:         EncenderTodo();_delay((unsigned long)((2000)*(4000000L/4000.0)));ApagarTodo();
+[e ( _EncenderTodo ..  ]
+[e ( __delay (1 -> * -> -> 2000 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e ( _ApagarTodo ..  ]
+"161
+[; ;main.c: 161:         Barrido1_Lento(15);
+[e ( _Barrido1_Lento (1 -> -> 15 `i `uc ]
+"162
+[; ;main.c: 162:         Blink(4);
+[e ( _Blink (1 -> -> 4 `i `uc ]
+"163
+[; ;main.c: 163:         AbrirCerrar1(7);
+[e ( _AbrirCerrar1 (1 -> -> 7 `i `uc ]
+"164
+[; ;main.c: 164:         EncenderTodo();_delay((unsigned long)((2000)*(4000000L/4000.0)));ApagarTodo();
+[e ( _EncenderTodo ..  ]
+[e ( __delay (1 -> * -> -> 2000 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e ( _ApagarTodo ..  ]
+"165
+[; ;main.c: 165:         Blink(4);
+[e ( _Blink (1 -> -> 4 `i `uc ]
+"166
+[; ;main.c: 166:         Barrido1_Rapido(30);
+[e ( _Barrido1_Rapido (1 -> -> 30 `i `uc ]
+"167
+[; ;main.c: 167:         EncenderTodo();_delay((unsigned long)((2000)*(4000000L/4000.0)));ApagarTodo();
+[e ( _EncenderTodo ..  ]
+[e ( __delay (1 -> * -> -> 2000 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e ( _ApagarTodo ..  ]
+"168
+[; ;main.c: 168:         Barrido2_Rapido(25);
+[e ( _Barrido2_Rapido (1 -> -> 25 `i `uc ]
+"169
+[; ;main.c: 169:         Blink(4);
+[e ( _Blink (1 -> -> 4 `i `uc ]
+"170
+[; ;main.c: 170:         AbrirCerrar2_Lento(16);
+[e ( _AbrirCerrar2_Lento (1 -> -> 16 `i `uc ]
+"171
+[; ;main.c: 171:         EncenderTodo();_delay((unsigned long)((2000)*(4000000L/4000.0)));ApagarTodo();
+[e ( _EncenderTodo ..  ]
+[e ( __delay (1 -> * -> -> 2000 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+[e ( _ApagarTodo ..  ]
+"172
+[; ;main.c: 172:         Barrido2_Lento(10);
+[e ( _Barrido2_Lento (1 -> -> 10 `i `uc ]
+"173
+[; ;main.c: 173:         Blink(2);
+[e ( _Blink (1 -> -> 2 `i `uc ]
+"174
+[; ;main.c: 174:     }
+}
+[e :U 94 ]
+[e $U 95  ]
+[e :U 96 ]
+"175
+[; ;main.c: 175: }
+[e :UE 93 ]
+}

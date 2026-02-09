@@ -1,0 +1,3 @@
+build/default/production/TM74HC595_ANGLAS.p1:  \
+TM74HC595_ANGLAS.c  \
+TM74HC595_ANGLAS.h 

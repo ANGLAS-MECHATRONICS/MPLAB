@@ -1,0 +1,1704 @@
+
+
+Microchip MPLAB XC8 Assembler V2.32 build 20210201212658 
+                                                                                               Tue Mar 29 12:04:35 2022
+
+Microchip MPLAB XC8 C Compiler v2.32 (Free license) build 20210201212658 Og1 
+     1                           	processor	18F2550
+     2                           	fnconf	rparam,??,?,0
+     3                           	pagewidth 120
+     4                           	opt	flic
+     5                           	psect	idataCOMRAM,global,class=CODE,delta=1,noexec
+     6                           	psect	cinit,global,reloc=2,class=CODE,delta=1
+     7                           	psect	bssCOMRAM,global,class=COMRAM,space=1,delta=1,lowdata,noexec
+     8                           	psect	dataCOMRAM,global,class=COMRAM,space=1,delta=1,lowdata,noexec
+     9                           	psect	cstackCOMRAM,global,class=COMRAM,space=1,delta=1,lowdata,noexec
+    10                           	psect	text0,global,reloc=2,class=CODE,delta=1
+    11                           	psect	text1,global,reloc=2,class=CODE,delta=1
+    12                           	psect	text2,global,reloc=2,class=CODE,delta=1
+    13                           	psect	text3,global,reloc=2,class=CODE,delta=1
+    14                           	psect	text4,global,reloc=2,class=CODE,delta=1
+    15                           	psect	text5,global,reloc=2,class=CODE,delta=1,group=1
+    16                           	psect	text6,global,reloc=2,class=CODE,delta=1,group=1
+    17                           	psect	text7,global,reloc=2,class=CODE,delta=1
+    18                           	psect	intcode,global,reloc=2,class=CODE,delta=1
+    19                           	psect	intcode_body,global,reloc=2,class=CODE,delta=1
+    20                           	psect	intsave_regs,global,class=BIGRAM,space=1,delta=1,noexec
+    21                           	psect	rparam,global,class=COMRAM,space=1,delta=1,noexec
+    22                           	psect	temp,global,ovrld,common,class=COMRAM,space=1,delta=1
+    23                           	psect	idloc,global,abs,ovrld,class=IDLOC,space=5,delta=1,noexec
+    24                           	psect	config,global,abs,ovrld,class=CONFIG,space=4,delta=1,noexec
+    25  0000                     
+    26                           ; Version 2.20
+    27                           ; Generated 12/02/2020 GMT
+    28                           ; 
+    29                           ; Copyright © 2020, Microchip Technology Inc. and its subsidiaries ("Microchip")
+    30                           ; All rights reserved.
+    31                           ; 
+    32                           ; This software is developed by Microchip Technology Inc. and its subsidiaries ("Microch
+      +                          ip").
+    33                           ; 
+    34                           ; Redistribution and use in source and binary forms, with or without modification, are
+    35                           ; permitted provided that the following conditions are met:
+    36                           ; 
+    37                           ;     1. Redistributions of source code must retain the above copyright notice, this lis
+      +                          t of
+    38                           ;        conditions and the following disclaimer.
+    39                           ; 
+    40                           ;     2. Redistributions in binary form must reproduce the above copyright notice, this 
+      +                          list
+    41                           ;        of conditions and the following disclaimer in the documentation and/or other
+    42                           ;        materials provided with the distribution.
+    43                           ; 
+    44                           ;     3. Microchip's name may not be used to endorse or promote products derived from th
+      +                          is
+    45                           ;        software without specific prior written permission.
+    46                           ; 
+    47                           ; THIS SOFTWARE IS PROVIDED BY MICROCHIP "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+    48                           ; INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS F
+      +                          OR
+    49                           ; PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL MICROCHIP BE LIABLE FOR ANY DIRECT, INDIREC
+      +                          T,
+    50                           ; INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING BUT NOT LIMITED TO
+    51                           ; PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS
+    52                           ; INTERRUPTION) HOWSOEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, ST
+      +                          RICT
+    53                           ; LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE U
+      +                          SE OF
+    54                           ; THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    55                           ; 
+    56                           ; 
+    57                           ; Code-generator required, PIC18F2550 Definitions
+    58                           ; 
+    59                           ; SFR Addresses
+    60  0000                     
+    61                           	psect	idataCOMRAM
+    62  00049A                     __pidataCOMRAM:
+    63                           	callstack 0
+    64                           
+    65                           ;initializer for _pulse
+    66  00049A  01F4               	dw	500
+    67  00049C  01F4               	dw	500
+    68  00049E  01F4               	dw	500
+    69  0000                     _TRISCbits	set	3988
+    70  0000                     _OSCCON	set	4051
+    71  0000                     _TMR0L	set	4054
+    72  0000                     _TMR0H	set	4055
+    73  0000                     _LATCbits	set	3979
+    74  0000                     _INTCONbits	set	4082
+    75  0000                     _T0CON	set	4053
+    76  0000                     _TMR0IF	set	32658
+    77                           
+    78                           ; #config settings
+    79                           
+    80                           	psect	cinit
+    81  00045A                     __pcinit:
+    82                           	callstack 0
+    83  00045A                     start_initialization:
+    84                           	callstack 0
+    85  00045A                     __initialization:
+    86                           	callstack 0
+    87                           
+    88                           ; Initialize objects allocated to COMRAM (6 bytes)
+    89                           ; load TBLPTR registers with __pidataCOMRAM
+    90  00045A  0E9A               	movlw	low __pidataCOMRAM
+    91  00045C  6EF6               	movwf	tblptrl,c
+    92  00045E  0E04               	movlw	high __pidataCOMRAM
+    93  000460  6EF7               	movwf	tblptrh,c
+    94  000462  0E00               	movlw	low (__pidataCOMRAM shr (0+16))
+    95  000464  6EF8               	movwf	tblptru,c
+    96  000466  EE00  F033         	lfsr	0,__pdataCOMRAM
+    97  00046A  EE10 F006          	lfsr	1,6
+    98  00046E                     copy_data0:
+    99  00046E  0009               	tblrd		*+
+   100  000470  CFF5 FFEE          	movff	tablat,postinc0
+   101  000474  50E5               	movf	postdec1,w,c
+   102  000476  50E1               	movf	fsr1l,w,c
+   103  000478  E1FA               	bnz	copy_data0
+   104                           
+   105                           ; Clear objects allocated to COMRAM (4 bytes)
+   106  00047A  6A3C               	clrf	(__pbssCOMRAM+3)& (0+255),c
+   107  00047C  6A3B               	clrf	(__pbssCOMRAM+2)& (0+255),c
+   108  00047E  6A3A               	clrf	(__pbssCOMRAM+1)& (0+255),c
+   109  000480  6A39               	clrf	__pbssCOMRAM& (0+255),c
+   110  000482                     end_of_initialization:
+   111                           	callstack 0
+   112  000482                     __end_of__initialization:
+   113                           	callstack 0
+   114  000482  903D               	bcf	int$flags,0,c	;clear compiler interrupt flag (level 1)
+   115  000484  923D               	bcf	int$flags,1,c	;clear compiler interrupt flag (level 2)
+   116  000486  0E00               	movlw	low (__Lmediumconst shr (0+16))
+   117  000488  6EF8               	movwf	tblptru,c
+   118  00048A  0100               	movlb	0
+   119  00048C  EFF3  F000         	goto	_main	;jump to C main() function
+   120                           
+   121                           	psect	bssCOMRAM
+   122  000039                     __pbssCOMRAM:
+   123                           	callstack 0
+   124  000039                     _TMR0_ini:
+   125                           	callstack 0
+   126  000039                     	ds	2
+   127  00003B                     _k:
+   128                           	callstack 0
+   129  00003B                     	ds	1
+   130  00003C                     _servo_active:
+   131                           	callstack 0
+   132  00003C                     	ds	1
+   133                           
+   134                           	psect	dataCOMRAM
+   135  000033                     __pdataCOMRAM:
+   136                           	callstack 0
+   137  000033                     _pulse:
+   138                           	callstack 0
+   139  000033                     	ds	6
+   140                           
+   141                           	psect	cstackCOMRAM
+   142  000001                     __pcstackCOMRAM:
+   143                           	callstack 0
+   144  000001                     ??_interrupcion:
+   145  000001                     
+   146                           ; 1 bytes @ 0x0
+   147  000001                     	ds	2
+   148  000003                     ?___lmul:
+   149                           	callstack 0
+   150  000003                     ___lmul@multiplier:
+   151                           	callstack 0
+   152                           
+   153                           ; 4 bytes @ 0x2
+   154  000003                     	ds	4
+   155  000007                     ___lmul@multiplicand:
+   156                           	callstack 0
+   157                           
+   158                           ; 4 bytes @ 0x6
+   159  000007                     	ds	4
+   160  00000B                     ___lmul@product:
+   161                           	callstack 0
+   162                           
+   163                           ; 4 bytes @ 0xA
+   164  00000B                     	ds	4
+   165  00000F                     ?___lldiv:
+   166                           	callstack 0
+   167  00000F                     ___lldiv@dividend:
+   168                           	callstack 0
+   169                           
+   170                           ; 4 bytes @ 0xE
+   171  00000F                     	ds	4
+   172  000013                     ___lldiv@divisor:
+   173                           	callstack 0
+   174                           
+   175                           ; 4 bytes @ 0x12
+   176  000013                     	ds	4
+   177  000017                     ___lldiv@quotient:
+   178                           	callstack 0
+   179                           
+   180                           ; 4 bytes @ 0x16
+   181  000017                     	ds	4
+   182  00001B                     ___lldiv@counter:
+   183                           	callstack 0
+   184                           
+   185                           ; 1 bytes @ 0x1A
+   186  00001B                     	ds	1
+   187  00001C                     ?_mapServo:
+   188                           	callstack 0
+   189  00001C                     mapServo@x:
+   190                           	callstack 0
+   191                           
+   192                           ; 4 bytes @ 0x1B
+   193  00001C                     	ds	4
+   194  000020                     mapServo@eMin:
+   195                           	callstack 0
+   196                           
+   197                           ; 4 bytes @ 0x1F
+   198  000020                     	ds	4
+   199  000024                     mapServo@eMax:
+   200                           	callstack 0
+   201                           
+   202                           ; 4 bytes @ 0x23
+   203  000024                     	ds	4
+   204  000028                     mapServo@sMin:
+   205                           	callstack 0
+   206                           
+   207                           ; 4 bytes @ 0x27
+   208  000028                     	ds	4
+   209  00002C                     mapServo@sMax:
+   210                           	callstack 0
+   211                           
+   212                           ; 4 bytes @ 0x2B
+   213  00002C                     	ds	4
+   214  000030                     servo_1_write@angle:
+   215                           	callstack 0
+   216  000030                     servo_2_write@angle:
+   217                           	callstack 0
+   218  000030                     servo_3_write@angle:
+   219                           	callstack 0
+   220                           
+   221                           ; 1 bytes @ 0x2F
+   222  000030                     	ds	1
+   223  000031                     ??_main:
+   224                           
+   225                           ; 1 bytes @ 0x30
+   226  000031                     	ds	2
+   227                           
+   228 ;;
+   229 ;;Main: autosize = 0, tempsize = 2, incstack = 0, save=0
+   230 ;;
+   231 ;; *************** function _main *****************
+   232 ;; Defined at:
+   233 ;;		line 83 in file "main.c"
+   234 ;; Parameters:    Size  Location     Type
+   235 ;;		None
+   236 ;; Auto vars:     Size  Location     Type
+   237 ;;		None
+   238 ;; Return value:  Size  Location     Type
+   239 ;;                  1    wreg      void 
+   240 ;; Registers used:
+   241 ;;		wreg, status,2, status,0, cstack
+   242 ;; Tracked objects:
+   243 ;;		On entry : 0/0
+   244 ;;		On exit  : 0/0
+   245 ;;		Unchanged: 0/0
+   246 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   247 ;;      Params:         0       0       0       0       0       0       0       0       0
+   248 ;;      Locals:         0       0       0       0       0       0       0       0       0
+   249 ;;      Temps:          2       0       0       0       0       0       0       0       0
+   250 ;;      Totals:         2       0       0       0       0       0       0       0       0
+   251 ;;Total ram usage:        2 bytes
+   252 ;; Hardware stack levels required when called: 4
+   253 ;; This function calls:
+   254 ;;		_TMR0_Init
+   255 ;;		_servo_1_write
+   256 ;;		_servo_2_write
+   257 ;;		_servo_3_write
+   258 ;; This function is called by:
+   259 ;;		Startup code after reset
+   260 ;; This function uses a non-reentrant model
+   261 ;;
+   262                           
+   263                           	psect	text0
+   264  0001E6                     __ptext0:
+   265                           	callstack 0
+   266  0001E6                     _main:
+   267                           	callstack 27
+   268  0001E6                     
+   269                           ;main.c: 86:     OSCCON = 0x72;
+   270  0001E6  0E72               	movlw	114
+   271  0001E8  6ED3               	movwf	211,c	;volatile
+   272  0001EA                     
+   273                           ;main.c: 88:     TRISCbits.RC0 = 0;
+   274  0001EA  9094               	bcf	148,0,c	;volatile
+   275  0001EC                     
+   276                           ;main.c: 89:     TRISCbits.RC1 = 0;
+   277  0001EC  9294               	bcf	148,1,c	;volatile
+   278  0001EE                     
+   279                           ;main.c: 90:     TRISCbits.RC2 = 0;
+   280  0001EE  9494               	bcf	148,2,c	;volatile
+   281  0001F0                     
+   282                           ;main.c: 92:     TMR0_Init();
+   283  0001F0  EC48  F002         	call	_TMR0_Init	;wreg free
+   284  0001F4                     l933:
+   285                           
+   286                           ;main.c: 96:         servo_1_write(0); servo_2_write(0); servo_3_write(0); _delay((unsig
+      +                          ned long)((1000)*(8000000L/4000.0)));
+   287  0001F4  0E00               	movlw	0
+   288  0001F6  EC00  F002         	call	_servo_1_write
+   289  0001FA  0E00               	movlw	0
+   290  0001FC  ECD3  F001         	call	_servo_2_write
+   291  000200  0E00               	movlw	0
+   292  000202  ECA6  F001         	call	_servo_3_write
+   293  000206  0E0B               	movlw	11
+   294  000208  6E32               	movwf	(??_main+1)^0,c
+   295  00020A  0E26               	movlw	38
+   296  00020C  6E31               	movwf	??_main^0,c
+   297  00020E  0E5E               	movlw	94
+   298  000210                     u217:
+   299  000210  2EE8               	decfsz	wreg,f,c
+   300  000212  D7FE               	bra	u217
+   301  000214  2E31               	decfsz	??_main^0,f,c
+   302  000216  D7FC               	bra	u217
+   303  000218  2E32               	decfsz	(??_main+1)^0,f,c
+   304  00021A  D7FA               	bra	u217
+   305  00021C                     
+   306                           ;main.c: 97:         servo_1_write(90); servo_2_write(90); servo_3_write(90); _delay((un
+      +                          signed long)((1000)*(8000000L/4000.0)));
+   307  00021C  0E5A               	movlw	90
+   308  00021E  EC00  F002         	call	_servo_1_write
+   309  000222  0E5A               	movlw	90
+   310  000224  ECD3  F001         	call	_servo_2_write
+   311  000228  0E5A               	movlw	90
+   312  00022A  ECA6  F001         	call	_servo_3_write
+   313  00022E  0E0B               	movlw	11
+   314  000230  6E32               	movwf	(??_main+1)^0,c
+   315  000232  0E26               	movlw	38
+   316  000234  6E31               	movwf	??_main^0,c
+   317  000236  0E5E               	movlw	94
+   318  000238                     u227:
+   319  000238  2EE8               	decfsz	wreg,f,c
+   320  00023A  D7FE               	bra	u227
+   321  00023C  2E31               	decfsz	??_main^0,f,c
+   322  00023E  D7FC               	bra	u227
+   323  000240  2E32               	decfsz	(??_main+1)^0,f,c
+   324  000242  D7FA               	bra	u227
+   325  000244                     
+   326                           ;main.c: 98:         servo_1_write(180);servo_2_write(180);servo_3_write(180);_delay((un
+      +                          signed long)((1000)*(8000000L/4000.0)));
+   327  000244  0EB4               	movlw	180
+   328  000246  EC00  F002         	call	_servo_1_write
+   329  00024A  0EB4               	movlw	180
+   330  00024C  ECD3  F001         	call	_servo_2_write
+   331  000250  0EB4               	movlw	180
+   332  000252  ECA6  F001         	call	_servo_3_write
+   333  000256  0E0B               	movlw	11
+   334  000258  6E32               	movwf	(??_main+1)^0,c
+   335  00025A  0E26               	movlw	38
+   336  00025C  6E31               	movwf	??_main^0,c
+   337  00025E  0E5E               	movlw	94
+   338  000260                     u237:
+   339  000260  2EE8               	decfsz	wreg,f,c
+   340  000262  D7FE               	bra	u237
+   341  000264  2E31               	decfsz	??_main^0,f,c
+   342  000266  D7FC               	bra	u237
+   343  000268  2E32               	decfsz	(??_main+1)^0,f,c
+   344  00026A  D7FA               	bra	u237
+   345  00026C  EFFA  F000         	goto	l933
+   346  000270  EF07  F000         	goto	start
+   347  000274                     __end_of_main:
+   348                           	callstack 0
+   349                           
+   350 ;; *************** function _servo_3_write *****************
+   351 ;; Defined at:
+   352 ;;		line 81 in file "main.c"
+   353 ;; Parameters:    Size  Location     Type
+   354 ;;  angle           1    wreg     unsigned char 
+   355 ;; Auto vars:     Size  Location     Type
+   356 ;;  angle           1   47[COMRAM] unsigned char 
+   357 ;; Return value:  Size  Location     Type
+   358 ;;                  1    wreg      void 
+   359 ;; Registers used:
+   360 ;;		wreg, status,2, status,0, cstack
+   361 ;; Tracked objects:
+   362 ;;		On entry : 0/0
+   363 ;;		On exit  : 0/0
+   364 ;;		Unchanged: 0/0
+   365 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   366 ;;      Params:         0       0       0       0       0       0       0       0       0
+   367 ;;      Locals:         1       0       0       0       0       0       0       0       0
+   368 ;;      Temps:          0       0       0       0       0       0       0       0       0
+   369 ;;      Totals:         1       0       0       0       0       0       0       0       0
+   370 ;;Total ram usage:        1 bytes
+   371 ;; Hardware stack levels used: 1
+   372 ;; Hardware stack levels required when called: 3
+   373 ;; This function calls:
+   374 ;;		_mapServo
+   375 ;; This function is called by:
+   376 ;;		_main
+   377 ;; This function uses a non-reentrant model
+   378 ;;
+   379                           
+   380                           	psect	text1
+   381  00034C                     __ptext1:
+   382                           	callstack 0
+   383  00034C                     _servo_3_write:
+   384                           	callstack 27
+   385                           
+   386                           ;incstack = 0
+   387                           ;servo_3_write@angle stored from wreg
+   388  00034C  6E30               	movwf	servo_3_write@angle^0,c
+   389  00034E  5030               	movf	servo_3_write@angle^0,w,c
+   390  000350  6E1C               	movwf	mapServo@x^0,c
+   391  000352  6A1D               	clrf	(mapServo@x+1)^0,c
+   392  000354  6A1E               	clrf	(mapServo@x+2)^0,c
+   393  000356  6A1F               	clrf	(mapServo@x+3)^0,c
+   394  000358  0E00               	movlw	0
+   395  00035A  6E20               	movwf	mapServo@eMin^0,c
+   396  00035C  0E00               	movlw	0
+   397  00035E  6E21               	movwf	(mapServo@eMin+1)^0,c
+   398  000360  0E00               	movlw	0
+   399  000362  6E22               	movwf	(mapServo@eMin+2)^0,c
+   400  000364  0E00               	movlw	0
+   401  000366  6E23               	movwf	(mapServo@eMin+3)^0,c
+   402  000368  0EB4               	movlw	180
+   403  00036A  6E24               	movwf	mapServo@eMax^0,c
+   404  00036C  0E00               	movlw	0
+   405  00036E  6E25               	movwf	(mapServo@eMax+1)^0,c
+   406  000370  0E00               	movlw	0
+   407  000372  6E26               	movwf	(mapServo@eMax+2)^0,c
+   408  000374  0E00               	movlw	0
+   409  000376  6E27               	movwf	(mapServo@eMax+3)^0,c
+   410  000378  0EF4               	movlw	244
+   411  00037A  6E28               	movwf	mapServo@sMin^0,c
+   412  00037C  0E01               	movlw	1
+   413  00037E  6E29               	movwf	(mapServo@sMin+1)^0,c
+   414  000380  0E00               	movlw	0
+   415  000382  6E2A               	movwf	(mapServo@sMin+2)^0,c
+   416  000384  0E00               	movlw	0
+   417  000386  6E2B               	movwf	(mapServo@sMin+3)^0,c
+   418  000388  0E60               	movlw	96
+   419  00038A  6E2C               	movwf	mapServo@sMax^0,c
+   420  00038C  0E09               	movlw	9
+   421  00038E  6E2D               	movwf	(mapServo@sMax+1)^0,c
+   422  000390  0E00               	movlw	0
+   423  000392  6E2E               	movwf	(mapServo@sMax+2)^0,c
+   424  000394  0E00               	movlw	0
+   425  000396  6E2F               	movwf	(mapServo@sMax+3)^0,c
+   426  000398  EC3A  F001         	call	_mapServo	;wreg free
+   427  00039C  C01C  F037         	movff	?_mapServo,_pulse+4
+   428  0003A0  C01D  F038         	movff	?_mapServo+1,_pulse+5
+   429  0003A4  0012               	return		;funcret
+   430  0003A6                     __end_of_servo_3_write:
+   431                           	callstack 0
+   432                           
+   433 ;; *************** function _servo_2_write *****************
+   434 ;; Defined at:
+   435 ;;		line 80 in file "main.c"
+   436 ;; Parameters:    Size  Location     Type
+   437 ;;  angle           1    wreg     unsigned char 
+   438 ;; Auto vars:     Size  Location     Type
+   439 ;;  angle           1   47[COMRAM] unsigned char 
+   440 ;; Return value:  Size  Location     Type
+   441 ;;                  1    wreg      void 
+   442 ;; Registers used:
+   443 ;;		wreg, status,2, status,0, cstack
+   444 ;; Tracked objects:
+   445 ;;		On entry : 0/0
+   446 ;;		On exit  : 0/0
+   447 ;;		Unchanged: 0/0
+   448 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   449 ;;      Params:         0       0       0       0       0       0       0       0       0
+   450 ;;      Locals:         1       0       0       0       0       0       0       0       0
+   451 ;;      Temps:          0       0       0       0       0       0       0       0       0
+   452 ;;      Totals:         1       0       0       0       0       0       0       0       0
+   453 ;;Total ram usage:        1 bytes
+   454 ;; Hardware stack levels used: 1
+   455 ;; Hardware stack levels required when called: 3
+   456 ;; This function calls:
+   457 ;;		_mapServo
+   458 ;; This function is called by:
+   459 ;;		_main
+   460 ;; This function uses a non-reentrant model
+   461 ;;
+   462                           
+   463                           	psect	text2
+   464  0003A6                     __ptext2:
+   465                           	callstack 0
+   466  0003A6                     _servo_2_write:
+   467                           	callstack 27
+   468                           
+   469                           ;incstack = 0
+   470                           ;servo_2_write@angle stored from wreg
+   471  0003A6  6E30               	movwf	servo_2_write@angle^0,c
+   472  0003A8  5030               	movf	servo_2_write@angle^0,w,c
+   473  0003AA  6E1C               	movwf	mapServo@x^0,c
+   474  0003AC  6A1D               	clrf	(mapServo@x+1)^0,c
+   475  0003AE  6A1E               	clrf	(mapServo@x+2)^0,c
+   476  0003B0  6A1F               	clrf	(mapServo@x+3)^0,c
+   477  0003B2  0E00               	movlw	0
+   478  0003B4  6E20               	movwf	mapServo@eMin^0,c
+   479  0003B6  0E00               	movlw	0
+   480  0003B8  6E21               	movwf	(mapServo@eMin+1)^0,c
+   481  0003BA  0E00               	movlw	0
+   482  0003BC  6E22               	movwf	(mapServo@eMin+2)^0,c
+   483  0003BE  0E00               	movlw	0
+   484  0003C0  6E23               	movwf	(mapServo@eMin+3)^0,c
+   485  0003C2  0EB4               	movlw	180
+   486  0003C4  6E24               	movwf	mapServo@eMax^0,c
+   487  0003C6  0E00               	movlw	0
+   488  0003C8  6E25               	movwf	(mapServo@eMax+1)^0,c
+   489  0003CA  0E00               	movlw	0
+   490  0003CC  6E26               	movwf	(mapServo@eMax+2)^0,c
+   491  0003CE  0E00               	movlw	0
+   492  0003D0  6E27               	movwf	(mapServo@eMax+3)^0,c
+   493  0003D2  0EF4               	movlw	244
+   494  0003D4  6E28               	movwf	mapServo@sMin^0,c
+   495  0003D6  0E01               	movlw	1
+   496  0003D8  6E29               	movwf	(mapServo@sMin+1)^0,c
+   497  0003DA  0E00               	movlw	0
+   498  0003DC  6E2A               	movwf	(mapServo@sMin+2)^0,c
+   499  0003DE  0E00               	movlw	0
+   500  0003E0  6E2B               	movwf	(mapServo@sMin+3)^0,c
+   501  0003E2  0E60               	movlw	96
+   502  0003E4  6E2C               	movwf	mapServo@sMax^0,c
+   503  0003E6  0E09               	movlw	9
+   504  0003E8  6E2D               	movwf	(mapServo@sMax+1)^0,c
+   505  0003EA  0E00               	movlw	0
+   506  0003EC  6E2E               	movwf	(mapServo@sMax+2)^0,c
+   507  0003EE  0E00               	movlw	0
+   508  0003F0  6E2F               	movwf	(mapServo@sMax+3)^0,c
+   509  0003F2  EC3A  F001         	call	_mapServo	;wreg free
+   510  0003F6  C01C  F035         	movff	?_mapServo,_pulse+2
+   511  0003FA  C01D  F036         	movff	?_mapServo+1,_pulse+3
+   512  0003FE  0012               	return		;funcret
+   513  000400                     __end_of_servo_2_write:
+   514                           	callstack 0
+   515                           
+   516 ;; *************** function _servo_1_write *****************
+   517 ;; Defined at:
+   518 ;;		line 79 in file "main.c"
+   519 ;; Parameters:    Size  Location     Type
+   520 ;;  angle           1    wreg     unsigned char 
+   521 ;; Auto vars:     Size  Location     Type
+   522 ;;  angle           1   47[COMRAM] unsigned char 
+   523 ;; Return value:  Size  Location     Type
+   524 ;;                  1    wreg      void 
+   525 ;; Registers used:
+   526 ;;		wreg, status,2, status,0, cstack
+   527 ;; Tracked objects:
+   528 ;;		On entry : 0/0
+   529 ;;		On exit  : 0/0
+   530 ;;		Unchanged: 0/0
+   531 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   532 ;;      Params:         0       0       0       0       0       0       0       0       0
+   533 ;;      Locals:         1       0       0       0       0       0       0       0       0
+   534 ;;      Temps:          0       0       0       0       0       0       0       0       0
+   535 ;;      Totals:         1       0       0       0       0       0       0       0       0
+   536 ;;Total ram usage:        1 bytes
+   537 ;; Hardware stack levels used: 1
+   538 ;; Hardware stack levels required when called: 3
+   539 ;; This function calls:
+   540 ;;		_mapServo
+   541 ;; This function is called by:
+   542 ;;		_main
+   543 ;; This function uses a non-reentrant model
+   544 ;;
+   545                           
+   546                           	psect	text3
+   547  000400                     __ptext3:
+   548                           	callstack 0
+   549  000400                     _servo_1_write:
+   550                           	callstack 27
+   551                           
+   552                           ;incstack = 0
+   553                           ;servo_1_write@angle stored from wreg
+   554  000400  6E30               	movwf	servo_1_write@angle^0,c
+   555  000402  5030               	movf	servo_1_write@angle^0,w,c
+   556  000404  6E1C               	movwf	mapServo@x^0,c
+   557  000406  6A1D               	clrf	(mapServo@x+1)^0,c
+   558  000408  6A1E               	clrf	(mapServo@x+2)^0,c
+   559  00040A  6A1F               	clrf	(mapServo@x+3)^0,c
+   560  00040C  0E00               	movlw	0
+   561  00040E  6E20               	movwf	mapServo@eMin^0,c
+   562  000410  0E00               	movlw	0
+   563  000412  6E21               	movwf	(mapServo@eMin+1)^0,c
+   564  000414  0E00               	movlw	0
+   565  000416  6E22               	movwf	(mapServo@eMin+2)^0,c
+   566  000418  0E00               	movlw	0
+   567  00041A  6E23               	movwf	(mapServo@eMin+3)^0,c
+   568  00041C  0EB4               	movlw	180
+   569  00041E  6E24               	movwf	mapServo@eMax^0,c
+   570  000420  0E00               	movlw	0
+   571  000422  6E25               	movwf	(mapServo@eMax+1)^0,c
+   572  000424  0E00               	movlw	0
+   573  000426  6E26               	movwf	(mapServo@eMax+2)^0,c
+   574  000428  0E00               	movlw	0
+   575  00042A  6E27               	movwf	(mapServo@eMax+3)^0,c
+   576  00042C  0EF4               	movlw	244
+   577  00042E  6E28               	movwf	mapServo@sMin^0,c
+   578  000430  0E01               	movlw	1
+   579  000432  6E29               	movwf	(mapServo@sMin+1)^0,c
+   580  000434  0E00               	movlw	0
+   581  000436  6E2A               	movwf	(mapServo@sMin+2)^0,c
+   582  000438  0E00               	movlw	0
+   583  00043A  6E2B               	movwf	(mapServo@sMin+3)^0,c
+   584  00043C  0E60               	movlw	96
+   585  00043E  6E2C               	movwf	mapServo@sMax^0,c
+   586  000440  0E09               	movlw	9
+   587  000442  6E2D               	movwf	(mapServo@sMax+1)^0,c
+   588  000444  0E00               	movlw	0
+   589  000446  6E2E               	movwf	(mapServo@sMax+2)^0,c
+   590  000448  0E00               	movlw	0
+   591  00044A  6E2F               	movwf	(mapServo@sMax+3)^0,c
+   592  00044C  EC3A  F001         	call	_mapServo	;wreg free
+   593  000450  C01C  F033         	movff	?_mapServo,_pulse
+   594  000454  C01D  F034         	movff	?_mapServo+1,_pulse+1
+   595  000458  0012               	return		;funcret
+   596  00045A                     __end_of_servo_1_write:
+   597                           	callstack 0
+   598                           
+   599 ;; *************** function _mapServo *****************
+   600 ;; Defined at:
+   601 ;;		line 74 in file "main.c"
+   602 ;; Parameters:    Size  Location     Type
+   603 ;;  x               4   27[COMRAM] unsigned long 
+   604 ;;  eMin            4   31[COMRAM] unsigned long 
+   605 ;;  eMax            4   35[COMRAM] unsigned long 
+   606 ;;  sMin            4   39[COMRAM] unsigned long 
+   607 ;;  sMax            4   43[COMRAM] unsigned long 
+   608 ;; Auto vars:     Size  Location     Type
+   609 ;;		None
+   610 ;; Return value:  Size  Location     Type
+   611 ;;                  2   27[COMRAM] unsigned short 
+   612 ;; Registers used:
+   613 ;;		wreg, status,2, status,0, cstack
+   614 ;; Tracked objects:
+   615 ;;		On entry : 0/0
+   616 ;;		On exit  : 0/0
+   617 ;;		Unchanged: 0/0
+   618 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   619 ;;      Params:        20       0       0       0       0       0       0       0       0
+   620 ;;      Locals:         0       0       0       0       0       0       0       0       0
+   621 ;;      Temps:          0       0       0       0       0       0       0       0       0
+   622 ;;      Totals:        20       0       0       0       0       0       0       0       0
+   623 ;;Total ram usage:       20 bytes
+   624 ;; Hardware stack levels used: 1
+   625 ;; Hardware stack levels required when called: 2
+   626 ;; This function calls:
+   627 ;;		___lldiv
+   628 ;;		___lmul
+   629 ;; This function is called by:
+   630 ;;		_servo_1_write
+   631 ;;		_servo_2_write
+   632 ;;		_servo_3_write
+   633 ;; This function uses a non-reentrant model
+   634 ;;
+   635                           
+   636                           	psect	text4
+   637  000274                     __ptext4:
+   638                           	callstack 0
+   639  000274                     _mapServo:
+   640                           	callstack 27
+   641  000274                     
+   642                           ;main.c: 74: uint16_t mapServo(uint32_t x, uint32_t eMin, uint32_t eMax, uint32_t sMin, 
+      +                          uint32_t sMax);main.c: 75: {;main.c: 76:    return(uint16_t)((x-eMin)*(sMax-sMin)/(eMax-
+      +                          eMin)+sMin);
+   643  000274  5020               	movf	mapServo@eMin^0,w,c
+   644  000276  5C1C               	subwf	mapServo@x^0,w,c
+   645  000278  6E03               	movwf	___lmul@multiplier^0,c
+   646  00027A  5021               	movf	(mapServo@eMin+1)^0,w,c
+   647  00027C  581D               	subwfb	(mapServo@x+1)^0,w,c
+   648  00027E  6E04               	movwf	(___lmul@multiplier+1)^0,c
+   649  000280  5022               	movf	(mapServo@eMin+2)^0,w,c
+   650  000282  581E               	subwfb	(mapServo@x+2)^0,w,c
+   651  000284  6E05               	movwf	(___lmul@multiplier+2)^0,c
+   652  000286  5023               	movf	(mapServo@eMin+3)^0,w,c
+   653  000288  581F               	subwfb	(mapServo@x+3)^0,w,c
+   654  00028A  6E06               	movwf	(___lmul@multiplier+3)^0,c
+   655  00028C  5028               	movf	mapServo@sMin^0,w,c
+   656  00028E  5C2C               	subwf	mapServo@sMax^0,w,c
+   657  000290  6E07               	movwf	___lmul@multiplicand^0,c
+   658  000292  5029               	movf	(mapServo@sMin+1)^0,w,c
+   659  000294  582D               	subwfb	(mapServo@sMax+1)^0,w,c
+   660  000296  6E08               	movwf	(___lmul@multiplicand+1)^0,c
+   661  000298  502A               	movf	(mapServo@sMin+2)^0,w,c
+   662  00029A  582E               	subwfb	(mapServo@sMax+2)^0,w,c
+   663  00029C  6E09               	movwf	(___lmul@multiplicand+2)^0,c
+   664  00029E  502B               	movf	(mapServo@sMin+3)^0,w,c
+   665  0002A0  582F               	subwfb	(mapServo@sMax+3)^0,w,c
+   666  0002A2  6E0A               	movwf	(___lmul@multiplicand+3)^0,c
+   667  0002A4  EC71  F001         	call	___lmul	;wreg free
+   668  0002A8  C003  F00F         	movff	?___lmul,___lldiv@dividend
+   669  0002AC  C004  F010         	movff	?___lmul+1,___lldiv@dividend+1
+   670  0002B0  C005  F011         	movff	?___lmul+2,___lldiv@dividend+2
+   671  0002B4  C006  F012         	movff	?___lmul+3,___lldiv@dividend+3
+   672  0002B8  5020               	movf	mapServo@eMin^0,w,c
+   673  0002BA  5C24               	subwf	mapServo@eMax^0,w,c
+   674  0002BC  6E13               	movwf	___lldiv@divisor^0,c
+   675  0002BE  5021               	movf	(mapServo@eMin+1)^0,w,c
+   676  0002C0  5825               	subwfb	(mapServo@eMax+1)^0,w,c
+   677  0002C2  6E14               	movwf	(___lldiv@divisor+1)^0,c
+   678  0002C4  5022               	movf	(mapServo@eMin+2)^0,w,c
+   679  0002C6  5826               	subwfb	(mapServo@eMax+2)^0,w,c
+   680  0002C8  6E15               	movwf	(___lldiv@divisor+2)^0,c
+   681  0002CA  5023               	movf	(mapServo@eMin+3)^0,w,c
+   682  0002CC  5827               	subwfb	(mapServo@eMax+3)^0,w,c
+   683  0002CE  6E16               	movwf	(___lldiv@divisor+3)^0,c
+   684  0002D0  ECA1  F000         	call	___lldiv	;wreg free
+   685  0002D4  5028               	movf	mapServo@sMin^0,w,c
+   686  0002D6  240F               	addwf	?___lldiv^0,w,c
+   687  0002D8  6E1C               	movwf	?_mapServo^0,c
+   688  0002DA  5029               	movf	(mapServo@sMin+1)^0,w,c
+   689  0002DC  2010               	addwfc	(?___lldiv+1)^0,w,c
+   690  0002DE  6E1D               	movwf	(?_mapServo+1)^0,c
+   691  0002E0  0012               	return		;funcret
+   692  0002E2                     __end_of_mapServo:
+   693                           	callstack 0
+   694                           
+   695 ;; *************** function ___lmul *****************
+   696 ;; Defined at:
+   697 ;;		line 15 in file "C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\Umul32.c"
+   698 ;; Parameters:    Size  Location     Type
+   699 ;;  multiplier      4    2[COMRAM] unsigned long 
+   700 ;;  multiplicand    4    6[COMRAM] unsigned long 
+   701 ;; Auto vars:     Size  Location     Type
+   702 ;;  product         4   10[COMRAM] unsigned long 
+   703 ;; Return value:  Size  Location     Type
+   704 ;;                  4    2[COMRAM] unsigned long 
+   705 ;; Registers used:
+   706 ;;		wreg, status,2, status,0
+   707 ;; Tracked objects:
+   708 ;;		On entry : 0/0
+   709 ;;		On exit  : 0/0
+   710 ;;		Unchanged: 0/0
+   711 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   712 ;;      Params:         8       0       0       0       0       0       0       0       0
+   713 ;;      Locals:         4       0       0       0       0       0       0       0       0
+   714 ;;      Temps:          0       0       0       0       0       0       0       0       0
+   715 ;;      Totals:        12       0       0       0       0       0       0       0       0
+   716 ;;Total ram usage:       12 bytes
+   717 ;; Hardware stack levels used: 1
+   718 ;; Hardware stack levels required when called: 1
+   719 ;; This function calls:
+   720 ;;		Nothing
+   721 ;; This function is called by:
+   722 ;;		_mapServo
+   723 ;; This function uses a non-reentrant model
+   724 ;;
+   725                           
+   726                           	psect	text5
+   727  0002E2                     __ptext5:
+   728                           	callstack 0
+   729  0002E2                     ___lmul:
+   730                           	callstack 27
+   731  0002E2  0E00               	movlw	0
+   732  0002E4  6E0B               	movwf	___lmul@product^0,c
+   733  0002E6  0E00               	movlw	0
+   734  0002E8  6E0C               	movwf	(___lmul@product+1)^0,c
+   735  0002EA  0E00               	movlw	0
+   736  0002EC  6E0D               	movwf	(___lmul@product+2)^0,c
+   737  0002EE  0E00               	movlw	0
+   738  0002F0  6E0E               	movwf	(___lmul@product+3)^0,c
+   739  0002F2                     l883:
+   740  0002F2  A003               	btfss	___lmul@multiplier^0,0,c
+   741  0002F4  EF7E  F001         	goto	u161
+   742  0002F8  EF80  F001         	goto	u160
+   743  0002FC                     u161:
+   744  0002FC  EF88  F001         	goto	l887
+   745  000300                     u160:
+   746  000300  5007               	movf	___lmul@multiplicand^0,w,c
+   747  000302  260B               	addwf	___lmul@product^0,f,c
+   748  000304  5008               	movf	(___lmul@multiplicand+1)^0,w,c
+   749  000306  220C               	addwfc	(___lmul@product+1)^0,f,c
+   750  000308  5009               	movf	(___lmul@multiplicand+2)^0,w,c
+   751  00030A  220D               	addwfc	(___lmul@product+2)^0,f,c
+   752  00030C  500A               	movf	(___lmul@multiplicand+3)^0,w,c
+   753  00030E  220E               	addwfc	(___lmul@product+3)^0,f,c
+   754  000310                     l887:
+   755  000310  90D8               	bcf	status,0,c
+   756  000312  3607               	rlcf	___lmul@multiplicand^0,f,c
+   757  000314  3608               	rlcf	(___lmul@multiplicand+1)^0,f,c
+   758  000316  3609               	rlcf	(___lmul@multiplicand+2)^0,f,c
+   759  000318  360A               	rlcf	(___lmul@multiplicand+3)^0,f,c
+   760  00031A  90D8               	bcf	status,0,c
+   761  00031C  3206               	rrcf	(___lmul@multiplier+3)^0,f,c
+   762  00031E  3205               	rrcf	(___lmul@multiplier+2)^0,f,c
+   763  000320  3204               	rrcf	(___lmul@multiplier+1)^0,f,c
+   764  000322  3203               	rrcf	___lmul@multiplier^0,f,c
+   765  000324  5003               	movf	___lmul@multiplier^0,w,c
+   766  000326  1004               	iorwf	(___lmul@multiplier+1)^0,w,c
+   767  000328  1005               	iorwf	(___lmul@multiplier+2)^0,w,c
+   768  00032A  1006               	iorwf	(___lmul@multiplier+3)^0,w,c
+   769  00032C  A4D8               	btfss	status,2,c
+   770  00032E  EF9B  F001         	goto	u171
+   771  000332  EF9D  F001         	goto	u170
+   772  000336                     u171:
+   773  000336  EF79  F001         	goto	l883
+   774  00033A                     u170:
+   775  00033A  C00B  F003         	movff	___lmul@product,?___lmul
+   776  00033E  C00C  F004         	movff	___lmul@product+1,?___lmul+1
+   777  000342  C00D  F005         	movff	___lmul@product+2,?___lmul+2
+   778  000346  C00E  F006         	movff	___lmul@product+3,?___lmul+3
+   779  00034A  0012               	return		;funcret
+   780  00034C                     __end_of___lmul:
+   781                           	callstack 0
+   782                           
+   783 ;; *************** function ___lldiv *****************
+   784 ;; Defined at:
+   785 ;;		line 7 in file "C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\__lldiv.c"
+   786 ;; Parameters:    Size  Location     Type
+   787 ;;  dividend        4   14[COMRAM] unsigned long 
+   788 ;;  divisor         4   18[COMRAM] unsigned long 
+   789 ;; Auto vars:     Size  Location     Type
+   790 ;;  quotient        4   22[COMRAM] unsigned long 
+   791 ;;  counter         1   26[COMRAM] unsigned char 
+   792 ;; Return value:  Size  Location     Type
+   793 ;;                  4   14[COMRAM] unsigned long 
+   794 ;; Registers used:
+   795 ;;		wreg, status,2, status,0
+   796 ;; Tracked objects:
+   797 ;;		On entry : 0/0
+   798 ;;		On exit  : 0/0
+   799 ;;		Unchanged: 0/0
+   800 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   801 ;;      Params:         8       0       0       0       0       0       0       0       0
+   802 ;;      Locals:         5       0       0       0       0       0       0       0       0
+   803 ;;      Temps:          0       0       0       0       0       0       0       0       0
+   804 ;;      Totals:        13       0       0       0       0       0       0       0       0
+   805 ;;Total ram usage:       13 bytes
+   806 ;; Hardware stack levels used: 1
+   807 ;; Hardware stack levels required when called: 1
+   808 ;; This function calls:
+   809 ;;		Nothing
+   810 ;; This function is called by:
+   811 ;;		_mapServo
+   812 ;; This function uses a non-reentrant model
+   813 ;;
+   814                           
+   815                           	psect	text6
+   816  000142                     __ptext6:
+   817                           	callstack 0
+   818  000142                     ___lldiv:
+   819                           	callstack 27
+   820  000142  0E00               	movlw	0
+   821  000144  6E17               	movwf	___lldiv@quotient^0,c
+   822  000146  0E00               	movlw	0
+   823  000148  6E18               	movwf	(___lldiv@quotient+1)^0,c
+   824  00014A  0E00               	movlw	0
+   825  00014C  6E19               	movwf	(___lldiv@quotient+2)^0,c
+   826  00014E  0E00               	movlw	0
+   827  000150  6E1A               	movwf	(___lldiv@quotient+3)^0,c
+   828  000152  5013               	movf	___lldiv@divisor^0,w,c
+   829  000154  1014               	iorwf	(___lldiv@divisor+1)^0,w,c
+   830  000156  1015               	iorwf	(___lldiv@divisor+2)^0,w,c
+   831  000158  1016               	iorwf	(___lldiv@divisor+3)^0,w,c
+   832  00015A  B4D8               	btfsc	status,2,c
+   833  00015C  EFB2  F000         	goto	u181
+   834  000160  EFB4  F000         	goto	u180
+   835  000164                     u181:
+   836  000164  EFEA  F000         	goto	l99
+   837  000168                     u180:
+   838  000168  0E01               	movlw	1
+   839  00016A  6E1B               	movwf	___lldiv@counter^0,c
+   840  00016C  EFBE  F000         	goto	l899
+   841  000170                     l897:
+   842  000170  90D8               	bcf	status,0,c
+   843  000172  3613               	rlcf	___lldiv@divisor^0,f,c
+   844  000174  3614               	rlcf	(___lldiv@divisor+1)^0,f,c
+   845  000176  3615               	rlcf	(___lldiv@divisor+2)^0,f,c
+   846  000178  3616               	rlcf	(___lldiv@divisor+3)^0,f,c
+   847  00017A  2A1B               	incf	___lldiv@counter^0,f,c
+   848  00017C                     l899:
+   849  00017C  AE16               	btfss	(___lldiv@divisor+3)^0,7,c
+   850  00017E  EFC3  F000         	goto	u191
+   851  000182  EFC5  F000         	goto	u190
+   852  000186                     u191:
+   853  000186  EFB8  F000         	goto	l897
+   854  00018A                     u190:
+   855  00018A                     l901:
+   856  00018A  90D8               	bcf	status,0,c
+   857  00018C  3617               	rlcf	___lldiv@quotient^0,f,c
+   858  00018E  3618               	rlcf	(___lldiv@quotient+1)^0,f,c
+   859  000190  3619               	rlcf	(___lldiv@quotient+2)^0,f,c
+   860  000192  361A               	rlcf	(___lldiv@quotient+3)^0,f,c
+   861  000194  5013               	movf	___lldiv@divisor^0,w,c
+   862  000196  5C0F               	subwf	___lldiv@dividend^0,w,c
+   863  000198  5014               	movf	(___lldiv@divisor+1)^0,w,c
+   864  00019A  5810               	subwfb	(___lldiv@dividend+1)^0,w,c
+   865  00019C  5015               	movf	(___lldiv@divisor+2)^0,w,c
+   866  00019E  5811               	subwfb	(___lldiv@dividend+2)^0,w,c
+   867  0001A0  5016               	movf	(___lldiv@divisor+3)^0,w,c
+   868  0001A2  5812               	subwfb	(___lldiv@dividend+3)^0,w,c
+   869  0001A4  A0D8               	btfss	status,0,c
+   870  0001A6  EFD7  F000         	goto	u201
+   871  0001AA  EFD9  F000         	goto	u200
+   872  0001AE                     u201:
+   873  0001AE  EFE2  F000         	goto	l909
+   874  0001B2                     u200:
+   875  0001B2  5013               	movf	___lldiv@divisor^0,w,c
+   876  0001B4  5E0F               	subwf	___lldiv@dividend^0,f,c
+   877  0001B6  5014               	movf	(___lldiv@divisor+1)^0,w,c
+   878  0001B8  5A10               	subwfb	(___lldiv@dividend+1)^0,f,c
+   879  0001BA  5015               	movf	(___lldiv@divisor+2)^0,w,c
+   880  0001BC  5A11               	subwfb	(___lldiv@dividend+2)^0,f,c
+   881  0001BE  5016               	movf	(___lldiv@divisor+3)^0,w,c
+   882  0001C0  5A12               	subwfb	(___lldiv@dividend+3)^0,f,c
+   883  0001C2  8017               	bsf	___lldiv@quotient^0,0,c
+   884  0001C4                     l909:
+   885  0001C4  90D8               	bcf	status,0,c
+   886  0001C6  3216               	rrcf	(___lldiv@divisor+3)^0,f,c
+   887  0001C8  3215               	rrcf	(___lldiv@divisor+2)^0,f,c
+   888  0001CA  3214               	rrcf	(___lldiv@divisor+1)^0,f,c
+   889  0001CC  3213               	rrcf	___lldiv@divisor^0,f,c
+   890  0001CE  2E1B               	decfsz	___lldiv@counter^0,f,c
+   891  0001D0  EFC5  F000         	goto	l901
+   892  0001D4                     l99:
+   893  0001D4  C017  F00F         	movff	___lldiv@quotient,?___lldiv
+   894  0001D8  C018  F010         	movff	___lldiv@quotient+1,?___lldiv+1
+   895  0001DC  C019  F011         	movff	___lldiv@quotient+2,?___lldiv+2
+   896  0001E0  C01A  F012         	movff	___lldiv@quotient+3,?___lldiv+3
+   897  0001E4  0012               	return		;funcret
+   898  0001E6                     __end_of___lldiv:
+   899                           	callstack 0
+   900                           
+   901 ;; *************** function _TMR0_Init *****************
+   902 ;; Defined at:
+   903 ;;		line 40 in file "main.c"
+   904 ;; Parameters:    Size  Location     Type
+   905 ;;		None
+   906 ;; Auto vars:     Size  Location     Type
+   907 ;;		None
+   908 ;; Return value:  Size  Location     Type
+   909 ;;                  1    wreg      void 
+   910 ;; Registers used:
+   911 ;;		wreg, status,2
+   912 ;; Tracked objects:
+   913 ;;		On entry : 0/0
+   914 ;;		On exit  : 0/0
+   915 ;;		Unchanged: 0/0
+   916 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   917 ;;      Params:         0       0       0       0       0       0       0       0       0
+   918 ;;      Locals:         0       0       0       0       0       0       0       0       0
+   919 ;;      Temps:          0       0       0       0       0       0       0       0       0
+   920 ;;      Totals:         0       0       0       0       0       0       0       0       0
+   921 ;;Total ram usage:        0 bytes
+   922 ;; Hardware stack levels used: 1
+   923 ;; Hardware stack levels required when called: 1
+   924 ;; This function calls:
+   925 ;;		Nothing
+   926 ;; This function is called by:
+   927 ;;		_main
+   928 ;; This function uses a non-reentrant model
+   929 ;;
+   930                           
+   931                           	psect	text7
+   932  000490                     __ptext7:
+   933                           	callstack 0
+   934  000490                     _TMR0_Init:
+   935                           	callstack 29
+   936  000490                     
+   937                           ;main.c: 41:     T0CON = 0x80;
+   938  000490  0E80               	movlw	128
+   939  000492  6ED5               	movwf	213,c	;volatile
+   940  000494                     
+   941                           ;main.c: 42:     INTCONbits.GIE = 1;
+   942  000494  8EF2               	bsf	242,7,c	;volatile
+   943  000496                     
+   944                           ;main.c: 44:     INTCONbits.TMR0IE = 1;
+   945  000496  8AF2               	bsf	242,5,c	;volatile
+   946  000498  0012               	return		;funcret
+   947  00049A                     __end_of_TMR0_Init:
+   948                           	callstack 0
+   949                           
+   950 ;; *************** function _interrupcion *****************
+   951 ;; Defined at:
+   952 ;;		line 47 in file "main.c"
+   953 ;; Parameters:    Size  Location     Type
+   954 ;;		None
+   955 ;; Auto vars:     Size  Location     Type
+   956 ;;		None
+   957 ;; Return value:  Size  Location     Type
+   958 ;;                  1    wreg      void 
+   959 ;; Registers used:
+   960 ;;		wreg, status,2, status,0
+   961 ;; Tracked objects:
+   962 ;;		On entry : 0/0
+   963 ;;		On exit  : 0/0
+   964 ;;		Unchanged: 0/0
+   965 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   966 ;;      Params:         0       0       0       0       0       0       0       0       0
+   967 ;;      Locals:         0       0       0       0       0       0       0       0       0
+   968 ;;      Temps:          2       0       0       0       0       0       0       0       0
+   969 ;;      Totals:         2       0       0       0       0       0       0       0       0
+   970 ;;Total ram usage:        2 bytes
+   971 ;; Hardware stack levels used: 1
+   972 ;; This function calls:
+   973 ;;		Nothing
+   974 ;; This function is called by:
+   975 ;;		Interrupt level 2
+   976 ;; This function uses a non-reentrant model
+   977 ;;
+   978                           
+   979                           	psect	intcode
+   980  000008                     __pintcode:
+   981                           	callstack 0
+   982  000008                     _interrupcion:
+   983                           	callstack 27
+   984                           
+   985                           ;incstack = 0
+   986  000008  823D               	bsf	int$flags,1,c	;set compiler interrupt flag (level 2)
+   987  00000A  ED09  F000         	call	int_func,f	;refresh shadow registers
+   988                           
+   989                           	psect	intcode_body
+   990  000012                     __pintcode_body:
+   991                           	callstack 27
+   992  000012                     int_func:
+   993                           	callstack 27
+   994  000012  0006               	pop		; remove dummy address from shadow register refresh
+   995  000014                     
+   996                           ;main.c: 48:     if(TMR0IF==1){
+   997  000014  A4F2               	btfss	4082,2,c	;volatile
+   998  000016  EF0F  F000         	goto	i2u6_41
+   999  00001A  EF11  F000         	goto	i2u6_40
+  1000  00001E                     i2u6_41:
+  1001  00001E  EF9F  F000         	goto	i2l46
+  1002  000022                     i2u6_40:
+  1003  000022                     
+  1004                           ;main.c: 49:         INTCONbits.TMR0IF=0;
+  1005  000022  94F2               	bcf	242,2,c	;volatile
+  1006                           
+  1007                           ;main.c: 51:     switch (servo_active)
+  1008  000024  EF82  F000         	goto	i2l829
+  1009  000028                     i2l797:
+  1010                           
+  1011                           ;main.c: 54:           LATCbits.LATC0=!LATCbits.LATC0;
+  1012  000028  A08B               	btfss	139,0,c	;volatile
+  1013  00002A  EF19  F000         	goto	i2u7_41
+  1014  00002E  EF1D  F000         	goto	i2u7_40
+  1015  000032                     i2u7_41:
+  1016  000032  6A01               	clrf	??_interrupcion^0,c
+  1017  000034  2A01               	incf	??_interrupcion^0,f,c
+  1018  000036  EF1E  F000         	goto	i2u8_48
+  1019  00003A                     i2u7_40:
+  1020  00003A  6A01               	clrf	??_interrupcion^0,c
+  1021  00003C                     i2u8_48:
+  1022  00003C  508B               	movf	139,w,c	;volatile
+  1023  00003E  1801               	xorwf	??_interrupcion^0,w,c
+  1024  000040  0BFE               	andlw	-2
+  1025  000042  1801               	xorwf	??_interrupcion^0,w,c
+  1026  000044  6E8B               	movwf	139,c	;volatile
+  1027  000046                     
+  1028                           ;main.c: 56:           if (LATCbits.LATC0) TMR0_ini= (uint16_t)(65536-pulse[0]+30);
+  1029  000046  A08B               	btfss	139,0,c	;volatile
+  1030  000048  EF28  F000         	goto	i2u9_41
+  1031  00004C  EF2A  F000         	goto	i2u9_40
+  1032  000050                     i2u9_41:
+  1033  000050  EF34  F000         	goto	i2l803
+  1034  000054                     i2u9_40:
+  1035  000054                     i2l801:
+  1036  000054  5033               	movf	_pulse^0,w,c
+  1037  000056  081E               	sublw	30
+  1038  000058  6E39               	movwf	_TMR0_ini^0,c
+  1039  00005A  5034               	movf	(_pulse+1)^0,w,c
+  1040  00005C  A0D8               	btfss	status,0,c
+  1041  00005E  2AE8               	incf	wreg,f,c
+  1042  000060  0800               	sublw	0
+  1043  000062  6E3A               	movwf	(_TMR0_ini+1)^0,c
+  1044  000064  EF9B  F000         	goto	i2l831
+  1045  000068                     i2l803:
+  1046  000068  0E14               	movlw	20
+  1047  00006A  2433               	addwf	_pulse^0,w,c
+  1048  00006C  6E39               	movwf	_TMR0_ini^0,c
+  1049  00006E  0EE6               	movlw	230
+  1050  000070  2034               	addwfc	(_pulse+1)^0,w,c
+  1051  000072  6E3A               	movwf	(_TMR0_ini+1)^0,c
+  1052  000074                     i2l805:
+  1053  000074  2A3C               	incf	_servo_active^0,f,c
+  1054  000076  EF9B  F000         	goto	i2l831
+  1055  00007A                     i2l807:
+  1056                           
+  1057                           ;main.c: 60:           LATCbits.LATC1=!LATCbits.LATC1;
+  1058  00007A  A28B               	btfss	139,1,c	;volatile
+  1059  00007C  EF42  F000         	goto	i2u10_41
+  1060  000080  EF46  F000         	goto	i2u10_40
+  1061  000084                     i2u10_41:
+  1062  000084  6A01               	clrf	??_interrupcion^0,c
+  1063  000086  2A01               	incf	??_interrupcion^0,f,c
+  1064  000088  EF47  F000         	goto	i2u11_48
+  1065  00008C                     i2u10_40:
+  1066  00008C  6A01               	clrf	??_interrupcion^0,c
+  1067  00008E                     i2u11_48:
+  1068  00008E  4601               	rlncf	??_interrupcion^0,f,c
+  1069  000090  508B               	movf	139,w,c	;volatile
+  1070  000092  1801               	xorwf	??_interrupcion^0,w,c
+  1071  000094  0BFD               	andlw	-3
+  1072  000096  1801               	xorwf	??_interrupcion^0,w,c
+  1073  000098  6E8B               	movwf	139,c	;volatile
+  1074  00009A                     
+  1075                           ;main.c: 61:           if (LATCbits.LATC1) TMR0_ini= (uint16_t)(65536-pulse[0]+30);
+  1076  00009A  A28B               	btfss	139,1,c	;volatile
+  1077  00009C  EF52  F000         	goto	i2u12_41
+  1078  0000A0  EF54  F000         	goto	i2u12_40
+  1079  0000A4                     i2u12_41:
+  1080  0000A4  EF56  F000         	goto	i2l813
+  1081  0000A8                     i2u12_40:
+  1082  0000A8  EF2A  F000         	goto	i2l801
+  1083  0000AC                     i2l813:
+  1084  0000AC  0E14               	movlw	20
+  1085  0000AE  2435               	addwf	(_pulse+2)^0,w,c
+  1086  0000B0  6E39               	movwf	_TMR0_ini^0,c
+  1087  0000B2  0EE6               	movlw	230
+  1088  0000B4  2036               	addwfc	(_pulse+3)^0,w,c
+  1089  0000B6  6E3A               	movwf	(_TMR0_ini+1)^0,c
+  1090  0000B8  EF3A  F000         	goto	i2l805
+  1091  0000BC                     i2l817:
+  1092                           
+  1093                           ;main.c: 65:           LATCbits.LATC2=!LATCbits.LATC2;
+  1094  0000BC  A48B               	btfss	139,2,c	;volatile
+  1095  0000BE  EF63  F000         	goto	i2u13_41
+  1096  0000C2  EF67  F000         	goto	i2u13_40
+  1097  0000C6                     i2u13_41:
+  1098  0000C6  6A01               	clrf	??_interrupcion^0,c
+  1099  0000C8  2A01               	incf	??_interrupcion^0,f,c
+  1100  0000CA  EF68  F000         	goto	i2u14_48
+  1101  0000CE                     i2u13_40:
+  1102  0000CE  6A01               	clrf	??_interrupcion^0,c
+  1103  0000D0                     i2u14_48:
+  1104  0000D0  4601               	rlncf	??_interrupcion^0,f,c
+  1105  0000D2  4601               	rlncf	??_interrupcion^0,f,c
+  1106  0000D4  508B               	movf	139,w,c	;volatile
+  1107  0000D6  1801               	xorwf	??_interrupcion^0,w,c
+  1108  0000D8  0BFB               	andlw	-5
+  1109  0000DA  1801               	xorwf	??_interrupcion^0,w,c
+  1110  0000DC  6E8B               	movwf	139,c	;volatile
+  1111  0000DE                     
+  1112                           ;main.c: 66:           if (LATCbits.LATC2) TMR0_ini= (uint16_t)(65536-pulse[0]+30);
+  1113  0000DE  A48B               	btfss	139,2,c	;volatile
+  1114  0000E0  EF74  F000         	goto	i2u15_41
+  1115  0000E4  EF76  F000         	goto	i2u15_40
+  1116  0000E8                     i2u15_41:
+  1117  0000E8  EF78  F000         	goto	i2l823
+  1118  0000EC                     i2u15_40:
+  1119  0000EC  EF2A  F000         	goto	i2l801
+  1120  0000F0                     i2l823:
+  1121  0000F0  0E14               	movlw	20
+  1122  0000F2  2437               	addwf	(_pulse+4)^0,w,c
+  1123  0000F4  6E39               	movwf	_TMR0_ini^0,c
+  1124  0000F6  0EE6               	movlw	230
+  1125  0000F8  2038               	addwfc	(_pulse+5)^0,w,c
+  1126  0000FA  6E3A               	movwf	(_TMR0_ini+1)^0,c
+  1127  0000FC  0E00               	movlw	0
+  1128  0000FE  6E3C               	movwf	_servo_active^0,c
+  1129  000100  EF9B  F000         	goto	i2l831
+  1130  000104                     i2l829:
+  1131  000104  503C               	movf	_servo_active^0,w,c
+  1132  000106  6E01               	movwf	??_interrupcion^0,c
+  1133  000108  6A02               	clrf	(??_interrupcion+1)^0,c
+  1134                           
+  1135                           ; Switch on 2 bytes has been partitioned into a top level switch of size 1, and 1 sub-sw
+      +                          itches
+  1136                           ; Switch size 1, requested type "simple"
+  1137                           ; Number of cases is 1, Range of values is 0 to 0
+  1138                           ; switch strategies available:
+  1139                           ; Name         Instructions Cycles
+  1140                           ; simple_byte            4     3 (average)
+  1141                           ;	Chosen strategy is simple_byte
+  1142  00010A  5002               	movf	(??_interrupcion+1)^0,w,c
+  1143  00010C  0A00               	xorlw	0	; case 0
+  1144  00010E  B4D8               	btfsc	status,2,c
+  1145  000110  EF8C  F000         	goto	i2l961
+  1146  000114  EF9B  F000         	goto	i2l831
+  1147  000118                     i2l961:
+  1148                           
+  1149                           ; Switch size 1, requested type "simple"
+  1150                           ; Number of cases is 3, Range of values is 0 to 2
+  1151                           ; switch strategies available:
+  1152                           ; Name         Instructions Cycles
+  1153                           ; simple_byte           10     6 (average)
+  1154                           ;	Chosen strategy is simple_byte
+  1155  000118  5001               	movf	??_interrupcion^0,w,c
+  1156  00011A  0A00               	xorlw	0	; case 0
+  1157  00011C  B4D8               	btfsc	status,2,c
+  1158  00011E  EF14  F000         	goto	i2l797
+  1159  000122  0A01               	xorlw	1	; case 1
+  1160  000124  B4D8               	btfsc	status,2,c
+  1161  000126  EF3D  F000         	goto	i2l807
+  1162  00012A  0A03               	xorlw	3	; case 2
+  1163  00012C  B4D8               	btfsc	status,2,c
+  1164  00012E  EF5E  F000         	goto	i2l817
+  1165  000132  EF9B  F000         	goto	i2l831
+  1166  000136                     i2l831:
+  1167                           
+  1168                           ;main.c: 70:      {TMR0H=(TMR0_ini>>8); TMR0L=(TMR0_ini&0x00FF);};
+  1169  000136  503A               	movf	(_TMR0_ini+1)^0,w,c
+  1170  000138  6ED7               	movwf	215,c	;volatile
+  1171  00013A  C039  FFD6         	movff	_TMR0_ini,4054	;volatile
+  1172  00013E                     i2l46:
+  1173  00013E  923D               	bcf	int$flags,1,c	;clear compiler interrupt flag (level 2)
+  1174  000140  0011               	retfie		f
+  1175  000142                     __end_of_interrupcion:
+  1176                           	callstack 0
+  1177  0000                     
+  1178                           	psect	rparam
+  1179  0000                     
+  1180                           	psect	temp
+  1181  00003D                     btemp:
+  1182                           	callstack 0
+  1183  00003D                     	ds	1
+  1184  0000                     int$flags	set	btemp
+  1185  0000                     wtemp8	set	btemp+1
+  1186  0000                     ttemp5	set	btemp+1
+  1187  0000                     ttemp6	set	btemp+4
+  1188  0000                     ttemp7	set	btemp+8
+  1189                           
+  1190                           	psect	idloc
+  1191                           
+  1192                           ;Config register IDLOC0 @ 0x200000
+  1193                           ;	unspecified, using default values
+  1194  200000                     	org	2097152
+  1195  200000  FF                 	db	255
+  1196                           
+  1197                           ;Config register IDLOC1 @ 0x200001
+  1198                           ;	unspecified, using default values
+  1199  200001                     	org	2097153
+  1200  200001  FF                 	db	255
+  1201                           
+  1202                           ;Config register IDLOC2 @ 0x200002
+  1203                           ;	unspecified, using default values
+  1204  200002                     	org	2097154
+  1205  200002  FF                 	db	255
+  1206                           
+  1207                           ;Config register IDLOC3 @ 0x200003
+  1208                           ;	unspecified, using default values
+  1209  200003                     	org	2097155
+  1210  200003  FF                 	db	255
+  1211                           
+  1212                           ;Config register IDLOC4 @ 0x200004
+  1213                           ;	unspecified, using default values
+  1214  200004                     	org	2097156
+  1215  200004  FF                 	db	255
+  1216                           
+  1217                           ;Config register IDLOC5 @ 0x200005
+  1218                           ;	unspecified, using default values
+  1219  200005                     	org	2097157
+  1220  200005  FF                 	db	255
+  1221                           
+  1222                           ;Config register IDLOC6 @ 0x200006
+  1223                           ;	unspecified, using default values
+  1224  200006                     	org	2097158
+  1225  200006  FF                 	db	255
+  1226                           
+  1227                           ;Config register IDLOC7 @ 0x200007
+  1228                           ;	unspecified, using default values
+  1229  200007                     	org	2097159
+  1230  200007  FF                 	db	255
+  1231                           
+  1232                           	psect	config
+  1233                           
+  1234                           ;Config register CONFIG1L @ 0x300000
+  1235                           ;	PLL Prescaler Selection bits
+  1236                           ;	PLLDIV = 1, No prescale (4 MHz oscillator input drives PLL directly)
+  1237                           ;	System Clock Postscaler Selection bits
+  1238                           ;	CPUDIV = OSC1_PLL2, [Primary Oscillator Src: /1][96 MHz PLL Src: /2]
+  1239                           ;	USB Clock Selection bit (used in Full-Speed USB mode only; UCFG:FSEN = 1)
+  1240                           ;	USBDIV = 1, USB clock source comes directly from the primary oscillator block with no 
+      +                          postscale
+  1241  300000                     	org	3145728
+  1242  300000  00                 	db	0
+  1243                           
+  1244                           ;Config register CONFIG1H @ 0x300001
+  1245                           ;	Oscillator Selection bits
+  1246                           ;	FOSC = INTOSC_HS, Internal oscillator, HS oscillator used by USB (INTHS)
+  1247                           ;	Fail-Safe Clock Monitor Enable bit
+  1248                           ;	FCMEN = OFF, Fail-Safe Clock Monitor disabled
+  1249                           ;	Internal/External Oscillator Switchover bit
+  1250                           ;	IESO = OFF, Oscillator Switchover mode disabled
+  1251  300001                     	org	3145729
+  1252  300001  0B                 	db	11
+  1253                           
+  1254                           ;Config register CONFIG2L @ 0x300002
+  1255                           ;	Power-up Timer Enable bit
+  1256                           ;	PWRT = ON, PWRT enabled
+  1257                           ;	Brown-out Reset Enable bits
+  1258                           ;	BOR = ON, Brown-out Reset enabled in hardware only (SBOREN is disabled)
+  1259                           ;	Brown-out Reset Voltage bits
+  1260                           ;	BORV = 3, Minimum setting 2.05V
+  1261                           ;	USB Voltage Regulator Enable bit
+  1262                           ;	VREGEN = OFF, USB voltage regulator disabled
+  1263  300002                     	org	3145730
+  1264  300002  1E                 	db	30
+  1265                           
+  1266                           ;Config register CONFIG2H @ 0x300003
+  1267                           ;	Watchdog Timer Enable bit
+  1268                           ;	WDT = OFF, WDT disabled (control is placed on the SWDTEN bit)
+  1269                           ;	Watchdog Timer Postscale Select bits
+  1270                           ;	WDTPS = 32768, 1:32768
+  1271  300003                     	org	3145731
+  1272  300003  1E                 	db	30
+  1273                           
+  1274                           ; Padding undefined space
+  1275  300004                     	org	3145732
+  1276  300004  FF                 	db	255
+  1277                           
+  1278                           ;Config register CONFIG3H @ 0x300005
+  1279                           ;	CCP2 MUX bit
+  1280                           ;	CCP2MX = ON, CCP2 input/output is multiplexed with RC1
+  1281                           ;	PORTB A/D Enable bit
+  1282                           ;	PBADEN = ON, PORTB<4:0> pins are configured as analog input channels on Reset
+  1283                           ;	Low-Power Timer 1 Oscillator Enable bit
+  1284                           ;	LPT1OSC = OFF, Timer1 configured for higher power operation
+  1285                           ;	MCLR Pin Enable bit
+  1286                           ;	MCLRE = ON, MCLR pin enabled; RE3 input pin disabled
+  1287  300005                     	org	3145733
+  1288  300005  83                 	db	131
+  1289                           
+  1290                           ;Config register CONFIG4L @ 0x300006
+  1291                           ;	Stack Full/Underflow Reset Enable bit
+  1292                           ;	STVREN = ON, Stack full/underflow will cause Reset
+  1293                           ;	Single-Supply ICSP Enable bit
+  1294                           ;	LVP = OFF, Single-Supply ICSP disabled
+  1295                           ;	Extended Instruction Set Enable bit
+  1296                           ;	XINST = OFF, Instruction set extension and Indexed Addressing mode disabled (Legacy mo
+      +                          de)
+  1297                           ;	Background Debugger Enable bit
+  1298                           ;	DEBUG = 0x1, unprogrammed default
+  1299  300006                     	org	3145734
+  1300  300006  81                 	db	129
+  1301                           
+  1302                           ; Padding undefined space
+  1303  300007                     	org	3145735
+  1304  300007  FF                 	db	255
+  1305                           
+  1306                           ;Config register CONFIG5L @ 0x300008
+  1307                           ;	Code Protection bit
+  1308                           ;	CP0 = OFF, Block 0 (000800-001FFFh) is not code-protected
+  1309                           ;	Code Protection bit
+  1310                           ;	CP1 = OFF, Block 1 (002000-003FFFh) is not code-protected
+  1311                           ;	Code Protection bit
+  1312                           ;	CP2 = OFF, Block 2 (004000-005FFFh) is not code-protected
+  1313                           ;	Code Protection bit
+  1314                           ;	CP3 = OFF, Block 3 (006000-007FFFh) is not code-protected
+  1315  300008                     	org	3145736
+  1316  300008  0F                 	db	15
+  1317                           
+  1318                           ;Config register CONFIG5H @ 0x300009
+  1319                           ;	Boot Block Code Protection bit
+  1320                           ;	CPB = OFF, Boot block (000000-0007FFh) is not code-protected
+  1321                           ;	Data EEPROM Code Protection bit
+  1322                           ;	CPD = OFF, Data EEPROM is not code-protected
+  1323  300009                     	org	3145737
+  1324  300009  C0                 	db	192
+  1325                           
+  1326                           ;Config register CONFIG6L @ 0x30000A
+  1327                           ;	Write Protection bit
+  1328                           ;	WRT0 = OFF, Block 0 (000800-001FFFh) is not write-protected
+  1329                           ;	Write Protection bit
+  1330                           ;	WRT1 = OFF, Block 1 (002000-003FFFh) is not write-protected
+  1331                           ;	Write Protection bit
+  1332                           ;	WRT2 = OFF, Block 2 (004000-005FFFh) is not write-protected
+  1333                           ;	Write Protection bit
+  1334                           ;	WRT3 = OFF, Block 3 (006000-007FFFh) is not write-protected
+  1335  30000A                     	org	3145738
+  1336  30000A  0F                 	db	15
+  1337                           
+  1338                           ;Config register CONFIG6H @ 0x30000B
+  1339                           ;	Configuration Register Write Protection bit
+  1340                           ;	WRTC = OFF, Configuration registers (300000-3000FFh) are not write-protected
+  1341                           ;	Boot Block Write Protection bit
+  1342                           ;	WRTB = OFF, Boot block (000000-0007FFh) is not write-protected
+  1343                           ;	Data EEPROM Write Protection bit
+  1344                           ;	WRTD = OFF, Data EEPROM is not write-protected
+  1345  30000B                     	org	3145739
+  1346  30000B  E0                 	db	224
+  1347                           
+  1348                           ;Config register CONFIG7L @ 0x30000C
+  1349                           ;	Table Read Protection bit
+  1350                           ;	EBTR0 = OFF, Block 0 (000800-001FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+  1351                           ;	Table Read Protection bit
+  1352                           ;	EBTR1 = OFF, Block 1 (002000-003FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+  1353                           ;	Table Read Protection bit
+  1354                           ;	EBTR2 = OFF, Block 2 (004000-005FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+  1355                           ;	Table Read Protection bit
+  1356                           ;	EBTR3 = OFF, Block 3 (006000-007FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+  1357  30000C                     	org	3145740
+  1358  30000C  0F                 	db	15
+  1359                           
+  1360                           ;Config register CONFIG7H @ 0x30000D
+  1361                           ;	Boot Block Table Read Protection bit
+  1362                           ;	EBTRB = OFF, Boot block (000000-0007FFh) is not protected from table reads executed in
+      +                           other blocks
+  1363  30000D                     	org	3145741
+  1364  30000D  40                 	db	64
+  1365                           tosu	equ	0xFFF
+  1366                           tosh	equ	0xFFE
+  1367                           tosl	equ	0xFFD
+  1368                           stkptr	equ	0xFFC
+  1369                           pclatu	equ	0xFFB
+  1370                           pclath	equ	0xFFA
+  1371                           pcl	equ	0xFF9
+  1372                           tblptru	equ	0xFF8
+  1373                           tblptrh	equ	0xFF7
+  1374                           tblptrl	equ	0xFF6
+  1375                           tablat	equ	0xFF5
+  1376                           prodh	equ	0xFF4
+  1377                           prodl	equ	0xFF3
+  1378                           indf0	equ	0xFEF
+  1379                           postinc0	equ	0xFEE
+  1380                           postdec0	equ	0xFED
+  1381                           preinc0	equ	0xFEC
+  1382                           plusw0	equ	0xFEB
+  1383                           fsr0h	equ	0xFEA
+  1384                           fsr0l	equ	0xFE9
+  1385                           wreg	equ	0xFE8
+  1386                           indf1	equ	0xFE7
+  1387                           postinc1	equ	0xFE6
+  1388                           postdec1	equ	0xFE5
+  1389                           preinc1	equ	0xFE4
+  1390                           plusw1	equ	0xFE3
+  1391                           fsr1h	equ	0xFE2
+  1392                           fsr1l	equ	0xFE1
+  1393                           bsr	equ	0xFE0
+  1394                           indf2	equ	0xFDF
+  1395                           postinc2	equ	0xFDE
+  1396                           postdec2	equ	0xFDD
+  1397                           preinc2	equ	0xFDC
+  1398                           plusw2	equ	0xFDB
+  1399                           fsr2h	equ	0xFDA
+  1400                           fsr2l	equ	0xFD9
+  1401                           status	equ	0xFD8
+
+Data Sizes:
+    Strings     0
+    Constant    0
+    Data        6
+    BSS         4
+    Persistent  0
+    Stack       0
+
+Auto Spaces:
+    Space          Size  Autos    Used
+    COMRAM           94     50      60
+    BANK0           160      0       0
+    BANK1           256      0       0
+    BANK2           256      0       0
+    BANK3           256      0       0
+    BANK4           256      0       0
+    BANK5           256      0       0
+    BANK6           256      0       0
+    BANK7           256      0       0
+
+Pointer List with Targets:
+
+    None.
+
+Critical Paths under _main in COMRAM
+
+    _main->_servo_1_write
+    _main->_servo_2_write
+    _main->_servo_3_write
+    _servo_3_write->_mapServo
+    _servo_2_write->_mapServo
+    _servo_1_write->_mapServo
+    _mapServo->___lldiv
+    ___lldiv->___lmul
+
+Critical Paths under _interrupcion in COMRAM
+
+    None.
+
+Critical Paths under _main in BANK0
+
+    None.
+
+Critical Paths under _interrupcion in BANK0
+
+    None.
+
+Critical Paths under _main in BANK1
+
+    None.
+
+Critical Paths under _interrupcion in BANK1
+
+    None.
+
+Critical Paths under _main in BANK2
+
+    None.
+
+Critical Paths under _interrupcion in BANK2
+
+    None.
+
+Critical Paths under _main in BANK3
+
+    None.
+
+Critical Paths under _interrupcion in BANK3
+
+    None.
+
+Critical Paths under _main in BANK4
+
+    None.
+
+Critical Paths under _interrupcion in BANK4
+
+    None.
+
+Critical Paths under _main in BANK5
+
+    None.
+
+Critical Paths under _interrupcion in BANK5
+
+    None.
+
+Critical Paths under _main in BANK6
+
+    None.
+
+Critical Paths under _interrupcion in BANK6
+
+    None.
+
+Critical Paths under _main in BANK7
+
+    None.
+
+Critical Paths under _interrupcion in BANK7
+
+    None.
+
+Call Graph Tables:
+
+ ---------------------------------------------------------------------------------
+ (Depth) Function   	        Calls       Base Space   Used Autos Params    Refs
+ ---------------------------------------------------------------------------------
+ (0) _main                                                 2     2      0    6000
+                                             48 COMRAM     2     2      0
+                          _TMR0_Init
+                      _servo_1_write
+                      _servo_2_write
+                      _servo_3_write
+ ---------------------------------------------------------------------------------
+ (1) _servo_3_write                                        1     1      0    2000
+                                             47 COMRAM     1     1      0
+                           _mapServo
+ ---------------------------------------------------------------------------------
+ (1) _servo_2_write                                        1     1      0    2000
+                                             47 COMRAM     1     1      0
+                           _mapServo
+ ---------------------------------------------------------------------------------
+ (1) _servo_1_write                                        1     1      0    2000
+                                             47 COMRAM     1     1      0
+                           _mapServo
+ ---------------------------------------------------------------------------------
+ (2) _mapServo                                            20     0     20    1978
+                                             27 COMRAM    20     0     20
+                            ___lldiv
+                             ___lmul
+ ---------------------------------------------------------------------------------
+ (3) ___lmul                                              12     4      8     370
+                                              2 COMRAM    12     4      8
+ ---------------------------------------------------------------------------------
+ (3) ___lldiv                                             13     5      8     314
+                                             14 COMRAM    13     5      8
+                             ___lmul (ARG)
+ ---------------------------------------------------------------------------------
+ (1) _TMR0_Init                                            0     0      0       0
+ ---------------------------------------------------------------------------------
+ Estimated maximum stack depth 3
+ ---------------------------------------------------------------------------------
+ (Depth) Function   	        Calls       Base Space   Used Autos Params    Refs
+ ---------------------------------------------------------------------------------
+ (4) _interrupcion                                         2     2      0       0
+                                              0 COMRAM     2     2      0
+ ---------------------------------------------------------------------------------
+ Estimated maximum stack depth 4
+ ---------------------------------------------------------------------------------
+
+ Call Graph Graphs:
+
+ _main (ROOT)
+   _TMR0_Init
+   _servo_1_write
+     _mapServo
+       ___lldiv
+         ___lmul (ARG)
+       ___lmul
+   _servo_2_write
+     _mapServo
+   _servo_3_write
+     _mapServo
+
+ _interrupcion (ROOT)
+
+ Address spaces:
+Name               Size   Autos  Total    Cost      Usage
+BIGRAM             7FF      0       0      21        0.0%
+EEDATA             100      0       0       0        0.0%
+BITBANK7           100      0       0      18        0.0%
+BANK7              100      0       0      19        0.0%
+BITBANK6           100      0       0      16        0.0%
+BANK6              100      0       0      17        0.0%
+BITBANK5           100      0       0      14        0.0%
+BANK5              100      0       0      15        0.0%
+BITBANK4           100      0       0      12        0.0%
+BANK4              100      0       0      13        0.0%
+BITBANK3           100      0       0      10        0.0%
+BANK3              100      0       0      11        0.0%
+BITBANK2           100      0       0       8        0.0%
+BANK2              100      0       0       9        0.0%
+BITBANK1           100      0       0       6        0.0%
+BANK1              100      0       0       7        0.0%
+BITBANK0            A0      0       0       4        0.0%
+BANK0               A0      0       0       5        0.0%
+BITCOMRAM           5E      0       0       0        0.0%
+COMRAM              5E     32      3C       1       63.8%
+BITSFR               0      0       0     200        0.0%
+SFR                  0      0       0     200        0.0%
+STACK                0      0       0       2        0.0%
+NULL                 0      0       0       0        0.0%
+ABS                  0      0      3C      20        0.0%
+DATA                 0      0      3C       3        0.0%
+CODE                 0      0       0       0        0.0%
+
+
+Microchip Technology PIC18 Macro Assembler V2.32 build 20210201212658 
+Symbol Table                                                                                   Tue Mar 29 12:04:35 2022
+
+     servo_2_write@angle 0030                        _k 003B                       l52 0458  
+                     l29 0498                       l55 03FE                       l49 02E0  
+                     l58 03A4                       l83 033A                       l84 034A  
+                     l99 01D4                      l106 01E4          ??_servo_1_write 0030  
+                    l901 018A                      l911 01CE                      l903 0194  
+                    l905 01B2                      l913 0274                      l921 034E  
+                    l907 01C2                      l931 01F0                      l923 01E6  
+                    l781 0490                      l909 01C4                      l917 0402  
+                    l941 021C                      l933 01F4                      l925 01EA  
+                    l783 0494                      l919 03A8                      l951 024A  
+                    l943 0222                      l935 01FA                      l927 01EC  
+                    l785 0496                      l881 02E2                      l953 0250  
+                    l945 0228                      l937 0200                      l929 01EE  
+                    l891 0142                      l883 02F2                      l955 0256  
+                    l947 022E                      l939 0206                      l893 0152  
+                    l885 0300                      l949 0244                      l895 0168  
+                    l887 0310                      l897 0170                      l889 031A  
+                    l899 017C                      u200 01B2                      u201 01AE  
+                    u160 0300                      u161 02FC                      u217 0210  
+                    u170 033A                      u171 0336                      u227 0238  
+                    u180 0168                      u181 0164                      u237 0260  
+                    u190 018A          ??_servo_2_write 0030                      u191 0186  
+        ??_servo_3_write 0030                      wreg 000FE8                     i2l46 013E  
+                   _main 01E6                     fsr1l 000FE1                     btemp 003D  
+                   start 000E             ___param_bank 000000       servo_3_write@angle 0030  
+                  ?_main 0001          __end_of___lldiv 01E6                    _T0CON 000FD5  
+                  i2l801 0054                    i2l803 0068                    i2l813 00AC  
+                  i2l805 0074                    i2l823 00F0                    i2l807 007A  
+                  i2l831 0136                    i2l833 013A                    i2l825 00FC  
+                  i2l817 00BC                    i2l809 009A                    i2l819 00DE  
+                  i2l829 0104                    i2l961 0118                    i2l793 0014  
+                  i2l795 0022                    i2l797 0028                    i2l799 0046  
+                  _TMR0H 000FD7                    _TMR0L 000FD6      ___lmul@multiplicand 0007  
+     __size_of_TMR0_Init 000A                    _pulse 0033                    tablat 000FF5  
+                  ttemp5 003E                    ttemp6 0041                    ttemp7 0045  
+                  status 000FD8                    wtemp8 003E          __initialization 045A  
+           __end_of_main 0274                   ??_main 0031            __activetblptr 000002  
+           mapServo@eMax 0024             mapServo@eMin 0020             mapServo@sMax 002C  
+           mapServo@sMin 0028                   _OSCCON 000FD3                   _TMR0IF 007F92  
+                 i2u6_40 0022                   i2u6_41 001E                   i2u7_40 003A  
+                 i2u7_41 0032                   i2u9_40 0054                   i2u8_48 003C  
+                 i2u9_41 0050        __end_of_TMR0_Init 049A                   ___lmul 02E2  
+       __end_of_mapServo 02E2                ??___lldiv 0017                   isa$std 000001  
+           __pdataCOMRAM 0033                   tblptrh 000FF7                   tblptrl 000FF6  
+                 tblptru 000FF8               __accesstop 0060  __end_of__initialization 0482  
+          ___rparam_used 000001           __pcstackCOMRAM 0001            ?_interrupcion 0001  
+         ??_interrupcion 0001                  ?___lmul 0003           ___lmul@product 000B  
+  __end_of_servo_1_write 045A    __end_of_servo_2_write 0400    __end_of_servo_3_write 03A6  
+                i2u10_40 008C                  i2u10_41 0084                  i2u12_40 00A8  
+                i2u11_48 008E                  i2u12_41 00A4                  i2u13_40 00CE  
+                i2u13_41 00C6                  i2u15_40 00EC                  i2u14_48 00D0  
+                i2u15_41 00E8                ?_mapServo 001C                  __Hparam 0000  
+                __Lparam 0000          __size_of___lmul 006A                  ___lldiv 0142  
+                __pcinit 045A                  __ramtop 0800                  __ptext0 01E6  
+                __ptext1 034C                  __ptext2 03A6                  __ptext3 0400  
+                __ptext4 0274                  __ptext5 02E2                  __ptext6 0142  
+                __ptext7 0490           __pintcode_body 0012     end_of_initialization 0482  
+             ??_mapServo 0030            __Lmediumconst 0000                  int_func 0012  
+        ___lldiv@divisor 0013          ___lldiv@counter 001B                  postdec1 000FE5  
+                postinc0 000FEE                _TMR0_Init 0490                _TRISCbits 000F94  
+   __end_of_interrupcion 0142           __end_of___lmul 034C            __pidataCOMRAM 049A  
+             ?_TMR0_Init 0001      start_initialization 045A                 ??___lmul 000B  
+            __pbssCOMRAM 0039        __size_of_mapServo 006E                __pintcode 0008  
+               ?___lldiv 000F              ??_TMR0_Init 0003    __size_of_interrupcion 013A  
+               _LATCbits 000F8B   __size_of_servo_1_write 005A   __size_of_servo_2_write 005A  
+ __size_of_servo_3_write 005A             _interrupcion 0008                 _TMR0_ini 0039  
+              mapServo@x 001C        ___lmul@multiplier 0003                copy_data0 046E  
+               __Hrparam 0000                 __Lrparam 0000         __size_of___lldiv 00A4  
+          _servo_1_write 0400            _servo_2_write 03A6            _servo_3_write 034C  
+               _mapServo 0274            __size_of_main 008E                 isa$xinst 000000  
+               int$flags 003D               _INTCONbits 000FF2           ?_servo_1_write 0001  
+         ?_servo_2_write 0001           ?_servo_3_write 0001                 intlevel2 0000  
+       ___lldiv@dividend 000F       servo_1_write@angle 0030             _servo_active 003C  
+       ___lldiv@quotient 0017  

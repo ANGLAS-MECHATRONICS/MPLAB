@@ -1,0 +1,5 @@
+Warning[205] E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\DISPLAY_7_SEG.X\DISPLAY_7_SEG.ASM 10 : Found directive in column 1. (ORG)
+Warning[203] E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\DISPLAY_7_SEG.X\DISPLAY_7_SEG.ASM 11 : Found opcode in column 1. (GOTO)
+Warning[205] E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\DISPLAY_7_SEG.X\DISPLAY_7_SEG.ASM 12 : Found directive in column 1. (ORG)
+Message[302] E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\DISPLAY_7_SEG.X\DISPLAY_7_SEG.ASM 41 : Register in operand not in bank 0.  Ensure that bank bits are correct.
+Message[302] E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\DISPLAY_7_SEG.X\DISPLAY_7_SEG.ASM 43 : Register in operand not in bank 0.  Ensure that bank bits are correct.

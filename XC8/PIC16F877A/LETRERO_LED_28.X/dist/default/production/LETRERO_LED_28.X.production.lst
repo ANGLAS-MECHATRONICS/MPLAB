@@ -1,0 +1,3409 @@
+
+
+Microchip MPLAB XC8 Assembler V2.32 build 20210201212658 
+                                                                                               Fri May 06 15:29:34 2022
+
+Microchip MPLAB XC8 C Compiler v2.32 (Free license) build 20210201212658 Og1 
+     1                           	processor	16F877A
+     2                           	pagewidth 120
+     3                           	opt	flic
+     4                           	psect	idataCOMMON,global,class=CODE,delta=2,noexec
+     5                           	psect	cinit,global,class=CODE,merge=1,delta=2
+     6                           	psect	dataCOMMON,global,class=COMMON,space=1,delta=1,noexec
+     7                           	psect	bssBANK0,global,class=BANK0,space=1,delta=1,noexec
+     8                           	psect	clrtext,global,class=CODE,delta=2
+     9                           	psect	cstackCOMMON,global,class=COMMON,space=1,delta=1,noexec
+    10                           	psect	cstackBANK0,global,class=BANK0,space=1,delta=1,noexec
+    11                           	psect	maintext,global,class=CODE,split=1,delta=2
+    12                           	psect	text1,local,class=CODE,merge=1,delta=2
+    13                           	psect	text2,local,class=CODE,merge=1,delta=2
+    14                           	psect	text3,local,class=CODE,merge=1,delta=2
+    15                           	psect	text4,local,class=CODE,merge=1,delta=2
+    16                           	psect	text5,local,class=CODE,merge=1,delta=2
+    17                           	psect	text6,local,class=CODE,merge=1,delta=2
+    18                           	psect	text7,local,class=CODE,merge=1,delta=2
+    19                           	psect	text8,local,class=CODE,merge=1,delta=2
+    20                           	psect	text9,local,class=CODE,merge=1,delta=2
+    21                           	psect	text10,local,class=CODE,merge=1,delta=2
+    22                           	psect	text11,local,class=CODE,merge=1,delta=2
+    23                           	psect	text12,local,class=CODE,merge=1,delta=2
+    24                           	psect	text13,local,class=CODE,merge=1,delta=2
+    25                           	psect	text14,local,class=CODE,merge=1,delta=2
+    26                           	psect	text15,local,class=CODE,merge=1,delta=2
+    27                           	psect	text16,local,class=CODE,merge=1,delta=2
+    28                           	psect	intentry,global,class=CODE,delta=2
+    29                           	psect	config,global,abs,ovrld,class=CONFIG,space=4,delta=2,noexec
+    30                           	dabs	1,0x7E,2
+    31  0000                     
+    32                           ; Version 2.20
+    33                           ; Generated 12/02/2020 GMT
+    34                           ; 
+    35                           ; Copyright © 2020, Microchip Technology Inc. and its subsidiaries ("Microchip")
+    36                           ; All rights reserved.
+    37                           ; 
+    38                           ; This software is developed by Microchip Technology Inc. and its subsidiaries ("Microch
+      +                          ip").
+    39                           ; 
+    40                           ; Redistribution and use in source and binary forms, with or without modification, are
+    41                           ; permitted provided that the following conditions are met:
+    42                           ; 
+    43                           ;     1. Redistributions of source code must retain the above copyright notice, this lis
+      +                          t of
+    44                           ;        conditions and the following disclaimer.
+    45                           ; 
+    46                           ;     2. Redistributions in binary form must reproduce the above copyright notice, this 
+      +                          list
+    47                           ;        of conditions and the following disclaimer in the documentation and/or other
+    48                           ;        materials provided with the distribution.
+    49                           ; 
+    50                           ;     3. Microchip's name may not be used to endorse or promote products derived from th
+      +                          is
+    51                           ;        software without specific prior written permission.
+    52                           ; 
+    53                           ; THIS SOFTWARE IS PROVIDED BY MICROCHIP "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+    54                           ; INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS F
+      +                          OR
+    55                           ; PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL MICROCHIP BE LIABLE FOR ANY DIRECT, INDIREC
+      +                          T,
+    56                           ; INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING BUT NOT LIMITED TO
+    57                           ; PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS
+    58                           ; INTERRUPTION) HOWSOEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, ST
+      +                          RICT
+    59                           ; LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE U
+      +                          SE OF
+    60                           ; THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    61                           ; 
+    62                           ; 
+    63                           ; Code-generator required, PIC16F877A Definitions
+    64                           ; 
+    65                           ; SFR Addresses
+    66  0000                     	;# 
+    67  0001                     	;# 
+    68  0002                     	;# 
+    69  0003                     	;# 
+    70  0004                     	;# 
+    71  0005                     	;# 
+    72  0006                     	;# 
+    73  0007                     	;# 
+    74  0008                     	;# 
+    75  0009                     	;# 
+    76  000A                     	;# 
+    77  000B                     	;# 
+    78  000C                     	;# 
+    79  000D                     	;# 
+    80  000E                     	;# 
+    81  000E                     	;# 
+    82  000F                     	;# 
+    83  0010                     	;# 
+    84  0011                     	;# 
+    85  0012                     	;# 
+    86  0013                     	;# 
+    87  0014                     	;# 
+    88  0015                     	;# 
+    89  0015                     	;# 
+    90  0016                     	;# 
+    91  0017                     	;# 
+    92  0018                     	;# 
+    93  0019                     	;# 
+    94  001A                     	;# 
+    95  001B                     	;# 
+    96  001B                     	;# 
+    97  001C                     	;# 
+    98  001D                     	;# 
+    99  001E                     	;# 
+   100  001F                     	;# 
+   101  0081                     	;# 
+   102  0085                     	;# 
+   103  0086                     	;# 
+   104  0087                     	;# 
+   105  0088                     	;# 
+   106  0089                     	;# 
+   107  008C                     	;# 
+   108  008D                     	;# 
+   109  008E                     	;# 
+   110  0091                     	;# 
+   111  0092                     	;# 
+   112  0093                     	;# 
+   113  0094                     	;# 
+   114  0098                     	;# 
+   115  0099                     	;# 
+   116  009C                     	;# 
+   117  009D                     	;# 
+   118  009E                     	;# 
+   119  009F                     	;# 
+   120  010C                     	;# 
+   121  010D                     	;# 
+   122  010E                     	;# 
+   123  010F                     	;# 
+   124  018C                     	;# 
+   125  018D                     	;# 
+   126  0000                     	;# 
+   127  0001                     	;# 
+   128  0002                     	;# 
+   129  0003                     	;# 
+   130  0004                     	;# 
+   131  0005                     	;# 
+   132  0006                     	;# 
+   133  0007                     	;# 
+   134  0008                     	;# 
+   135  0009                     	;# 
+   136  000A                     	;# 
+   137  000B                     	;# 
+   138  000C                     	;# 
+   139  000D                     	;# 
+   140  000E                     	;# 
+   141  000E                     	;# 
+   142  000F                     	;# 
+   143  0010                     	;# 
+   144  0011                     	;# 
+   145  0012                     	;# 
+   146  0013                     	;# 
+   147  0014                     	;# 
+   148  0015                     	;# 
+   149  0015                     	;# 
+   150  0016                     	;# 
+   151  0017                     	;# 
+   152  0018                     	;# 
+   153  0019                     	;# 
+   154  001A                     	;# 
+   155  001B                     	;# 
+   156  001B                     	;# 
+   157  001C                     	;# 
+   158  001D                     	;# 
+   159  001E                     	;# 
+   160  001F                     	;# 
+   161  0081                     	;# 
+   162  0085                     	;# 
+   163  0086                     	;# 
+   164  0087                     	;# 
+   165  0088                     	;# 
+   166  0089                     	;# 
+   167  008C                     	;# 
+   168  008D                     	;# 
+   169  008E                     	;# 
+   170  0091                     	;# 
+   171  0092                     	;# 
+   172  0093                     	;# 
+   173  0094                     	;# 
+   174  0098                     	;# 
+   175  0099                     	;# 
+   176  009C                     	;# 
+   177  009D                     	;# 
+   178  009E                     	;# 
+   179  009F                     	;# 
+   180  010C                     	;# 
+   181  010D                     	;# 
+   182  010E                     	;# 
+   183  010F                     	;# 
+   184  018C                     	;# 
+   185  018D                     	;# 
+   186  0000                     	;# 
+   187  0001                     	;# 
+   188  0002                     	;# 
+   189  0003                     	;# 
+   190  0004                     	;# 
+   191  0005                     	;# 
+   192  0006                     	;# 
+   193  0007                     	;# 
+   194  0008                     	;# 
+   195  0009                     	;# 
+   196  000A                     	;# 
+   197  000B                     	;# 
+   198  000C                     	;# 
+   199  000D                     	;# 
+   200  000E                     	;# 
+   201  000E                     	;# 
+   202  000F                     	;# 
+   203  0010                     	;# 
+   204  0011                     	;# 
+   205  0012                     	;# 
+   206  0013                     	;# 
+   207  0014                     	;# 
+   208  0015                     	;# 
+   209  0015                     	;# 
+   210  0016                     	;# 
+   211  0017                     	;# 
+   212  0018                     	;# 
+   213  0019                     	;# 
+   214  001A                     	;# 
+   215  001B                     	;# 
+   216  001B                     	;# 
+   217  001C                     	;# 
+   218  001D                     	;# 
+   219  001E                     	;# 
+   220  001F                     	;# 
+   221  0081                     	;# 
+   222  0085                     	;# 
+   223  0086                     	;# 
+   224  0087                     	;# 
+   225  0088                     	;# 
+   226  0089                     	;# 
+   227  008C                     	;# 
+   228  008D                     	;# 
+   229  008E                     	;# 
+   230  0091                     	;# 
+   231  0092                     	;# 
+   232  0093                     	;# 
+   233  0094                     	;# 
+   234  0098                     	;# 
+   235  0099                     	;# 
+   236  009C                     	;# 
+   237  009D                     	;# 
+   238  009E                     	;# 
+   239  009F                     	;# 
+   240  010C                     	;# 
+   241  010D                     	;# 
+   242  010E                     	;# 
+   243  010F                     	;# 
+   244  018C                     	;# 
+   245  018D                     	;# 
+   246                           
+   247                           	psect	idataCOMMON
+   248  04D3                     __pidataCOMMON:
+   249                           
+   250                           ;initializer for _numLeds
+   251  04D3  341C               	retlw	28
+   252  0008                     _PORTD	set	8
+   253  0007                     _PORTC	set	7
+   254  0006                     _PORTB	set	6
+   255  0005                     _PORTA	set	5
+   256  0007                     _PORTCbits	set	7
+   257  0008                     _PORTDbits	set	8
+   258  0006                     _PORTBbits	set	6
+   259  0005                     _PORTAbits	set	5
+   260  000B                     _INTCON	set	11
+   261  0001                     _TMR0	set	1
+   262  005A                     _TMR0IF	set	90
+   263  0088                     _TRISD	set	136
+   264  0087                     _TRISC	set	135
+   265  0086                     _TRISB	set	134
+   266  0085                     _TRISA	set	133
+   267  009F                     _ADCON1	set	159
+   268  0081                     _OPTION_REG	set	129
+   269                           
+   270                           	psect	cinit
+   271  000F                     start_initialization:	
+   272                           ; #config settings
+   273                           
+   274  000F                     __initialization:
+   275                           
+   276                           ; Initialize objects allocated to COMMON
+   277  000F  120A  118A  24D3  120A  118A  	fcall	__pidataCOMMON	;fetch initializer
+   278  0014  00FB               	movwf	__pdataCOMMON& (0+127)
+   279                           
+   280                           ; Clear objects allocated to BANK0
+   281  0015  1383               	bcf	3,7	;select IRP bank0
+   282  0016  3020               	movlw	low __pbssBANK0
+   283  0017  0084               	movwf	4
+   284  0018  303C               	movlw	low (__pbssBANK0+28)
+   285  0019  120A  118A  24CB  120A  118A  	fcall	clear_ram0
+   286  001E                     end_of_initialization:	
+   287                           ;End of C runtime variable initialization code
+   288                           
+   289  001E                     __end_of__initialization:
+   290  001E  0183               	clrf	3
+   291  001F  120A  118A  2A62   	ljmp	_main	;jump to C main() function
+   292                           
+   293                           	psect	dataCOMMON
+   294  007B                     __pdataCOMMON:
+   295  007B                     _numLeds:
+   296  007B                     	ds	1
+   297                           
+   298                           	psect	bssBANK0
+   299  0020                     __pbssBANK0:
+   300  0020                     _flags:
+   301  0020                     	ds	28
+   302                           
+   303                           	psect	clrtext
+   304  04CB                     clear_ram0:	
+   305                           ;	Called with FSR containing the base address, and
+   306                           ;	W with the last address+1
+   307                           
+   308  04CB  0064               	clrwdt	;clear the watchdog before getting into this loop
+   309  04CC                     clrloop0:
+   310  04CC  0180               	clrf	0	;clear RAM location pointed to by FSR
+   311  04CD  0A84               	incf	4,f	;increment pointer
+   312  04CE  0604               	xorwf	4,w	;XOR with final address
+   313  04CF  1903               	btfsc	3,2	;have we reached the end yet?
+   314  04D0  3400               	retlw	0	;all done for this memory range, return
+   315  04D1  0604               	xorwf	4,w	;XOR again to restore value
+   316  04D2  2CCC               	goto	clrloop0	;do the next byte
+   317                           
+   318                           	psect	cstackCOMMON
+   319  0070                     __pcstackCOMMON:
+   320  0070                     ?_ON__ALL:
+   321  0070                     ?_OFF_ALL:	
+   322                           ; 1 bytes @ 0x0
+   323                           
+   324  0070                     ?_Encendiendo_Inicio_Final:	
+   325                           ; 1 bytes @ 0x0
+   326                           
+   327  0070                     ?_Encendiendo_Final_Inicio:	
+   328                           ; 1 bytes @ 0x0
+   329                           
+   330  0070                     ?_Apagando_Final_Inicio:	
+   331                           ; 1 bytes @ 0x0
+   332                           
+   333  0070                     ?_Apagando_Inicio_Final:	
+   334                           ; 1 bytes @ 0x0
+   335                           
+   336  0070                     ?_BlinkAll:	
+   337                           ; 1 bytes @ 0x0
+   338                           
+   339  0070                     ?_Encendiendo_Medio_Extremos:	
+   340                           ; 1 bytes @ 0x0
+   341                           
+   342  0070                     ?_Encendiendo_Extremos_Medio:	
+   343                           ; 1 bytes @ 0x0
+   344                           
+   345  0070                     ?_Apagando_Extremos_Medios:	
+   346                           ; 1 bytes @ 0x0
+   347                           
+   348  0070                     ?_Apagando_Medios_Extremos:	
+   349                           ; 1 bytes @ 0x0
+   350                           
+   351  0070                     ?_Encendiendo_Medio_Extremos_1LED:	
+   352                           ; 1 bytes @ 0x0
+   353                           
+   354  0070                     ?_Encendiendo_Extremos_Medio_1LED:	
+   355                           ; 1 bytes @ 0x0
+   356                           
+   357  0070                     ?_Circulos:	
+   358                           ; 1 bytes @ 0x0
+   359                           
+   360  0070                     ?_TMR0_Init:	
+   361                           ; 1 bytes @ 0x0
+   362                           
+   363  0070                     ?_interrupcion:	
+   364                           ; 1 bytes @ 0x0
+   365                           
+   366  0070                     ??_interrupcion:	
+   367                           ; 1 bytes @ 0x0
+   368                           
+   369  0070                     ?_main:	
+   370                           ; 1 bytes @ 0x0
+   371                           
+   372                           
+   373                           ; 1 bytes @ 0x0
+   374  0070                     	ds	2
+   375  0072                     ??_ON__ALL:
+   376  0072                     ??_OFF_ALL:	
+   377                           ; 1 bytes @ 0x2
+   378                           
+   379  0072                     ??_Encendiendo_Inicio_Final:	
+   380                           ; 1 bytes @ 0x2
+   381                           
+   382  0072                     ??_Encendiendo_Final_Inicio:	
+   383                           ; 1 bytes @ 0x2
+   384                           
+   385  0072                     ??_Apagando_Final_Inicio:	
+   386                           ; 1 bytes @ 0x2
+   387                           
+   388  0072                     ??_Apagando_Inicio_Final:	
+   389                           ; 1 bytes @ 0x2
+   390                           
+   391  0072                     ??_Encendiendo_Medio_Extremos:	
+   392                           ; 1 bytes @ 0x2
+   393                           
+   394  0072                     ??_Encendiendo_Extremos_Medio:	
+   395                           ; 1 bytes @ 0x2
+   396                           
+   397  0072                     ??_Apagando_Extremos_Medios:	
+   398                           ; 1 bytes @ 0x2
+   399                           
+   400  0072                     ??_Apagando_Medios_Extremos:	
+   401                           ; 1 bytes @ 0x2
+   402                           
+   403  0072                     ??_TMR0_Init:	
+   404                           ; 1 bytes @ 0x2
+   405                           
+   406                           
+   407                           ; 1 bytes @ 0x2
+   408  0072                     	ds	1
+   409  0073                     ON__ALL@i:
+   410  0073                     OFF_ALL@i:	
+   411                           ; 1 bytes @ 0x3
+   412                           
+   413                           
+   414                           ; 1 bytes @ 0x3
+   415  0073                     	ds	1
+   416  0074                     ??_BlinkAll:
+   417  0074                     ??_Encendiendo_Medio_Extremos_1LED:	
+   418                           ; 1 bytes @ 0x4
+   419                           
+   420  0074                     ??_Encendiendo_Extremos_Medio_1LED:	
+   421                           ; 1 bytes @ 0x4
+   422                           
+   423  0074                     Encendiendo_Inicio_Final@i:	
+   424                           ; 1 bytes @ 0x4
+   425                           
+   426  0074                     Encendiendo_Final_Inicio@i:	
+   427                           ; 1 bytes @ 0x4
+   428                           
+   429  0074                     Apagando_Final_Inicio@i:	
+   430                           ; 1 bytes @ 0x4
+   431                           
+   432  0074                     Apagando_Inicio_Final@i:	
+   433                           ; 1 bytes @ 0x4
+   434                           
+   435  0074                     Encendiendo_Medio_Extremos@i:	
+   436                           ; 1 bytes @ 0x4
+   437                           
+   438  0074                     Encendiendo_Extremos_Medio@i:	
+   439                           ; 1 bytes @ 0x4
+   440                           
+   441  0074                     Apagando_Extremos_Medios@i:	
+   442                           ; 1 bytes @ 0x4
+   443                           
+   444  0074                     Apagando_Medios_Extremos@i:	
+   445                           ; 1 bytes @ 0x4
+   446                           
+   447                           
+   448                           ; 1 bytes @ 0x4
+   449  0074                     	ds	2
+   450  0076                     Encendiendo_Medio_Extremos_1LED@i:
+   451  0076                     Encendiendo_Extremos_Medio_1LED@i:	
+   452                           ; 1 bytes @ 0x6
+   453                           
+   454                           
+   455                           ; 1 bytes @ 0x6
+   456  0076                     	ds	1
+   457  0077                     ??_Circulos:
+   458  0077                     BlinkAll@veces:	
+   459                           ; 1 bytes @ 0x7
+   460                           
+   461                           
+   462                           ; 1 bytes @ 0x7
+   463  0077                     	ds	1
+   464  0078                     BlinkAll@i:
+   465  0078                     Circulos@veces:	
+   466                           ; 1 bytes @ 0x8
+   467                           
+   468                           
+   469                           ; 1 bytes @ 0x8
+   470  0078                     	ds	1
+   471  0079                     Circulos@i:
+   472                           
+   473                           ; 1 bytes @ 0x9
+   474  0079                     	ds	1
+   475  007A                     main@i:
+   476                           
+   477                           ; 1 bytes @ 0xA
+   478  007A                     	ds	1
+   479                           
+   480                           	psect	cstackBANK0
+   481  003C                     __pcstackBANK0:
+   482  003C                     ??_main:
+   483                           
+   484                           ; 1 bytes @ 0x0
+   485  003C                     	ds	3
+   486                           
+   487                           	psect	maintext
+   488  0262                     __pmaintext:	
+   489 ;;
+   490 ;;Main: autosize = 0, tempsize = 3, incstack = 0, save=0
+   491 ;;
+   492 ;; *************** function _main *****************
+   493 ;; Defined at:
+   494 ;;		line 178 in file "main.c"
+   495 ;; Parameters:    Size  Location     Type
+   496 ;;		None
+   497 ;; Auto vars:     Size  Location     Type
+   498 ;;  i               1   10[COMMON] char 
+   499 ;; Return value:  Size  Location     Type
+   500 ;;                  1    wreg      void 
+   501 ;; Registers used:
+   502 ;;		wreg, fsr0l, fsr0h, status,2, status,0, pclath, cstack
+   503 ;; Tracked objects:
+   504 ;;		On entry : B00/0
+   505 ;;		On exit  : 0/0
+   506 ;;		Unchanged: 0/0
+   507 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+   508 ;;      Params:         0       0       0       0       0
+   509 ;;      Locals:         1       0       0       0       0
+   510 ;;      Temps:          0       3       0       0       0
+   511 ;;      Totals:         1       3       0       0       0
+   512 ;;Total ram usage:        4 bytes
+   513 ;; Hardware stack levels required when called: 4
+   514 ;; This function calls:
+   515 ;;		_Apagando_Extremos_Medios
+   516 ;;		_Apagando_Final_Inicio
+   517 ;;		_Apagando_Inicio_Final
+   518 ;;		_Apagando_Medios_Extremos
+   519 ;;		_BlinkAll
+   520 ;;		_Circulos
+   521 ;;		_Encendiendo_Extremos_Medio
+   522 ;;		_Encendiendo_Final_Inicio
+   523 ;;		_Encendiendo_Inicio_Final
+   524 ;;		_Encendiendo_Medio_Extremos
+   525 ;;		_TMR0_Init
+   526 ;; This function is called by:
+   527 ;;		Startup code after reset
+   528 ;; This function uses a non-reentrant model
+   529 ;;
+   530                           
+   531                           
+   532                           ;psect for function _main
+   533  0262                     _main:
+   534  0262                     l1171:	
+   535                           ;incstack = 0
+   536                           ; Regs used in _main: [wreg-fsr0h+status,2+status,0+pclath+cstack]
+   537                           
+   538                           
+   539                           ;main.c: 179:     ADCON1 = 0b0110;
+   540  0262  3006               	movlw	6
+   541  0263  1683               	bsf	3,5	;RP0=1, select bank1
+   542  0264  1303               	bcf	3,6	;RP1=0, select bank1
+   543  0265  009F               	movwf	31	;volatile
+   544  0266                     l1173:
+   545                           
+   546                           ;main.c: 180:     TRISA = 0;TRISB = 0;TRISC = 0;TRISD = 0;
+   547  0266  0185               	clrf	5	;volatile
+   548  0267                     l1175:
+   549  0267  0186               	clrf	6	;volatile
+   550  0268                     l1177:
+   551  0268  0187               	clrf	7	;volatile
+   552  0269                     l1179:
+   553  0269  0188               	clrf	8	;volatile
+   554  026A                     l1181:
+   555                           
+   556                           ;main.c: 181:     PORTA = 0;PORTB = 0;PORTC = 0;PORTD = 0;
+   557  026A  1283               	bcf	3,5	;RP0=0, select bank0
+   558  026B  1303               	bcf	3,6	;RP1=0, select bank0
+   559  026C  0185               	clrf	5	;volatile
+   560  026D                     l1183:
+   561  026D  0186               	clrf	6	;volatile
+   562  026E                     l1185:
+   563  026E  0187               	clrf	7	;volatile
+   564  026F                     l1187:
+   565  026F  0188               	clrf	8	;volatile
+   566  0270                     l1189:
+   567                           
+   568                           ;main.c: 182:     TMR0_Init();
+   569  0270  120A  118A  24C0  120A  118A  	fcall	_TMR0_Init
+   570  0275                     l1191:
+   571                           
+   572                           ;main.c: 185:         Encendiendo_Inicio_Final();_delay((unsigned long)((5000)*(8000000L
+      +                          /4000.0)));
+   573  0275  120A  118A  2417  120A  118A  	fcall	_Encendiendo_Inicio_Final
+   574  027A                     l1193:
+   575  027A  3033               	movlw	51
+   576  027B  1283               	bcf	3,5	;RP0=0, select bank0
+   577  027C  1303               	bcf	3,6	;RP1=0, select bank0
+   578  027D  00BE               	movwf	??_main+2
+   579  027E  30BB               	movlw	187
+   580  027F  00BD               	movwf	??_main+1
+   581  0280  30DF               	movlw	223
+   582  0281  00BC               	movwf	??_main
+   583  0282                     u1127:
+   584  0282  0BBC               	decfsz	??_main,f
+   585  0283  2A82               	goto	u1127
+   586  0284  0BBD               	decfsz	??_main+1,f
+   587  0285  2A82               	goto	u1127
+   588  0286  0BBE               	decfsz	??_main+2,f
+   589  0287  2A82               	goto	u1127
+   590  0288                     l1195:
+   591                           
+   592                           ;main.c: 186:         Apagando_Final_Inicio();
+   593  0288  120A  118A  2469  120A  118A  	fcall	_Apagando_Final_Inicio
+   594  028D                     l1197:
+   595                           
+   596                           ;main.c: 187:         BlinkAll(4);
+   597  028D  3004               	movlw	4
+   598  028E  120A  118A  2305  120A  118A  	fcall	_BlinkAll
+   599  0293                     l1199:
+   600                           
+   601                           ;main.c: 188:         Encendiendo_Final_Inicio();_delay((unsigned long)((5000)*(8000000L
+      +                          /4000.0)));
+   602  0293  120A  118A  2433  120A  118A  	fcall	_Encendiendo_Final_Inicio
+   603  0298                     l1201:
+   604  0298  3033               	movlw	51
+   605  0299  1283               	bcf	3,5	;RP0=0, select bank0
+   606  029A  1303               	bcf	3,6	;RP1=0, select bank0
+   607  029B  00BE               	movwf	??_main+2
+   608  029C  30BB               	movlw	187
+   609  029D  00BD               	movwf	??_main+1
+   610  029E  30DF               	movlw	223
+   611  029F  00BC               	movwf	??_main
+   612  02A0                     u1137:
+   613  02A0  0BBC               	decfsz	??_main,f
+   614  02A1  2AA0               	goto	u1137
+   615  02A2  0BBD               	decfsz	??_main+1,f
+   616  02A3  2AA0               	goto	u1137
+   617  02A4  0BBE               	decfsz	??_main+2,f
+   618  02A5  2AA0               	goto	u1137
+   619  02A6                     l1203:
+   620                           
+   621                           ;main.c: 189:         Apagando_Inicio_Final();
+   622  02A6  120A  118A  244F  120A  118A  	fcall	_Apagando_Inicio_Final
+   623  02AB                     l1205:
+   624                           
+   625                           ;main.c: 190:         BlinkAll(4);
+   626  02AB  3004               	movlw	4
+   627  02AC  120A  118A  2305  120A  118A  	fcall	_BlinkAll
+   628  02B1                     l1207:
+   629                           
+   630                           ;main.c: 192:         for(int8_t i=0; i<2; i++){
+   631  02B1  01FA               	clrf	main@i
+   632  02B2                     l1213:
+   633                           
+   634                           ;main.c: 193:             Encendiendo_Medio_Extremos();_delay((unsigned long)((5000)*(80
+      +                          00000L/4000.0)));
+   635  02B2  120A  118A  2389  120A  118A  	fcall	_Encendiendo_Medio_Extremos
+   636  02B7                     l1215:
+   637  02B7  3033               	movlw	51
+   638  02B8  1283               	bcf	3,5	;RP0=0, select bank0
+   639  02B9  1303               	bcf	3,6	;RP1=0, select bank0
+   640  02BA  00BE               	movwf	??_main+2
+   641  02BB  30BB               	movlw	187
+   642  02BC  00BD               	movwf	??_main+1
+   643  02BD  30DF               	movlw	223
+   644  02BE  00BC               	movwf	??_main
+   645  02BF                     u1147:
+   646  02BF  0BBC               	decfsz	??_main,f
+   647  02C0  2ABF               	goto	u1147
+   648  02C1  0BBD               	decfsz	??_main+1,f
+   649  02C2  2ABF               	goto	u1147
+   650  02C3  0BBE               	decfsz	??_main+2,f
+   651  02C4  2ABF               	goto	u1147
+   652  02C5                     l1217:
+   653                           
+   654                           ;main.c: 194:             Apagando_Extremos_Medios();
+   655  02C5  120A  118A  23F5  120A  118A  	fcall	_Apagando_Extremos_Medios
+   656  02CA                     l1219:
+   657                           
+   658                           ;main.c: 195:             Encendiendo_Extremos_Medio();_delay((unsigned long)((5000)*(80
+      +                          00000L/4000.0)));
+   659  02CA  120A  118A  23AE  120A  118A  	fcall	_Encendiendo_Extremos_Medio
+   660  02CF                     l1221:
+   661  02CF  3033               	movlw	51
+   662  02D0  1283               	bcf	3,5	;RP0=0, select bank0
+   663  02D1  1303               	bcf	3,6	;RP1=0, select bank0
+   664  02D2  00BE               	movwf	??_main+2
+   665  02D3  30BB               	movlw	187
+   666  02D4  00BD               	movwf	??_main+1
+   667  02D5  30DF               	movlw	223
+   668  02D6  00BC               	movwf	??_main
+   669  02D7                     u1157:
+   670  02D7  0BBC               	decfsz	??_main,f
+   671  02D8  2AD7               	goto	u1157
+   672  02D9  0BBD               	decfsz	??_main+1,f
+   673  02DA  2AD7               	goto	u1157
+   674  02DB  0BBE               	decfsz	??_main+2,f
+   675  02DC  2AD7               	goto	u1157
+   676                           
+   677                           ;main.c: 196:             Apagando_Medios_Extremos();
+   678  02DD  120A  118A  23D2  120A  118A  	fcall	_Apagando_Medios_Extremos
+   679  02E2                     l1223:
+   680                           
+   681                           ;main.c: 197:         }
+   682  02E2  3001               	movlw	1
+   683  02E3  1283               	bcf	3,5	;RP0=0, select bank0
+   684  02E4  1303               	bcf	3,6	;RP1=0, select bank0
+   685  02E5  00BC               	movwf	??_main
+   686  02E6  083C               	movf	??_main,w
+   687  02E7  07FA               	addwf	main@i,f
+   688  02E8                     l1225:
+   689  02E8  087A               	movf	main@i,w
+   690  02E9  3A80               	xorlw	128
+   691  02EA  3E7E               	addlw	-130
+   692  02EB  1C03               	skipc
+   693  02EC  2AEE               	goto	u1111
+   694  02ED  2AEF               	goto	u1110
+   695  02EE                     u1111:
+   696  02EE  2AB2               	goto	l1213
+   697  02EF                     u1110:
+   698  02EF                     l1227:
+   699                           
+   700                           ;main.c: 199:         BlinkAll(4);
+   701  02EF  3004               	movlw	4
+   702  02F0  120A  118A  2305  120A  118A  	fcall	_BlinkAll
+   703                           
+   704                           ;main.c: 200:         Circulos(10);
+   705  02F5  300A               	movlw	10
+   706  02F6  120A  118A  2483  120A  118A  	fcall	_Circulos
+   707                           
+   708                           ;main.c: 201:         BlinkAll(4);
+   709  02FB  3004               	movlw	4
+   710  02FC  120A  118A  2305  120A  118A  	fcall	_BlinkAll
+   711  0301  2A75               	goto	l1191
+   712  0302  120A  118A  280C   	ljmp	start
+   713  0305                     __end_of_main:
+   714                           
+   715                           	psect	text1
+   716  04C0                     __ptext1:	
+   717 ;; *************** function _TMR0_Init *****************
+   718 ;; Defined at:
+   719 ;;		line 135 in file "main.c"
+   720 ;; Parameters:    Size  Location     Type
+   721 ;;		None
+   722 ;; Auto vars:     Size  Location     Type
+   723 ;;		None
+   724 ;; Return value:  Size  Location     Type
+   725 ;;                  1    wreg      void 
+   726 ;; Registers used:
+   727 ;;		wreg
+   728 ;; Tracked objects:
+   729 ;;		On entry : 0/0
+   730 ;;		On exit  : 0/0
+   731 ;;		Unchanged: 0/0
+   732 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+   733 ;;      Params:         0       0       0       0       0
+   734 ;;      Locals:         0       0       0       0       0
+   735 ;;      Temps:          0       0       0       0       0
+   736 ;;      Totals:         0       0       0       0       0
+   737 ;;Total ram usage:        0 bytes
+   738 ;; Hardware stack levels used: 1
+   739 ;; Hardware stack levels required when called: 1
+   740 ;; This function calls:
+   741 ;;		Nothing
+   742 ;; This function is called by:
+   743 ;;		_main
+   744 ;; This function uses a non-reentrant model
+   745 ;;
+   746                           
+   747                           
+   748                           ;psect for function _TMR0_Init
+   749  04C0                     _TMR0_Init:
+   750  04C0                     l949:	
+   751                           ;incstack = 0
+   752                           ; Regs used in _TMR0_Init: [wreg]
+   753                           
+   754                           
+   755                           ;main.c: 136:   OPTION_REG = 0x82;
+   756  04C0  3082               	movlw	130
+   757  04C1  1683               	bsf	3,5	;RP0=1, select bank1
+   758  04C2  1303               	bcf	3,6	;RP1=0, select bank1
+   759  04C3  0081               	movwf	1	;volatile
+   760                           
+   761                           ;main.c: 137:   TMR0 = 6;
+   762  04C4  3006               	movlw	6
+   763  04C5  1283               	bcf	3,5	;RP0=0, select bank0
+   764  04C6  1303               	bcf	3,6	;RP1=0, select bank0
+   765  04C7  0081               	movwf	1	;volatile
+   766                           
+   767                           ;main.c: 138:   INTCON = 0xA0;
+   768  04C8  30A0               	movlw	160
+   769  04C9  008B               	movwf	11	;volatile
+   770  04CA                     l121:
+   771  04CA  0008               	return
+   772  04CB                     __end_of_TMR0_Init:
+   773                           
+   774                           	psect	text2
+   775  0389                     __ptext2:	
+   776 ;; *************** function _Encendiendo_Medio_Extremos *****************
+   777 ;; Defined at:
+   778 ;;		line 91 in file "main.c"
+   779 ;; Parameters:    Size  Location     Type
+   780 ;;		None
+   781 ;; Auto vars:     Size  Location     Type
+   782 ;;  i               1    4[COMMON] char 
+   783 ;; Return value:  Size  Location     Type
+   784 ;;                  1    wreg      void 
+   785 ;; Registers used:
+   786 ;;		wreg, fsr0l, fsr0h, status,2, status,0
+   787 ;; Tracked objects:
+   788 ;;		On entry : 0/0
+   789 ;;		On exit  : 0/0
+   790 ;;		Unchanged: 0/0
+   791 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+   792 ;;      Params:         0       0       0       0       0
+   793 ;;      Locals:         1       0       0       0       0
+   794 ;;      Temps:          2       0       0       0       0
+   795 ;;      Totals:         3       0       0       0       0
+   796 ;;Total ram usage:        3 bytes
+   797 ;; Hardware stack levels used: 1
+   798 ;; Hardware stack levels required when called: 1
+   799 ;; This function calls:
+   800 ;;		Nothing
+   801 ;; This function is called by:
+   802 ;;		_main
+   803 ;; This function uses a non-reentrant model
+   804 ;;
+   805                           
+   806                           
+   807                           ;psect for function _Encendiendo_Medio_Extremos
+   808  0389                     _Encendiendo_Medio_Extremos:
+   809  0389                     l893:	
+   810                           ;incstack = 0
+   811                           ; Regs used in _Encendiendo_Medio_Extremos: [wreg-fsr0h+status,2+status,0]
+   812                           
+   813                           
+   814                           ;main.c: 92:     for(int8_t i=0; i<=numLeds/2; i++){
+   815  0389  01F4               	clrf	Encendiendo_Medio_Extremos@i
+   816  038A  2BA6               	goto	l901
+   817  038B                     l895:
+   818                           
+   819                           ;main.c: 93:         flags[((numLeds/2)-1)-i]=1; flags[((numLeds/2)-1)+(i+1)]=1;_delay((
+      +                          unsigned long)((50)*(8000000L/4000.0)));
+   820  038B  302D               	movlw	(low ((_flags| 0+13)))& (0+255)
+   821  038C  00F2               	movwf	??_Encendiendo_Medio_Extremos
+   822  038D  0874               	movf	Encendiendo_Medio_Extremos@i,w
+   823  038E  02F2               	subwf	??_Encendiendo_Medio_Extremos,f
+   824  038F  0872               	movf	??_Encendiendo_Medio_Extremos,w
+   825  0390  0084               	movwf	4
+   826  0391  1383               	bcf	3,7	;select IRP bank0
+   827  0392  0180               	clrf	0
+   828  0393  0A80               	incf	0,f
+   829  0394  0874               	movf	Encendiendo_Medio_Extremos@i,w
+   830  0395  3E2E               	addlw	(low ((_flags| 0+14)))& (0+255)
+   831  0396  0084               	movwf	4
+   832  0397  0180               	clrf	0
+   833  0398  0A80               	incf	0,f
+   834  0399                     l897:
+   835  0399  3082               	movlw	130
+   836  039A  00F3               	movwf	??_Encendiendo_Medio_Extremos+1
+   837  039B  30DD               	movlw	221
+   838  039C  00F2               	movwf	??_Encendiendo_Medio_Extremos
+   839  039D                     u1167:
+   840  039D  0BF2               	decfsz	??_Encendiendo_Medio_Extremos,f
+   841  039E  2B9D               	goto	u1167
+   842  039F  0BF3               	decfsz	??_Encendiendo_Medio_Extremos+1,f
+   843  03A0  2B9D               	goto	u1167
+   844  03A1  2BA2               	nop2
+   845  03A2                     l899:
+   846                           
+   847                           ;main.c: 94:     }
+   848  03A2  3001               	movlw	1
+   849  03A3  00F2               	movwf	??_Encendiendo_Medio_Extremos
+   850  03A4  0872               	movf	??_Encendiendo_Medio_Extremos,w
+   851  03A5  07F4               	addwf	Encendiendo_Medio_Extremos@i,f
+   852  03A6                     l901:
+   853  03A6  0874               	movf	Encendiendo_Medio_Extremos@i,w
+   854  03A7  3A80               	xorlw	128
+   855  03A8  3E71               	addlw	-143
+   856  03A9  1C03               	skipc
+   857  03AA  2BAC               	goto	u101
+   858  03AB  2BAD               	goto	u100
+   859  03AC                     u101:
+   860  03AC  2B8B               	goto	l895
+   861  03AD                     u100:
+   862  03AD                     l85:
+   863  03AD  0008               	return
+   864  03AE                     __end_of_Encendiendo_Medio_Extremos:
+   865                           
+   866                           	psect	text3
+   867  0417                     __ptext3:	
+   868 ;; *************** function _Encendiendo_Inicio_Final *****************
+   869 ;; Defined at:
+   870 ;;		line 61 in file "main.c"
+   871 ;; Parameters:    Size  Location     Type
+   872 ;;		None
+   873 ;; Auto vars:     Size  Location     Type
+   874 ;;  i               1    4[COMMON] unsigned char 
+   875 ;; Return value:  Size  Location     Type
+   876 ;;                  1    wreg      void 
+   877 ;; Registers used:
+   878 ;;		wreg, fsr0l, fsr0h, status,2, status,0
+   879 ;; Tracked objects:
+   880 ;;		On entry : 0/0
+   881 ;;		On exit  : 0/0
+   882 ;;		Unchanged: 0/0
+   883 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+   884 ;;      Params:         0       0       0       0       0
+   885 ;;      Locals:         1       0       0       0       0
+   886 ;;      Temps:          2       0       0       0       0
+   887 ;;      Totals:         3       0       0       0       0
+   888 ;;Total ram usage:        3 bytes
+   889 ;; Hardware stack levels used: 1
+   890 ;; Hardware stack levels required when called: 1
+   891 ;; This function calls:
+   892 ;;		Nothing
+   893 ;; This function is called by:
+   894 ;;		_main
+   895 ;; This function uses a non-reentrant model
+   896 ;;
+   897                           
+   898                           
+   899                           ;psect for function _Encendiendo_Inicio_Final
+   900  0417                     _Encendiendo_Inicio_Final:
+   901  0417                     l833:	
+   902                           ;incstack = 0
+   903                           ; Regs used in _Encendiendo_Inicio_Final: [wreg-fsr0h+status,2+status,0]
+   904                           
+   905                           
+   906                           ;main.c: 62:     for(uint8_t i=0; i<numLeds; i++){
+   907  0417  01F4               	clrf	Encendiendo_Inicio_Final@i
+   908  0418  2C2C               	goto	l841
+   909  0419                     l835:
+   910                           
+   911                           ;main.c: 63:         flags[i]=1;_delay((unsigned long)((50)*(8000000L/4000.0)));
+   912  0419  0874               	movf	Encendiendo_Inicio_Final@i,w
+   913  041A  3E20               	addlw	(low (_flags| 0))& (0+255)
+   914  041B  0084               	movwf	4
+   915  041C  1383               	bcf	3,7	;select IRP bank0
+   916  041D  0180               	clrf	0
+   917  041E  0A80               	incf	0,f
+   918  041F                     l837:
+   919  041F  3082               	movlw	130
+   920  0420  00F3               	movwf	??_Encendiendo_Inicio_Final+1
+   921  0421  30DD               	movlw	221
+   922  0422  00F2               	movwf	??_Encendiendo_Inicio_Final
+   923  0423                     u1177:
+   924  0423  0BF2               	decfsz	??_Encendiendo_Inicio_Final,f
+   925  0424  2C23               	goto	u1177
+   926  0425  0BF3               	decfsz	??_Encendiendo_Inicio_Final+1,f
+   927  0426  2C23               	goto	u1177
+   928  0427  2C28               	nop2
+   929  0428                     l839:
+   930                           
+   931                           ;main.c: 64:     }
+   932  0428  3001               	movlw	1
+   933  0429  00F2               	movwf	??_Encendiendo_Inicio_Final
+   934  042A  0872               	movf	??_Encendiendo_Inicio_Final,w
+   935  042B  07F4               	addwf	Encendiendo_Inicio_Final@i,f
+   936  042C                     l841:
+   937  042C  301C               	movlw	28
+   938  042D  0274               	subwf	Encendiendo_Inicio_Final@i,w
+   939  042E  1C03               	skipc
+   940  042F  2C31               	goto	u51
+   941  0430  2C32               	goto	u50
+   942  0431                     u51:
+   943  0431  2C19               	goto	l835
+   944  0432                     u50:
+   945  0432                     l57:
+   946  0432  0008               	return
+   947  0433                     __end_of_Encendiendo_Inicio_Final:
+   948                           
+   949                           	psect	text4
+   950  0433                     __ptext4:	
+   951 ;; *************** function _Encendiendo_Final_Inicio *****************
+   952 ;; Defined at:
+   953 ;;		line 67 in file "main.c"
+   954 ;; Parameters:    Size  Location     Type
+   955 ;;		None
+   956 ;; Auto vars:     Size  Location     Type
+   957 ;;  i               1    4[COMMON] char 
+   958 ;; Return value:  Size  Location     Type
+   959 ;;                  1    wreg      void 
+   960 ;; Registers used:
+   961 ;;		wreg, fsr0l, fsr0h, status,2, status,0
+   962 ;; Tracked objects:
+   963 ;;		On entry : 0/0
+   964 ;;		On exit  : 0/0
+   965 ;;		Unchanged: 0/0
+   966 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+   967 ;;      Params:         0       0       0       0       0
+   968 ;;      Locals:         1       0       0       0       0
+   969 ;;      Temps:          2       0       0       0       0
+   970 ;;      Totals:         3       0       0       0       0
+   971 ;;Total ram usage:        3 bytes
+   972 ;; Hardware stack levels used: 1
+   973 ;; Hardware stack levels required when called: 1
+   974 ;; This function calls:
+   975 ;;		Nothing
+   976 ;; This function is called by:
+   977 ;;		_main
+   978 ;; This function uses a non-reentrant model
+   979 ;;
+   980                           
+   981                           
+   982                           ;psect for function _Encendiendo_Final_Inicio
+   983  0433                     _Encendiendo_Final_Inicio:
+   984  0433                     l843:	
+   985                           ;incstack = 0
+   986                           ; Regs used in _Encendiendo_Final_Inicio: [wreg-fsr0h+status,2+status,0]
+   987                           
+   988                           
+   989                           ;main.c: 68:     for(int8_t i=numLeds-1; i>=0; i--){
+   990  0433  301B               	movlw	27
+   991  0434  00F2               	movwf	??_Encendiendo_Final_Inicio
+   992  0435  0872               	movf	??_Encendiendo_Final_Inicio,w
+   993  0436  00F4               	movwf	Encendiendo_Final_Inicio@i
+   994  0437                     l849:
+   995                           
+   996                           ;main.c: 69:         flags[i]=1;_delay((unsigned long)((50)*(8000000L/4000.0)));
+   997  0437  0874               	movf	Encendiendo_Final_Inicio@i,w
+   998  0438  3E20               	addlw	(low (_flags| 0))& (0+255)
+   999  0439  0084               	movwf	4
+  1000  043A  1383               	bcf	3,7	;select IRP bank0
+  1001  043B  0180               	clrf	0
+  1002  043C  0A80               	incf	0,f
+  1003  043D                     l851:
+  1004  043D  3082               	movlw	130
+  1005  043E  00F3               	movwf	??_Encendiendo_Final_Inicio+1
+  1006  043F  30DD               	movlw	221
+  1007  0440  00F2               	movwf	??_Encendiendo_Final_Inicio
+  1008  0441                     u1187:
+  1009  0441  0BF2               	decfsz	??_Encendiendo_Final_Inicio,f
+  1010  0442  2C41               	goto	u1187
+  1011  0443  0BF3               	decfsz	??_Encendiendo_Final_Inicio+1,f
+  1012  0444  2C41               	goto	u1187
+  1013  0445  2C46               	nop2
+  1014  0446                     l853:
+  1015                           
+  1016                           ;main.c: 70:     }
+  1017  0446  30FF               	movlw	255
+  1018  0447  00F2               	movwf	??_Encendiendo_Final_Inicio
+  1019  0448  0872               	movf	??_Encendiendo_Final_Inicio,w
+  1020  0449  07F4               	addwf	Encendiendo_Final_Inicio@i,f
+  1021  044A                     l855:
+  1022  044A  1FF4               	btfss	Encendiendo_Final_Inicio@i,7
+  1023  044B  2C4D               	goto	u61
+  1024  044C  2C4E               	goto	u60
+  1025  044D                     u61:
+  1026  044D  2C37               	goto	l849
+  1027  044E                     u60:
+  1028  044E                     l62:
+  1029  044E  0008               	return
+  1030  044F                     __end_of_Encendiendo_Final_Inicio:
+  1031                           
+  1032                           	psect	text5
+  1033  03AE                     __ptext5:	
+  1034 ;; *************** function _Encendiendo_Extremos_Medio *****************
+  1035 ;; Defined at:
+  1036 ;;		line 97 in file "main.c"
+  1037 ;; Parameters:    Size  Location     Type
+  1038 ;;		None
+  1039 ;; Auto vars:     Size  Location     Type
+  1040 ;;  i               1    4[COMMON] char 
+  1041 ;; Return value:  Size  Location     Type
+  1042 ;;                  1    wreg      void 
+  1043 ;; Registers used:
+  1044 ;;		wreg, fsr0l, fsr0h, status,2, status,0
+  1045 ;; Tracked objects:
+  1046 ;;		On entry : 0/0
+  1047 ;;		On exit  : 0/0
+  1048 ;;		Unchanged: 0/0
+  1049 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1050 ;;      Params:         0       0       0       0       0
+  1051 ;;      Locals:         1       0       0       0       0
+  1052 ;;      Temps:          2       0       0       0       0
+  1053 ;;      Totals:         3       0       0       0       0
+  1054 ;;Total ram usage:        3 bytes
+  1055 ;; Hardware stack levels used: 1
+  1056 ;; Hardware stack levels required when called: 1
+  1057 ;; This function calls:
+  1058 ;;		Nothing
+  1059 ;; This function is called by:
+  1060 ;;		_main
+  1061 ;; This function uses a non-reentrant model
+  1062 ;;
+  1063                           
+  1064                           
+  1065                           ;psect for function _Encendiendo_Extremos_Medio
+  1066  03AE                     _Encendiendo_Extremos_Medio:
+  1067  03AE                     l903:	
+  1068                           ;incstack = 0
+  1069                           ; Regs used in _Encendiendo_Extremos_Medio: [wreg-fsr0h+status,2+status,0]
+  1070                           
+  1071                           
+  1072                           ;main.c: 98:     for(int8_t i=numLeds/2; i>=0; i--){
+  1073  03AE  300E               	movlw	14
+  1074  03AF  00F2               	movwf	??_Encendiendo_Extremos_Medio
+  1075  03B0  0872               	movf	??_Encendiendo_Extremos_Medio,w
+  1076  03B1  00F4               	movwf	Encendiendo_Extremos_Medio@i
+  1077  03B2                     l909:
+  1078                           
+  1079                           ;main.c: 99:         flags[((numLeds/2)-1)-i]=1; flags[((numLeds/2)-1)+(i+1)]=1;_delay((
+      +                          unsigned long)((50)*(8000000L/4000.0)));
+  1080  03B2  302D               	movlw	(low ((_flags| 0+13)))& (0+255)
+  1081  03B3  00F2               	movwf	??_Encendiendo_Extremos_Medio
+  1082  03B4  0874               	movf	Encendiendo_Extremos_Medio@i,w
+  1083  03B5  02F2               	subwf	??_Encendiendo_Extremos_Medio,f
+  1084  03B6  0872               	movf	??_Encendiendo_Extremos_Medio,w
+  1085  03B7  0084               	movwf	4
+  1086  03B8  1383               	bcf	3,7	;select IRP bank0
+  1087  03B9  0180               	clrf	0
+  1088  03BA  0A80               	incf	0,f
+  1089  03BB  0874               	movf	Encendiendo_Extremos_Medio@i,w
+  1090  03BC  3E2E               	addlw	(low ((_flags| 0+14)))& (0+255)
+  1091  03BD  0084               	movwf	4
+  1092  03BE  0180               	clrf	0
+  1093  03BF  0A80               	incf	0,f
+  1094  03C0                     l911:
+  1095  03C0  3082               	movlw	130
+  1096  03C1  00F3               	movwf	??_Encendiendo_Extremos_Medio+1
+  1097  03C2  30DD               	movlw	221
+  1098  03C3  00F2               	movwf	??_Encendiendo_Extremos_Medio
+  1099  03C4                     u1197:
+  1100  03C4  0BF2               	decfsz	??_Encendiendo_Extremos_Medio,f
+  1101  03C5  2BC4               	goto	u1197
+  1102  03C6  0BF3               	decfsz	??_Encendiendo_Extremos_Medio+1,f
+  1103  03C7  2BC4               	goto	u1197
+  1104  03C8  2BC9               	nop2
+  1105  03C9                     l913:
+  1106                           
+  1107                           ;main.c: 100:     }
+  1108  03C9  30FF               	movlw	255
+  1109  03CA  00F2               	movwf	??_Encendiendo_Extremos_Medio
+  1110  03CB  0872               	movf	??_Encendiendo_Extremos_Medio,w
+  1111  03CC  07F4               	addwf	Encendiendo_Extremos_Medio@i,f
+  1112  03CD                     l915:
+  1113  03CD  1FF4               	btfss	Encendiendo_Extremos_Medio@i,7
+  1114  03CE  2BD0               	goto	u111
+  1115  03CF  2BD1               	goto	u110
+  1116  03D0                     u111:
+  1117  03D0  2BB2               	goto	l909
+  1118  03D1                     u110:
+  1119  03D1                     l90:
+  1120  03D1  0008               	return
+  1121  03D2                     __end_of_Encendiendo_Extremos_Medio:
+  1122                           
+  1123                           	psect	text6
+  1124  0483                     __ptext6:	
+  1125 ;; *************** function _Circulos *****************
+  1126 ;; Defined at:
+  1127 ;;		line 127 in file "main.c"
+  1128 ;; Parameters:    Size  Location     Type
+  1129 ;;  veces           1    wreg     unsigned char 
+  1130 ;; Auto vars:     Size  Location     Type
+  1131 ;;  veces           1    8[COMMON] unsigned char 
+  1132 ;;  i               1    9[COMMON] unsigned char 
+  1133 ;; Return value:  Size  Location     Type
+  1134 ;;                  1    wreg      void 
+  1135 ;; Registers used:
+  1136 ;;		wreg, fsr0l, fsr0h, status,2, status,0, pclath, cstack
+  1137 ;; Tracked objects:
+  1138 ;;		On entry : 0/0
+  1139 ;;		On exit  : 0/0
+  1140 ;;		Unchanged: 0/0
+  1141 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1142 ;;      Params:         0       0       0       0       0
+  1143 ;;      Locals:         2       0       0       0       0
+  1144 ;;      Temps:          1       0       0       0       0
+  1145 ;;      Totals:         3       0       0       0       0
+  1146 ;;Total ram usage:        3 bytes
+  1147 ;; Hardware stack levels used: 1
+  1148 ;; Hardware stack levels required when called: 3
+  1149 ;; This function calls:
+  1150 ;;		_Encendiendo_Extremos_Medio_1LED
+  1151 ;;		_Encendiendo_Medio_Extremos_1LED
+  1152 ;; This function is called by:
+  1153 ;;		_main
+  1154 ;; This function uses a non-reentrant model
+  1155 ;;
+  1156                           
+  1157                           
+  1158                           ;psect for function _Circulos
+  1159  0483                     _Circulos:
+  1160                           
+  1161                           ;incstack = 0
+  1162                           ; Regs used in _Circulos: [wreg-fsr0h+status,2+status,0+pclath+cstack]
+  1163                           ;Circulos@veces stored from wreg
+  1164  0483  00F8               	movwf	Circulos@veces
+  1165  0484                     l941:
+  1166                           
+  1167                           ;main.c: 128:     for(uint8_t i=0; i<veces; i++){
+  1168  0484  01F9               	clrf	Circulos@i
+  1169  0485  2C94               	goto	l947
+  1170  0486                     l943:
+  1171                           
+  1172                           ;main.c: 129:         Encendiendo_Medio_Extremos_1LED();
+  1173  0486  120A  118A  2336  120A  118A  	fcall	_Encendiendo_Medio_Extremos_1LED
+  1174                           
+  1175                           ;main.c: 130:         Encendiendo_Extremos_Medio_1LED();
+  1176  048B  120A  118A  2360  120A  118A  	fcall	_Encendiendo_Extremos_Medio_1LED
+  1177  0490                     l945:
+  1178                           
+  1179                           ;main.c: 131:     }
+  1180  0490  3001               	movlw	1
+  1181  0491  00F7               	movwf	??_Circulos
+  1182  0492  0877               	movf	??_Circulos,w
+  1183  0493  07F9               	addwf	Circulos@i,f
+  1184  0494                     l947:
+  1185  0494  0878               	movf	Circulos@veces,w
+  1186  0495  0279               	subwf	Circulos@i,w
+  1187  0496  1C03               	skipc
+  1188  0497  2C99               	goto	u141
+  1189  0498  2C9A               	goto	u140
+  1190  0499                     u141:
+  1191  0499  2C86               	goto	l943
+  1192  049A                     u140:
+  1193  049A                     l118:
+  1194  049A  0008               	return
+  1195  049B                     __end_of_Circulos:
+  1196                           
+  1197                           	psect	text7
+  1198  0336                     __ptext7:	
+  1199 ;; *************** function _Encendiendo_Medio_Extremos_1LED *****************
+  1200 ;; Defined at:
+  1201 ;;		line 115 in file "main.c"
+  1202 ;; Parameters:    Size  Location     Type
+  1203 ;;		None
+  1204 ;; Auto vars:     Size  Location     Type
+  1205 ;;  i               1    6[COMMON] char 
+  1206 ;; Return value:  Size  Location     Type
+  1207 ;;                  1    wreg      void 
+  1208 ;; Registers used:
+  1209 ;;		wreg, fsr0l, fsr0h, status,2, status,0, pclath, cstack
+  1210 ;; Tracked objects:
+  1211 ;;		On entry : 0/0
+  1212 ;;		On exit  : 0/0
+  1213 ;;		Unchanged: 0/0
+  1214 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1215 ;;      Params:         0       0       0       0       0
+  1216 ;;      Locals:         1       0       0       0       0
+  1217 ;;      Temps:          2       0       0       0       0
+  1218 ;;      Totals:         3       0       0       0       0
+  1219 ;;Total ram usage:        3 bytes
+  1220 ;; Hardware stack levels used: 1
+  1221 ;; Hardware stack levels required when called: 2
+  1222 ;; This function calls:
+  1223 ;;		_OFF_ALL
+  1224 ;; This function is called by:
+  1225 ;;		_Circulos
+  1226 ;; This function uses a non-reentrant model
+  1227 ;;
+  1228                           
+  1229                           
+  1230                           ;psect for function _Encendiendo_Medio_Extremos_1LED
+  1231  0336                     _Encendiendo_Medio_Extremos_1LED:
+  1232  0336                     l805:	
+  1233                           ;incstack = 0
+  1234                           ; Regs used in _Encendiendo_Medio_Extremos_1LED: [wreg-fsr0h+status,2+status,0+pclath+cs
+      +                          tack]
+  1235                           
+  1236                           
+  1237                           ;main.c: 116:     for(int8_t i=0; i<=numLeds/2; i++){
+  1238  0336  01F6               	clrf	Encendiendo_Medio_Extremos_1LED@i
+  1239  0337  2B58               	goto	l815
+  1240  0338                     l807:
+  1241                           
+  1242                           ;main.c: 117:         flags[((numLeds/2)-1)-i]=1; flags[((numLeds/2)-1)+(i+1)]=1;_delay(
+      +                          (unsigned long)((8)*(8000000L/4000.0)));OFF_ALL();
+  1243  0338  302D               	movlw	(low ((_flags| 0+13)))& (0+255)
+  1244  0339  00F4               	movwf	??_Encendiendo_Medio_Extremos_1LED
+  1245  033A  0876               	movf	Encendiendo_Medio_Extremos_1LED@i,w
+  1246  033B  02F4               	subwf	??_Encendiendo_Medio_Extremos_1LED,f
+  1247  033C  0874               	movf	??_Encendiendo_Medio_Extremos_1LED,w
+  1248  033D  0084               	movwf	4
+  1249  033E  1383               	bcf	3,7	;select IRP bank0
+  1250  033F  0180               	clrf	0
+  1251  0340  0A80               	incf	0,f
+  1252  0341  0876               	movf	Encendiendo_Medio_Extremos_1LED@i,w
+  1253  0342  3E2E               	addlw	(low ((_flags| 0+14)))& (0+255)
+  1254  0343  0084               	movwf	4
+  1255  0344  0180               	clrf	0
+  1256  0345  0A80               	incf	0,f
+  1257  0346                     l809:
+  1258  0346  3015               	movlw	21
+  1259  0347  00F5               	movwf	??_Encendiendo_Medio_Extremos_1LED+1
+  1260  0348  30C6               	movlw	198
+  1261  0349  00F4               	movwf	??_Encendiendo_Medio_Extremos_1LED
+  1262  034A                     u1207:
+  1263  034A  0BF4               	decfsz	??_Encendiendo_Medio_Extremos_1LED,f
+  1264  034B  2B4A               	goto	u1207
+  1265  034C  0BF5               	decfsz	??_Encendiendo_Medio_Extremos_1LED+1,f
+  1266  034D  2B4A               	goto	u1207
+  1267  034E  0000               	nop
+  1268  034F                     l811:
+  1269  034F  120A  118A  24AE  120A  118A  	fcall	_OFF_ALL
+  1270  0354                     l813:
+  1271                           
+  1272                           ;main.c: 118:     }
+  1273  0354  3001               	movlw	1
+  1274  0355  00F4               	movwf	??_Encendiendo_Medio_Extremos_1LED
+  1275  0356  0874               	movf	??_Encendiendo_Medio_Extremos_1LED,w
+  1276  0357  07F6               	addwf	Encendiendo_Medio_Extremos_1LED@i,f
+  1277  0358                     l815:
+  1278  0358  0876               	movf	Encendiendo_Medio_Extremos_1LED@i,w
+  1279  0359  3A80               	xorlw	128
+  1280  035A  3E71               	addlw	-143
+  1281  035B  1C03               	skipc
+  1282  035C  2B5E               	goto	u31
+  1283  035D  2B5F               	goto	u30
+  1284  035E                     u31:
+  1285  035E  2B38               	goto	l807
+  1286  035F                     u30:
+  1287  035F                     l107:
+  1288  035F  0008               	return
+  1289  0360                     __end_of_Encendiendo_Medio_Extremos_1LED:
+  1290                           
+  1291                           	psect	text8
+  1292  0360                     __ptext8:	
+  1293 ;; *************** function _Encendiendo_Extremos_Medio_1LED *****************
+  1294 ;; Defined at:
+  1295 ;;		line 121 in file "main.c"
+  1296 ;; Parameters:    Size  Location     Type
+  1297 ;;		None
+  1298 ;; Auto vars:     Size  Location     Type
+  1299 ;;  i               1    6[COMMON] char 
+  1300 ;; Return value:  Size  Location     Type
+  1301 ;;                  1    wreg      void 
+  1302 ;; Registers used:
+  1303 ;;		wreg, fsr0l, fsr0h, status,2, status,0, pclath, cstack
+  1304 ;; Tracked objects:
+  1305 ;;		On entry : 0/0
+  1306 ;;		On exit  : 0/0
+  1307 ;;		Unchanged: 0/0
+  1308 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1309 ;;      Params:         0       0       0       0       0
+  1310 ;;      Locals:         1       0       0       0       0
+  1311 ;;      Temps:          2       0       0       0       0
+  1312 ;;      Totals:         3       0       0       0       0
+  1313 ;;Total ram usage:        3 bytes
+  1314 ;; Hardware stack levels used: 1
+  1315 ;; Hardware stack levels required when called: 2
+  1316 ;; This function calls:
+  1317 ;;		_OFF_ALL
+  1318 ;; This function is called by:
+  1319 ;;		_Circulos
+  1320 ;; This function uses a non-reentrant model
+  1321 ;;
+  1322                           
+  1323                           
+  1324                           ;psect for function _Encendiendo_Extremos_Medio_1LED
+  1325  0360                     _Encendiendo_Extremos_Medio_1LED:
+  1326  0360                     l817:	
+  1327                           ;incstack = 0
+  1328                           ; Regs used in _Encendiendo_Extremos_Medio_1LED: [wreg-fsr0h+status,2+status,0+pclath+cs
+      +                          tack]
+  1329                           
+  1330                           
+  1331                           ;main.c: 122:     for(int8_t i=numLeds/2; i>=0; i--){
+  1332  0360  300E               	movlw	14
+  1333  0361  00F4               	movwf	??_Encendiendo_Extremos_Medio_1LED
+  1334  0362  0874               	movf	??_Encendiendo_Extremos_Medio_1LED,w
+  1335  0363  00F6               	movwf	Encendiendo_Extremos_Medio_1LED@i
+  1336  0364                     l823:
+  1337                           
+  1338                           ;main.c: 123:         flags[((numLeds/2)-1)-i]=1; flags[((numLeds/2)-1)+(i+1)]=1;_delay(
+      +                          (unsigned long)((8)*(8000000L/4000.0)));OFF_ALL();
+  1339  0364  302D               	movlw	(low ((_flags| 0+13)))& (0+255)
+  1340  0365  00F4               	movwf	??_Encendiendo_Extremos_Medio_1LED
+  1341  0366  0876               	movf	Encendiendo_Extremos_Medio_1LED@i,w
+  1342  0367  02F4               	subwf	??_Encendiendo_Extremos_Medio_1LED,f
+  1343  0368  0874               	movf	??_Encendiendo_Extremos_Medio_1LED,w
+  1344  0369  0084               	movwf	4
+  1345  036A  1383               	bcf	3,7	;select IRP bank0
+  1346  036B  0180               	clrf	0
+  1347  036C  0A80               	incf	0,f
+  1348  036D  0876               	movf	Encendiendo_Extremos_Medio_1LED@i,w
+  1349  036E  3E2E               	addlw	(low ((_flags| 0+14)))& (0+255)
+  1350  036F  0084               	movwf	4
+  1351  0370  0180               	clrf	0
+  1352  0371  0A80               	incf	0,f
+  1353  0372                     l825:
+  1354  0372  3015               	movlw	21
+  1355  0373  00F5               	movwf	??_Encendiendo_Extremos_Medio_1LED+1
+  1356  0374  30C6               	movlw	198
+  1357  0375  00F4               	movwf	??_Encendiendo_Extremos_Medio_1LED
+  1358  0376                     u1217:
+  1359  0376  0BF4               	decfsz	??_Encendiendo_Extremos_Medio_1LED,f
+  1360  0377  2B76               	goto	u1217
+  1361  0378  0BF5               	decfsz	??_Encendiendo_Extremos_Medio_1LED+1,f
+  1362  0379  2B76               	goto	u1217
+  1363  037A  0000               	nop
+  1364  037B                     l827:
+  1365  037B  120A  118A  24AE  120A  118A  	fcall	_OFF_ALL
+  1366  0380                     l829:
+  1367                           
+  1368                           ;main.c: 124:     }
+  1369  0380  30FF               	movlw	255
+  1370  0381  00F4               	movwf	??_Encendiendo_Extremos_Medio_1LED
+  1371  0382  0874               	movf	??_Encendiendo_Extremos_Medio_1LED,w
+  1372  0383  07F6               	addwf	Encendiendo_Extremos_Medio_1LED@i,f
+  1373  0384                     l831:
+  1374  0384  1FF6               	btfss	Encendiendo_Extremos_Medio_1LED@i,7
+  1375  0385  2B87               	goto	u41
+  1376  0386  2B88               	goto	u40
+  1377  0387                     u41:
+  1378  0387  2B64               	goto	l823
+  1379  0388                     u40:
+  1380  0388                     l112:
+  1381  0388  0008               	return
+  1382  0389                     __end_of_Encendiendo_Extremos_Medio_1LED:
+  1383                           
+  1384                           	psect	text9
+  1385  0305                     __ptext9:	
+  1386 ;; *************** function _BlinkAll *****************
+  1387 ;; Defined at:
+  1388 ;;		line 85 in file "main.c"
+  1389 ;; Parameters:    Size  Location     Type
+  1390 ;;  veces           1    wreg     unsigned char 
+  1391 ;; Auto vars:     Size  Location     Type
+  1392 ;;  veces           1    7[COMMON] unsigned char 
+  1393 ;;  i               1    8[COMMON] unsigned char 
+  1394 ;; Return value:  Size  Location     Type
+  1395 ;;                  1    wreg      void 
+  1396 ;; Registers used:
+  1397 ;;		wreg, fsr0l, fsr0h, status,2, status,0, pclath, cstack
+  1398 ;; Tracked objects:
+  1399 ;;		On entry : 0/0
+  1400 ;;		On exit  : 0/0
+  1401 ;;		Unchanged: 0/0
+  1402 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1403 ;;      Params:         0       0       0       0       0
+  1404 ;;      Locals:         2       0       0       0       0
+  1405 ;;      Temps:          3       0       0       0       0
+  1406 ;;      Totals:         5       0       0       0       0
+  1407 ;;Total ram usage:        5 bytes
+  1408 ;; Hardware stack levels used: 1
+  1409 ;; Hardware stack levels required when called: 2
+  1410 ;; This function calls:
+  1411 ;;		_OFF_ALL
+  1412 ;;		_ON__ALL
+  1413 ;; This function is called by:
+  1414 ;;		_main
+  1415 ;; This function uses a non-reentrant model
+  1416 ;;
+  1417                           
+  1418                           
+  1419                           ;psect for function _BlinkAll
+  1420  0305                     _BlinkAll:
+  1421                           
+  1422                           ;incstack = 0
+  1423                           ; Regs used in _BlinkAll: [wreg-fsr0h+status,2+status,0+pclath+cstack]
+  1424                           ;BlinkAll@veces stored from wreg
+  1425  0305  00F7               	movwf	BlinkAll@veces
+  1426  0306                     l881:
+  1427                           
+  1428                           ;main.c: 86:     for(uint8_t i=0; i<veces; i++){
+  1429  0306  01F8               	clrf	BlinkAll@i
+  1430  0307  2B2F               	goto	l891
+  1431  0308                     l883:
+  1432                           
+  1433                           ;main.c: 87:        ON__ALL();_delay((unsigned long)((800)*(8000000L/4000.0)));OFF_ALL()
+      +                          ;_delay((unsigned long)((200)*(8000000L/4000.0)));
+  1434  0308  120A  118A  249B  120A  118A  	fcall	_ON__ALL
+  1435  030D                     l885:
+  1436  030D  3009               	movlw	9
+  1437  030E  00F6               	movwf	??_BlinkAll+2
+  1438  030F  301E               	movlw	30
+  1439  0310  00F5               	movwf	??_BlinkAll+1
+  1440  0311  30E4               	movlw	228
+  1441  0312  00F4               	movwf	??_BlinkAll
+  1442  0313                     u1227:
+  1443  0313  0BF4               	decfsz	??_BlinkAll,f
+  1444  0314  2B13               	goto	u1227
+  1445  0315  0BF5               	decfsz	??_BlinkAll+1,f
+  1446  0316  2B13               	goto	u1227
+  1447  0317  0BF6               	decfsz	??_BlinkAll+2,f
+  1448  0318  2B13               	goto	u1227
+  1449  0319  0000               	nop
+  1450  031A                     l887:
+  1451  031A  120A  118A  24AE  120A  118A  	fcall	_OFF_ALL
+  1452  031F  3003               	movlw	3
+  1453  0320  00F6               	movwf	??_BlinkAll+2
+  1454  0321  3008               	movlw	8
+  1455  0322  00F5               	movwf	??_BlinkAll+1
+  1456  0323  3077               	movlw	119
+  1457  0324  00F4               	movwf	??_BlinkAll
+  1458  0325                     u1237:
+  1459  0325  0BF4               	decfsz	??_BlinkAll,f
+  1460  0326  2B25               	goto	u1237
+  1461  0327  0BF5               	decfsz	??_BlinkAll+1,f
+  1462  0328  2B25               	goto	u1237
+  1463  0329  0BF6               	decfsz	??_BlinkAll+2,f
+  1464  032A  2B25               	goto	u1237
+  1465  032B                     l889:
+  1466                           
+  1467                           ;main.c: 88:     }
+  1468  032B  3001               	movlw	1
+  1469  032C  00F4               	movwf	??_BlinkAll
+  1470  032D  0874               	movf	??_BlinkAll,w
+  1471  032E  07F8               	addwf	BlinkAll@i,f
+  1472  032F                     l891:
+  1473  032F  0877               	movf	BlinkAll@veces,w
+  1474  0330  0278               	subwf	BlinkAll@i,w
+  1475  0331  1C03               	skipc
+  1476  0332  2B34               	goto	u91
+  1477  0333  2B35               	goto	u90
+  1478  0334                     u91:
+  1479  0334  2B08               	goto	l883
+  1480  0335                     u90:
+  1481  0335                     l79:
+  1482  0335  0008               	return
+  1483  0336                     __end_of_BlinkAll:
+  1484                           
+  1485                           	psect	text10
+  1486  049B                     __ptext10:	
+  1487 ;; *************** function _ON__ALL *****************
+  1488 ;; Defined at:
+  1489 ;;		line 53 in file "main.c"
+  1490 ;; Parameters:    Size  Location     Type
+  1491 ;;		None
+  1492 ;; Auto vars:     Size  Location     Type
+  1493 ;;  i               1    3[COMMON] unsigned char 
+  1494 ;; Return value:  Size  Location     Type
+  1495 ;;                  1    wreg      void 
+  1496 ;; Registers used:
+  1497 ;;		wreg, fsr0l, fsr0h, status,2, status,0
+  1498 ;; Tracked objects:
+  1499 ;;		On entry : 0/0
+  1500 ;;		On exit  : 0/0
+  1501 ;;		Unchanged: 0/0
+  1502 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1503 ;;      Params:         0       0       0       0       0
+  1504 ;;      Locals:         1       0       0       0       0
+  1505 ;;      Temps:          1       0       0       0       0
+  1506 ;;      Totals:         2       0       0       0       0
+  1507 ;;Total ram usage:        2 bytes
+  1508 ;; Hardware stack levels used: 1
+  1509 ;; Hardware stack levels required when called: 1
+  1510 ;; This function calls:
+  1511 ;;		Nothing
+  1512 ;; This function is called by:
+  1513 ;;		_BlinkAll
+  1514 ;; This function uses a non-reentrant model
+  1515 ;;
+  1516                           
+  1517                           
+  1518                           ;psect for function _ON__ALL
+  1519  049B                     _ON__ALL:
+  1520  049B                     l797:	
+  1521                           ;incstack = 0
+  1522                           ; Regs used in _ON__ALL: [wreg-fsr0h+status,2+status,0]
+  1523                           
+  1524                           
+  1525                           ;main.c: 54:     for(uint8_t i=0; i<numLeds; i++)flags[i]=1;
+  1526  049B  01F3               	clrf	ON__ALL@i
+  1527  049C  2CA7               	goto	l803
+  1528  049D                     l799:
+  1529  049D  0873               	movf	ON__ALL@i,w
+  1530  049E  3E20               	addlw	(low (_flags| 0))& (0+255)
+  1531  049F  0084               	movwf	4
+  1532  04A0  1383               	bcf	3,7	;select IRP bank0
+  1533  04A1  0180               	clrf	0
+  1534  04A2  0A80               	incf	0,f
+  1535  04A3                     l801:
+  1536  04A3  3001               	movlw	1
+  1537  04A4  00F2               	movwf	??_ON__ALL
+  1538  04A5  0872               	movf	??_ON__ALL,w
+  1539  04A6  07F3               	addwf	ON__ALL@i,f
+  1540  04A7                     l803:
+  1541  04A7  301C               	movlw	28
+  1542  04A8  0273               	subwf	ON__ALL@i,w
+  1543  04A9  1C03               	skipc
+  1544  04AA  2CAC               	goto	u21
+  1545  04AB  2CAD               	goto	u20
+  1546  04AC                     u21:
+  1547  04AC  2C9D               	goto	l799
+  1548  04AD                     u20:
+  1549  04AD                     l46:
+  1550  04AD  0008               	return
+  1551  04AE                     __end_of_ON__ALL:
+  1552                           
+  1553                           	psect	text11
+  1554  04AE                     __ptext11:	
+  1555 ;; *************** function _OFF_ALL *****************
+  1556 ;; Defined at:
+  1557 ;;		line 57 in file "main.c"
+  1558 ;; Parameters:    Size  Location     Type
+  1559 ;;		None
+  1560 ;; Auto vars:     Size  Location     Type
+  1561 ;;  i               1    3[COMMON] char 
+  1562 ;; Return value:  Size  Location     Type
+  1563 ;;                  1    wreg      void 
+  1564 ;; Registers used:
+  1565 ;;		wreg, fsr0l, fsr0h, status,2, status,0
+  1566 ;; Tracked objects:
+  1567 ;;		On entry : 0/0
+  1568 ;;		On exit  : 0/0
+  1569 ;;		Unchanged: 0/0
+  1570 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1571 ;;      Params:         0       0       0       0       0
+  1572 ;;      Locals:         1       0       0       0       0
+  1573 ;;      Temps:          1       0       0       0       0
+  1574 ;;      Totals:         2       0       0       0       0
+  1575 ;;Total ram usage:        2 bytes
+  1576 ;; Hardware stack levels used: 1
+  1577 ;; Hardware stack levels required when called: 1
+  1578 ;; This function calls:
+  1579 ;;		Nothing
+  1580 ;; This function is called by:
+  1581 ;;		_BlinkAll
+  1582 ;;		_Encendiendo_Medio_Extremos_1LED
+  1583 ;;		_Encendiendo_Extremos_Medio_1LED
+  1584 ;; This function uses a non-reentrant model
+  1585 ;;
+  1586                           
+  1587                           
+  1588                           ;psect for function _OFF_ALL
+  1589  04AE                     _OFF_ALL:
+  1590  04AE                     l785:	
+  1591                           ;incstack = 0
+  1592                           ; Regs used in _OFF_ALL: [wreg-fsr0h+status,2+status,0]
+  1593                           
+  1594                           
+  1595                           ;main.c: 58:     for(int8_t i=numLeds-1; i>=0; i--)flags[i]=0;
+  1596  04AE  301B               	movlw	27
+  1597  04AF  00F2               	movwf	??_OFF_ALL
+  1598  04B0  0872               	movf	??_OFF_ALL,w
+  1599  04B1  00F3               	movwf	OFF_ALL@i
+  1600  04B2                     l791:
+  1601  04B2  0873               	movf	OFF_ALL@i,w
+  1602  04B3  3E20               	addlw	(low (_flags| 0))& (0+255)
+  1603  04B4  0084               	movwf	4
+  1604  04B5  1383               	bcf	3,7	;select IRP bank0
+  1605  04B6  0180               	clrf	0
+  1606  04B7                     l793:
+  1607  04B7  30FF               	movlw	255
+  1608  04B8  00F2               	movwf	??_OFF_ALL
+  1609  04B9  0872               	movf	??_OFF_ALL,w
+  1610  04BA  07F3               	addwf	OFF_ALL@i,f
+  1611  04BB                     l795:
+  1612  04BB  1FF3               	btfss	OFF_ALL@i,7
+  1613  04BC  2CBE               	goto	u11
+  1614  04BD  2CBF               	goto	u10
+  1615  04BE                     u11:
+  1616  04BE  2CB2               	goto	l791
+  1617  04BF                     u10:
+  1618  04BF                     l51:
+  1619  04BF  0008               	return
+  1620  04C0                     __end_of_OFF_ALL:
+  1621                           
+  1622                           	psect	text12
+  1623  03D2                     __ptext12:	
+  1624 ;; *************** function _Apagando_Medios_Extremos *****************
+  1625 ;; Defined at:
+  1626 ;;		line 109 in file "main.c"
+  1627 ;; Parameters:    Size  Location     Type
+  1628 ;;		None
+  1629 ;; Auto vars:     Size  Location     Type
+  1630 ;;  i               1    4[COMMON] char 
+  1631 ;; Return value:  Size  Location     Type
+  1632 ;;                  1    wreg      void 
+  1633 ;; Registers used:
+  1634 ;;		wreg, fsr0l, fsr0h, status,2, status,0
+  1635 ;; Tracked objects:
+  1636 ;;		On entry : 0/0
+  1637 ;;		On exit  : 0/0
+  1638 ;;		Unchanged: 0/0
+  1639 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1640 ;;      Params:         0       0       0       0       0
+  1641 ;;      Locals:         1       0       0       0       0
+  1642 ;;      Temps:          2       0       0       0       0
+  1643 ;;      Totals:         3       0       0       0       0
+  1644 ;;Total ram usage:        3 bytes
+  1645 ;; Hardware stack levels used: 1
+  1646 ;; Hardware stack levels required when called: 1
+  1647 ;; This function calls:
+  1648 ;;		Nothing
+  1649 ;; This function is called by:
+  1650 ;;		_main
+  1651 ;; This function uses a non-reentrant model
+  1652 ;;
+  1653                           
+  1654                           
+  1655                           ;psect for function _Apagando_Medios_Extremos
+  1656  03D2                     _Apagando_Medios_Extremos:
+  1657  03D2                     l931:	
+  1658                           ;incstack = 0
+  1659                           ; Regs used in _Apagando_Medios_Extremos: [wreg-fsr0h+status,2+status,0]
+  1660                           
+  1661                           
+  1662                           ;main.c: 110:     for(int8_t i=0; i<=numLeds/2; i++){
+  1663  03D2  01F4               	clrf	Apagando_Medios_Extremos@i
+  1664  03D3  2BED               	goto	l939
+  1665  03D4                     l933:
+  1666                           
+  1667                           ;main.c: 111:         flags[((numLeds/2)-1)-i]=0; flags[((numLeds/2)-1)+(i+1)]=0;_delay(
+      +                          (unsigned long)((50)*(8000000L/4000.0)));
+  1668  03D4  302D               	movlw	(low ((_flags| 0+13)))& (0+255)
+  1669  03D5  00F2               	movwf	??_Apagando_Medios_Extremos
+  1670  03D6  0874               	movf	Apagando_Medios_Extremos@i,w
+  1671  03D7  02F2               	subwf	??_Apagando_Medios_Extremos,f
+  1672  03D8  0872               	movf	??_Apagando_Medios_Extremos,w
+  1673  03D9  0084               	movwf	4
+  1674  03DA  1383               	bcf	3,7	;select IRP bank0
+  1675  03DB  0180               	clrf	0
+  1676  03DC  0874               	movf	Apagando_Medios_Extremos@i,w
+  1677  03DD  3E2E               	addlw	(low ((_flags| 0+14)))& (0+255)
+  1678  03DE  0084               	movwf	4
+  1679  03DF  0180               	clrf	0
+  1680  03E0                     l935:
+  1681  03E0  3082               	movlw	130
+  1682  03E1  00F3               	movwf	??_Apagando_Medios_Extremos+1
+  1683  03E2  30DD               	movlw	221
+  1684  03E3  00F2               	movwf	??_Apagando_Medios_Extremos
+  1685  03E4                     u1247:
+  1686  03E4  0BF2               	decfsz	??_Apagando_Medios_Extremos,f
+  1687  03E5  2BE4               	goto	u1247
+  1688  03E6  0BF3               	decfsz	??_Apagando_Medios_Extremos+1,f
+  1689  03E7  2BE4               	goto	u1247
+  1690  03E8  2BE9               	nop2
+  1691  03E9                     l937:
+  1692                           
+  1693                           ;main.c: 112:     }
+  1694  03E9  3001               	movlw	1
+  1695  03EA  00F2               	movwf	??_Apagando_Medios_Extremos
+  1696  03EB  0872               	movf	??_Apagando_Medios_Extremos,w
+  1697  03EC  07F4               	addwf	Apagando_Medios_Extremos@i,f
+  1698  03ED                     l939:
+  1699  03ED  0874               	movf	Apagando_Medios_Extremos@i,w
+  1700  03EE  3A80               	xorlw	128
+  1701  03EF  3E71               	addlw	-143
+  1702  03F0  1C03               	skipc
+  1703  03F1  2BF3               	goto	u131
+  1704  03F2  2BF4               	goto	u130
+  1705  03F3                     u131:
+  1706  03F3  2BD4               	goto	l933
+  1707  03F4                     u130:
+  1708  03F4                     l101:
+  1709  03F4  0008               	return
+  1710  03F5                     __end_of_Apagando_Medios_Extremos:
+  1711                           
+  1712                           	psect	text13
+  1713  044F                     __ptext13:	
+  1714 ;; *************** function _Apagando_Inicio_Final *****************
+  1715 ;; Defined at:
+  1716 ;;		line 79 in file "main.c"
+  1717 ;; Parameters:    Size  Location     Type
+  1718 ;;		None
+  1719 ;; Auto vars:     Size  Location     Type
+  1720 ;;  i               1    4[COMMON] unsigned char 
+  1721 ;; Return value:  Size  Location     Type
+  1722 ;;                  1    wreg      void 
+  1723 ;; Registers used:
+  1724 ;;		wreg, fsr0l, fsr0h, status,2, status,0
+  1725 ;; Tracked objects:
+  1726 ;;		On entry : 0/0
+  1727 ;;		On exit  : 0/0
+  1728 ;;		Unchanged: 0/0
+  1729 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1730 ;;      Params:         0       0       0       0       0
+  1731 ;;      Locals:         1       0       0       0       0
+  1732 ;;      Temps:          2       0       0       0       0
+  1733 ;;      Totals:         3       0       0       0       0
+  1734 ;;Total ram usage:        3 bytes
+  1735 ;; Hardware stack levels used: 1
+  1736 ;; Hardware stack levels required when called: 1
+  1737 ;; This function calls:
+  1738 ;;		Nothing
+  1739 ;; This function is called by:
+  1740 ;;		_main
+  1741 ;; This function uses a non-reentrant model
+  1742 ;;
+  1743                           
+  1744                           
+  1745                           ;psect for function _Apagando_Inicio_Final
+  1746  044F                     _Apagando_Inicio_Final:
+  1747  044F                     l871:	
+  1748                           ;incstack = 0
+  1749                           ; Regs used in _Apagando_Inicio_Final: [wreg-fsr0h+status,2+status,0]
+  1750                           
+  1751                           
+  1752                           ;main.c: 80:     for(uint8_t i=0; i<numLeds; i++){
+  1753  044F  01F4               	clrf	Apagando_Inicio_Final@i
+  1754  0450  2C62               	goto	l879
+  1755  0451                     l873:
+  1756                           
+  1757                           ;main.c: 81:         flags[i]=0;_delay((unsigned long)((15)*(8000000L/4000.0)));
+  1758  0451  0874               	movf	Apagando_Inicio_Final@i,w
+  1759  0452  3E20               	addlw	(low (_flags| 0))& (0+255)
+  1760  0453  0084               	movwf	4
+  1761  0454  1383               	bcf	3,7	;select IRP bank0
+  1762  0455  0180               	clrf	0
+  1763  0456                     l875:
+  1764  0456  3027               	movlw	39
+  1765  0457  00F3               	movwf	??_Apagando_Inicio_Final+1
+  1766  0458  30F5               	movlw	245
+  1767  0459  00F2               	movwf	??_Apagando_Inicio_Final
+  1768  045A                     u1257:
+  1769  045A  0BF2               	decfsz	??_Apagando_Inicio_Final,f
+  1770  045B  2C5A               	goto	u1257
+  1771  045C  0BF3               	decfsz	??_Apagando_Inicio_Final+1,f
+  1772  045D  2C5A               	goto	u1257
+  1773  045E                     l877:
+  1774                           
+  1775                           ;main.c: 82:     }
+  1776  045E  3001               	movlw	1
+  1777  045F  00F2               	movwf	??_Apagando_Inicio_Final
+  1778  0460  0872               	movf	??_Apagando_Inicio_Final,w
+  1779  0461  07F4               	addwf	Apagando_Inicio_Final@i,f
+  1780  0462                     l879:
+  1781  0462  301C               	movlw	28
+  1782  0463  0274               	subwf	Apagando_Inicio_Final@i,w
+  1783  0464  1C03               	skipc
+  1784  0465  2C67               	goto	u81
+  1785  0466  2C68               	goto	u80
+  1786  0467                     u81:
+  1787  0467  2C51               	goto	l873
+  1788  0468                     u80:
+  1789  0468                     l73:
+  1790  0468  0008               	return
+  1791  0469                     __end_of_Apagando_Inicio_Final:
+  1792                           
+  1793                           	psect	text14
+  1794  0469                     __ptext14:	
+  1795 ;; *************** function _Apagando_Final_Inicio *****************
+  1796 ;; Defined at:
+  1797 ;;		line 73 in file "main.c"
+  1798 ;; Parameters:    Size  Location     Type
+  1799 ;;		None
+  1800 ;; Auto vars:     Size  Location     Type
+  1801 ;;  i               1    4[COMMON] char 
+  1802 ;; Return value:  Size  Location     Type
+  1803 ;;                  1    wreg      void 
+  1804 ;; Registers used:
+  1805 ;;		wreg, fsr0l, fsr0h, status,2, status,0
+  1806 ;; Tracked objects:
+  1807 ;;		On entry : 0/0
+  1808 ;;		On exit  : 0/0
+  1809 ;;		Unchanged: 0/0
+  1810 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1811 ;;      Params:         0       0       0       0       0
+  1812 ;;      Locals:         1       0       0       0       0
+  1813 ;;      Temps:          2       0       0       0       0
+  1814 ;;      Totals:         3       0       0       0       0
+  1815 ;;Total ram usage:        3 bytes
+  1816 ;; Hardware stack levels used: 1
+  1817 ;; Hardware stack levels required when called: 1
+  1818 ;; This function calls:
+  1819 ;;		Nothing
+  1820 ;; This function is called by:
+  1821 ;;		_main
+  1822 ;; This function uses a non-reentrant model
+  1823 ;;
+  1824                           
+  1825                           
+  1826                           ;psect for function _Apagando_Final_Inicio
+  1827  0469                     _Apagando_Final_Inicio:
+  1828  0469                     l857:	
+  1829                           ;incstack = 0
+  1830                           ; Regs used in _Apagando_Final_Inicio: [wreg-fsr0h+status,2+status,0]
+  1831                           
+  1832                           
+  1833                           ;main.c: 74:     for(int8_t i=numLeds-1; i>=0; i--){
+  1834  0469  301B               	movlw	27
+  1835  046A  00F2               	movwf	??_Apagando_Final_Inicio
+  1836  046B  0872               	movf	??_Apagando_Final_Inicio,w
+  1837  046C  00F4               	movwf	Apagando_Final_Inicio@i
+  1838  046D                     l863:
+  1839                           
+  1840                           ;main.c: 75:         flags[i]=0;_delay((unsigned long)((15)*(8000000L/4000.0)));
+  1841  046D  0874               	movf	Apagando_Final_Inicio@i,w
+  1842  046E  3E20               	addlw	(low (_flags| 0))& (0+255)
+  1843  046F  0084               	movwf	4
+  1844  0470  1383               	bcf	3,7	;select IRP bank0
+  1845  0471  0180               	clrf	0
+  1846  0472                     l865:
+  1847  0472  3027               	movlw	39
+  1848  0473  00F3               	movwf	??_Apagando_Final_Inicio+1
+  1849  0474  30F5               	movlw	245
+  1850  0475  00F2               	movwf	??_Apagando_Final_Inicio
+  1851  0476                     u1267:
+  1852  0476  0BF2               	decfsz	??_Apagando_Final_Inicio,f
+  1853  0477  2C76               	goto	u1267
+  1854  0478  0BF3               	decfsz	??_Apagando_Final_Inicio+1,f
+  1855  0479  2C76               	goto	u1267
+  1856  047A                     l867:
+  1857                           
+  1858                           ;main.c: 76:     }
+  1859  047A  30FF               	movlw	255
+  1860  047B  00F2               	movwf	??_Apagando_Final_Inicio
+  1861  047C  0872               	movf	??_Apagando_Final_Inicio,w
+  1862  047D  07F4               	addwf	Apagando_Final_Inicio@i,f
+  1863  047E                     l869:
+  1864  047E  1FF4               	btfss	Apagando_Final_Inicio@i,7
+  1865  047F  2C81               	goto	u71
+  1866  0480  2C82               	goto	u70
+  1867  0481                     u71:
+  1868  0481  2C6D               	goto	l863
+  1869  0482                     u70:
+  1870  0482                     l67:
+  1871  0482  0008               	return
+  1872  0483                     __end_of_Apagando_Final_Inicio:
+  1873                           
+  1874                           	psect	text15
+  1875  03F5                     __ptext15:	
+  1876 ;; *************** function _Apagando_Extremos_Medios *****************
+  1877 ;; Defined at:
+  1878 ;;		line 103 in file "main.c"
+  1879 ;; Parameters:    Size  Location     Type
+  1880 ;;		None
+  1881 ;; Auto vars:     Size  Location     Type
+  1882 ;;  i               1    4[COMMON] char 
+  1883 ;; Return value:  Size  Location     Type
+  1884 ;;                  1    wreg      void 
+  1885 ;; Registers used:
+  1886 ;;		wreg, fsr0l, fsr0h, status,2, status,0
+  1887 ;; Tracked objects:
+  1888 ;;		On entry : 0/0
+  1889 ;;		On exit  : 0/0
+  1890 ;;		Unchanged: 0/0
+  1891 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1892 ;;      Params:         0       0       0       0       0
+  1893 ;;      Locals:         1       0       0       0       0
+  1894 ;;      Temps:          2       0       0       0       0
+  1895 ;;      Totals:         3       0       0       0       0
+  1896 ;;Total ram usage:        3 bytes
+  1897 ;; Hardware stack levels used: 1
+  1898 ;; Hardware stack levels required when called: 1
+  1899 ;; This function calls:
+  1900 ;;		Nothing
+  1901 ;; This function is called by:
+  1902 ;;		_main
+  1903 ;; This function uses a non-reentrant model
+  1904 ;;
+  1905                           
+  1906                           
+  1907                           ;psect for function _Apagando_Extremos_Medios
+  1908  03F5                     _Apagando_Extremos_Medios:
+  1909  03F5                     l917:	
+  1910                           ;incstack = 0
+  1911                           ; Regs used in _Apagando_Extremos_Medios: [wreg-fsr0h+status,2+status,0]
+  1912                           
+  1913                           
+  1914                           ;main.c: 104:     for(int8_t i=numLeds/2; i>=0; i--){
+  1915  03F5  300E               	movlw	14
+  1916  03F6  00F2               	movwf	??_Apagando_Extremos_Medios
+  1917  03F7  0872               	movf	??_Apagando_Extremos_Medios,w
+  1918  03F8  00F4               	movwf	Apagando_Extremos_Medios@i
+  1919  03F9                     l923:
+  1920                           
+  1921                           ;main.c: 105:         flags[((numLeds/2)-1)-i]=0; flags[((numLeds/2)-1)+(i+1)]=0;_delay(
+      +                          (unsigned long)((50)*(8000000L/4000.0)));
+  1922  03F9  302D               	movlw	(low ((_flags| 0+13)))& (0+255)
+  1923  03FA  00F2               	movwf	??_Apagando_Extremos_Medios
+  1924  03FB  0874               	movf	Apagando_Extremos_Medios@i,w
+  1925  03FC  02F2               	subwf	??_Apagando_Extremos_Medios,f
+  1926  03FD  0872               	movf	??_Apagando_Extremos_Medios,w
+  1927  03FE  0084               	movwf	4
+  1928  03FF  1383               	bcf	3,7	;select IRP bank0
+  1929  0400  0180               	clrf	0
+  1930  0401  0874               	movf	Apagando_Extremos_Medios@i,w
+  1931  0402  3E2E               	addlw	(low ((_flags| 0+14)))& (0+255)
+  1932  0403  0084               	movwf	4
+  1933  0404  0180               	clrf	0
+  1934  0405                     l925:
+  1935  0405  3082               	movlw	130
+  1936  0406  00F3               	movwf	??_Apagando_Extremos_Medios+1
+  1937  0407  30DD               	movlw	221
+  1938  0408  00F2               	movwf	??_Apagando_Extremos_Medios
+  1939  0409                     u1277:
+  1940  0409  0BF2               	decfsz	??_Apagando_Extremos_Medios,f
+  1941  040A  2C09               	goto	u1277
+  1942  040B  0BF3               	decfsz	??_Apagando_Extremos_Medios+1,f
+  1943  040C  2C09               	goto	u1277
+  1944  040D  2C0E               	nop2
+  1945  040E                     l927:
+  1946                           
+  1947                           ;main.c: 106:     }
+  1948  040E  30FF               	movlw	255
+  1949  040F  00F2               	movwf	??_Apagando_Extremos_Medios
+  1950  0410  0872               	movf	??_Apagando_Extremos_Medios,w
+  1951  0411  07F4               	addwf	Apagando_Extremos_Medios@i,f
+  1952  0412                     l929:
+  1953  0412  1FF4               	btfss	Apagando_Extremos_Medios@i,7
+  1954  0413  2C15               	goto	u121
+  1955  0414  2C16               	goto	u120
+  1956  0415                     u121:
+  1957  0415  2BF9               	goto	l923
+  1958  0416                     u120:
+  1959  0416                     l95:
+  1960  0416  0008               	return
+  1961  0417                     __end_of_Apagando_Extremos_Medios:
+  1962                           
+  1963                           	psect	text16
+  1964  0022                     __ptext16:	
+  1965 ;; *************** function _interrupcion *****************
+  1966 ;; Defined at:
+  1967 ;;		line 141 in file "main.c"
+  1968 ;; Parameters:    Size  Location     Type
+  1969 ;;		None
+  1970 ;; Auto vars:     Size  Location     Type
+  1971 ;;		None
+  1972 ;; Return value:  Size  Location     Type
+  1973 ;;                  1    wreg      void 
+  1974 ;; Registers used:
+  1975 ;;		wreg, status,2, status,0
+  1976 ;; Tracked objects:
+  1977 ;;		On entry : 0/0
+  1978 ;;		On exit  : 0/0
+  1979 ;;		Unchanged: 0/0
+  1980 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1981 ;;      Params:         0       0       0       0       0
+  1982 ;;      Locals:         0       0       0       0       0
+  1983 ;;      Temps:          2       0       0       0       0
+  1984 ;;      Totals:         2       0       0       0       0
+  1985 ;;Total ram usage:        2 bytes
+  1986 ;; Hardware stack levels used: 1
+  1987 ;; This function calls:
+  1988 ;;		Nothing
+  1989 ;; This function is called by:
+  1990 ;;		Interrupt level 1
+  1991 ;; This function uses a non-reentrant model
+  1992 ;;
+  1993                           
+  1994                           
+  1995                           ;psect for function _interrupcion
+  1996  0022                     _interrupcion:
+  1997  0022                     i1l951:
+  1998                           
+  1999                           ;main.c: 142:   if (TMR0IF){
+  2000  0022  1D0B               	btfss	11,2	;volatile
+  2001  0023  2825               	goto	u15_21
+  2002  0024  2826               	goto	u15_20
+  2003  0025                     u15_21:
+  2004  0025  2A5B               	goto	i1l183
+  2005  0026                     u15_20:
+  2006  0026                     i1l953:
+  2007                           
+  2008                           ;main.c: 143:     TMR0IF = 0;
+  2009  0026  110B               	bcf	11,2	;volatile
+  2010  0027                     i1l955:
+  2011                           
+  2012                           ;main.c: 144:     TMR0 = 6;
+  2013  0027  3006               	movlw	6
+  2014  0028  1283               	bcf	3,5	;RP0=0, select bank0
+  2015  0029  1303               	bcf	3,6	;RP1=0, select bank0
+  2016  002A  0081               	movwf	1	;volatile
+  2017  002B                     i1l957:
+  2018                           
+  2019                           ;main.c: 146:     if(flags[0]) PORTAbits.RA0 =!PORTAbits.RA0; else PORTAbits.RA0=0;
+  2020  002B  0820               	movf	_flags,w
+  2021  002C  1903               	btfsc	3,2
+  2022  002D  282F               	goto	u16_21
+  2023  002E  2830               	goto	u16_20
+  2024  002F                     u16_21:
+  2025  002F  283E               	goto	i1l127
+  2026  0030                     u16_20:
+  2027  0030                     i1l959:
+  2028  0030  1003               	clrc
+  2029  0031  1C05               	btfss	5,0	;volatile
+  2030  0032  1403               	setc
+  2031  0033  1803               	btfsc	3,0
+  2032  0034  2836               	goto	u17_21
+  2033  0035  283A               	goto	u17_20
+  2034  0036                     u17_21:
+  2035  0036  1283               	bcf	3,5	;RP0=0, select bank0
+  2036  0037  1303               	bcf	3,6	;RP1=0, select bank0
+  2037  0038  1405               	bsf	5,0	;volatile
+  2038  0039  283D               	goto	u18_24
+  2039  003A                     u17_20:
+  2040  003A  1283               	bcf	3,5	;RP0=0, select bank0
+  2041  003B  1303               	bcf	3,6	;RP1=0, select bank0
+  2042  003C  1005               	bcf	5,0	;volatile
+  2043  003D                     u18_24:
+  2044  003D  283F               	goto	i1l961
+  2045  003E                     i1l127:
+  2046  003E  1005               	bcf	5,0	;volatile
+  2047  003F                     i1l961:
+  2048                           
+  2049                           ;main.c: 147:     if(flags[1]) PORTAbits.RA1 =!PORTAbits.RA1; else PORTAbits.RA1=0;
+  2050  003F  0821               	movf	_flags+1,w
+  2051  0040  1903               	btfsc	3,2
+  2052  0041  2843               	goto	u19_21
+  2053  0042  2844               	goto	u19_20
+  2054  0043                     u19_21:
+  2055  0043  2852               	goto	i1l129
+  2056  0044                     u19_20:
+  2057  0044                     i1l963:
+  2058  0044  1003               	clrc
+  2059  0045  1C85               	btfss	5,1	;volatile
+  2060  0046  1403               	setc
+  2061  0047  1803               	btfsc	3,0
+  2062  0048  284A               	goto	u20_21
+  2063  0049  284E               	goto	u20_20
+  2064  004A                     u20_21:
+  2065  004A  1283               	bcf	3,5	;RP0=0, select bank0
+  2066  004B  1303               	bcf	3,6	;RP1=0, select bank0
+  2067  004C  1485               	bsf	5,1	;volatile
+  2068  004D  2851               	goto	u21_24
+  2069  004E                     u20_20:
+  2070  004E  1283               	bcf	3,5	;RP0=0, select bank0
+  2071  004F  1303               	bcf	3,6	;RP1=0, select bank0
+  2072  0050  1085               	bcf	5,1	;volatile
+  2073  0051                     u21_24:
+  2074  0051  2853               	goto	i1l965
+  2075  0052                     i1l129:
+  2076  0052  1085               	bcf	5,1	;volatile
+  2077  0053                     i1l965:
+  2078                           
+  2079                           ;main.c: 148:     if(flags[2]) PORTAbits.RA2 =!PORTAbits.RA2; else PORTAbits.RA2=0;
+  2080  0053  0822               	movf	_flags+2,w
+  2081  0054  1903               	btfsc	3,2
+  2082  0055  2857               	goto	u22_21
+  2083  0056  2858               	goto	u22_20
+  2084  0057                     u22_21:
+  2085  0057  2866               	goto	i1l131
+  2086  0058                     u22_20:
+  2087  0058                     i1l967:
+  2088  0058  1003               	clrc
+  2089  0059  1D05               	btfss	5,2	;volatile
+  2090  005A  1403               	setc
+  2091  005B  1803               	btfsc	3,0
+  2092  005C  285E               	goto	u23_21
+  2093  005D  2862               	goto	u23_20
+  2094  005E                     u23_21:
+  2095  005E  1283               	bcf	3,5	;RP0=0, select bank0
+  2096  005F  1303               	bcf	3,6	;RP1=0, select bank0
+  2097  0060  1505               	bsf	5,2	;volatile
+  2098  0061  2865               	goto	u24_24
+  2099  0062                     u23_20:
+  2100  0062  1283               	bcf	3,5	;RP0=0, select bank0
+  2101  0063  1303               	bcf	3,6	;RP1=0, select bank0
+  2102  0064  1105               	bcf	5,2	;volatile
+  2103  0065                     u24_24:
+  2104  0065  2867               	goto	i1l969
+  2105  0066                     i1l131:
+  2106  0066  1105               	bcf	5,2	;volatile
+  2107  0067                     i1l969:
+  2108                           
+  2109                           ;main.c: 149:     if(flags[3]) PORTAbits.RA3 =!PORTAbits.RA3; else PORTAbits.RA3=0;
+  2110  0067  0823               	movf	_flags+3,w
+  2111  0068  1903               	btfsc	3,2
+  2112  0069  286B               	goto	u25_21
+  2113  006A  286C               	goto	u25_20
+  2114  006B                     u25_21:
+  2115  006B  287A               	goto	i1l133
+  2116  006C                     u25_20:
+  2117  006C                     i1l971:
+  2118  006C  1003               	clrc
+  2119  006D  1D85               	btfss	5,3	;volatile
+  2120  006E  1403               	setc
+  2121  006F  1803               	btfsc	3,0
+  2122  0070  2872               	goto	u26_21
+  2123  0071  2876               	goto	u26_20
+  2124  0072                     u26_21:
+  2125  0072  1283               	bcf	3,5	;RP0=0, select bank0
+  2126  0073  1303               	bcf	3,6	;RP1=0, select bank0
+  2127  0074  1585               	bsf	5,3	;volatile
+  2128  0075  2879               	goto	u27_24
+  2129  0076                     u26_20:
+  2130  0076  1283               	bcf	3,5	;RP0=0, select bank0
+  2131  0077  1303               	bcf	3,6	;RP1=0, select bank0
+  2132  0078  1185               	bcf	5,3	;volatile
+  2133  0079                     u27_24:
+  2134  0079  287B               	goto	i1l973
+  2135  007A                     i1l133:
+  2136  007A  1185               	bcf	5,3	;volatile
+  2137  007B                     i1l973:
+  2138                           
+  2139                           ;main.c: 150:     if(flags[4]) PORTBbits.RB7 =!PORTBbits.RB7; else PORTBbits.RB7=0;
+  2140  007B  0824               	movf	_flags+4,w
+  2141  007C  1903               	btfsc	3,2
+  2142  007D  287F               	goto	u28_21
+  2143  007E  2880               	goto	u28_20
+  2144  007F                     u28_21:
+  2145  007F  288E               	goto	i1l135
+  2146  0080                     u28_20:
+  2147  0080                     i1l975:
+  2148  0080  1003               	clrc
+  2149  0081  1F86               	btfss	6,7	;volatile
+  2150  0082  1403               	setc
+  2151  0083  1803               	btfsc	3,0
+  2152  0084  2886               	goto	u29_21
+  2153  0085  288A               	goto	u29_20
+  2154  0086                     u29_21:
+  2155  0086  1283               	bcf	3,5	;RP0=0, select bank0
+  2156  0087  1303               	bcf	3,6	;RP1=0, select bank0
+  2157  0088  1786               	bsf	6,7	;volatile
+  2158  0089  288D               	goto	u30_24
+  2159  008A                     u29_20:
+  2160  008A  1283               	bcf	3,5	;RP0=0, select bank0
+  2161  008B  1303               	bcf	3,6	;RP1=0, select bank0
+  2162  008C  1386               	bcf	6,7	;volatile
+  2163  008D                     u30_24:
+  2164  008D  288F               	goto	i1l977
+  2165  008E                     i1l135:
+  2166  008E  1386               	bcf	6,7	;volatile
+  2167  008F                     i1l977:
+  2168                           
+  2169                           ;main.c: 151:     if(flags[5]) PORTBbits.RB6 =!PORTBbits.RB6; else PORTBbits.RB6=0;
+  2170  008F  0825               	movf	_flags+5,w
+  2171  0090  1903               	btfsc	3,2
+  2172  0091  2893               	goto	u31_21
+  2173  0092  2894               	goto	u31_20
+  2174  0093                     u31_21:
+  2175  0093  28A2               	goto	i1l137
+  2176  0094                     u31_20:
+  2177  0094                     i1l979:
+  2178  0094  1003               	clrc
+  2179  0095  1F06               	btfss	6,6	;volatile
+  2180  0096  1403               	setc
+  2181  0097  1803               	btfsc	3,0
+  2182  0098  289A               	goto	u32_21
+  2183  0099  289E               	goto	u32_20
+  2184  009A                     u32_21:
+  2185  009A  1283               	bcf	3,5	;RP0=0, select bank0
+  2186  009B  1303               	bcf	3,6	;RP1=0, select bank0
+  2187  009C  1706               	bsf	6,6	;volatile
+  2188  009D  28A1               	goto	u33_24
+  2189  009E                     u32_20:
+  2190  009E  1283               	bcf	3,5	;RP0=0, select bank0
+  2191  009F  1303               	bcf	3,6	;RP1=0, select bank0
+  2192  00A0  1306               	bcf	6,6	;volatile
+  2193  00A1                     u33_24:
+  2194  00A1  28A3               	goto	i1l981
+  2195  00A2                     i1l137:
+  2196  00A2  1306               	bcf	6,6	;volatile
+  2197  00A3                     i1l981:
+  2198                           
+  2199                           ;main.c: 152:     if(flags[6]) PORTBbits.RB5 =!PORTBbits.RB5; else PORTBbits.RB5=0;
+  2200  00A3  0826               	movf	_flags+6,w
+  2201  00A4  1903               	btfsc	3,2
+  2202  00A5  28A7               	goto	u34_21
+  2203  00A6  28A8               	goto	u34_20
+  2204  00A7                     u34_21:
+  2205  00A7  28B6               	goto	i1l139
+  2206  00A8                     u34_20:
+  2207  00A8                     i1l983:
+  2208  00A8  1003               	clrc
+  2209  00A9  1E86               	btfss	6,5	;volatile
+  2210  00AA  1403               	setc
+  2211  00AB  1803               	btfsc	3,0
+  2212  00AC  28AE               	goto	u35_21
+  2213  00AD  28B2               	goto	u35_20
+  2214  00AE                     u35_21:
+  2215  00AE  1283               	bcf	3,5	;RP0=0, select bank0
+  2216  00AF  1303               	bcf	3,6	;RP1=0, select bank0
+  2217  00B0  1686               	bsf	6,5	;volatile
+  2218  00B1  28B5               	goto	u36_24
+  2219  00B2                     u35_20:
+  2220  00B2  1283               	bcf	3,5	;RP0=0, select bank0
+  2221  00B3  1303               	bcf	3,6	;RP1=0, select bank0
+  2222  00B4  1286               	bcf	6,5	;volatile
+  2223  00B5                     u36_24:
+  2224  00B5  28B7               	goto	i1l985
+  2225  00B6                     i1l139:
+  2226  00B6  1286               	bcf	6,5	;volatile
+  2227  00B7                     i1l985:
+  2228                           
+  2229                           ;main.c: 153:     if(flags[7]) PORTBbits.RB4 =!PORTBbits.RB4; else PORTBbits.RB4=0;
+  2230  00B7  0827               	movf	_flags+7,w
+  2231  00B8  1903               	btfsc	3,2
+  2232  00B9  28BB               	goto	u37_21
+  2233  00BA  28BC               	goto	u37_20
+  2234  00BB                     u37_21:
+  2235  00BB  28CA               	goto	i1l141
+  2236  00BC                     u37_20:
+  2237  00BC                     i1l987:
+  2238  00BC  1003               	clrc
+  2239  00BD  1E06               	btfss	6,4	;volatile
+  2240  00BE  1403               	setc
+  2241  00BF  1803               	btfsc	3,0
+  2242  00C0  28C2               	goto	u38_21
+  2243  00C1  28C6               	goto	u38_20
+  2244  00C2                     u38_21:
+  2245  00C2  1283               	bcf	3,5	;RP0=0, select bank0
+  2246  00C3  1303               	bcf	3,6	;RP1=0, select bank0
+  2247  00C4  1606               	bsf	6,4	;volatile
+  2248  00C5  28C9               	goto	u39_24
+  2249  00C6                     u38_20:
+  2250  00C6  1283               	bcf	3,5	;RP0=0, select bank0
+  2251  00C7  1303               	bcf	3,6	;RP1=0, select bank0
+  2252  00C8  1206               	bcf	6,4	;volatile
+  2253  00C9                     u39_24:
+  2254  00C9  28CB               	goto	i1l989
+  2255  00CA                     i1l141:
+  2256  00CA  1206               	bcf	6,4	;volatile
+  2257  00CB                     i1l989:
+  2258                           
+  2259                           ;main.c: 154:     if(flags[8]) PORTBbits.RB3 =!PORTBbits.RB3; else PORTBbits.RB3=0;
+  2260  00CB  0828               	movf	_flags+8,w
+  2261  00CC  1903               	btfsc	3,2
+  2262  00CD  28CF               	goto	u40_21
+  2263  00CE  28D0               	goto	u40_20
+  2264  00CF                     u40_21:
+  2265  00CF  28DE               	goto	i1l143
+  2266  00D0                     u40_20:
+  2267  00D0                     i1l991:
+  2268  00D0  1003               	clrc
+  2269  00D1  1D86               	btfss	6,3	;volatile
+  2270  00D2  1403               	setc
+  2271  00D3  1803               	btfsc	3,0
+  2272  00D4  28D6               	goto	u41_21
+  2273  00D5  28DA               	goto	u41_20
+  2274  00D6                     u41_21:
+  2275  00D6  1283               	bcf	3,5	;RP0=0, select bank0
+  2276  00D7  1303               	bcf	3,6	;RP1=0, select bank0
+  2277  00D8  1586               	bsf	6,3	;volatile
+  2278  00D9  28DD               	goto	u42_24
+  2279  00DA                     u41_20:
+  2280  00DA  1283               	bcf	3,5	;RP0=0, select bank0
+  2281  00DB  1303               	bcf	3,6	;RP1=0, select bank0
+  2282  00DC  1186               	bcf	6,3	;volatile
+  2283  00DD                     u42_24:
+  2284  00DD  28DF               	goto	i1l993
+  2285  00DE                     i1l143:
+  2286  00DE  1186               	bcf	6,3	;volatile
+  2287  00DF                     i1l993:
+  2288                           
+  2289                           ;main.c: 155:     if(flags[9]) PORTBbits.RB2=!PORTBbits.RB2;else PORTBbits.RB2=0;
+  2290  00DF  0829               	movf	_flags+9,w
+  2291  00E0  1903               	btfsc	3,2
+  2292  00E1  28E3               	goto	u43_21
+  2293  00E2  28E4               	goto	u43_20
+  2294  00E3                     u43_21:
+  2295  00E3  28F2               	goto	i1l145
+  2296  00E4                     u43_20:
+  2297  00E4                     i1l995:
+  2298  00E4  1003               	clrc
+  2299  00E5  1D06               	btfss	6,2	;volatile
+  2300  00E6  1403               	setc
+  2301  00E7  1803               	btfsc	3,0
+  2302  00E8  28EA               	goto	u44_21
+  2303  00E9  28EE               	goto	u44_20
+  2304  00EA                     u44_21:
+  2305  00EA  1283               	bcf	3,5	;RP0=0, select bank0
+  2306  00EB  1303               	bcf	3,6	;RP1=0, select bank0
+  2307  00EC  1506               	bsf	6,2	;volatile
+  2308  00ED  28F1               	goto	u45_24
+  2309  00EE                     u44_20:
+  2310  00EE  1283               	bcf	3,5	;RP0=0, select bank0
+  2311  00EF  1303               	bcf	3,6	;RP1=0, select bank0
+  2312  00F0  1106               	bcf	6,2	;volatile
+  2313  00F1                     u45_24:
+  2314  00F1  28F3               	goto	i1l997
+  2315  00F2                     i1l145:
+  2316  00F2  1106               	bcf	6,2	;volatile
+  2317  00F3                     i1l997:
+  2318                           
+  2319                           ;main.c: 156:     if(flags[10])PORTBbits.RB1=!PORTBbits.RB1;else PORTBbits.RB1=0;
+  2320  00F3  082A               	movf	_flags+10,w
+  2321  00F4  1903               	btfsc	3,2
+  2322  00F5  28F7               	goto	u46_21
+  2323  00F6  28F8               	goto	u46_20
+  2324  00F7                     u46_21:
+  2325  00F7  2906               	goto	i1l147
+  2326  00F8                     u46_20:
+  2327  00F8                     i1l999:
+  2328  00F8  1003               	clrc
+  2329  00F9  1C86               	btfss	6,1	;volatile
+  2330  00FA  1403               	setc
+  2331  00FB  1803               	btfsc	3,0
+  2332  00FC  28FE               	goto	u47_21
+  2333  00FD  2902               	goto	u47_20
+  2334  00FE                     u47_21:
+  2335  00FE  1283               	bcf	3,5	;RP0=0, select bank0
+  2336  00FF  1303               	bcf	3,6	;RP1=0, select bank0
+  2337  0100  1486               	bsf	6,1	;volatile
+  2338  0101  2905               	goto	u48_24
+  2339  0102                     u47_20:
+  2340  0102  1283               	bcf	3,5	;RP0=0, select bank0
+  2341  0103  1303               	bcf	3,6	;RP1=0, select bank0
+  2342  0104  1086               	bcf	6,1	;volatile
+  2343  0105                     u48_24:
+  2344  0105  2907               	goto	i1l1001
+  2345  0106                     i1l147:
+  2346  0106  1086               	bcf	6,1	;volatile
+  2347  0107                     i1l1001:
+  2348                           
+  2349                           ;main.c: 157:     if(flags[11])PORTBbits.RB0=!PORTBbits.RB0;else PORTBbits.RB0=0;
+  2350  0107  082B               	movf	_flags+11,w
+  2351  0108  1903               	btfsc	3,2
+  2352  0109  290B               	goto	u49_21
+  2353  010A  290C               	goto	u49_20
+  2354  010B                     u49_21:
+  2355  010B  291A               	goto	i1l149
+  2356  010C                     u49_20:
+  2357  010C                     i1l1003:
+  2358  010C  1003               	clrc
+  2359  010D  1C06               	btfss	6,0	;volatile
+  2360  010E  1403               	setc
+  2361  010F  1803               	btfsc	3,0
+  2362  0110  2912               	goto	u50_21
+  2363  0111  2916               	goto	u50_20
+  2364  0112                     u50_21:
+  2365  0112  1283               	bcf	3,5	;RP0=0, select bank0
+  2366  0113  1303               	bcf	3,6	;RP1=0, select bank0
+  2367  0114  1406               	bsf	6,0	;volatile
+  2368  0115  2919               	goto	u51_24
+  2369  0116                     u50_20:
+  2370  0116  1283               	bcf	3,5	;RP0=0, select bank0
+  2371  0117  1303               	bcf	3,6	;RP1=0, select bank0
+  2372  0118  1006               	bcf	6,0	;volatile
+  2373  0119                     u51_24:
+  2374  0119  291B               	goto	i1l1005
+  2375  011A                     i1l149:
+  2376  011A  1006               	bcf	6,0	;volatile
+  2377  011B                     i1l1005:
+  2378                           
+  2379                           ;main.c: 158:     if(flags[12])PORTDbits.RD7=!PORTDbits.RD7;else PORTDbits.RD7=0;
+  2380  011B  082C               	movf	_flags+12,w
+  2381  011C  1903               	btfsc	3,2
+  2382  011D  291F               	goto	u52_21
+  2383  011E  2920               	goto	u52_20
+  2384  011F                     u52_21:
+  2385  011F  292E               	goto	i1l151
+  2386  0120                     u52_20:
+  2387  0120                     i1l1007:
+  2388  0120  1003               	clrc
+  2389  0121  1F88               	btfss	8,7	;volatile
+  2390  0122  1403               	setc
+  2391  0123  1803               	btfsc	3,0
+  2392  0124  2926               	goto	u53_21
+  2393  0125  292A               	goto	u53_20
+  2394  0126                     u53_21:
+  2395  0126  1283               	bcf	3,5	;RP0=0, select bank0
+  2396  0127  1303               	bcf	3,6	;RP1=0, select bank0
+  2397  0128  1788               	bsf	8,7	;volatile
+  2398  0129  292D               	goto	u54_24
+  2399  012A                     u53_20:
+  2400  012A  1283               	bcf	3,5	;RP0=0, select bank0
+  2401  012B  1303               	bcf	3,6	;RP1=0, select bank0
+  2402  012C  1388               	bcf	8,7	;volatile
+  2403  012D                     u54_24:
+  2404  012D  292F               	goto	i1l1009
+  2405  012E                     i1l151:
+  2406  012E  1388               	bcf	8,7	;volatile
+  2407  012F                     i1l1009:
+  2408                           
+  2409                           ;main.c: 159:     if(flags[13])PORTDbits.RD6=!PORTDbits.RD6;else PORTDbits.RD6=0;
+  2410  012F  082D               	movf	_flags+13,w
+  2411  0130  1903               	btfsc	3,2
+  2412  0131  2933               	goto	u55_21
+  2413  0132  2934               	goto	u55_20
+  2414  0133                     u55_21:
+  2415  0133  2942               	goto	i1l153
+  2416  0134                     u55_20:
+  2417  0134                     i1l1011:
+  2418  0134  1003               	clrc
+  2419  0135  1F08               	btfss	8,6	;volatile
+  2420  0136  1403               	setc
+  2421  0137  1803               	btfsc	3,0
+  2422  0138  293A               	goto	u56_21
+  2423  0139  293E               	goto	u56_20
+  2424  013A                     u56_21:
+  2425  013A  1283               	bcf	3,5	;RP0=0, select bank0
+  2426  013B  1303               	bcf	3,6	;RP1=0, select bank0
+  2427  013C  1708               	bsf	8,6	;volatile
+  2428  013D  2941               	goto	u57_24
+  2429  013E                     u56_20:
+  2430  013E  1283               	bcf	3,5	;RP0=0, select bank0
+  2431  013F  1303               	bcf	3,6	;RP1=0, select bank0
+  2432  0140  1308               	bcf	8,6	;volatile
+  2433  0141                     u57_24:
+  2434  0141  2943               	goto	i1l1013
+  2435  0142                     i1l153:
+  2436  0142  1308               	bcf	8,6	;volatile
+  2437  0143                     i1l1013:
+  2438                           
+  2439                           ;main.c: 160:     if(flags[14])PORTDbits.RD5=!PORTDbits.RD5;else PORTDbits.RD5=0;
+  2440  0143  082E               	movf	_flags+14,w
+  2441  0144  1903               	btfsc	3,2
+  2442  0145  2947               	goto	u58_21
+  2443  0146  2948               	goto	u58_20
+  2444  0147                     u58_21:
+  2445  0147  2956               	goto	i1l155
+  2446  0148                     u58_20:
+  2447  0148                     i1l1015:
+  2448  0148  1003               	clrc
+  2449  0149  1E88               	btfss	8,5	;volatile
+  2450  014A  1403               	setc
+  2451  014B  1803               	btfsc	3,0
+  2452  014C  294E               	goto	u59_21
+  2453  014D  2952               	goto	u59_20
+  2454  014E                     u59_21:
+  2455  014E  1283               	bcf	3,5	;RP0=0, select bank0
+  2456  014F  1303               	bcf	3,6	;RP1=0, select bank0
+  2457  0150  1688               	bsf	8,5	;volatile
+  2458  0151  2955               	goto	u60_24
+  2459  0152                     u59_20:
+  2460  0152  1283               	bcf	3,5	;RP0=0, select bank0
+  2461  0153  1303               	bcf	3,6	;RP1=0, select bank0
+  2462  0154  1288               	bcf	8,5	;volatile
+  2463  0155                     u60_24:
+  2464  0155  2957               	goto	i1l1017
+  2465  0156                     i1l155:
+  2466  0156  1288               	bcf	8,5	;volatile
+  2467  0157                     i1l1017:
+  2468                           
+  2469                           ;main.c: 161:     if(flags[15])PORTDbits.RD4=!PORTDbits.RD4;else PORTDbits.RD4=0;
+  2470  0157  082F               	movf	_flags+15,w
+  2471  0158  1903               	btfsc	3,2
+  2472  0159  295B               	goto	u61_21
+  2473  015A  295C               	goto	u61_20
+  2474  015B                     u61_21:
+  2475  015B  296A               	goto	i1l157
+  2476  015C                     u61_20:
+  2477  015C                     i1l1019:
+  2478  015C  1003               	clrc
+  2479  015D  1E08               	btfss	8,4	;volatile
+  2480  015E  1403               	setc
+  2481  015F  1803               	btfsc	3,0
+  2482  0160  2962               	goto	u62_21
+  2483  0161  2966               	goto	u62_20
+  2484  0162                     u62_21:
+  2485  0162  1283               	bcf	3,5	;RP0=0, select bank0
+  2486  0163  1303               	bcf	3,6	;RP1=0, select bank0
+  2487  0164  1608               	bsf	8,4	;volatile
+  2488  0165  2969               	goto	u63_24
+  2489  0166                     u62_20:
+  2490  0166  1283               	bcf	3,5	;RP0=0, select bank0
+  2491  0167  1303               	bcf	3,6	;RP1=0, select bank0
+  2492  0168  1208               	bcf	8,4	;volatile
+  2493  0169                     u63_24:
+  2494  0169  296B               	goto	i1l1021
+  2495  016A                     i1l157:
+  2496  016A  1208               	bcf	8,4	;volatile
+  2497  016B                     i1l1021:
+  2498                           
+  2499                           ;main.c: 162:     if(flags[16])PORTCbits.RC7=!PORTCbits.RC7;else PORTCbits.RC7=0;
+  2500  016B  0830               	movf	_flags+16,w
+  2501  016C  1903               	btfsc	3,2
+  2502  016D  296F               	goto	u64_21
+  2503  016E  2970               	goto	u64_20
+  2504  016F                     u64_21:
+  2505  016F  297E               	goto	i1l159
+  2506  0170                     u64_20:
+  2507  0170                     i1l1023:
+  2508  0170  1003               	clrc
+  2509  0171  1F87               	btfss	7,7	;volatile
+  2510  0172  1403               	setc
+  2511  0173  1803               	btfsc	3,0
+  2512  0174  2976               	goto	u65_21
+  2513  0175  297A               	goto	u65_20
+  2514  0176                     u65_21:
+  2515  0176  1283               	bcf	3,5	;RP0=0, select bank0
+  2516  0177  1303               	bcf	3,6	;RP1=0, select bank0
+  2517  0178  1787               	bsf	7,7	;volatile
+  2518  0179  297D               	goto	u66_24
+  2519  017A                     u65_20:
+  2520  017A  1283               	bcf	3,5	;RP0=0, select bank0
+  2521  017B  1303               	bcf	3,6	;RP1=0, select bank0
+  2522  017C  1387               	bcf	7,7	;volatile
+  2523  017D                     u66_24:
+  2524  017D  297F               	goto	i1l1025
+  2525  017E                     i1l159:
+  2526  017E  1387               	bcf	7,7	;volatile
+  2527  017F                     i1l1025:
+  2528                           
+  2529                           ;main.c: 163:     if(flags[17])PORTCbits.RC6=!PORTCbits.RC6;else PORTCbits.RC6=0;
+  2530  017F  0831               	movf	_flags+17,w
+  2531  0180  1903               	btfsc	3,2
+  2532  0181  2983               	goto	u67_21
+  2533  0182  2984               	goto	u67_20
+  2534  0183                     u67_21:
+  2535  0183  2992               	goto	i1l161
+  2536  0184                     u67_20:
+  2537  0184                     i1l1027:
+  2538  0184  1003               	clrc
+  2539  0185  1F07               	btfss	7,6	;volatile
+  2540  0186  1403               	setc
+  2541  0187  1803               	btfsc	3,0
+  2542  0188  298A               	goto	u68_21
+  2543  0189  298E               	goto	u68_20
+  2544  018A                     u68_21:
+  2545  018A  1283               	bcf	3,5	;RP0=0, select bank0
+  2546  018B  1303               	bcf	3,6	;RP1=0, select bank0
+  2547  018C  1707               	bsf	7,6	;volatile
+  2548  018D  2991               	goto	u69_24
+  2549  018E                     u68_20:
+  2550  018E  1283               	bcf	3,5	;RP0=0, select bank0
+  2551  018F  1303               	bcf	3,6	;RP1=0, select bank0
+  2552  0190  1307               	bcf	7,6	;volatile
+  2553  0191                     u69_24:
+  2554  0191  2993               	goto	i1l1029
+  2555  0192                     i1l161:
+  2556  0192  1307               	bcf	7,6	;volatile
+  2557  0193                     i1l1029:
+  2558                           
+  2559                           ;main.c: 164:     if(flags[18])PORTCbits.RC5=!PORTCbits.RC5;else PORTCbits.RC5=0;
+  2560  0193  0832               	movf	_flags+18,w
+  2561  0194  1903               	btfsc	3,2
+  2562  0195  2997               	goto	u70_21
+  2563  0196  2998               	goto	u70_20
+  2564  0197                     u70_21:
+  2565  0197  29A6               	goto	i1l163
+  2566  0198                     u70_20:
+  2567  0198                     i1l1031:
+  2568  0198  1003               	clrc
+  2569  0199  1E87               	btfss	7,5	;volatile
+  2570  019A  1403               	setc
+  2571  019B  1803               	btfsc	3,0
+  2572  019C  299E               	goto	u71_21
+  2573  019D  29A2               	goto	u71_20
+  2574  019E                     u71_21:
+  2575  019E  1283               	bcf	3,5	;RP0=0, select bank0
+  2576  019F  1303               	bcf	3,6	;RP1=0, select bank0
+  2577  01A0  1687               	bsf	7,5	;volatile
+  2578  01A1  29A5               	goto	u72_24
+  2579  01A2                     u71_20:
+  2580  01A2  1283               	bcf	3,5	;RP0=0, select bank0
+  2581  01A3  1303               	bcf	3,6	;RP1=0, select bank0
+  2582  01A4  1287               	bcf	7,5	;volatile
+  2583  01A5                     u72_24:
+  2584  01A5  29A7               	goto	i1l1033
+  2585  01A6                     i1l163:
+  2586  01A6  1287               	bcf	7,5	;volatile
+  2587  01A7                     i1l1033:
+  2588                           
+  2589                           ;main.c: 165:     if(flags[19])PORTCbits.RC4=!PORTCbits.RC4;else PORTCbits.RC4=0;
+  2590  01A7  0833               	movf	_flags+19,w
+  2591  01A8  1903               	btfsc	3,2
+  2592  01A9  29AB               	goto	u73_21
+  2593  01AA  29AC               	goto	u73_20
+  2594  01AB                     u73_21:
+  2595  01AB  29BA               	goto	i1l165
+  2596  01AC                     u73_20:
+  2597  01AC                     i1l1035:
+  2598  01AC  1003               	clrc
+  2599  01AD  1E07               	btfss	7,4	;volatile
+  2600  01AE  1403               	setc
+  2601  01AF  1803               	btfsc	3,0
+  2602  01B0  29B2               	goto	u74_21
+  2603  01B1  29B6               	goto	u74_20
+  2604  01B2                     u74_21:
+  2605  01B2  1283               	bcf	3,5	;RP0=0, select bank0
+  2606  01B3  1303               	bcf	3,6	;RP1=0, select bank0
+  2607  01B4  1607               	bsf	7,4	;volatile
+  2608  01B5  29B9               	goto	u75_24
+  2609  01B6                     u74_20:
+  2610  01B6  1283               	bcf	3,5	;RP0=0, select bank0
+  2611  01B7  1303               	bcf	3,6	;RP1=0, select bank0
+  2612  01B8  1207               	bcf	7,4	;volatile
+  2613  01B9                     u75_24:
+  2614  01B9  29BB               	goto	i1l1037
+  2615  01BA                     i1l165:
+  2616  01BA  1207               	bcf	7,4	;volatile
+  2617  01BB                     i1l1037:
+  2618                           
+  2619                           ;main.c: 166:     if(flags[20])PORTDbits.RD3=!PORTDbits.RD3;else PORTDbits.RD3=0;
+  2620  01BB  0834               	movf	_flags+20,w
+  2621  01BC  1903               	btfsc	3,2
+  2622  01BD  29BF               	goto	u76_21
+  2623  01BE  29C0               	goto	u76_20
+  2624  01BF                     u76_21:
+  2625  01BF  29CE               	goto	i1l167
+  2626  01C0                     u76_20:
+  2627  01C0                     i1l1039:
+  2628  01C0  1003               	clrc
+  2629  01C1  1D88               	btfss	8,3	;volatile
+  2630  01C2  1403               	setc
+  2631  01C3  1803               	btfsc	3,0
+  2632  01C4  29C6               	goto	u77_21
+  2633  01C5  29CA               	goto	u77_20
+  2634  01C6                     u77_21:
+  2635  01C6  1283               	bcf	3,5	;RP0=0, select bank0
+  2636  01C7  1303               	bcf	3,6	;RP1=0, select bank0
+  2637  01C8  1588               	bsf	8,3	;volatile
+  2638  01C9  29CD               	goto	u78_24
+  2639  01CA                     u77_20:
+  2640  01CA  1283               	bcf	3,5	;RP0=0, select bank0
+  2641  01CB  1303               	bcf	3,6	;RP1=0, select bank0
+  2642  01CC  1188               	bcf	8,3	;volatile
+  2643  01CD                     u78_24:
+  2644  01CD  29CF               	goto	i1l1041
+  2645  01CE                     i1l167:
+  2646  01CE  1188               	bcf	8,3	;volatile
+  2647  01CF                     i1l1041:
+  2648                           
+  2649                           ;main.c: 167:     if(flags[21])PORTDbits.RD2=!PORTDbits.RD2;else PORTDbits.RD2=0;
+  2650  01CF  0835               	movf	_flags+21,w
+  2651  01D0  1903               	btfsc	3,2
+  2652  01D1  29D3               	goto	u79_21
+  2653  01D2  29D4               	goto	u79_20
+  2654  01D3                     u79_21:
+  2655  01D3  29E2               	goto	i1l169
+  2656  01D4                     u79_20:
+  2657  01D4                     i1l1043:
+  2658  01D4  1003               	clrc
+  2659  01D5  1D08               	btfss	8,2	;volatile
+  2660  01D6  1403               	setc
+  2661  01D7  1803               	btfsc	3,0
+  2662  01D8  29DA               	goto	u80_21
+  2663  01D9  29DE               	goto	u80_20
+  2664  01DA                     u80_21:
+  2665  01DA  1283               	bcf	3,5	;RP0=0, select bank0
+  2666  01DB  1303               	bcf	3,6	;RP1=0, select bank0
+  2667  01DC  1508               	bsf	8,2	;volatile
+  2668  01DD  29E1               	goto	u81_24
+  2669  01DE                     u80_20:
+  2670  01DE  1283               	bcf	3,5	;RP0=0, select bank0
+  2671  01DF  1303               	bcf	3,6	;RP1=0, select bank0
+  2672  01E0  1108               	bcf	8,2	;volatile
+  2673  01E1                     u81_24:
+  2674  01E1  29E3               	goto	i1l1045
+  2675  01E2                     i1l169:
+  2676  01E2  1108               	bcf	8,2	;volatile
+  2677  01E3                     i1l1045:
+  2678                           
+  2679                           ;main.c: 168:     if(flags[22])PORTCbits.RC0=!PORTCbits.RC0;else PORTCbits.RC0=0;
+  2680  01E3  0836               	movf	_flags+22,w
+  2681  01E4  1903               	btfsc	3,2
+  2682  01E5  29E7               	goto	u82_21
+  2683  01E6  29E8               	goto	u82_20
+  2684  01E7                     u82_21:
+  2685  01E7  29F6               	goto	i1l171
+  2686  01E8                     u82_20:
+  2687  01E8                     i1l1047:
+  2688  01E8  1003               	clrc
+  2689  01E9  1C07               	btfss	7,0	;volatile
+  2690  01EA  1403               	setc
+  2691  01EB  1803               	btfsc	3,0
+  2692  01EC  29EE               	goto	u83_21
+  2693  01ED  29F2               	goto	u83_20
+  2694  01EE                     u83_21:
+  2695  01EE  1283               	bcf	3,5	;RP0=0, select bank0
+  2696  01EF  1303               	bcf	3,6	;RP1=0, select bank0
+  2697  01F0  1407               	bsf	7,0	;volatile
+  2698  01F1  29F5               	goto	u84_24
+  2699  01F2                     u83_20:
+  2700  01F2  1283               	bcf	3,5	;RP0=0, select bank0
+  2701  01F3  1303               	bcf	3,6	;RP1=0, select bank0
+  2702  01F4  1007               	bcf	7,0	;volatile
+  2703  01F5                     u84_24:
+  2704  01F5  29F7               	goto	i1l1049
+  2705  01F6                     i1l171:
+  2706  01F6  1007               	bcf	7,0	;volatile
+  2707  01F7                     i1l1049:
+  2708                           
+  2709                           ;main.c: 169:     if(flags[23])PORTCbits.RC1=!PORTCbits.RC1;else PORTCbits.RC1=0;
+  2710  01F7  0837               	movf	_flags+23,w
+  2711  01F8  1903               	btfsc	3,2
+  2712  01F9  29FB               	goto	u85_21
+  2713  01FA  29FC               	goto	u85_20
+  2714  01FB                     u85_21:
+  2715  01FB  2A0A               	goto	i1l173
+  2716  01FC                     u85_20:
+  2717  01FC                     i1l1051:
+  2718  01FC  1003               	clrc
+  2719  01FD  1C87               	btfss	7,1	;volatile
+  2720  01FE  1403               	setc
+  2721  01FF  1803               	btfsc	3,0
+  2722  0200  2A02               	goto	u86_21
+  2723  0201  2A06               	goto	u86_20
+  2724  0202                     u86_21:
+  2725  0202  1283               	bcf	3,5	;RP0=0, select bank0
+  2726  0203  1303               	bcf	3,6	;RP1=0, select bank0
+  2727  0204  1487               	bsf	7,1	;volatile
+  2728  0205  2A09               	goto	u87_24
+  2729  0206                     u86_20:
+  2730  0206  1283               	bcf	3,5	;RP0=0, select bank0
+  2731  0207  1303               	bcf	3,6	;RP1=0, select bank0
+  2732  0208  1087               	bcf	7,1	;volatile
+  2733  0209                     u87_24:
+  2734  0209  2A0B               	goto	i1l1053
+  2735  020A                     i1l173:
+  2736  020A  1087               	bcf	7,1	;volatile
+  2737  020B                     i1l1053:
+  2738                           
+  2739                           ;main.c: 170:     if(flags[24])PORTCbits.RC2=!PORTCbits.RC2;else PORTCbits.RC2=0;
+  2740  020B  0838               	movf	_flags+24,w
+  2741  020C  1903               	btfsc	3,2
+  2742  020D  2A0F               	goto	u88_21
+  2743  020E  2A10               	goto	u88_20
+  2744  020F                     u88_21:
+  2745  020F  2A1E               	goto	i1l175
+  2746  0210                     u88_20:
+  2747  0210                     i1l1055:
+  2748  0210  1003               	clrc
+  2749  0211  1D07               	btfss	7,2	;volatile
+  2750  0212  1403               	setc
+  2751  0213  1803               	btfsc	3,0
+  2752  0214  2A16               	goto	u89_21
+  2753  0215  2A1A               	goto	u89_20
+  2754  0216                     u89_21:
+  2755  0216  1283               	bcf	3,5	;RP0=0, select bank0
+  2756  0217  1303               	bcf	3,6	;RP1=0, select bank0
+  2757  0218  1507               	bsf	7,2	;volatile
+  2758  0219  2A1D               	goto	u90_24
+  2759  021A                     u89_20:
+  2760  021A  1283               	bcf	3,5	;RP0=0, select bank0
+  2761  021B  1303               	bcf	3,6	;RP1=0, select bank0
+  2762  021C  1107               	bcf	7,2	;volatile
+  2763  021D                     u90_24:
+  2764  021D  2A1F               	goto	i1l1057
+  2765  021E                     i1l175:
+  2766  021E  1107               	bcf	7,2	;volatile
+  2767  021F                     i1l1057:
+  2768                           
+  2769                           ;main.c: 171:     if(flags[25])PORTCbits.RC3=!PORTCbits.RC3;else PORTCbits.RC3=0;
+  2770  021F  0839               	movf	_flags+25,w
+  2771  0220  1903               	btfsc	3,2
+  2772  0221  2A23               	goto	u91_21
+  2773  0222  2A24               	goto	u91_20
+  2774  0223                     u91_21:
+  2775  0223  2A32               	goto	i1l177
+  2776  0224                     u91_20:
+  2777  0224                     i1l1059:
+  2778  0224  1003               	clrc
+  2779  0225  1D87               	btfss	7,3	;volatile
+  2780  0226  1403               	setc
+  2781  0227  1803               	btfsc	3,0
+  2782  0228  2A2A               	goto	u92_21
+  2783  0229  2A2E               	goto	u92_20
+  2784  022A                     u92_21:
+  2785  022A  1283               	bcf	3,5	;RP0=0, select bank0
+  2786  022B  1303               	bcf	3,6	;RP1=0, select bank0
+  2787  022C  1587               	bsf	7,3	;volatile
+  2788  022D  2A31               	goto	u93_24
+  2789  022E                     u92_20:
+  2790  022E  1283               	bcf	3,5	;RP0=0, select bank0
+  2791  022F  1303               	bcf	3,6	;RP1=0, select bank0
+  2792  0230  1187               	bcf	7,3	;volatile
+  2793  0231                     u93_24:
+  2794  0231  2A33               	goto	i1l1061
+  2795  0232                     i1l177:
+  2796  0232  1187               	bcf	7,3	;volatile
+  2797  0233                     i1l1061:
+  2798                           
+  2799                           ;main.c: 172:     if(flags[26])PORTDbits.RD0=!PORTDbits.RD0;else PORTDbits.RD0=0;
+  2800  0233  083A               	movf	_flags+26,w
+  2801  0234  1903               	btfsc	3,2
+  2802  0235  2A37               	goto	u94_21
+  2803  0236  2A38               	goto	u94_20
+  2804  0237                     u94_21:
+  2805  0237  2A46               	goto	i1l179
+  2806  0238                     u94_20:
+  2807  0238                     i1l1063:
+  2808  0238  1003               	clrc
+  2809  0239  1C08               	btfss	8,0	;volatile
+  2810  023A  1403               	setc
+  2811  023B  1803               	btfsc	3,0
+  2812  023C  2A3E               	goto	u95_21
+  2813  023D  2A42               	goto	u95_20
+  2814  023E                     u95_21:
+  2815  023E  1283               	bcf	3,5	;RP0=0, select bank0
+  2816  023F  1303               	bcf	3,6	;RP1=0, select bank0
+  2817  0240  1408               	bsf	8,0	;volatile
+  2818  0241  2A45               	goto	u96_24
+  2819  0242                     u95_20:
+  2820  0242  1283               	bcf	3,5	;RP0=0, select bank0
+  2821  0243  1303               	bcf	3,6	;RP1=0, select bank0
+  2822  0244  1008               	bcf	8,0	;volatile
+  2823  0245                     u96_24:
+  2824  0245  2A47               	goto	i1l1065
+  2825  0246                     i1l179:
+  2826  0246  1008               	bcf	8,0	;volatile
+  2827  0247                     i1l1065:
+  2828                           
+  2829                           ;main.c: 173:     if(flags[27])PORTDbits.RD1=!PORTDbits.RD1;else PORTDbits.RD1=0;
+  2830  0247  083B               	movf	_flags+27,w
+  2831  0248  1903               	btfsc	3,2
+  2832  0249  2A4B               	goto	u97_21
+  2833  024A  2A4C               	goto	u97_20
+  2834  024B                     u97_21:
+  2835  024B  2A5A               	goto	i1l181
+  2836  024C                     u97_20:
+  2837  024C                     i1l1067:
+  2838  024C  1003               	clrc
+  2839  024D  1C88               	btfss	8,1	;volatile
+  2840  024E  1403               	setc
+  2841  024F  1803               	btfsc	3,0
+  2842  0250  2A52               	goto	u98_21
+  2843  0251  2A56               	goto	u98_20
+  2844  0252                     u98_21:
+  2845  0252  1283               	bcf	3,5	;RP0=0, select bank0
+  2846  0253  1303               	bcf	3,6	;RP1=0, select bank0
+  2847  0254  1488               	bsf	8,1	;volatile
+  2848  0255  2A59               	goto	u99_24
+  2849  0256                     u98_20:
+  2850  0256  1283               	bcf	3,5	;RP0=0, select bank0
+  2851  0257  1303               	bcf	3,6	;RP1=0, select bank0
+  2852  0258  1088               	bcf	8,1	;volatile
+  2853  0259                     u99_24:
+  2854  0259  2A5B               	goto	i1l183
+  2855  025A                     i1l181:
+  2856  025A  1088               	bcf	8,1	;volatile
+  2857  025B                     i1l183:
+  2858  025B  0871               	movf	??_interrupcion+1,w
+  2859  025C  008A               	movwf	10
+  2860  025D  0E70               	swapf	??_interrupcion,w
+  2861  025E  0083               	movwf	3
+  2862  025F  0EFE               	swapf	btemp,f
+  2863  0260  0E7E               	swapf	btemp,w
+  2864  0261  0009               	retfie
+  2865  0262                     __end_of_interrupcion:
+  2866  007E                     btemp	set	126	;btemp
+  2867  007E                     wtemp0	set	126
+  2868                           
+  2869                           	psect	intentry
+  2870  0004                     __pintentry:	
+  2871                           ;incstack = 0
+  2872                           ; Regs used in _interrupcion: [wreg+status,2+status,0]
+  2873                           
+  2874  0004                     interrupt_function:
+  2875  007E                     saved_w	set	btemp
+  2876  0004  00FE               	movwf	btemp
+  2877  0005  0E03               	swapf	3,w
+  2878  0006  00F0               	movwf	??_interrupcion
+  2879  0007  080A               	movf	10,w
+  2880  0008  00F1               	movwf	??_interrupcion+1
+  2881  0009  120A  118A  2822   	ljmp	_interrupcion
+  2882                           
+  2883                           	psect	config
+  2884                           
+  2885                           ;Config register CONFIG @ 0x2007
+  2886                           ;	Oscillator Selection bits
+  2887                           ;	FOSC = HS, HS oscillator
+  2888                           ;	Watchdog Timer Enable bit
+  2889                           ;	WDTE = OFF, WDT disabled
+  2890                           ;	Power-up Timer Enable bit
+  2891                           ;	PWRTE = ON, PWRT enabled
+  2892                           ;	Brown-out Reset Enable bit
+  2893                           ;	BOREN = ON, BOR enabled
+  2894                           ;	Low-Voltage (Single-Supply) In-Circuit Serial Programming Enable bit
+  2895                           ;	LVP = OFF, RB3 is digital I/O, HV on MCLR must be used for programming
+  2896                           ;	Data EEPROM Memory Code Protection bit
+  2897                           ;	CPD = OFF, Data EEPROM code protection off
+  2898                           ;	Flash Program Memory Write Enable bits
+  2899                           ;	WRT = OFF, Write protection off; all program memory may be written to by EECON control
+  2900                           ;	In-Circuit Debugger Mode bit
+  2901                           ;	DEBUG = 0x1, unprogrammed default
+  2902                           ;	Flash Program Memory Code Protection bit
+  2903                           ;	CP = OFF, Code protection off
+  2904  2007                     	org	8199
+  2905  2007  3F72               	dw	16242
+
+Data Sizes:
+    Strings     0
+    Constant    0
+    Data        1
+    BSS         28
+    Persistent  0
+    Stack       0
+
+Auto Spaces:
+    Space          Size  Autos    Used
+    COMMON           14     11      12
+    BANK0            80      3      31
+    BANK1            80      0       0
+    BANK3            96      0       0
+    BANK2            96      0       0
+
+Pointer List with Targets:
+
+    None.
+
+Critical Paths under _main in COMMON
+
+    _main->_Circulos
+    _Circulos->_Encendiendo_Extremos_Medio_1LED
+    _Circulos->_Encendiendo_Medio_Extremos_1LED
+    _Encendiendo_Medio_Extremos_1LED->_OFF_ALL
+    _Encendiendo_Extremos_Medio_1LED->_OFF_ALL
+    _BlinkAll->_OFF_ALL
+    _BlinkAll->_ON__ALL
+
+Critical Paths under _interrupcion in COMMON
+
+    None.
+
+Critical Paths under _main in BANK0
+
+    None.
+
+Critical Paths under _interrupcion in BANK0
+
+    None.
+
+Critical Paths under _main in BANK1
+
+    None.
+
+Critical Paths under _interrupcion in BANK1
+
+    None.
+
+Critical Paths under _main in BANK3
+
+    None.
+
+Critical Paths under _interrupcion in BANK3
+
+    None.
+
+Critical Paths under _main in BANK2
+
+    None.
+
+Critical Paths under _interrupcion in BANK2
+
+    None.
+
+Call Graph Tables:
+
+ ---------------------------------------------------------------------------------
+ (Depth) Function   	        Calls       Base Space   Used Autos Params    Refs
+ ---------------------------------------------------------------------------------
+ (0) _main                                                 4     4      0     736
+                                             10 COMMON     1     1      0
+                                              0 BANK0      3     3      0
+           _Apagando_Extremos_Medios
+              _Apagando_Final_Inicio
+              _Apagando_Inicio_Final
+           _Apagando_Medios_Extremos
+                           _BlinkAll
+                           _Circulos
+         _Encendiendo_Extremos_Medio
+           _Encendiendo_Final_Inicio
+           _Encendiendo_Inicio_Final
+         _Encendiendo_Medio_Extremos
+                          _TMR0_Init
+ ---------------------------------------------------------------------------------
+ (1) _TMR0_Init                                            0     0      0       0
+ ---------------------------------------------------------------------------------
+ (1) _Encendiendo_Medio_Extremos                           3     3      0      45
+                                              2 COMMON     3     3      0
+ ---------------------------------------------------------------------------------
+ (1) _Encendiendo_Inicio_Final                             3     3      0      30
+                                              2 COMMON     3     3      0
+ ---------------------------------------------------------------------------------
+ (1) _Encendiendo_Final_Inicio                             3     3      0      45
+                                              2 COMMON     3     3      0
+ ---------------------------------------------------------------------------------
+ (1) _Encendiendo_Extremos_Medio                           3     3      0      60
+                                              2 COMMON     3     3      0
+ ---------------------------------------------------------------------------------
+ (1) _Circulos                                             3     3      0     225
+                                              7 COMMON     3     3      0
+    _Encendiendo_Extremos_Medio_1LED
+    _Encendiendo_Medio_Extremos_1LED
+ ---------------------------------------------------------------------------------
+ (2) _Encendiendo_Medio_Extremos_1LED                      3     3      0      90
+                                              4 COMMON     3     3      0
+                            _OFF_ALL
+ ---------------------------------------------------------------------------------
+ (2) _Encendiendo_Extremos_Medio_1LED                      3     3      0     105
+                                              4 COMMON     3     3      0
+                            _OFF_ALL
+ ---------------------------------------------------------------------------------
+ (1) _BlinkAll                                             5     5      0     105
+                                              4 COMMON     5     5      0
+                            _OFF_ALL
+                            _ON__ALL
+ ---------------------------------------------------------------------------------
+ (2) _ON__ALL                                              2     2      0      30
+                                              2 COMMON     2     2      0
+ ---------------------------------------------------------------------------------
+ (3) _OFF_ALL                                              2     2      0      45
+                                              2 COMMON     2     2      0
+ ---------------------------------------------------------------------------------
+ (1) _Apagando_Medios_Extremos                             3     3      0      45
+                                              2 COMMON     3     3      0
+ ---------------------------------------------------------------------------------
+ (1) _Apagando_Inicio_Final                                3     3      0      30
+                                              2 COMMON     3     3      0
+ ---------------------------------------------------------------------------------
+ (1) _Apagando_Final_Inicio                                3     3      0      45
+                                              2 COMMON     3     3      0
+ ---------------------------------------------------------------------------------
+ (1) _Apagando_Extremos_Medios                             3     3      0      60
+                                              2 COMMON     3     3      0
+ ---------------------------------------------------------------------------------
+ Estimated maximum stack depth 3
+ ---------------------------------------------------------------------------------
+ (Depth) Function   	        Calls       Base Space   Used Autos Params    Refs
+ ---------------------------------------------------------------------------------
+ (4) _interrupcion                                         2     2      0       0
+                                              0 COMMON     2     2      0
+ ---------------------------------------------------------------------------------
+ Estimated maximum stack depth 4
+ ---------------------------------------------------------------------------------
+
+ Call Graph Graphs:
+
+ _main (ROOT)
+   _Apagando_Extremos_Medios
+   _Apagando_Final_Inicio
+   _Apagando_Inicio_Final
+   _Apagando_Medios_Extremos
+   _BlinkAll
+     _OFF_ALL
+     _ON__ALL
+   _Circulos
+     _Encendiendo_Extremos_Medio_1LED
+       _OFF_ALL
+     _Encendiendo_Medio_Extremos_1LED
+       _OFF_ALL
+   _Encendiendo_Extremos_Medio
+   _Encendiendo_Final_Inicio
+   _Encendiendo_Inicio_Final
+   _Encendiendo_Medio_Extremos
+   _TMR0_Init
+
+ _interrupcion (ROOT)
+
+ Address spaces:
+Name               Size   Autos  Total    Cost      Usage
+BANK3               60      0       0       9        0.0%
+BITBANK3            60      0       0       8        0.0%
+SFR3                 0      0       0       4        0.0%
+BITSFR3              0      0       0       4        0.0%
+BANK2               60      0       0      11        0.0%
+BITBANK2            60      0       0      10        0.0%
+SFR2                 0      0       0       5        0.0%
+BITSFR2              0      0       0       5        0.0%
+BANK1               50      0       0       7        0.0%
+BITBANK1            50      0       0       6        0.0%
+SFR1                 0      0       0       2        0.0%
+BITSFR1              0      0       0       2        0.0%
+BANK0               50      3      1F       5       38.8%
+BITBANK0            50      0       0       4        0.0%
+SFR0                 0      0       0       1        0.0%
+BITSFR0              0      0       0       1        0.0%
+COMMON               E      B       C       1       85.7%
+BITCOMMON            E      0       0       0        0.0%
+CODE                 0      0       0       0        0.0%
+DATA                 0      0      2B      12        0.0%
+ABS                  0      0      2B       3        0.0%
+NULL                 0      0       0       0        0.0%
+STACK                0      0       0       2        0.0%
+EEDATA             100      0       0       0        0.0%
+
+
+Microchip Technology PIC Macro Assembler V2.32 build 20210201212658 
+Symbol Table                                                                                   Fri May 06 15:29:34 2022
+
+        Encendiendo_Medio_Extremos_1LED@i 0076                  _Apagando_Medios_Extremos 03D2  
+                                      l51 04BF                                        l46 04AD  
+                                      l62 044E                                        l73 0468  
+                                      l57 0432                                        l90 03D1  
+                                      l67 0482                                        l85 03AD  
+                                      l95 0416                                        l79 0335  
+                                      u10 04BF                                        u11 04BE  
+                                      u20 04AD                                        u21 04AC  
+                                      u30 035F                                        u31 035E  
+                                      u40 0388                                        u41 0387  
+                                      u50 0432                                        u51 0431  
+                                      u60 044E                                        u61 044D  
+                                      u70 0482                                        u71 0481  
+                                      u80 0468                                        u81 0467  
+                                      u90 0335                                        u91 0334  
+                                      fsr 0004                                       l101 03F4  
+                                     l112 0388                                       l121 04CA  
+                                     l107 035F                                       l118 049A  
+                                     l801 04A3                                       l803 04A7  
+                                     l811 034F                                       l813 0354  
+                                     l805 0336                                       l901 03A6  
+                                     l831 0384                                       l823 0364  
+                                     l807 0338                                       l815 0358  
+                                     l911 03C0                                       l903 03AE  
+                                     l825 0372                                       l817 0360  
+                                     l809 0346                                       l913 03C9  
+                                     l841 042C                                       l833 0417  
+                                     l923 03F9                                       l931 03D2  
+                                     l827 037B                                       l915 03CD  
+                                     l851 043D                                       l843 0433  
+                                     l835 0419                                       l925 0405  
+                                     l917 03F5                                       l933 03D4  
+                                     l829 0380                                       l941 0484  
+                                     l909 03B2                                       l853 0446  
+                                     l837 041F                                       l927 040E  
+                                     l863 046D                                       l871 044F  
+                                     l935 03E0                                       l791 04B2  
+                                     l943 0486                                       l855 044A  
+                                     l839 0428                                       l929 0412  
+                                     l865 0472                                       l857 0469  
+                                     l873 0451                                       l937 03E9  
+                                     l793 04B7                                       l785 04AE  
+                                     l881 0306                                       l945 0490  
+                                     l849 0437                                       l867 047A  
+                                     l875 0456                                       l939 03ED  
+                                     l795 04BB                                       l883 0308  
+                                     l891 032F                                       l947 0494  
+                                     l869 047E                                       l877 045E  
+                                     l797 049B                                       l885 030D  
+                                     l893 0389                                       l949 04C0  
+                                     l879 0462                                       l799 049D  
+                                     l887 031A                                       l895 038B  
+                                     l889 032B                                       l897 0399  
+                                     l899 03A2                                       u100 03AD  
+                                     u101 03AC                                       u110 03D1  
+                                     u111 03D0                                       u120 0416  
+                                     u121 0415                                       u130 03F4  
+                                     u131 03F3                                       u140 049A  
+                                     u141 0499                   ??_Apagando_Inicio_Final 0072  
+                                     fsr0 0004                                       indf 0000  
+                                    l1201 0298                                      l1203 02A6  
+                                    l1221 02CF                                      l1213 02B2  
+                                    l1205 02AB                                      l1223 02E2  
+                                    l1215 02B7                                      l1207 02B1  
+                                    l1225 02E8                                      l1217 02C5  
+                         __end_of_OFF_ALL 04C0                                      l1227 02EF  
+                                    l1219 02CA                                      l1171 0262  
+                                    l1181 026A                                      l1173 0266  
+                                    l1191 0275                                      l1183 026D  
+                                    l1175 0267                                      l1193 027A  
+                                    l1185 026E                                      l1177 0268  
+                                    l1195 0288                                      l1187 026F  
+                                    l1179 0269                                      l1197 028D  
+                                    l1189 0270                                      l1199 0293  
+                                    u1110 02EF                                      u1111 02EE  
+                                    u1207 034A                                      u1127 0282  
+                                    u1217 0376                                      u1137 02A0  
+                                    u1227 0313                                      u1147 02BF  
+                                    u1237 0325                                      u1157 02D7  
+                                    u1247 03E4                                      u1167 039D  
+                                    u1257 045A                                      u1177 0423  
+                                    u1267 0476                                      u1187 0441  
+                                    u1277 0409                                      u1197 03C4  
+      __end_of_Encendiendo_Extremos_Medio 03D2                _Encendiendo_Extremos_Medio 03AE  
+                                    _TMR0 0001                                      _main 0262  
+                         __end_of_ON__ALL 04AE                                      btemp 007E  
+                                    start 000C                                     ?_main 0070  
+                                   i1l131 0066                                     i1l141 00CA  
+                                   i1l133 007A                                     i1l151 012E  
+                                   i1l143 00DE                                     i1l135 008E  
+                                   i1l127 003E                                     i1l161 0192  
+                                   i1l153 0142                                     i1l145 00F2  
+                                   i1l137 00A2                                     i1l129 0052  
+                                   i1l171 01F6                                     i1l163 01A6  
+                                   i1l155 0156                                     i1l147 0106  
+                                   i1l139 00B6                                     i1l181 025A  
+                                   i1l173 020A                                     i1l165 01BA  
+                                   i1l157 016A                                     i1l149 011A  
+                                   i1l175 021E                                     i1l167 01CE  
+                                   i1l159 017E                                     i1l183 025B  
+                                   i1l177 0232                                     i1l169 01E2  
+                                   i1l179 0246                                     i1l951 0022  
+                                   i1l961 003F                                     i1l953 0026  
+                                   i1l971 006C                                     i1l963 0044  
+                                   i1l955 0027                                     i1l981 00A3  
+                                   i1l973 007B                                     i1l965 0053  
+                                   i1l957 002B                                     i1l991 00D0  
+                                   i1l983 00A8                                     i1l975 0080  
+                                   i1l967 0058                                     i1l959 0030  
+                                   i1l993 00DF                                     i1l985 00B7  
+                                   i1l977 008F                                     i1l969 0067  
+                                   i1l995 00E4                                     i1l987 00BC  
+                                   i1l979 0094                                     i1l997 00F3  
+                                   i1l989 00CB                                     i1l999 00F8  
+                                   u20_20 004E                                     u20_21 004A  
+                                   u21_24 0051                                     u22_20 0058  
+                                   u22_21 0057                                     u30_24 008D  
+                                   u31_20 0094                                     u23_20 0062  
+                                   u15_20 0026                                     u31_21 0093  
+                                   u23_21 005E                                     u15_21 0025  
+                                   u40_20 00D0                                     u32_20 009E  
+                                   u16_20 0030                                     u40_21 00CF  
+                                   u32_21 009A                                     u16_21 002F  
+                                   u24_24 0065                                     u41_20 00DA  
+                                   u25_20 006C                                     u17_20 003A  
+                                   u41_21 00D6                                     u25_21 006B  
+                                   u17_21 0036                                     u33_24 00A1  
+                                   u50_20 0116                                     u34_20 00A8  
+                                   u26_20 0076                                     u50_21 0112  
+                                   u34_21 00A7                                     u26_21 0072  
+                                   u42_24 00DD                                     u18_24 003D  
+                                   u43_20 00E4                                     u35_20 00B2  
+                                   u19_20 0044                                     u43_21 00E3  
+                                   u35_21 00AE                                     u19_21 0043  
+                                   _PORTA 0005                                     _PORTB 0006  
+                                   _PORTC 0007                                     u51_24 0119  
+                                   u27_24 0079                                     _PORTD 0008  
+                                   u52_20 0120                                     u44_20 00EE  
+                                   u28_20 0080                                     u52_21 011F  
+                                   u44_21 00EA                                     u28_21 007F  
+                                   u60_24 0155                                     u36_24 00B5  
+                                   u61_20 015C                                     u53_20 012A  
+                                   u37_20 00BC                                     u29_20 008A  
+                                   u61_21 015B                                     u53_21 0126  
+                                   u37_21 00BB                                     u29_21 0086  
+                                   u45_24 00F1                                     u70_20 0198  
+                                   u62_20 0166                                     u46_20 00F8  
+                                   u38_20 00C6                                     u70_21 0197  
+                                   u62_21 0162                                     u46_21 00F7  
+                                   u38_21 00C2                                     u54_24 012D  
+                                   u71_20 01A2                                     u55_20 0134  
+                                   u47_20 0102                                     u71_21 019E  
+                                   u55_21 0133                                     u47_21 00FE  
+                                   u63_24 0169                                     u39_24 00C9  
+                                   u80_20 01DE                                     u64_20 0170  
+                                   u56_20 013E                                     u80_21 01DA  
+                                   u64_21 016F                                     u56_21 013A  
+                                   u72_24 01A5                                     u48_24 0105  
+                                   u73_20 01AC                                     u65_20 017A  
+                                   u49_20 010C                                     u73_21 01AB  
+                                   u65_21 0176                                     u49_21 010B  
+                                   _TRISA 0085                                     u81_24 01E1  
+                                   u57_24 0141                                     _TRISB 0086  
+                                   _TRISC 0087                                     _TRISD 0088  
+                                   u82_20 01E8                                     u74_20 01B6  
+                                   u58_20 0148                                     u82_21 01E7  
+                                   u74_21 01B2                                     u58_21 0147  
+                                   u90_24 021D                                     u66_24 017D  
+                                   u91_20 0224                                     u83_20 01F2  
+                                   u67_20 0184                                     u59_20 0152  
+                                   u91_21 0223                                     u83_21 01EE  
+                                   u67_21 0183                                     u59_21 014E  
+                                   u75_24 01B9                                     u92_20 022E  
+                                   u76_20 01C0                                     u68_20 018E  
+                                   u92_21 022A                                     u76_21 01BF  
+                                   u68_21 018A                                     u84_24 01F5  
+                                   u85_20 01FC                                     u77_20 01CA  
+                                   u85_21 01FB                                     u77_21 01C6  
+                                   u93_24 0231                                     u69_24 0191  
+                                   u94_20 0238                                     u86_20 0206  
+                                   u94_21 0237                                     u86_21 0202  
+                                   u78_24 01CD                                     u95_20 0242  
+                                   u79_20 01D4                                     u95_21 023E  
+                                   u79_21 01D3                                     u87_24 0209  
+                                   u88_20 0210                                     u88_21 020F  
+                                   u96_24 0245                                     u97_20 024C  
+                                   u89_20 021A                                     u97_21 024B  
+                                   u89_21 0216                                     u98_20 0256  
+                                   u98_21 0252                                     u99_24 0259  
+                      __size_of_TMR0_Init 000B                                     _flags 0020  
+                _Encendiendo_Final_Inicio 0433                                     main@i 007A  
+      __end_of_Encendiendo_Medio_Extremos 03AE                _Encendiendo_Medio_Extremos 0389  
+                                   pclath 000A                                     status 0003  
+                                   wtemp0 007E          __end_of_Encendiendo_Inicio_Final 0433  
+                        __end_of_BlinkAll 0336                          __end_of_Circulos 049B  
+          __size_of_Apagando_Final_Inicio 001A             __end_of_Apagando_Final_Inicio 0483  
+                         __initialization 000F                              __end_of_main 0305  
+                                  ??_main 003C                                 ??_OFF_ALL 0072  
+                                  _ADCON1 009F                                 ??_ON__ALL 0072  
+                                  i1l1001 0107                                    i1l1011 0134  
+                                  i1l1003 010C                                    i1l1021 016B  
+                                  i1l1013 0143                                    i1l1005 011B  
+                                  i1l1031 0198                                    i1l1023 0170  
+                                  i1l1015 0148                                    i1l1007 0120  
+                                  i1l1041 01CF                                    i1l1033 01A7  
+                                  i1l1025 017F                                    i1l1017 0157  
+                                  i1l1009 012F                                    i1l1051 01FC  
+                                  i1l1043 01D4                                    i1l1035 01AC  
+                                  i1l1027 0184                                    i1l1019 015C  
+                                  i1l1061 0233                                    i1l1053 020B  
+                                  i1l1045 01E3                                    i1l1037 01BB  
+                                  i1l1029 0193                                    i1l1063 0238  
+                                  i1l1055 0210                                    i1l1047 01E8  
+                                  i1l1039 01C0                                    i1l1065 0247  
+                                  i1l1057 021F                                    i1l1049 01F7  
+                                  i1l1067 024C                                    i1l1059 0224  
+                                  _INTCON 000B                    Apagando_Final_Inicio@i 0074  
+                                  _TMR0IF 005A                         __end_of_TMR0_Init 04CB  
+                            __pdataCOMMON 007B                                    saved_w 007E  
+                 __end_of__initialization 001E                ??_Apagando_Medios_Extremos 0072  
+               Encendiendo_Final_Inicio@i 0074                            __pcstackCOMMON 0070  
+                _Encendiendo_Inicio_Final 0417                             ?_interrupcion 0070  
+                           BlinkAll@veces 0077            __size_of_Apagando_Inicio_Final 001A  
+           __end_of_Apagando_Inicio_Final 0469                                 ?_BlinkAll 0070  
+                               ?_Circulos 0070         __size_of_Apagando_Extremos_Medios 0022  
+               ?_Apagando_Extremos_Medios 0070                                __pbssBANK0 0020  
+             ?_Encendiendo_Extremos_Medio 0070                            ??_interrupcion 0070  
+                              __pmaintext 0262                                __pintentry 0004  
+              ??_Encendiendo_Final_Inicio 0072                                   _OFF_ALL 04AE  
+                              ??_BlinkAll 0074                                ??_Circulos 0077  
+                                 _ON__ALL 049B   __end_of_Encendiendo_Extremos_Medio_1LED 0389  
+__size_of_Encendiendo_Extremos_Medio_1LED 0029         ??_Encendiendo_Extremos_Medio_1LED 0074  
+        ?_Encendiendo_Extremos_Medio_1LED 0070           _Encendiendo_Extremos_Medio_1LED 0360  
+             ?_Encendiendo_Medio_Extremos 0070               Encendiendo_Extremos_Medio@i 0074  
+                                 __ptext1 04C0                                   __ptext2 0389  
+                                 __ptext3 0417                                   __ptext4 0433  
+                                 __ptext5 03AE                                   __ptext6 0483  
+                                 __ptext7 0336                                   __ptext8 0360  
+                                 __ptext9 0305                                   _numLeds 007B  
+                                 clrloop0 04CC                      end_of_initialization 001E  
+                               BlinkAll@i 0078                                 Circulos@i 0079  
+                   _Apagando_Final_Inicio 0469                                 _TMR0_Init 04C0  
+                               _PORTAbits 0005                                 _PORTBbits 0006  
+                               _PORTCbits 0007                                 _PORTDbits 0008  
+     __size_of_Encendiendo_Extremos_Medio 0024   __end_of_Encendiendo_Medio_Extremos_1LED 0360  
+__size_of_Encendiendo_Medio_Extremos_1LED 002A         ??_Encendiendo_Medio_Extremos_1LED 0074  
+        ?_Encendiendo_Medio_Extremos_1LED 0070           _Encendiendo_Medio_Extremos_1LED 0336  
+                    __end_of_interrupcion 0262          Encendiendo_Extremos_Medio_1LED@i 0076  
+              ??_Encendiendo_Inicio_Final 0072                             __pidataCOMMON 04D3  
+        __end_of_Apagando_Extremos_Medios 0417                                ?_TMR0_Init 0070  
+     __size_of_Encendiendo_Medio_Extremos 0025                       start_initialization 000F  
+                       __size_of_BlinkAll 0031                         __size_of_Circulos 0018  
+                  ?_Apagando_Final_Inicio 0070                             Circulos@veces 0078  
+       __size_of_Apagando_Medios_Extremos 0023                 ?_Apagando_Medios_Extremos 0070  
+               Apagando_Extremos_Medios@i 0074                                  ?_OFF_ALL 0070  
+                               ___latbits 0002                             __pcstackBANK0 003C  
+                                ?_ON__ALL 0070                     _Apagando_Inicio_Final 044F  
+                                OFF_ALL@i 0073               Encendiendo_Medio_Extremos@i 0074  
+                             ??_TMR0_Init 0072                                  ON__ALL@i 0073  
+                   __size_of_interrupcion 0240                  _Apagando_Extremos_Medios 03F5  
+       __size_of_Encendiendo_Final_Inicio 001C                 ?_Encendiendo_Final_Inicio 0070  
+                       interrupt_function 0004                                 clear_ram0 04CB  
+                            _interrupcion 0022                                  _BlinkAll 0305  
+                        __size_of_OFF_ALL 0012                    ?_Apagando_Inicio_Final 0070  
+                                _Circulos 0483                          __size_of_ON__ALL 0013  
+                                __ptext10 049B                                  __ptext11 04AE  
+                                __ptext12 03D2                                  __ptext13 044F  
+                                __ptext14 0469                                  __ptext15 03F5  
+                                __ptext16 0022                    Apagando_Inicio_Final@i 0074  
+            ??_Encendiendo_Extremos_Medio 0072                             __size_of_main 00A3  
+                 ??_Apagando_Final_Inicio 0072          __end_of_Apagando_Medios_Extremos 03F5  
+               Apagando_Medios_Extremos@i 0074         __size_of_Encendiendo_Inicio_Final 001C  
+               ?_Encendiendo_Inicio_Final 0070                                  intlevel1 0000  
+            ??_Encendiendo_Medio_Extremos 0072                 Encendiendo_Inicio_Final@i 0074  
+              ??_Apagando_Extremos_Medios 0072                                _OPTION_REG 0081  
+        __end_of_Encendiendo_Final_Inicio 044F  

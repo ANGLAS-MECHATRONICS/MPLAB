@@ -1,0 +1,984 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"9 ./I2C.h
+[; ;./I2C.h: 9: void I2C_Start(void);
+[v _I2C_Start `(v ~T0 @X0 0 ef ]
+"8
+[; ;./I2C.h: 8: void I2C_Master_Wait(void);
+[v _I2C_Master_Wait `(v ~T0 @X0 0 ef ]
+"12
+[; ;./I2C.h: 12: void I2C_Master_Write(uint8_t dato);
+[v _I2C_Master_Write `(v ~T0 @X0 0 ef1`uc ]
+"10
+[; ;./I2C.h: 10: void I2C_Stop(void);
+[v _I2C_Stop `(v ~T0 @X0 0 ef ]
+[v F192 `(v ~T0 @X0 1 tf1`ul ]
+"12 F:\Program Files\Microchip\xc8\v2.40\pic\include\builtins.h
+[v __delay `JF192 ~T0 @X0 0 e ]
+[p i __delay ]
+"7 ./I2C.h
+[; ;./I2C.h: 7: void I2C_Master_Init(uint32_t clock);
+[v _I2C_Master_Init `(v ~T0 @X0 0 ef1`ul ]
+"34 ./LCD_I2C_16X2.h
+[; ;./LCD_I2C_16X2.h: 34: void LCD_I2C_ClearText(void);
+[v _LCD_I2C_ClearText `(v ~T0 @X0 0 ef ]
+"55 F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 55: __asm("UFRM equ 0F66h");
+[; <" UFRM equ 0F66h ;# ">
+"62
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 62: __asm("UFRML equ 0F66h");
+[; <" UFRML equ 0F66h ;# ">
+"140
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 140: __asm("UFRMH equ 0F67h");
+[; <" UFRMH equ 0F67h ;# ">
+"180
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 180: __asm("UIR equ 0F68h");
+[; <" UIR equ 0F68h ;# ">
+"236
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 236: __asm("UIE equ 0F69h");
+[; <" UIE equ 0F69h ;# ">
+"292
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 292: __asm("UEIR equ 0F6Ah");
+[; <" UEIR equ 0F6Ah ;# ">
+"343
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 343: __asm("UEIE equ 0F6Bh");
+[; <" UEIE equ 0F6Bh ;# ">
+"394
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 394: __asm("USTAT equ 0F6Ch");
+[; <" USTAT equ 0F6Ch ;# ">
+"454
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 454: __asm("UCON equ 0F6Dh");
+[; <" UCON equ 0F6Dh ;# ">
+"505
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 505: __asm("UADDR equ 0F6Eh");
+[; <" UADDR equ 0F6Eh ;# ">
+"569
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 569: __asm("UCFG equ 0F6Fh");
+[; <" UCFG equ 0F6Fh ;# ">
+"648
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 648: __asm("UEP0 equ 0F70h");
+[; <" UEP0 equ 0F70h ;# ">
+"756
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 756: __asm("UEP1 equ 0F71h");
+[; <" UEP1 equ 0F71h ;# ">
+"864
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 864: __asm("UEP2 equ 0F72h");
+[; <" UEP2 equ 0F72h ;# ">
+"972
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 972: __asm("UEP3 equ 0F73h");
+[; <" UEP3 equ 0F73h ;# ">
+"1080
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 1080: __asm("UEP4 equ 0F74h");
+[; <" UEP4 equ 0F74h ;# ">
+"1188
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 1188: __asm("UEP5 equ 0F75h");
+[; <" UEP5 equ 0F75h ;# ">
+"1296
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 1296: __asm("UEP6 equ 0F76h");
+[; <" UEP6 equ 0F76h ;# ">
+"1404
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 1404: __asm("UEP7 equ 0F77h");
+[; <" UEP7 equ 0F77h ;# ">
+"1512
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 1512: __asm("UEP8 equ 0F78h");
+[; <" UEP8 equ 0F78h ;# ">
+"1588
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 1588: __asm("UEP9 equ 0F79h");
+[; <" UEP9 equ 0F79h ;# ">
+"1664
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 1664: __asm("UEP10 equ 0F7Ah");
+[; <" UEP10 equ 0F7Ah ;# ">
+"1740
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 1740: __asm("UEP11 equ 0F7Bh");
+[; <" UEP11 equ 0F7Bh ;# ">
+"1816
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 1816: __asm("UEP12 equ 0F7Ch");
+[; <" UEP12 equ 0F7Ch ;# ">
+"1892
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 1892: __asm("UEP13 equ 0F7Dh");
+[; <" UEP13 equ 0F7Dh ;# ">
+"1968
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 1968: __asm("UEP14 equ 0F7Eh");
+[; <" UEP14 equ 0F7Eh ;# ">
+"2044
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 2044: __asm("UEP15 equ 0F7Fh");
+[; <" UEP15 equ 0F7Fh ;# ">
+"2120
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 2120: __asm("PORTA equ 0F80h");
+[; <" PORTA equ 0F80h ;# ">
+"2259
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 2259: __asm("PORTB equ 0F81h");
+[; <" PORTB equ 0F81h ;# ">
+"2369
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 2369: __asm("PORTC equ 0F82h");
+[; <" PORTC equ 0F82h ;# ">
+"2511
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 2511: __asm("PORTE equ 0F84h");
+[; <" PORTE equ 0F84h ;# ">
+"2550
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 2550: __asm("LATA equ 0F89h");
+[; <" LATA equ 0F89h ;# ">
+"2650
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 2650: __asm("LATB equ 0F8Ah");
+[; <" LATB equ 0F8Ah ;# ">
+"2762
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 2762: __asm("LATC equ 0F8Bh");
+[; <" LATC equ 0F8Bh ;# ">
+"2840
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 2840: __asm("TRISA equ 0F92h");
+[; <" TRISA equ 0F92h ;# ">
+"2845
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 2845: __asm("DDRA equ 0F92h");
+[; <" DDRA equ 0F92h ;# ">
+"3038
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3038: __asm("TRISB equ 0F93h");
+[; <" TRISB equ 0F93h ;# ">
+"3043
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3043: __asm("DDRB equ 0F93h");
+[; <" DDRB equ 0F93h ;# ">
+"3260
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3260: __asm("TRISC equ 0F94h");
+[; <" TRISC equ 0F94h ;# ">
+"3265
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3265: __asm("DDRC equ 0F94h");
+[; <" DDRC equ 0F94h ;# ">
+"3414
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3414: __asm("OSCTUNE equ 0F9Bh");
+[; <" OSCTUNE equ 0F9Bh ;# ">
+"3473
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3473: __asm("PIE1 equ 0F9Dh");
+[; <" PIE1 equ 0F9Dh ;# ">
+"3544
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3544: __asm("PIR1 equ 0F9Eh");
+[; <" PIR1 equ 0F9Eh ;# ">
+"3615
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3615: __asm("IPR1 equ 0F9Fh");
+[; <" IPR1 equ 0F9Fh ;# ">
+"3686
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3686: __asm("PIE2 equ 0FA0h");
+[; <" PIE2 equ 0FA0h ;# ">
+"3757
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3757: __asm("PIR2 equ 0FA1h");
+[; <" PIR2 equ 0FA1h ;# ">
+"3828
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3828: __asm("IPR2 equ 0FA2h");
+[; <" IPR2 equ 0FA2h ;# ">
+"3899
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3899: __asm("EECON1 equ 0FA6h");
+[; <" EECON1 equ 0FA6h ;# ">
+"3965
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3965: __asm("EECON2 equ 0FA7h");
+[; <" EECON2 equ 0FA7h ;# ">
+"3972
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3972: __asm("EEDATA equ 0FA8h");
+[; <" EEDATA equ 0FA8h ;# ">
+"3979
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3979: __asm("EEADR equ 0FA9h");
+[; <" EEADR equ 0FA9h ;# ">
+"3986
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3986: __asm("RCSTA equ 0FABh");
+[; <" RCSTA equ 0FABh ;# ">
+"3991
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 3991: __asm("RCSTA1 equ 0FABh");
+[; <" RCSTA1 equ 0FABh ;# ">
+"4196
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4196: __asm("TXSTA equ 0FACh");
+[; <" TXSTA equ 0FACh ;# ">
+"4201
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4201: __asm("TXSTA1 equ 0FACh");
+[; <" TXSTA1 equ 0FACh ;# ">
+"4452
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4452: __asm("TXREG equ 0FADh");
+[; <" TXREG equ 0FADh ;# ">
+"4457
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4457: __asm("TXREG1 equ 0FADh");
+[; <" TXREG1 equ 0FADh ;# ">
+"4464
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4464: __asm("RCREG equ 0FAEh");
+[; <" RCREG equ 0FAEh ;# ">
+"4469
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4469: __asm("RCREG1 equ 0FAEh");
+[; <" RCREG1 equ 0FAEh ;# ">
+"4476
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4476: __asm("SPBRG equ 0FAFh");
+[; <" SPBRG equ 0FAFh ;# ">
+"4481
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4481: __asm("SPBRG1 equ 0FAFh");
+[; <" SPBRG1 equ 0FAFh ;# ">
+"4488
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4488: __asm("SPBRGH equ 0FB0h");
+[; <" SPBRGH equ 0FB0h ;# ">
+"4495
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4495: __asm("T3CON equ 0FB1h");
+[; <" T3CON equ 0FB1h ;# ">
+"4616
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4616: __asm("TMR3 equ 0FB2h");
+[; <" TMR3 equ 0FB2h ;# ">
+"4623
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4623: __asm("TMR3L equ 0FB2h");
+[; <" TMR3L equ 0FB2h ;# ">
+"4630
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4630: __asm("TMR3H equ 0FB3h");
+[; <" TMR3H equ 0FB3h ;# ">
+"4637
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4637: __asm("CMCON equ 0FB4h");
+[; <" CMCON equ 0FB4h ;# ">
+"4727
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4727: __asm("CVRCON equ 0FB5h");
+[; <" CVRCON equ 0FB5h ;# ">
+"4812
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4812: __asm("ECCP1AS equ 0FB6h");
+[; <" ECCP1AS equ 0FB6h ;# ">
+"4817
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4817: __asm("CCP1AS equ 0FB6h");
+[; <" CCP1AS equ 0FB6h ;# ">
+"4942
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4942: __asm("ECCP1DEL equ 0FB7h");
+[; <" ECCP1DEL equ 0FB7h ;# ">
+"4947
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4947: __asm("CCP1DEL equ 0FB7h");
+[; <" CCP1DEL equ 0FB7h ;# ">
+"4982
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4982: __asm("BAUDCON equ 0FB8h");
+[; <" BAUDCON equ 0FB8h ;# ">
+"4987
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 4987: __asm("BAUDCTL equ 0FB8h");
+[; <" BAUDCTL equ 0FB8h ;# ">
+"5162
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5162: __asm("CCP2CON equ 0FBAh");
+[; <" CCP2CON equ 0FBAh ;# ">
+"5226
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5226: __asm("CCPR2 equ 0FBBh");
+[; <" CCPR2 equ 0FBBh ;# ">
+"5233
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5233: __asm("CCPR2L equ 0FBBh");
+[; <" CCPR2L equ 0FBBh ;# ">
+"5240
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5240: __asm("CCPR2H equ 0FBCh");
+[; <" CCPR2H equ 0FBCh ;# ">
+"5247
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5247: __asm("CCP1CON equ 0FBDh");
+[; <" CCP1CON equ 0FBDh ;# ">
+"5311
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5311: __asm("CCPR1 equ 0FBEh");
+[; <" CCPR1 equ 0FBEh ;# ">
+"5318
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5318: __asm("CCPR1L equ 0FBEh");
+[; <" CCPR1L equ 0FBEh ;# ">
+"5325
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5325: __asm("CCPR1H equ 0FBFh");
+[; <" CCPR1H equ 0FBFh ;# ">
+"5332
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5332: __asm("ADCON2 equ 0FC0h");
+[; <" ADCON2 equ 0FC0h ;# ">
+"5403
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5403: __asm("ADCON1 equ 0FC1h");
+[; <" ADCON1 equ 0FC1h ;# ">
+"5488
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5488: __asm("ADCON0 equ 0FC2h");
+[; <" ADCON0 equ 0FC2h ;# ">
+"5607
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5607: __asm("ADRES equ 0FC3h");
+[; <" ADRES equ 0FC3h ;# ">
+"5614
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5614: __asm("ADRESL equ 0FC3h");
+[; <" ADRESL equ 0FC3h ;# ">
+"5621
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5621: __asm("ADRESH equ 0FC4h");
+[; <" ADRESH equ 0FC4h ;# ">
+"5628
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5628: __asm("SSPCON2 equ 0FC5h");
+[; <" SSPCON2 equ 0FC5h ;# ">
+"5690
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5690: __asm("SSPCON1 equ 0FC6h");
+[; <" SSPCON1 equ 0FC6h ;# ">
+"5760
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 5760: __asm("SSPSTAT equ 0FC7h");
+[; <" SSPSTAT equ 0FC7h ;# ">
+"6008
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6008: __asm("SSPADD equ 0FC8h");
+[; <" SSPADD equ 0FC8h ;# ">
+"6015
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6015: __asm("SSPBUF equ 0FC9h");
+[; <" SSPBUF equ 0FC9h ;# ">
+"6022
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6022: __asm("T2CON equ 0FCAh");
+[; <" T2CON equ 0FCAh ;# ">
+"6120
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6120: __asm("PR2 equ 0FCBh");
+[; <" PR2 equ 0FCBh ;# ">
+"6125
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6125: __asm("MEMCON equ 0FCBh");
+[; <" MEMCON equ 0FCBh ;# ">
+"6230
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6230: __asm("TMR2 equ 0FCCh");
+[; <" TMR2 equ 0FCCh ;# ">
+"6237
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6237: __asm("T1CON equ 0FCDh");
+[; <" T1CON equ 0FCDh ;# ">
+"6340
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6340: __asm("TMR1 equ 0FCEh");
+[; <" TMR1 equ 0FCEh ;# ">
+"6347
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6347: __asm("TMR1L equ 0FCEh");
+[; <" TMR1L equ 0FCEh ;# ">
+"6354
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6354: __asm("TMR1H equ 0FCFh");
+[; <" TMR1H equ 0FCFh ;# ">
+"6361
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6361: __asm("RCON equ 0FD0h");
+[; <" RCON equ 0FD0h ;# ">
+"6510
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6510: __asm("WDTCON equ 0FD1h");
+[; <" WDTCON equ 0FD1h ;# ">
+"6538
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6538: __asm("HLVDCON equ 0FD2h");
+[; <" HLVDCON equ 0FD2h ;# ">
+"6543
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6543: __asm("LVDCON equ 0FD2h");
+[; <" LVDCON equ 0FD2h ;# ">
+"6808
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6808: __asm("OSCCON equ 0FD3h");
+[; <" OSCCON equ 0FD3h ;# ">
+"6891
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6891: __asm("T0CON equ 0FD5h");
+[; <" T0CON equ 0FD5h ;# ">
+"6961
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6961: __asm("TMR0 equ 0FD6h");
+[; <" TMR0 equ 0FD6h ;# ">
+"6968
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6968: __asm("TMR0L equ 0FD6h");
+[; <" TMR0L equ 0FD6h ;# ">
+"6975
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6975: __asm("TMR0H equ 0FD7h");
+[; <" TMR0H equ 0FD7h ;# ">
+"6982
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 6982: __asm("STATUS equ 0FD8h");
+[; <" STATUS equ 0FD8h ;# ">
+"7053
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7053: __asm("FSR2 equ 0FD9h");
+[; <" FSR2 equ 0FD9h ;# ">
+"7060
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7060: __asm("FSR2L equ 0FD9h");
+[; <" FSR2L equ 0FD9h ;# ">
+"7067
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7067: __asm("FSR2H equ 0FDAh");
+[; <" FSR2H equ 0FDAh ;# ">
+"7074
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7074: __asm("PLUSW2 equ 0FDBh");
+[; <" PLUSW2 equ 0FDBh ;# ">
+"7081
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7081: __asm("PREINC2 equ 0FDCh");
+[; <" PREINC2 equ 0FDCh ;# ">
+"7088
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7088: __asm("POSTDEC2 equ 0FDDh");
+[; <" POSTDEC2 equ 0FDDh ;# ">
+"7095
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7095: __asm("POSTINC2 equ 0FDEh");
+[; <" POSTINC2 equ 0FDEh ;# ">
+"7102
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7102: __asm("INDF2 equ 0FDFh");
+[; <" INDF2 equ 0FDFh ;# ">
+"7109
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7109: __asm("BSR equ 0FE0h");
+[; <" BSR equ 0FE0h ;# ">
+"7116
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7116: __asm("FSR1 equ 0FE1h");
+[; <" FSR1 equ 0FE1h ;# ">
+"7123
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7123: __asm("FSR1L equ 0FE1h");
+[; <" FSR1L equ 0FE1h ;# ">
+"7130
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7130: __asm("FSR1H equ 0FE2h");
+[; <" FSR1H equ 0FE2h ;# ">
+"7137
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7137: __asm("PLUSW1 equ 0FE3h");
+[; <" PLUSW1 equ 0FE3h ;# ">
+"7144
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7144: __asm("PREINC1 equ 0FE4h");
+[; <" PREINC1 equ 0FE4h ;# ">
+"7151
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7151: __asm("POSTDEC1 equ 0FE5h");
+[; <" POSTDEC1 equ 0FE5h ;# ">
+"7158
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7158: __asm("POSTINC1 equ 0FE6h");
+[; <" POSTINC1 equ 0FE6h ;# ">
+"7165
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7165: __asm("INDF1 equ 0FE7h");
+[; <" INDF1 equ 0FE7h ;# ">
+"7172
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7172: __asm("WREG equ 0FE8h");
+[; <" WREG equ 0FE8h ;# ">
+"7179
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7179: __asm("FSR0 equ 0FE9h");
+[; <" FSR0 equ 0FE9h ;# ">
+"7186
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7186: __asm("FSR0L equ 0FE9h");
+[; <" FSR0L equ 0FE9h ;# ">
+"7193
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7193: __asm("FSR0H equ 0FEAh");
+[; <" FSR0H equ 0FEAh ;# ">
+"7200
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7200: __asm("PLUSW0 equ 0FEBh");
+[; <" PLUSW0 equ 0FEBh ;# ">
+"7207
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7207: __asm("PREINC0 equ 0FECh");
+[; <" PREINC0 equ 0FECh ;# ">
+"7214
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7214: __asm("POSTDEC0 equ 0FEDh");
+[; <" POSTDEC0 equ 0FEDh ;# ">
+"7221
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7221: __asm("POSTINC0 equ 0FEEh");
+[; <" POSTINC0 equ 0FEEh ;# ">
+"7228
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7228: __asm("INDF0 equ 0FEFh");
+[; <" INDF0 equ 0FEFh ;# ">
+"7235
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7235: __asm("INTCON3 equ 0FF0h");
+[; <" INTCON3 equ 0FF0h ;# ">
+"7327
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7327: __asm("INTCON2 equ 0FF1h");
+[; <" INTCON2 equ 0FF1h ;# ">
+"7404
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7404: __asm("INTCON equ 0FF2h");
+[; <" INTCON equ 0FF2h ;# ">
+"7521
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7521: __asm("PROD equ 0FF3h");
+[; <" PROD equ 0FF3h ;# ">
+"7528
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7528: __asm("PRODL equ 0FF3h");
+[; <" PRODL equ 0FF3h ;# ">
+"7535
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7535: __asm("PRODH equ 0FF4h");
+[; <" PRODH equ 0FF4h ;# ">
+"7542
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7542: __asm("TABLAT equ 0FF5h");
+[; <" TABLAT equ 0FF5h ;# ">
+"7551
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7551: __asm("TBLPTR equ 0FF6h");
+[; <" TBLPTR equ 0FF6h ;# ">
+"7558
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7558: __asm("TBLPTRL equ 0FF6h");
+[; <" TBLPTRL equ 0FF6h ;# ">
+"7565
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7565: __asm("TBLPTRH equ 0FF7h");
+[; <" TBLPTRH equ 0FF7h ;# ">
+"7572
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7572: __asm("TBLPTRU equ 0FF8h");
+[; <" TBLPTRU equ 0FF8h ;# ">
+"7581
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7581: __asm("PCLAT equ 0FF9h");
+[; <" PCLAT equ 0FF9h ;# ">
+"7588
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7588: __asm("PC equ 0FF9h");
+[; <" PC equ 0FF9h ;# ">
+"7595
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7595: __asm("PCL equ 0FF9h");
+[; <" PCL equ 0FF9h ;# ">
+"7602
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7602: __asm("PCLATH equ 0FFAh");
+[; <" PCLATH equ 0FFAh ;# ">
+"7609
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7609: __asm("PCLATU equ 0FFBh");
+[; <" PCLATU equ 0FFBh ;# ">
+"7616
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7616: __asm("STKPTR equ 0FFCh");
+[; <" STKPTR equ 0FFCh ;# ">
+"7692
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7692: __asm("TOS equ 0FFDh");
+[; <" TOS equ 0FFDh ;# ">
+"7699
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7699: __asm("TOSL equ 0FFDh");
+[; <" TOSL equ 0FFDh ;# ">
+"7706
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7706: __asm("TOSH equ 0FFEh");
+[; <" TOSH equ 0FFEh ;# ">
+"7713
+[; ;F:\Program Files\Microchip\xc8\v2.40\pic\include\proc\pic18f2550.h: 7713: __asm("TOSU equ 0FFFh");
+[; <" TOSU equ 0FFFh ;# ">
+"7 LCD_I2C_16X2.c
+[; ;LCD_I2C_16X2.c: 7: void PCF8574_Write(uint8_t byte){
+[v _PCF8574_Write `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _PCF8574_Write ]
+[v _byte `uc ~T0 @X0 1 r1 ]
+[f ]
+"8
+[; ;LCD_I2C_16X2.c: 8:     I2C_Start();
+[e ( _I2C_Start ..  ]
+"9
+[; ;LCD_I2C_16X2.c: 9:     I2C_Master_Wait();
+[e ( _I2C_Master_Wait ..  ]
+"10
+[; ;LCD_I2C_16X2.c: 10:     I2C_Master_Write(0x4E);
+[e ( _I2C_Master_Write (1 -> -> 78 `i `uc ]
+"11
+[; ;LCD_I2C_16X2.c: 11:     I2C_Master_Wait();
+[e ( _I2C_Master_Wait ..  ]
+"12
+[; ;LCD_I2C_16X2.c: 12:     I2C_Master_Write(byte);
+[e ( _I2C_Master_Write (1 _byte ]
+"13
+[; ;LCD_I2C_16X2.c: 13:     I2C_Master_Wait();
+[e ( _I2C_Master_Wait ..  ]
+"14
+[; ;LCD_I2C_16X2.c: 14:     I2C_Stop();
+[e ( _I2C_Stop ..  ]
+"15
+[; ;LCD_I2C_16X2.c: 15:     I2C_Master_Wait();
+[e ( _I2C_Master_Wait ..  ]
+"16
+[; ;LCD_I2C_16X2.c: 16: }
+[e :UE 327 ]
+}
+"19
+[; ;LCD_I2C_16X2.c: 19: void LCD_I2C_WriteCommand(uint8_t command){
+[v _LCD_I2C_WriteCommand `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _LCD_I2C_WriteCommand ]
+[v _command `uc ~T0 @X0 1 r1 ]
+[f ]
+"20
+[; ;LCD_I2C_16X2.c: 20:     uint8_t highnibble;
+[v _highnibble `uc ~T0 @X0 1 a ]
+"21
+[; ;LCD_I2C_16X2.c: 21:     uint8_t lownibble;
+[v _lownibble `uc ~T0 @X0 1 a ]
+"23
+[; ;LCD_I2C_16X2.c: 23:     highnibble = (command & 0xF0) | 0x08;
+[e = _highnibble -> | & -> _command `i -> 240 `i -> 8 `i `uc ]
+"24
+[; ;LCD_I2C_16X2.c: 24:     lownibble = (uint8_t)(((command & 0x0F)<<4)| 0x08);
+[e = _lownibble -> | << & -> _command `i -> 15 `i -> 4 `i -> 8 `i `uc ]
+"26
+[; ;LCD_I2C_16X2.c: 26:     PCF8574_Write(highnibble | 0x04);
+[e ( _PCF8574_Write (1 -> | -> _highnibble `i -> 4 `i `uc ]
+"27
+[; ;LCD_I2C_16X2.c: 27:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"28
+[; ;LCD_I2C_16X2.c: 28:     PCF8574_Write(highnibble);
+[e ( _PCF8574_Write (1 _highnibble ]
+"29
+[; ;LCD_I2C_16X2.c: 29:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"31
+[; ;LCD_I2C_16X2.c: 31:     PCF8574_Write(lownibble | 0x04);
+[e ( _PCF8574_Write (1 -> | -> _lownibble `i -> 4 `i `uc ]
+"32
+[; ;LCD_I2C_16X2.c: 32:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"33
+[; ;LCD_I2C_16X2.c: 33:     PCF8574_Write(lownibble);
+[e ( _PCF8574_Write (1 _lownibble ]
+"34
+[; ;LCD_I2C_16X2.c: 34:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"35
+[; ;LCD_I2C_16X2.c: 35: }
+[e :UE 328 ]
+}
+"38
+[; ;LCD_I2C_16X2.c: 38: void LCD_I2C_WriteData(uint8_t data){
+[v _LCD_I2C_WriteData `(v ~T0 @X0 1 ef1`uc ]
+{
+[e :U _LCD_I2C_WriteData ]
+[v _data `uc ~T0 @X0 1 r1 ]
+[f ]
+"39
+[; ;LCD_I2C_16X2.c: 39:     uint8_t highnibble;
+[v _highnibble `uc ~T0 @X0 1 a ]
+"40
+[; ;LCD_I2C_16X2.c: 40:     uint8_t lownibble;
+[v _lownibble `uc ~T0 @X0 1 a ]
+"42
+[; ;LCD_I2C_16X2.c: 42:     highnibble = (data & 0xF0) | 0x08;
+[e = _highnibble -> | & -> _data `i -> 240 `i -> 8 `i `uc ]
+"43
+[; ;LCD_I2C_16X2.c: 43:     lownibble = (uint8_t)(((data & 0x0F)<<4)| 0x08);
+[e = _lownibble -> | << & -> _data `i -> 15 `i -> 4 `i -> 8 `i `uc ]
+"45
+[; ;LCD_I2C_16X2.c: 45:     PCF8574_Write(highnibble | 0x04 | 0x01);
+[e ( _PCF8574_Write (1 -> | | -> _highnibble `i -> 4 `i -> 1 `i `uc ]
+"46
+[; ;LCD_I2C_16X2.c: 46:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"47
+[; ;LCD_I2C_16X2.c: 47:     PCF8574_Write(highnibble | 0x01);
+[e ( _PCF8574_Write (1 -> | -> _highnibble `i -> 1 `i `uc ]
+"48
+[; ;LCD_I2C_16X2.c: 48:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"51
+[; ;LCD_I2C_16X2.c: 51:     PCF8574_Write(lownibble | 0x04 | 0x01);
+[e ( _PCF8574_Write (1 -> | | -> _lownibble `i -> 4 `i -> 1 `i `uc ]
+"52
+[; ;LCD_I2C_16X2.c: 52:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"53
+[; ;LCD_I2C_16X2.c: 53:     PCF8574_Write(lownibble | 0x01);
+[e ( _PCF8574_Write (1 -> | -> _lownibble `i -> 1 `i `uc ]
+"54
+[; ;LCD_I2C_16X2.c: 54:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"55
+[; ;LCD_I2C_16X2.c: 55: }
+[e :UE 329 ]
+}
+"57
+[; ;LCD_I2C_16X2.c: 57: void LCD_I2C_Init(void){
+[v _LCD_I2C_Init `(v ~T0 @X0 1 ef ]
+{
+[e :U _LCD_I2C_Init ]
+[f ]
+"59
+[; ;LCD_I2C_16X2.c: 59:     I2C_Master_Init(100000);
+[e ( _I2C_Master_Init (1 -> -> 100000 `l `ul ]
+"61
+[; ;LCD_I2C_16X2.c: 61:     PCF8574_Write(0x00);
+[e ( _PCF8574_Write (1 -> -> 0 `i `uc ]
+"62
+[; ;LCD_I2C_16X2.c: 62:     _delay((unsigned long)((1000)*(8000000L/4000.0)));
+[e ( __delay (1 -> * -> -> 1000 `i `d / -> -> 8000000 `l `d .4000.0 `ul ]
+"65
+[; ;LCD_I2C_16X2.c: 65:     PCF8574_Write(0x30);
+[e ( _PCF8574_Write (1 -> -> 48 `i `uc ]
+"66
+[; ;LCD_I2C_16X2.c: 66:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"67
+[; ;LCD_I2C_16X2.c: 67:     PCF8574_Write(0x34);
+[e ( _PCF8574_Write (1 -> -> 52 `i `uc ]
+"68
+[; ;LCD_I2C_16X2.c: 68:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"69
+[; ;LCD_I2C_16X2.c: 69:     PCF8574_Write(0x30);
+[e ( _PCF8574_Write (1 -> -> 48 `i `uc ]
+"70
+[; ;LCD_I2C_16X2.c: 70:     _delay((unsigned long)((5)*(8000000L/4000.0)));
+[e ( __delay (1 -> * -> -> 5 `i `d / -> -> 8000000 `l `d .4000.0 `ul ]
+"72
+[; ;LCD_I2C_16X2.c: 72:     PCF8574_Write(0x30);
+[e ( _PCF8574_Write (1 -> -> 48 `i `uc ]
+"73
+[; ;LCD_I2C_16X2.c: 73:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"74
+[; ;LCD_I2C_16X2.c: 74:     PCF8574_Write(0x34);
+[e ( _PCF8574_Write (1 -> -> 52 `i `uc ]
+"75
+[; ;LCD_I2C_16X2.c: 75:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"76
+[; ;LCD_I2C_16X2.c: 76:     PCF8574_Write(0x30);
+[e ( _PCF8574_Write (1 -> -> 48 `i `uc ]
+"78
+[; ;LCD_I2C_16X2.c: 78:     _delay((unsigned long)((5)*(8000000L/4000.0)));
+[e ( __delay (1 -> * -> -> 5 `i `d / -> -> 8000000 `l `d .4000.0 `ul ]
+"80
+[; ;LCD_I2C_16X2.c: 80:     PCF8574_Write(0x30);
+[e ( _PCF8574_Write (1 -> -> 48 `i `uc ]
+"81
+[; ;LCD_I2C_16X2.c: 81:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"82
+[; ;LCD_I2C_16X2.c: 82:     PCF8574_Write(0x34);
+[e ( _PCF8574_Write (1 -> -> 52 `i `uc ]
+"83
+[; ;LCD_I2C_16X2.c: 83:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"84
+[; ;LCD_I2C_16X2.c: 84:     PCF8574_Write(0x30);
+[e ( _PCF8574_Write (1 -> -> 48 `i `uc ]
+"86
+[; ;LCD_I2C_16X2.c: 86:     _delay((unsigned long)((250)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 250 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"89
+[; ;LCD_I2C_16X2.c: 89:     PCF8574_Write(0x20);
+[e ( _PCF8574_Write (1 -> -> 32 `i `uc ]
+"90
+[; ;LCD_I2C_16X2.c: 90:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"91
+[; ;LCD_I2C_16X2.c: 91:     PCF8574_Write(0x24);
+[e ( _PCF8574_Write (1 -> -> 36 `i `uc ]
+"92
+[; ;LCD_I2C_16X2.c: 92:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"93
+[; ;LCD_I2C_16X2.c: 93:     PCF8574_Write(0x20);
+[e ( _PCF8574_Write (1 -> -> 32 `i `uc ]
+"95
+[; ;LCD_I2C_16X2.c: 95:     _delay((unsigned long)((75)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 75 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"97
+[; ;LCD_I2C_16X2.c: 97:     PCF8574_Write(0x20);
+[e ( _PCF8574_Write (1 -> -> 32 `i `uc ]
+"98
+[; ;LCD_I2C_16X2.c: 98:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"99
+[; ;LCD_I2C_16X2.c: 99:     PCF8574_Write(0x24);
+[e ( _PCF8574_Write (1 -> -> 36 `i `uc ]
+"100
+[; ;LCD_I2C_16X2.c: 100:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"101
+[; ;LCD_I2C_16X2.c: 101:     PCF8574_Write(0x20);
+[e ( _PCF8574_Write (1 -> -> 32 `i `uc ]
+"103
+[; ;LCD_I2C_16X2.c: 103:     _delay((unsigned long)((75)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 75 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"105
+[; ;LCD_I2C_16X2.c: 105:     PCF8574_Write(0x80);
+[e ( _PCF8574_Write (1 -> -> 128 `i `uc ]
+"106
+[; ;LCD_I2C_16X2.c: 106:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"107
+[; ;LCD_I2C_16X2.c: 107:     PCF8574_Write(0x84);
+[e ( _PCF8574_Write (1 -> -> 132 `i `uc ]
+"108
+[; ;LCD_I2C_16X2.c: 108:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"109
+[; ;LCD_I2C_16X2.c: 109:     PCF8574_Write(0x80);
+[e ( _PCF8574_Write (1 -> -> 128 `i `uc ]
+"111
+[; ;LCD_I2C_16X2.c: 111:     _delay((unsigned long)((75)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 75 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"114
+[; ;LCD_I2C_16X2.c: 114:     PCF8574_Write(0x00);
+[e ( _PCF8574_Write (1 -> -> 0 `i `uc ]
+"115
+[; ;LCD_I2C_16X2.c: 115:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"116
+[; ;LCD_I2C_16X2.c: 116:     PCF8574_Write(0x04);
+[e ( _PCF8574_Write (1 -> -> 4 `i `uc ]
+"117
+[; ;LCD_I2C_16X2.c: 117:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"118
+[; ;LCD_I2C_16X2.c: 118:     PCF8574_Write(0x00);
+[e ( _PCF8574_Write (1 -> -> 0 `i `uc ]
+"120
+[; ;LCD_I2C_16X2.c: 120:      _delay((unsigned long)((75)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 75 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"123
+[; ;LCD_I2C_16X2.c: 123:     PCF8574_Write(0xC0);
+[e ( _PCF8574_Write (1 -> -> 192 `i `uc ]
+"124
+[; ;LCD_I2C_16X2.c: 124:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"125
+[; ;LCD_I2C_16X2.c: 125:     PCF8574_Write(0xC4);
+[e ( _PCF8574_Write (1 -> -> 196 `i `uc ]
+"126
+[; ;LCD_I2C_16X2.c: 126:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"127
+[; ;LCD_I2C_16X2.c: 127:     PCF8574_Write(0xC0);
+[e ( _PCF8574_Write (1 -> -> 192 `i `uc ]
+"129
+[; ;LCD_I2C_16X2.c: 129:      _delay((unsigned long)((75)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 75 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"132
+[; ;LCD_I2C_16X2.c: 132:     PCF8574_Write(0x00);
+[e ( _PCF8574_Write (1 -> -> 0 `i `uc ]
+"133
+[; ;LCD_I2C_16X2.c: 133:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"134
+[; ;LCD_I2C_16X2.c: 134:     PCF8574_Write(0x04);
+[e ( _PCF8574_Write (1 -> -> 4 `i `uc ]
+"135
+[; ;LCD_I2C_16X2.c: 135:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"136
+[; ;LCD_I2C_16X2.c: 136:     PCF8574_Write(0x00);
+[e ( _PCF8574_Write (1 -> -> 0 `i `uc ]
+"138
+[; ;LCD_I2C_16X2.c: 138:      _delay((unsigned long)((75)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 75 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"141
+[; ;LCD_I2C_16X2.c: 141:     PCF8574_Write(0x10);
+[e ( _PCF8574_Write (1 -> -> 16 `i `uc ]
+"142
+[; ;LCD_I2C_16X2.c: 142:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"143
+[; ;LCD_I2C_16X2.c: 143:     PCF8574_Write(0x14);
+[e ( _PCF8574_Write (1 -> -> 20 `i `uc ]
+"144
+[; ;LCD_I2C_16X2.c: 144:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"145
+[; ;LCD_I2C_16X2.c: 145:     PCF8574_Write(0x10);
+[e ( _PCF8574_Write (1 -> -> 16 `i `uc ]
+"147
+[; ;LCD_I2C_16X2.c: 147:      _delay((unsigned long)((2)*(8000000L/4000.0)));
+[e ( __delay (1 -> * -> -> 2 `i `d / -> -> 8000000 `l `d .4000.0 `ul ]
+"151
+[; ;LCD_I2C_16X2.c: 151:     PCF8574_Write(0x00);
+[e ( _PCF8574_Write (1 -> -> 0 `i `uc ]
+"152
+[; ;LCD_I2C_16X2.c: 152:     _delay((unsigned long)((02)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 2 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"153
+[; ;LCD_I2C_16X2.c: 153:     PCF8574_Write(0x04);
+[e ( _PCF8574_Write (1 -> -> 4 `i `uc ]
+"154
+[; ;LCD_I2C_16X2.c: 154:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"155
+[; ;LCD_I2C_16X2.c: 155:     PCF8574_Write(0x00);
+[e ( _PCF8574_Write (1 -> -> 0 `i `uc ]
+"157
+[; ;LCD_I2C_16X2.c: 157:      _delay((unsigned long)((75)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 75 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"159
+[; ;LCD_I2C_16X2.c: 159:     PCF8574_Write(0x60);
+[e ( _PCF8574_Write (1 -> -> 96 `i `uc ]
+"160
+[; ;LCD_I2C_16X2.c: 160:     _delay((unsigned long)((02)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 2 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"161
+[; ;LCD_I2C_16X2.c: 161:     PCF8574_Write(0x64);
+[e ( _PCF8574_Write (1 -> -> 100 `i `uc ]
+"162
+[; ;LCD_I2C_16X2.c: 162:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"163
+[; ;LCD_I2C_16X2.c: 163:     PCF8574_Write(0x60);
+[e ( _PCF8574_Write (1 -> -> 96 `i `uc ]
+"165
+[; ;LCD_I2C_16X2.c: 165:      _delay((unsigned long)((75)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 75 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"167
+[; ;LCD_I2C_16X2.c: 167:     PCF8574_Write(0x00);
+[e ( _PCF8574_Write (1 -> -> 0 `i `uc ]
+"168
+[; ;LCD_I2C_16X2.c: 168:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"169
+[; ;LCD_I2C_16X2.c: 169:     PCF8574_Write(0x04);
+[e ( _PCF8574_Write (1 -> -> 4 `i `uc ]
+"170
+[; ;LCD_I2C_16X2.c: 170:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"171
+[; ;LCD_I2C_16X2.c: 171:     PCF8574_Write(0x00);
+[e ( _PCF8574_Write (1 -> -> 0 `i `uc ]
+"173
+[; ;LCD_I2C_16X2.c: 173:     _delay((unsigned long)((75)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 75 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"175
+[; ;LCD_I2C_16X2.c: 175:     PCF8574_Write(0x20);
+[e ( _PCF8574_Write (1 -> -> 32 `i `uc ]
+"176
+[; ;LCD_I2C_16X2.c: 176:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"177
+[; ;LCD_I2C_16X2.c: 177:     PCF8574_Write(0x24);
+[e ( _PCF8574_Write (1 -> -> 36 `i `uc ]
+"178
+[; ;LCD_I2C_16X2.c: 178:     _delay((unsigned long)((20)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"179
+[; ;LCD_I2C_16X2.c: 179:     PCF8574_Write(0x20);
+[e ( _PCF8574_Write (1 -> -> 32 `i `uc ]
+"181
+[; ;LCD_I2C_16X2.c: 181:     _delay((unsigned long)((75)*(8000000L/4000000.0)));
+[e ( __delay (1 -> * -> -> 75 `i `d / -> -> 8000000 `l `d .4000000.0 `ul ]
+"183
+[; ;LCD_I2C_16X2.c: 183:     LCD_I2C_ClearText();
+[e ( _LCD_I2C_ClearText ..  ]
+"184
+[; ;LCD_I2C_16X2.c: 184: }
+[e :UE 330 ]
+}
+"187
+[; ;LCD_I2C_16X2.c: 187: void LCD_I2C_ClearText(){
+[v _LCD_I2C_ClearText `(v ~T0 @X0 1 ef ]
+{
+[e :U _LCD_I2C_ClearText ]
+[f ]
+"188
+[; ;LCD_I2C_16X2.c: 188:   LCD_I2C_WriteCommand(0x01);
+[e ( _LCD_I2C_WriteCommand (1 -> -> 1 `i `uc ]
+"189
+[; ;LCD_I2C_16X2.c: 189:   _delay((unsigned long)((5)*(8000000L/4000.0)));
+[e ( __delay (1 -> * -> -> 5 `i `d / -> -> 8000000 `l `d .4000.0 `ul ]
+"190
+[; ;LCD_I2C_16X2.c: 190: }
+[e :UE 331 ]
+}
+"193
+[; ;LCD_I2C_16X2.c: 193: void LCD_I2C_WriteText(uint8_t row, uint8_t col, char* string){
+[v _LCD_I2C_WriteText `(v ~T0 @X0 1 ef3`uc`uc`*uc ]
+{
+[e :U _LCD_I2C_WriteText ]
+[v _row `uc ~T0 @X0 1 r1 ]
+[v _col `uc ~T0 @X0 1 r2 ]
+[v _string `*uc ~T0 @X0 1 r3 ]
+[f ]
+"195
+[; ;LCD_I2C_16X2.c: 195:     switch (row) {
+[e $U 334  ]
+{
+"196
+[; ;LCD_I2C_16X2.c: 196:         case 0: col |= 0x80;break;
+[e :U 335 ]
+[e =| _col -> -> 128 `i `uc ]
+[e $U 333  ]
+"197
+[; ;LCD_I2C_16X2.c: 197:         case 1: col |= 0xC0;break;
+[e :U 336 ]
+[e =| _col -> -> 192 `i `uc ]
+[e $U 333  ]
+"198
+[; ;LCD_I2C_16X2.c: 198:         case 2: col |= 0x94;break;
+[e :U 337 ]
+[e =| _col -> -> 148 `i `uc ]
+[e $U 333  ]
+"199
+[; ;LCD_I2C_16X2.c: 199:         case 3: col |= 0xD4;break;
+[e :U 338 ]
+[e =| _col -> -> 212 `i `uc ]
+[e $U 333  ]
+"200
+[; ;LCD_I2C_16X2.c: 200:         default:col |= 0x80;break;
+[e :U 339 ]
+[e =| _col -> -> 128 `i `uc ]
+[e $U 333  ]
+"201
+[; ;LCD_I2C_16X2.c: 201:     }
+}
+[e $U 333  ]
+[e :U 334 ]
+[e [\ -> _row `i , $ -> 0 `i 335
+ , $ -> 1 `i 336
+ , $ -> 2 `i 337
+ , $ -> 3 `i 338
+ 339 ]
+[e :U 333 ]
+"203
+[; ;LCD_I2C_16X2.c: 203:     LCD_I2C_WriteCommand(col);
+[e ( _LCD_I2C_WriteCommand (1 _col ]
+"206
+[; ;LCD_I2C_16X2.c: 206:     while (*string)
+[e $U 340  ]
+[e :U 341 ]
+"207
+[; ;LCD_I2C_16X2.c: 207:         LCD_I2C_WriteData(*string++);
+[e ( _LCD_I2C_WriteData (1 -> *U ++ _string * -> -> 1 `i `x -> -> # *U _string `i `x `uc ]
+[e :U 340 ]
+"206
+[; ;LCD_I2C_16X2.c: 206:     while (*string)
+[e $ != -> *U _string `i -> 0 `i 341  ]
+[e :U 342 ]
+"208
+[; ;LCD_I2C_16X2.c: 208: }
+[e :UE 332 ]
+}

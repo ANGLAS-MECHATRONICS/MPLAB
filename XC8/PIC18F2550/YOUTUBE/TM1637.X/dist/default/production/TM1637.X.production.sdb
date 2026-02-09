@@ -1,0 +1,236 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F2550 ]
+[d frameptr 4065 ]
+"4 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"86 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+"10 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"14 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\YOUTUBE\TM1637.X\main.c
+[v _main main `(v  1 e 1 0 ]
+"17 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\YOUTUBE\TM1637.X\TM1637.c
+[v _Start Start `(v  1 e 1 0 ]
+"27
+[v _Write_Byte Write_Byte `(v  1 e 1 0 ]
+"47
+[v _Ack Ack `(v  1 e 1 0 ]
+"58
+[v _Stop Stop `(v  1 e 1 0 ]
+"69
+[v _TM1637_Init TM1637_Init `(v  1 e 1 0 ]
+"76
+[v _segDig segDig `(uc  1 e 1 0 ]
+"93
+[v _TM1637_Dig_Num TM1637_Dig_Num `(v  1 e 1 0 ]
+"110
+[v _TM1637_Numeros TM1637_Numeros `(v  1 e 1 0 ]
+"131
+[v _TM1637_Clear TM1637_Clear `(v  1 e 1 0 ]
+"135
+[v _TM1637 TM1637 `(v  1 e 1 0 ]
+[s S132 . 1 `uc 1 RC0 1 0 :1:0 
+`uc 1 RC1 1 0 :1:1 
+`uc 1 RC2 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 RC4 1 0 :1:4 
+`uc 1 RC5 1 0 :1:5 
+`uc 1 RC6 1 0 :1:6 
+`uc 1 RC7 1 0 :1:7 
+]
+"2408 C:/Program Files/Microchip/MPLABX/v5.50/packs/Microchip/PIC18Fxxxx_DFP/1.2.26/xc8\pic\include\proc\pic18f2550.h
+[s S141 . 1 `uc 1 T1OSO 1 0 :1:0 
+`uc 1 T1OSI 1 0 :1:1 
+`uc 1 CCP1 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 TX 1 0 :1:6 
+`uc 1 RX 1 0 :1:7 
+]
+[s S148 . 1 `uc 1 T13CKI 1 0 :1:0 
+`uc 1 . 1 0 :1:1 
+`uc 1 P1A 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 CK 1 0 :1:6 
+`uc 1 DT 1 0 :1:7 
+]
+[s S155 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 CCP2 1 0 :1:1 
+`uc 1 PA1 1 0 :1:2 
+]
+[s S159 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 PA2 1 0 :1:1 
+]
+[u S162 . 1 `S132 1 . 1 0 `S141 1 . 1 0 `S148 1 . 1 0 `S155 1 . 1 0 `S159 1 . 1 0 ]
+[v _PORTCbits PORTCbits `VES162  1 e 1 @3970 ]
+[s S100 . 1 `uc 1 LATC0 1 0 :1:0 
+`uc 1 LATC1 1 0 :1:1 
+`uc 1 LATC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 LATC6 1 0 :1:6 
+`uc 1 LATC7 1 0 :1:7 
+]
+"2782
+[s S107 . 1 `uc 1 LC0 1 0 :1:0 
+`uc 1 LC1 1 0 :1:1 
+`uc 1 LC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 LC6 1 0 :1:6 
+`uc 1 LC7 1 0 :1:7 
+]
+[u S114 . 1 `S100 1 . 1 0 `S107 1 . 1 0 ]
+[v _LATCbits LATCbits `VES114  1 e 1 @3979 ]
+[s S66 . 1 `uc 1 TRISC0 1 0 :1:0 
+`uc 1 TRISC1 1 0 :1:1 
+`uc 1 TRISC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 TRISC6 1 0 :1:6 
+`uc 1 TRISC7 1 0 :1:7 
+]
+"3285
+[s S73 . 1 `uc 1 RC0 1 0 :1:0 
+`uc 1 RC1 1 0 :1:1 
+`uc 1 RC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 RC6 1 0 :1:6 
+`uc 1 RC7 1 0 :1:7 
+]
+[u S80 . 1 `S66 1 . 1 0 `S73 1 . 1 0 ]
+[v _TRISCbits TRISCbits `VES80  1 e 1 @3988 ]
+"5400
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @4033 ]
+"6805
+[v _OSCCON OSCCON `VEuc  1 e 1 @4051 ]
+"14 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\YOUTUBE\TM1637.X\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"37
+[v main@i i `us  1 a 2 20 ]
+"43
+} 0
+"69 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\YOUTUBE\TM1637.X\TM1637.c
+[v _TM1637_Init TM1637_Init `(v  1 e 1 0 ]
+{
+[v TM1637_Init@BRIGHT BRIGHT `uc  1 a 1 wreg ]
+[v TM1637_Init@BRIGHT BRIGHT `uc  1 a 1 wreg ]
+[v TM1637_Init@BRIGHT BRIGHT `uc  1 a 1 2 ]
+"74
+} 0
+"93
+[v _TM1637_Dig_Num TM1637_Dig_Num `(v  1 e 1 0 ]
+{
+[v TM1637_Dig_Num@digito digito `uc  1 a 1 wreg ]
+[v TM1637_Dig_Num@digito digito `uc  1 a 1 wreg ]
+[v TM1637_Dig_Num@segment segment `uc  1 p 1 3 ]
+"95
+[v TM1637_Dig_Num@digito digito `uc  1 a 1 4 ]
+"107
+} 0
+"131
+[v _TM1637_Clear TM1637_Clear `(v  1 e 1 0 ]
+{
+"133
+} 0
+"135
+[v _TM1637 TM1637 `(v  1 e 1 0 ]
+{
+"137
+[v TM1637@dig4 dig4 `uc  1 a 1 17 ]
+[v TM1637@dig3 dig3 `uc  1 a 1 16 ]
+[v TM1637@dig2 dig2 `uc  1 a 1 15 ]
+[v TM1637@dig1 dig1 `uc  1 a 1 14 ]
+"135
+[v TM1637@numero numero `us  1 p 2 12 ]
+"156
+} 0
+"7 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwmod@counter counter `uc  1 a 1 11 ]
+"7
+[v ___lwmod@dividend dividend `ui  1 p 2 7 ]
+[v ___lwmod@divisor divisor `ui  1 p 2 9 ]
+"25
+} 0
+"7 C:\Program Files\Microchip\xc8\v2.32\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwdiv@quotient quotient `ui  1 a 2 4 ]
+"11
+[v ___lwdiv@counter counter `uc  1 a 1 6 ]
+"7
+[v ___lwdiv@dividend dividend `ui  1 p 2 0 ]
+[v ___lwdiv@divisor divisor `ui  1 p 2 2 ]
+"30
+} 0
+"110 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F2550\YOUTUBE\TM1637.X\TM1637.c
+[v _TM1637_Numeros TM1637_Numeros `(v  1 e 1 0 ]
+{
+[v TM1637_Numeros@segD0 segD0 `uc  1 a 1 wreg ]
+[v TM1637_Numeros@segD0 segD0 `uc  1 a 1 wreg ]
+[v TM1637_Numeros@segD1 segD1 `uc  1 p 1 3 ]
+[v TM1637_Numeros@segD2 segD2 `uc  1 p 1 4 ]
+[v TM1637_Numeros@segD3 segD3 `uc  1 p 1 5 ]
+"112
+[v TM1637_Numeros@segD0 segD0 `uc  1 a 1 6 ]
+"130
+} 0
+"76
+[v _segDig segDig `(uc  1 e 1 0 ]
+{
+[v segDig@segment segment `uc  1 a 1 wreg ]
+[v segDig@segment segment `uc  1 a 1 wreg ]
+[v segDig@segment segment `uc  1 a 1 2 ]
+"91
+} 0
+"27
+[v _Write_Byte Write_Byte `(v  1 e 1 0 ]
+{
+[v Write_Byte@oneByte oneByte `uc  1 a 1 wreg ]
+"28
+[v Write_Byte@i i `uc  1 a 1 1 ]
+"27
+[v Write_Byte@oneByte oneByte `uc  1 a 1 wreg ]
+[v Write_Byte@oneByte oneByte `uc  1 a 1 0 ]
+"44
+} 0
+"58
+[v _Stop Stop `(v  1 e 1 0 ]
+{
+"66
+} 0
+"17
+[v _Start Start `(v  1 e 1 0 ]
+{
+"24
+} 0
+"47
+[v _Ack Ack `(v  1 e 1 0 ]
+{
+"55
+} 0

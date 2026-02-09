@@ -1,0 +1,1459 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F4550 ]
+[d frameptr 4065 ]
+"6 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\ADC.c
+[v _ADC_Init ADC_Init `(v  1 e 1 0 ]
+"15
+[v _ADC_Read ADC_Read `(us  1 e 2 0 ]
+"6 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\EEPROM.c
+[v _eeprom_writex eeprom_writex `(v  1 e 1 0 ]
+"23
+[v _eeprom_readx eeprom_readx `(uc  1 e 1 0 ]
+"7 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+"1 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\abs.c
+[v _abs abs `(i  1 e 2 0 ]
+"7 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\aldiv.c
+[v ___aldiv __aldiv `(l  1 e 4 0 ]
+"7 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\almod.c
+[v ___almod __almod `(l  1 e 4 0 ]
+"193 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\doprnt.c
+[v _pad pad `(v  1 s 1 pad ]
+"513
+[v _dtoa dtoa `(v  1 s 1 dtoa ]
+"1001
+[v _utoa utoa `(v  1 s 1 utoa ]
+"1055
+[v _xtoa xtoa `(v  1 s 1 xtoa ]
+"1158
+[v _read_prec_or_width read_prec_or_width `(i  1 s 2 read_prec_or_width ]
+"1177
+[v _vfpfcnvrt vfpfcnvrt `(v  1 s 1 vfpfcnvrt ]
+"1817
+[v _vfprintf vfprintf `(i  1 e 2 0 ]
+"4 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"43 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+"86 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"7 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\llmod.c
+[v ___llmod __llmod `(ul  1 e 4 0 ]
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\nf_fputc.c
+[v _fputc fputc `(i  1 e 2 0 ]
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\nf_fputs.c
+[v _fputs fputs `(i  1 e 2 0 ]
+"9 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\nf_sprintf.c
+[v _sprintf sprintf `(i  1 e 2 0 ]
+"7 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\putch.c
+[v _putch putch `(v  1 e 1 0 ]
+"10 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+"15 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"10 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+"6 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\I2C.c
+[v _I2C_Master_Init I2C_Master_Init `(v  1 e 1 0 ]
+"21
+[v _I2C_Master_Wait I2C_Master_Wait `(v  1 e 1 0 ]
+"25
+[v _I2C_Start I2C_Start `(v  1 e 1 0 ]
+"30
+[v _I2C_Stop I2C_Stop `(v  1 e 1 0 ]
+"40
+[v _I2C_Master_Write I2C_Master_Write `(v  1 e 1 0 ]
+"7 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\LCD_I2C.c
+[v _PCF8574_Write PCF8574_Write `(v  1 e 1 0 ]
+"19
+[v _LCD_I2C_WriteCommand LCD_I2C_WriteCommand `(v  1 e 1 0 ]
+"38
+[v _LCD_I2C_WriteData LCD_I2C_WriteData `(v  1 e 1 0 ]
+"57
+[v _LCD_I2C_Init LCD_I2C_Init `(v  1 e 1 0 ]
+"100
+[v _LCD_I2C_ClearText LCD_I2C_ClearText `(v  1 e 1 0 ]
+"106
+[v _LCD_I2C_WriteText LCD_I2C_WriteText `(v  1 e 1 0 ]
+"123
+[v _LCD_I2C_CGRAM_CreateChar LCD_I2C_CGRAM_CreateChar `(v  1 e 1 0 ]
+"133
+[v _LCD_I2C_CGRAM_WriteChar LCD_I2C_CGRAM_WriteChar `(v  1 e 1 0 ]
+"132 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\main.c
+[v _BTN_PRESS BTN_PRESS `(us  1 e 2 0 ]
+"159
+[v _ControlButtonSelect ControlButtonSelect `(v  1 e 1 0 ]
+"195
+[v _ControlButtonRele ControlButtonRele `(v  1 e 1 0 ]
+"211
+[v _FILL_FINGERS FILL_FINGERS `(v  1 e 1 0 ]
+"222
+[v _SOUND_BUZZER_OK SOUND_BUZZER_OK `(v  1 e 1 0 ]
+"234
+[v _SOUND_BUZZER_ERROR SOUND_BUZZER_ERROR `(v  1 e 1 0 ]
+"241
+[v _ON_RELE ON_RELE `(v  1 e 1 0 ]
+"259
+[v _OFF_RELE OFF_RELE `(v  1 e 1 0 ]
+"277
+[v _ON_ALL_RELES ON_ALL_RELES `(v  1 e 1 0 ]
+"281
+[v _OFF_ALL_RELES OFF_ALL_RELES `(v  1 e 1 0 ]
+"287
+[v _main main `(v  1 e 1 0 ]
+"34 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\R502A.c
+[v _Fingerprint_Init Fingerprint_Init `(v  1 e 1 0 ]
+"39
+[v _sendPackComand sendPackComand `(v  1 e 1 0 ]
+"115
+[v _VfyPwd VfyPwd `(uc  1 e 1 0 ]
+"138
+[v _showLCD_VfyPwd showLCD_VfyPwd `(v  1 e 1 0 ]
+"160
+[v _ReadSysParameters ReadSysParameters `(v  1 e 1 0 ]
+"168
+[v _showLCD_ReadSysPara showLCD_ReadSysPara `(v  1 e 1 0 ]
+"253
+[v _showLCD_F_Search showLCD_F_Search `(us  1 e 2 0 ]
+"288
+[v _showLCD_F_Store showLCD_F_Store `(v  1 e 1 0 ]
+"326
+[v _showLCD_F_DeletChar showLCD_F_DeletChar `(v  1 e 1 0 ]
+"360
+[v _showLCD_F_TemplateNum showLCD_F_TemplateNum `(v  1 e 1 0 ]
+"389
+[v _showLCD_F_Empty showLCD_F_Empty `(v  1 e 1 0 ]
+"416
+[v _F_GenImg F_GenImg `(v  1 e 1 0 ]
+"430
+[v _F_Img2Tz_1 F_Img2Tz_1 `(v  1 e 1 0 ]
+"439
+[v _F_Img2Tz_2 F_Img2Tz_2 `(v  1 e 1 0 ]
+"448
+[v _F_Search F_Search `(v  1 e 1 0 ]
+"462
+[v _F_RegModel F_RegModel `(v  1 e 1 0 ]
+"471
+[v _F_Store F_Store `(v  1 e 1 0 ]
+"484
+[v _F_DeletChar F_DeletChar `(v  1 e 1 0 ]
+"499
+[v _F_TemplateNum F_TemplateNum `(v  1 e 1 0 ]
+"507
+[v _F_Empty F_Empty `(v  1 e 1 0 ]
+"515
+[v _getFingerprintID getFingerprintID `(us  1 e 2 0 ]
+"533
+[v _fingerLEDControl fingerLEDControl `(v  1 e 1 0 ]
+"8 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\TIMERS_INTERRUPT.c
+[v _interrupcion interrupcion `IIH(v  1 e 1 0 ]
+"6 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\UART.c
+[v _UART_Init UART_Init `(v  1 e 1 0 ]
+"21
+[v _UART_Available UART_Available `(uc  1 e 1 0 ]
+"25
+[v _UART_Write_Chr UART_Write_Chr `(v  1 e 1 0 ]
+"34
+[v _UART_Read UART_Read `(uc  1 e 1 0 ]
+"17 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X/R502A.h
+[v _FingerLibrarySize FingerLibrarySize `uc  1 e 1 0 ]
+"4 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X/TIMERS_INTERRUPT.h
+[v _posDatosRX posDatosRX `uc  1 e 1 0 ]
+"5
+[v _respFingerprint respFingerprint `[28]uc  1 e 28 0 ]
+[s S1066 . 1 `uc 1 RA0 1 0 :1:0 
+`uc 1 RA1 1 0 :1:1 
+`uc 1 RA2 1 0 :1:2 
+`uc 1 RA3 1 0 :1:3 
+`uc 1 RA4 1 0 :1:4 
+`uc 1 RA5 1 0 :1:5 
+`uc 1 RA6 1 0 :1:6 
+]
+"2353 F:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/PIC18Fxxxx_DFP/1.6.159/xc8\pic\include\proc\pic18f4550.h
+[s S1074 . 1 `uc 1 AN0 1 0 :1:0 
+`uc 1 AN1 1 0 :1:1 
+`uc 1 AN2 1 0 :1:2 
+`uc 1 AN3 1 0 :1:3 
+`uc 1 T0CKI 1 0 :1:4 
+`uc 1 AN4 1 0 :1:5 
+`uc 1 OSC2 1 0 :1:6 
+]
+[s S1082 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 VREFM 1 0 :1:2 
+`uc 1 VREFP 1 0 :1:3 
+`uc 1 . 1 0 :1:4 
+`uc 1 LVDIN 1 0 :1:5 
+]
+[s S1088 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 HLVDIN 1 0 :1:5 
+]
+[s S1091 . 1 `uc 1 ULPWUIN 1 0 :1:0 
+]
+[u S1093 . 1 `S1066 1 . 1 0 `S1074 1 . 1 0 `S1082 1 . 1 0 `S1088 1 . 1 0 `S1091 1 . 1 0 ]
+[v _PORTAbits PORTAbits `VES1093  1 e 1 @3968 ]
+[s S967 . 1 `uc 1 RE0 1 0 :1:0 
+`uc 1 RE1 1 0 :1:1 
+`uc 1 RE2 1 0 :1:2 
+`uc 1 RE3 1 0 :1:3 
+`uc 1 . 1 0 :3:4 
+`uc 1 RDPU 1 0 :1:7 
+]
+"2868
+[s S974 . 1 `uc 1 CK1SPP 1 0 :1:0 
+`uc 1 CK2SPP 1 0 :1:1 
+`uc 1 OESPP 1 0 :1:2 
+]
+[s S978 . 1 `uc 1 PD2 1 0 :1:0 
+`uc 1 PC2 1 0 :1:1 
+`uc 1 CCP10 1 0 :1:2 
+`uc 1 CCP9E 1 0 :1:3 
+`uc 1 . 1 0 :3:4 
+`uc 1 CCP2E 1 0 :1:7 
+]
+[s S985 . 1 `uc 1 RDE 1 0 :1:0 
+`uc 1 WRE 1 0 :1:1 
+`uc 1 CS 1 0 :1:2 
+`uc 1 PC3E 1 0 :1:3 
+`uc 1 . 1 0 :3:4 
+`uc 1 PA2E 1 0 :1:7 
+]
+[s S992 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 PB2 1 0 :1:2 
+`uc 1 . 1 0 :4:3 
+`uc 1 RE7 1 0 :1:7 
+]
+[u S997 . 1 `S967 1 . 1 0 `S974 1 . 1 0 `S978 1 . 1 0 `S985 1 . 1 0 `S992 1 . 1 0 ]
+[v _PORTEbits PORTEbits `VES997  1 e 1 @3972 ]
+[s S826 . 1 `uc 1 LATB0 1 0 :1:0 
+`uc 1 LATB1 1 0 :1:1 
+`uc 1 LATB2 1 0 :1:2 
+`uc 1 LATB3 1 0 :1:3 
+`uc 1 LATB4 1 0 :1:4 
+`uc 1 LATB5 1 0 :1:5 
+`uc 1 LATB6 1 0 :1:6 
+`uc 1 LATB7 1 0 :1:7 
+]
+"3100
+[s S835 . 1 `uc 1 LB0 1 0 :1:0 
+`uc 1 LB1 1 0 :1:1 
+`uc 1 LB2 1 0 :1:2 
+`uc 1 LB3 1 0 :1:3 
+`uc 1 LB4 1 0 :1:4 
+`uc 1 LB5 1 0 :1:5 
+`uc 1 LB6 1 0 :1:6 
+`uc 1 LB7 1 0 :1:7 
+]
+[u S844 . 1 `S826 1 . 1 0 `S835 1 . 1 0 ]
+[v _LATBbits LATBbits `VES844  1 e 1 @3978 ]
+[s S794 . 1 `uc 1 LATC0 1 0 :1:0 
+`uc 1 LATC1 1 0 :1:1 
+`uc 1 LATC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 LATC6 1 0 :1:6 
+`uc 1 LATC7 1 0 :1:7 
+]
+"3208
+[s S801 . 1 `uc 1 LC0 1 0 :1:0 
+`uc 1 LC1 1 0 :1:1 
+`uc 1 LC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 LC6 1 0 :1:6 
+`uc 1 LC7 1 0 :1:7 
+]
+[u S808 . 1 `S794 1 . 1 0 `S801 1 . 1 0 ]
+[v _LATCbits LATCbits `VES808  1 e 1 @3979 ]
+[s S866 . 1 `uc 1 LATD0 1 0 :1:0 
+`uc 1 LATD1 1 0 :1:1 
+`uc 1 LATD2 1 0 :1:2 
+`uc 1 LATD3 1 0 :1:3 
+`uc 1 LATD4 1 0 :1:4 
+`uc 1 LATD5 1 0 :1:5 
+`uc 1 LATD6 1 0 :1:6 
+`uc 1 LATD7 1 0 :1:7 
+]
+"3290
+[s S875 . 1 `uc 1 LD0 1 0 :1:0 
+`uc 1 LD1 1 0 :1:1 
+`uc 1 LD2 1 0 :1:2 
+`uc 1 LD3 1 0 :1:3 
+`uc 1 LD4 1 0 :1:4 
+`uc 1 LD5 1 0 :1:5 
+`uc 1 LD6 1 0 :1:6 
+`uc 1 LD7 1 0 :1:7 
+]
+[u S884 . 1 `S866 1 . 1 0 `S875 1 . 1 0 ]
+[v _LATDbits LATDbits `VES884  1 e 1 @3980 ]
+"3427
+[v _TRISA TRISA `VEuc  1 e 1 @3986 ]
+"3625
+[v _TRISB TRISB `VEuc  1 e 1 @3987 ]
+[s S24 . 1 `uc 1 TRISB0 1 0 :1:0 
+`uc 1 TRISB1 1 0 :1:1 
+`uc 1 TRISB2 1 0 :1:2 
+`uc 1 TRISB3 1 0 :1:3 
+`uc 1 TRISB4 1 0 :1:4 
+`uc 1 TRISB5 1 0 :1:5 
+`uc 1 TRISB6 1 0 :1:6 
+`uc 1 TRISB7 1 0 :1:7 
+]
+"3657
+[s S33 . 1 `uc 1 RB0 1 0 :1:0 
+`uc 1 RB1 1 0 :1:1 
+`uc 1 RB2 1 0 :1:2 
+`uc 1 RB3 1 0 :1:3 
+`uc 1 RB4 1 0 :1:4 
+`uc 1 RB5 1 0 :1:5 
+`uc 1 RB6 1 0 :1:6 
+`uc 1 RB7 1 0 :1:7 
+]
+[u S42 . 1 `S24 1 . 1 0 `S33 1 . 1 0 ]
+[v _TRISBbits TRISBbits `VES42  1 e 1 @3987 ]
+"3847
+[v _TRISC TRISC `VEuc  1 e 1 @3988 ]
+[s S541 . 1 `uc 1 TRISC0 1 0 :1:0 
+`uc 1 TRISC1 1 0 :1:1 
+`uc 1 TRISC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 TRISC6 1 0 :1:6 
+`uc 1 TRISC7 1 0 :1:7 
+]
+"3875
+[s S548 . 1 `uc 1 RC0 1 0 :1:0 
+`uc 1 RC1 1 0 :1:1 
+`uc 1 RC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 RC6 1 0 :1:6 
+`uc 1 RC7 1 0 :1:7 
+]
+[u S555 . 1 `S541 1 . 1 0 `S548 1 . 1 0 ]
+[v _TRISCbits TRISCbits `VES555  1 e 1 @3988 ]
+"4001
+[v _TRISD TRISD `VEuc  1 e 1 @3989 ]
+"4223
+[v _TRISE TRISE `VEuc  1 e 1 @3990 ]
+[s S577 . 1 `uc 1 TMR1IF 1 0 :1:0 
+`uc 1 TMR2IF 1 0 :1:1 
+`uc 1 CCP1IF 1 0 :1:2 
+`uc 1 SSPIF 1 0 :1:3 
+`uc 1 TXIF 1 0 :1:4 
+`uc 1 RCIF 1 0 :1:5 
+`uc 1 ADIF 1 0 :1:6 
+`uc 1 SPPIF 1 0 :1:7 
+]
+"4492
+[s S586 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 TX1IF 1 0 :1:4 
+`uc 1 RC1IF 1 0 :1:5 
+`uc 1 . 1 0 :1:6 
+`uc 1 PSPIF 1 0 :1:7 
+]
+[u S592 . 1 `S577 1 . 1 0 `S586 1 . 1 0 ]
+[v _PIR1bits PIR1bits `VES592  1 e 1 @3998 ]
+[s S1378 . 1 `uc 1 CCP2IF 1 0 :1:0 
+`uc 1 TMR3IF 1 0 :1:1 
+`uc 1 HLVDIF 1 0 :1:2 
+`uc 1 BCLIF 1 0 :1:3 
+`uc 1 EEIF 1 0 :1:4 
+`uc 1 USBIF 1 0 :1:5 
+`uc 1 CMIF 1 0 :1:6 
+`uc 1 OSCFIF 1 0 :1:7 
+]
+"4728
+[s S1387 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 LVDIF 1 0 :1:2 
+]
+[u S1390 . 1 `S1378 1 . 1 0 `S1387 1 . 1 0 ]
+[v _PIR2bits PIR2bits `VES1390  1 e 1 @4001 ]
+"4849
+[v _EECON1 EECON1 `VEuc  1 e 1 @4006 ]
+[s S1322 . 1 `uc 1 RD 1 0 :1:0 
+`uc 1 WR 1 0 :1:1 
+`uc 1 WREN 1 0 :1:2 
+`uc 1 WRERR 1 0 :1:3 
+`uc 1 FREE 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 CFGS 1 0 :1:6 
+`uc 1 EEPGD 1 0 :1:7 
+]
+"4870
+[s S1331 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 EEFS 1 0 :1:6 
+]
+[u S1334 . 1 `S1322 1 . 1 0 `S1331 1 . 1 0 ]
+[v _EECON1bits EECON1bits `VES1334  1 e 1 @4006 ]
+"4915
+[v _EECON2 EECON2 `VEuc  1 e 1 @4007 ]
+"4922
+[v _EEDATA EEDATA `VEuc  1 e 1 @4008 ]
+"4929
+[v _EEADR EEADR `VEuc  1 e 1 @4009 ]
+"4936
+[v _RCSTA RCSTA `VEuc  1 e 1 @4011 ]
+[s S665 . 1 `uc 1 RX9D 1 0 :1:0 
+`uc 1 OERR 1 0 :1:1 
+`uc 1 FERR 1 0 :1:2 
+`uc 1 ADDEN 1 0 :1:3 
+`uc 1 CREN 1 0 :1:4 
+`uc 1 SREN 1 0 :1:5 
+`uc 1 RX9 1 0 :1:6 
+`uc 1 SPEN 1 0 :1:7 
+]
+"4977
+[s S674 . 1 `uc 1 . 1 0 :3:0 
+`uc 1 ADEN 1 0 :1:3 
+]
+[s S677 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 SRENA 1 0 :1:5 
+]
+[s S680 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 RC8_9 1 0 :1:6 
+]
+[s S683 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 RC9 1 0 :1:6 
+]
+[s S686 . 1 `uc 1 RCD8 1 0 :1:0 
+]
+[u S688 . 1 `S665 1 . 1 0 `S674 1 . 1 0 `S677 1 . 1 0 `S680 1 . 1 0 `S683 1 . 1 0 `S686 1 . 1 0 ]
+[v _RCSTAbits RCSTAbits `VES688  1 e 1 @4011 ]
+"5146
+[v _TXSTA TXSTA `VEuc  1 e 1 @4012 ]
+[s S611 . 1 `uc 1 TX9D 1 0 :1:0 
+`uc 1 TRMT 1 0 :1:1 
+`uc 1 BRGH 1 0 :1:2 
+`uc 1 SENDB 1 0 :1:3 
+`uc 1 SYNC 1 0 :1:4 
+`uc 1 TXEN 1 0 :1:5 
+`uc 1 TX9 1 0 :1:6 
+`uc 1 CSRC 1 0 :1:7 
+]
+"5185
+[s S620 . 1 `uc 1 TX9D1 1 0 :1:0 
+`uc 1 TRMT1 1 0 :1:1 
+`uc 1 BRGH1 1 0 :1:2 
+`uc 1 SENDB1 1 0 :1:3 
+`uc 1 SYNC1 1 0 :1:4 
+`uc 1 TXEN1 1 0 :1:5 
+`uc 1 TX91 1 0 :1:6 
+`uc 1 CSRC1 1 0 :1:7 
+]
+[s S629 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 TX8_9 1 0 :1:6 
+]
+[s S632 . 1 `uc 1 TXD8 1 0 :1:0 
+]
+[u S634 . 1 `S611 1 . 1 0 `S620 1 . 1 0 `S629 1 . 1 0 `S632 1 . 1 0 ]
+[v _TXSTAbits TXSTAbits `VES634  1 e 1 @4012 ]
+"5402
+[v _TXREG TXREG `VEuc  1 e 1 @4013 ]
+"5414
+[v _RCREG RCREG `VEuc  1 e 1 @4014 ]
+"5426
+[v _SPBRG SPBRG `VEuc  1 e 1 @4015 ]
+[s S1430 . 1 `uc 1 ADCS 1 0 :3:0 
+`uc 1 ACQT 1 0 :3:3 
+`uc 1 . 1 0 :1:6 
+`uc 1 ADFM 1 0 :1:7 
+]
+"6531
+[s S1435 . 1 `uc 1 ADCS0 1 0 :1:0 
+`uc 1 ADCS1 1 0 :1:1 
+`uc 1 ADCS2 1 0 :1:2 
+`uc 1 ACQT0 1 0 :1:3 
+`uc 1 ACQT1 1 0 :1:4 
+`uc 1 ACQT2 1 0 :1:5 
+]
+[u S1442 . 1 `S1430 1 . 1 0 `S1435 1 . 1 0 ]
+[v _ADCON2bits ADCON2bits `VES1442  1 e 1 @4032 ]
+"6581
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @4033 ]
+[s S1458 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GO_NOT_DONE 1 0 :1:1 
+]
+"6710
+[s S1461 . 1 `uc 1 ADON 1 0 :1:0 
+`uc 1 GO_nDONE 1 0 :1:1 
+`uc 1 CHS 1 0 :4:2 
+]
+[s S1465 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GO_DONE 1 0 :1:1 
+`uc 1 CHS0 1 0 :1:2 
+`uc 1 CHS1 1 0 :1:3 
+`uc 1 CHS2 1 0 :1:4 
+`uc 1 CHS3 1 0 :1:5 
+]
+[s S1472 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 DONE 1 0 :1:1 
+]
+[s S1475 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GO 1 0 :1:1 
+]
+[s S1478 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 NOT_DONE 1 0 :1:1 
+]
+[s S1481 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 nDONE 1 0 :1:1 
+]
+[s S1484 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GODONE 1 0 :1:1 
+]
+[u S1487 . 1 `S1458 1 . 1 0 `S1461 1 . 1 0 `S1465 1 . 1 0 `S1472 1 . 1 0 `S1475 1 . 1 0 `S1478 1 . 1 0 `S1481 1 . 1 0 `S1484 1 . 1 0 ]
+[v _ADCON0bits ADCON0bits `VES1487  1 e 1 @4034 ]
+"6792
+[v _ADRESL ADRESL `VEuc  1 e 1 @4035 ]
+"6799
+[v _ADRESH ADRESH `VEuc  1 e 1 @4036 ]
+"6806
+[v _SSPCON2 SSPCON2 `VEuc  1 e 1 @4037 ]
+[s S234 . 1 `uc 1 SEN 1 0 :1:0 
+`uc 1 RSEN 1 0 :1:1 
+`uc 1 PEN 1 0 :1:2 
+`uc 1 RCEN 1 0 :1:3 
+`uc 1 ACKEN 1 0 :1:4 
+`uc 1 ACKDT 1 0 :1:5 
+`uc 1 ACKSTAT 1 0 :1:6 
+`uc 1 GCEN 1 0 :1:7 
+]
+"6823
+[u S243 . 1 `S234 1 . 1 0 ]
+[v _SSPCON2bits SSPCON2bits `VES243  1 e 1 @4037 ]
+[s S205 . 1 `uc 1 SSPM 1 0 :4:0 
+`uc 1 CKP 1 0 :1:4 
+`uc 1 SSPEN 1 0 :1:5 
+`uc 1 SSPOV 1 0 :1:6 
+`uc 1 WCOL 1 0 :1:7 
+]
+"6888
+[s S211 . 1 `uc 1 SSPM0 1 0 :1:0 
+`uc 1 SSPM1 1 0 :1:1 
+`uc 1 SSPM2 1 0 :1:2 
+`uc 1 SSPM3 1 0 :1:3 
+]
+[u S216 . 1 `S205 1 . 1 0 `S211 1 . 1 0 ]
+[v _SSPCON1bits SSPCON1bits `VES216  1 e 1 @4038 ]
+"6938
+[v _SSPSTAT SSPSTAT `VEuc  1 e 1 @4039 ]
+[s S64 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 R_NOT_W 1 0 :1:2 
+]
+"7021
+[s S67 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 D_NOT_A 1 0 :1:5 
+]
+[s S70 . 1 `uc 1 BF 1 0 :1:0 
+`uc 1 UA 1 0 :1:1 
+`uc 1 R_nW 1 0 :1:2 
+`uc 1 S 1 0 :1:3 
+`uc 1 P 1 0 :1:4 
+`uc 1 D_nA 1 0 :1:5 
+`uc 1 CKE 1 0 :1:6 
+`uc 1 SMP 1 0 :1:7 
+]
+[s S79 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 R_W 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 D_A 1 0 :1:5 
+]
+[s S84 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 I2C_READ 1 0 :1:2 
+`uc 1 I2C_START 1 0 :1:3 
+`uc 1 I2C_STOP 1 0 :1:4 
+`uc 1 I2C_DAT 1 0 :1:5 
+]
+[s S90 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 nW 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 nA 1 0 :1:5 
+]
+[s S95 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 NOT_WRITE 1 0 :1:2 
+]
+[s S98 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 NOT_ADDRESS 1 0 :1:5 
+]
+[s S101 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 nWRITE 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 nADDRESS 1 0 :1:5 
+]
+[s S106 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 READ_WRITE 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 DATA_ADDRESS 1 0 :1:5 
+]
+[s S111 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 R 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 D 1 0 :1:5 
+]
+[s S116 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 RW 1 0 :1:2 
+`uc 1 START 1 0 :1:3 
+`uc 1 STOP 1 0 :1:4 
+`uc 1 DA 1 0 :1:5 
+]
+[s S122 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 NOT_W 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 NOT_A 1 0 :1:5 
+]
+[u S127 . 1 `S64 1 . 1 0 `S67 1 . 1 0 `S70 1 . 1 0 `S79 1 . 1 0 `S84 1 . 1 0 `S90 1 . 1 0 `S95 1 . 1 0 `S98 1 . 1 0 `S101 1 . 1 0 `S106 1 . 1 0 `S111 1 . 1 0 `S116 1 . 1 0 `S122 1 . 1 0 ]
+[v _SSPSTATbits SSPSTATbits `VES127  1 e 1 @4039 ]
+"7186
+[v _SSPADD SSPADD `VEuc  1 e 1 @4040 ]
+"7193
+[v _SSPBUF SSPBUF `VEuc  1 e 1 @4041 ]
+[s S911 . 1 `uc 1 RBIF 1 0 :1:0 
+`uc 1 INT0IF 1 0 :1:1 
+`uc 1 TMR0IF 1 0 :1:2 
+`uc 1 RBIE 1 0 :1:3 
+`uc 1 INT0IE 1 0 :1:4 
+`uc 1 TMR0IE 1 0 :1:5 
+`uc 1 PEIE_GIEL 1 0 :1:6 
+`uc 1 GIE_GIEH 1 0 :1:7 
+]
+"8614
+[s S920 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 INT0F 1 0 :1:1 
+`uc 1 T0IF 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 INT0E 1 0 :1:4 
+`uc 1 T0IE 1 0 :1:5 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+[s S929 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 GIEL 1 0 :1:6 
+`uc 1 GIEH 1 0 :1:7 
+]
+[u S933 . 1 `S911 1 . 1 0 `S920 1 . 1 0 `S929 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES933  1 e 1 @4082 ]
+"9205
+[v _CREN CREN `VEb  1 e 0 @32092 ]
+"10444
+[v _RCIE RCIE `VEb  1 e 0 @31981 ]
+"10447
+[v _RCIF RCIF `VEb  1 e 0 @31989 ]
+"153 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\doprnt.c
+[v _prec prec `i  1 s 2 prec ]
+[v _width width `i  1 s 2 width ]
+"154
+[v _flags flags `uc  1 s 1 flags ]
+"185
+[v _dbuf dbuf `[32]uc  1 s 32 dbuf ]
+"60 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\main.c
+[v _mensajeInicial_L1 mensajeInicial_L1 `[16]uc  1 e 16 0 ]
+"61
+[v _mensajeInicial_L2 mensajeInicial_L2 `[16]uc  1 e 16 0 ]
+"98
+[v _ch_Vacio ch_Vacio `C[8]uc  1 e 8 0 ]
+"99
+[v _ch_Lleno ch_Lleno `C[8]uc  1 e 8 0 ]
+"100
+[v _ch_Select ch_Select `C[8]uc  1 e 8 0 ]
+"101
+[v _ch_Back ch_Back `C[8]uc  1 e 8 0 ]
+"104
+[v _buffer buffer `[16]uc  1 e 16 0 ]
+"107
+[v _ID_HUELLAS ID_HUELLAS `us  1 e 2 0 ]
+"111
+[v _modo modo `uc  1 e 1 0 ]
+"112
+[v _flagMatch flagMatch `uc  1 e 1 0 ]
+"113
+[v _flagEnroll flagEnroll `uc  1 e 1 0 ]
+"114
+[v _flagEnroll_Enroll flagEnroll_Enroll `uc  1 e 1 0 ]
+"115
+[v _flagDelete flagDelete `uc  1 e 1 0 ]
+"116
+[v _flagSG flagSG `uc  1 e 1 0 ]
+"117
+[v _flagDeleteAll flagDeleteAll `uc  1 e 1 0 ]
+"118
+[v _flagYES flagYES `uc  1 e 1 0 ]
+"119
+[v _flagInicio flagInicio `uc  1 e 1 0 ]
+"121
+[v _numRele numRele `uc  1 e 1 0 ]
+"122
+[v _idRele idRele `uc  1 e 1 0 ]
+"124
+[v _Huella_Rele_X Huella_Rele_X `us  1 e 2 0 ]
+"125
+[v _flag_16SPACES flag_16SPACES `uc  1 e 1 0 ]
+"126
+[v _flag_16SPACES_Delete flag_16SPACES_Delete `uc  1 e 1 0 ]
+"287
+[v _main main `(v  1 e 1 0 ]
+{
+"661
+[v main@i i `uc  1 a 1 19 ]
+"389
+[v main@f_detect f_detect `[12]uc  1 s 12 f_detect ]
+"512
+[v main@_detect_1286 f_detect `[12]uc  1 s 12 f_detect ]
+"755
+} 0
+"138 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\R502A.c
+[v _showLCD_VfyPwd showLCD_VfyPwd `(v  1 e 1 0 ]
+{
+"158
+} 0
+"168
+[v _showLCD_ReadSysPara showLCD_ReadSysPara `(v  1 e 1 0 ]
+{
+"169
+[v showLCD_ReadSysPara@buff buff `[16]uc  1 a 16 0 ]
+"207
+} 0
+"360
+[v _showLCD_F_TemplateNum showLCD_F_TemplateNum `(v  1 e 1 0 ]
+{
+"361
+[v showLCD_F_TemplateNum@buff buff `[16]uc  1 a 16 0 ]
+"387
+} 0
+"9 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\nf_sprintf.c
+[v _sprintf sprintf `(i  1 e 2 0 ]
+{
+[u S1981 . 3 `*.2uc 1 buffer 3 0 `*.2Cuc 1 source 3 0 ]
+"13
+[s S1984 _IO_FILE 12 `S1981 1 . 3 0 `i 1 count 2 3 `[3]uc 1 ungetbuf 3 5 `i 1 ungetcnt 2 8 `i 1 limit 2 10 ]
+[v sprintf@f f `S1984  1 a 12 65 ]
+"12
+[v sprintf@ap ap `[1]*.30v  1 a 1 64 ]
+"9
+[v sprintf@s s `*.30uc  1 p 1 57 ]
+[v sprintf@fmt fmt `*.32Cuc  1 p 2 58 ]
+"23
+} 0
+"1817 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\doprnt.c
+[v _vfprintf vfprintf `(i  1 e 2 0 ]
+{
+"1820
+[v vfprintf@cfmt cfmt `*.32uc  1 a 2 55 ]
+[s S2016 _IO_FILE 0 ]
+"1817
+[v vfprintf@fp fp `*.30S2016  1 p 1 51 ]
+[v vfprintf@fmt fmt `*.32Cuc  1 p 2 52 ]
+[v vfprintf@ap ap `*.30*.30v  1 p 1 54 ]
+"1840
+} 0
+"1177
+[v _vfpfcnvrt vfpfcnvrt `(v  1 s 1 vfpfcnvrt ]
+{
+[u S2040 . 4 `l 1 sint 4 0 `ul 1 uint 4 0 `d 1 f 4 0 ]
+"1188
+[v vfpfcnvrt@convarg convarg `S2040  1 a 4 44 ]
+"1179
+[v vfpfcnvrt@cp cp `*.32uc  1 a 2 49 ]
+[v vfpfcnvrt@c c `uc  1 a 1 48 ]
+[s S2016 _IO_FILE 0 ]
+"1177
+[v vfpfcnvrt@fp fp `*.30S2016  1 p 1 39 ]
+[v vfpfcnvrt@fmt fmt `*.30*.32uc  1 p 1 40 ]
+[v vfpfcnvrt@ap ap `*.30*.30v  1 p 1 41 ]
+"1814
+} 0
+"1055
+[v _xtoa xtoa `(v  1 s 1 xtoa ]
+{
+"1063
+[v xtoa@i i `i  1 a 2 37 ]
+[v xtoa@w w `i  1 a 2 33 ]
+"1059
+[v xtoa@c c `uc  1 a 1 36 ]
+"1067
+[v xtoa@p p `a  1 a 1 35 ]
+[s S2016 _IO_FILE 0 ]
+"1055
+[v xtoa@fp fp `*.30S2016  1 p 1 24 ]
+[v xtoa@d d `ul  1 p 4 25 ]
+"1153
+} 0
+"1001
+[v _utoa utoa `(v  1 s 1 utoa ]
+{
+"1003
+[v utoa@i i `i  1 a 2 32 ]
+[v utoa@w w `i  1 a 2 29 ]
+"1007
+[v utoa@p p `a  1 a 1 31 ]
+[s S2016 _IO_FILE 0 ]
+"1001
+[v utoa@fp fp `*.30S2016  1 p 1 24 ]
+[v utoa@d d `ul  1 p 4 25 ]
+"1047
+} 0
+"7 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\llmod.c
+[v ___llmod __llmod `(ul  1 e 4 0 ]
+{
+"10
+[v ___llmod@counter counter `uc  1 a 1 10 ]
+"7
+[v ___llmod@dividend dividend `ul  1 p 4 2 ]
+[v ___llmod@divisor divisor `ul  1 p 4 6 ]
+"25
+} 0
+"7 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+{
+"10
+[v ___lldiv@quotient quotient `ul  1 a 4 10 ]
+"11
+[v ___lldiv@counter counter `uc  1 a 1 14 ]
+"7
+[v ___lldiv@dividend dividend `ul  1 p 4 2 ]
+[v ___lldiv@divisor divisor `ul  1 p 4 6 ]
+"30
+} 0
+"1158 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\doprnt.c
+[v _read_prec_or_width read_prec_or_width `(i  1 s 2 read_prec_or_width ]
+{
+"1164
+[v read_prec_or_width@c c `uc  1 a 1 10 ]
+"1159
+[v read_prec_or_width@n n `i  1 a 2 11 ]
+"1158
+[v read_prec_or_width@fmt fmt `*.30*.32Cuc  1 p 1 8 ]
+[v read_prec_or_width@ap ap `*.30[1]*.30v  1 p 1 9 ]
+"1171
+} 0
+"15 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+{
+"17
+[v ___wmul@product product `ui  1 a 2 6 ]
+"15
+[v ___wmul@multiplier multiplier `ui  1 p 2 2 ]
+[v ___wmul@multiplicand multiplicand `ui  1 p 2 4 ]
+"53
+} 0
+"513 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\doprnt.c
+[v _dtoa dtoa `(v  1 s 1 dtoa ]
+{
+"516
+[v dtoa@i i `i  1 a 2 35 ]
+[v dtoa@w w `i  1 a 2 32 ]
+"515
+[v dtoa@s s `uc  1 a 1 34 ]
+"520
+[v dtoa@p p `a  1 a 1 31 ]
+[s S2016 _IO_FILE 0 ]
+"513
+[v dtoa@fp fp `*.30S2016  1 p 1 24 ]
+[v dtoa@d d `l  1 p 4 25 ]
+"583
+} 0
+"193
+[v _pad pad `(v  1 s 1 pad ]
+{
+"195
+[v pad@i i `i  1 a 2 22 ]
+[s S2016 _IO_FILE 0 ]
+"193
+[v pad@fp fp `*.30S2016  1 p 1 16 ]
+[v pad@buf buf `*.39uc  1 p 2 17 ]
+[v pad@p p `i  1 p 2 19 ]
+"226
+} 0
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\nf_fputs.c
+[v _fputs fputs `(i  1 e 2 0 ]
+{
+"11
+[v fputs@i i `i  1 a 2 14 ]
+"10
+[v fputs@c c `uc  1 a 1 13 ]
+"8
+[v fputs@s s `*.39Cuc  1 p 2 10 ]
+[u S1981 . 3 `*.2uc 1 buffer 3 0 `*.2Cuc 1 source 3 0 ]
+[s S1984 _IO_FILE 12 `S1981 1 . 3 0 `i 1 count 2 3 `[3]uc 1 ungetbuf 3 5 `i 1 ungetcnt 2 8 `i 1 limit 2 10 ]
+[v fputs@fp fp `*.30S1984  1 p 1 12 ]
+"19
+} 0
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\nf_fputc.c
+[v _fputc fputc `(i  1 e 2 0 ]
+{
+[v fputc@c c `i  1 p 2 2 ]
+[u S1981 . 3 `*.2uc 1 buffer 3 0 `*.2Cuc 1 source 3 0 ]
+[s S1984 _IO_FILE 12 `S1981 1 . 3 0 `i 1 count 2 3 `[3]uc 1 ungetbuf 3 5 `i 1 ungetcnt 2 8 `i 1 limit 2 10 ]
+[v fputc@fp fp `*.30S1984  1 p 1 4 ]
+"24
+} 0
+"7 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\putch.c
+[v _putch putch `(v  1 e 1 0 ]
+{
+"9
+} 0
+"1 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\abs.c
+[v _abs abs `(i  1 e 2 0 ]
+{
+[v abs@a a `i  1 p 2 12 ]
+"4
+} 0
+"7 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\almod.c
+[v ___almod __almod `(l  1 e 4 0 ]
+{
+"10
+[v ___almod@sign sign `uc  1 a 1 11 ]
+[v ___almod@counter counter `uc  1 a 1 10 ]
+"7
+[v ___almod@dividend dividend `l  1 p 4 2 ]
+[v ___almod@divisor divisor `l  1 p 4 6 ]
+"34
+} 0
+"7 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\aldiv.c
+[v ___aldiv __aldiv `(l  1 e 4 0 ]
+{
+"10
+[v ___aldiv@quotient quotient `l  1 a 4 12 ]
+"11
+[v ___aldiv@sign sign `uc  1 a 1 11 ]
+[v ___aldiv@counter counter `uc  1 a 1 10 ]
+"7
+[v ___aldiv@dividend dividend `l  1 p 4 2 ]
+[v ___aldiv@divisor divisor `l  1 p 4 6 ]
+"41
+} 0
+"288 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\R502A.c
+[v _showLCD_F_Store showLCD_F_Store `(v  1 e 1 0 ]
+{
+"324
+} 0
+"253
+[v _showLCD_F_Search showLCD_F_Search `(us  1 e 2 0 ]
+{
+"255
+[v showLCD_F_Search@pageID pageID `us  1 a 2 35 ]
+"286
+} 0
+"389
+[v _showLCD_F_Empty showLCD_F_Empty `(v  1 e 1 0 ]
+{
+"414
+} 0
+"326
+[v _showLCD_F_DeletChar showLCD_F_DeletChar `(v  1 e 1 0 ]
+{
+"358
+} 0
+"100 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\LCD_I2C.c
+[v _LCD_I2C_ClearText LCD_I2C_ClearText `(v  1 e 1 0 ]
+{
+"103
+} 0
+"515 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\R502A.c
+[v _getFingerprintID getFingerprintID `(us  1 e 2 0 ]
+{
+"516
+[v getFingerprintID@pageID pageID `us  1 a 2 36 ]
+"531
+} 0
+"448
+[v _F_Search F_Search `(v  1 e 1 0 ]
+{
+"449
+[v F_Search@f_search f_search `[17]uc  1 a 17 8 ]
+"450
+[v F_Search@checksum checksum `us  1 a 2 25 ]
+"448
+[v F_Search@F3673 F3673 `[17]uc  1 s 17 F3673 ]
+"460
+} 0
+"430
+[v _F_Img2Tz_1 F_Img2Tz_1 `(v  1 e 1 0 ]
+{
+"431
+[v F_Img2Tz_1@f_imz2ch1 f_imz2ch1 `[13]uc  1 a 13 8 ]
+"430
+[v F_Img2Tz_1@F3667 F3667 `[13]uc  1 s 13 F3667 ]
+"437
+} 0
+"416
+[v _F_GenImg F_GenImg `(v  1 e 1 0 ]
+{
+"418
+[v F_GenImg@f_detect f_detect `[12]uc  1 s 12 f_detect ]
+"428
+} 0
+"6 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\EEPROM.c
+[v _eeprom_writex eeprom_writex `(v  1 e 1 0 ]
+{
+[v eeprom_writex@dir dir `uc  1 a 1 wreg ]
+[v eeprom_writex@dir dir `uc  1 a 1 wreg ]
+[v eeprom_writex@data data `uc  1 p 1 2 ]
+[v eeprom_writex@dir dir `uc  1 a 1 3 ]
+"21
+} 0
+"115 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\R502A.c
+[v _VfyPwd VfyPwd `(uc  1 e 1 0 ]
+{
+"116
+[v VfyPwd@VerifyPassword VerifyPassword `[16]uc  1 a 16 9 ]
+"118
+[v VfyPwd@password password `[4]uc  1 a 4 25 ]
+"117
+[v VfyPwd@checksum checksum `us  1 a 2 29 ]
+"115
+[v VfyPwd@F3639 F3639 `[16]uc  1 s 16 F3639 ]
+"136
+} 0
+"222 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\main.c
+[v _SOUND_BUZZER_OK SOUND_BUZZER_OK `(v  1 e 1 0 ]
+{
+"229
+[v SOUND_BUZZER_OK@i_1200 i `us  1 a 2 9 ]
+"227
+[v SOUND_BUZZER_OK@i_1199 i `us  1 a 2 7 ]
+"225
+[v SOUND_BUZZER_OK@i i `us  1 a 2 5 ]
+"224
+[v SOUND_BUZZER_OK@tiempo tiempo `us  1 a 2 11 ]
+"223
+[v SOUND_BUZZER_OK@veces veces `us  1 a 2 3 ]
+"231
+} 0
+"234
+[v _SOUND_BUZZER_ERROR SOUND_BUZZER_ERROR `(v  1 e 1 0 ]
+{
+"237
+[v SOUND_BUZZER_ERROR@i i `us  1 a 2 5 ]
+"235
+[v SOUND_BUZZER_ERROR@tiempo tiempo `us  1 a 2 3 ]
+"239
+} 0
+"160 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\R502A.c
+[v _ReadSysParameters ReadSysParameters `(v  1 e 1 0 ]
+{
+"161
+[v ReadSysParameters@ReadSystemPara ReadSystemPara `[12]uc  1 a 12 8 ]
+"160
+[v ReadSysParameters@F3645 F3645 `[12]uc  1 s 12 F3645 ]
+"166
+} 0
+"241 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\main.c
+[v _ON_RELE ON_RELE `(v  1 e 1 0 ]
+{
+[v ON_RELE@rele rele `uc  1 a 1 wreg ]
+[v ON_RELE@rele rele `uc  1 a 1 wreg ]
+[v ON_RELE@rele rele `uc  1 a 1 2 ]
+"257
+} 0
+"277
+[v _ON_ALL_RELES ON_ALL_RELES `(v  1 e 1 0 ]
+{
+"279
+} 0
+"259
+[v _OFF_RELE OFF_RELE `(v  1 e 1 0 ]
+{
+[v OFF_RELE@rele rele `uc  1 a 1 wreg ]
+[v OFF_RELE@rele rele `uc  1 a 1 wreg ]
+[v OFF_RELE@rele rele `uc  1 a 1 2 ]
+"275
+} 0
+"281
+[v _OFF_ALL_RELES OFF_ALL_RELES `(v  1 e 1 0 ]
+{
+"283
+} 0
+"57 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\LCD_I2C.c
+[v _LCD_I2C_Init LCD_I2C_Init `(v  1 e 1 0 ]
+{
+"97
+} 0
+"6 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\I2C.c
+[v _I2C_Master_Init I2C_Master_Init `(v  1 e 1 0 ]
+{
+[v I2C_Master_Init@clock clock `ul  1 p 4 2 ]
+"16
+} 0
+"123 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\LCD_I2C.c
+[v _LCD_I2C_CGRAM_CreateChar LCD_I2C_CGRAM_CreateChar `(v  1 e 1 0 ]
+{
+[v LCD_I2C_CGRAM_CreateChar@pos pos `uc  1 a 1 wreg ]
+"127
+[v LCD_I2C_CGRAM_CreateChar@i i `uc  1 a 1 14 ]
+"123
+[v LCD_I2C_CGRAM_CreateChar@pos pos `uc  1 a 1 wreg ]
+[v LCD_I2C_CGRAM_CreateChar@msg msg `*.32Cuc  1 p 2 9 ]
+"125
+[v LCD_I2C_CGRAM_CreateChar@pos pos `uc  1 a 1 13 ]
+"131
+} 0
+"34 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\R502A.c
+[v _Fingerprint_Init Fingerprint_Init `(v  1 e 1 0 ]
+{
+[v Fingerprint_Init@baudrate baudrate `ul  1 p 4 6 ]
+"38
+} 0
+"533
+[v _fingerLEDControl fingerLEDControl `(v  1 e 1 0 ]
+{
+[v fingerLEDControl@ctrl ctrl `uc  1 a 1 wreg ]
+"534
+[v fingerLEDControl@f_ledControl f_ledControl `[16]uc  1 a 16 12 ]
+"535
+[v fingerLEDControl@checksum checksum `us  1 a 2 29 ]
+"533
+[v fingerLEDControl@ctrl ctrl `uc  1 a 1 wreg ]
+[v fingerLEDControl@speed speed `uc  1 p 1 7 ]
+[v fingerLEDControl@color color `uc  1 p 1 8 ]
+[v fingerLEDControl@count count `uc  1 p 1 9 ]
+[v fingerLEDControl@F3703 F3703 `[16]uc  1 s 16 F3703 ]
+[v fingerLEDControl@ctrl ctrl `uc  1 a 1 28 ]
+"549
+} 0
+"6 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\UART.c
+[v _UART_Init UART_Init `(v  1 e 1 0 ]
+{
+[v UART_Init@BAUDRATE BAUDRATE `ul  1 p 4 2 ]
+"19
+} 0
+"10 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+{
+[v ___xxtofl@sign sign `uc  1 a 1 wreg ]
+"13
+[v ___xxtofl@arg arg `ul  1 a 4 12 ]
+"12
+[v ___xxtofl@exp exp `uc  1 a 1 11 ]
+"10
+[v ___xxtofl@sign sign `uc  1 a 1 wreg ]
+[v ___xxtofl@val val `l  1 p 4 2 ]
+"15
+[v ___xxtofl@sign sign `uc  1 a 1 10 ]
+"44
+} 0
+"43 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+{
+"45
+[v ___fltol@exp1 exp1 `uc  1 a 1 1 ]
+[v ___fltol@sign1 sign1 `uc  1 a 1 0 ]
+"43
+[v ___fltol@f1 f1 `d  1 p 4 82 ]
+"70
+} 0
+"8 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+{
+[s S1846 . 4 `uc 1 a 1 0 `uc 1 b 1 1 `uc 1 c 1 2 `uc 1 d 1 3 ]
+"13
+[s S1851 . 4 `s 1 wordA 2 0 `s 1 wordB 2 2 ]
+[u S1854 . 4 `l 1 i 4 0 `d 1 f 4 0 `S1846 1 fAsBytes 4 0 `S1851 1 fAsWords 4 0 ]
+[v ___flmul@prod prod `S1854  1 a 4 35 ]
+"12
+[v ___flmul@grs grs `ul  1 a 4 29 ]
+[s S1922 . 2 `uc 1 a 1 0 `uc 1 b 1 1 ]
+"14
+[u S1925 . 2 `s 1 i 2 0 `us 1 n 2 0 `S1922 1 nAsBytes 2 0 ]
+[v ___flmul@temp temp `S1925  1 a 2 39 ]
+"10
+[v ___flmul@bexp bexp `uc  1 a 1 34 ]
+"11
+[v ___flmul@aexp aexp `uc  1 a 1 33 ]
+"9
+[v ___flmul@sign sign `uc  1 a 1 28 ]
+"8
+[v ___flmul@b b `d  1 p 4 16 ]
+[v ___flmul@a a `d  1 p 4 20 ]
+"205
+} 0
+"11 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+{
+"21
+[v ___fldiv@grs grs `ul  1 a 4 60 ]
+"22
+[v ___fldiv@rem rem `ul  1 a 4 53 ]
+"20
+[v ___fldiv@new_exp new_exp `s  1 a 2 58 ]
+"19
+[v ___fldiv@aexp aexp `uc  1 a 1 65 ]
+"18
+[v ___fldiv@bexp bexp `uc  1 a 1 64 ]
+"16
+[v ___fldiv@sign sign `uc  1 a 1 57 ]
+"11
+[v ___fldiv@b b `d  1 p 4 41 ]
+[v ___fldiv@a a `d  1 p 4 45 ]
+"185
+} 0
+"10 F:\Program Files\Microchip\xc8\v2.46\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+{
+"17
+[v ___fladd@grs grs `uc  1 a 1 81 ]
+"15
+[v ___fladd@bexp bexp `uc  1 a 1 80 ]
+"16
+[v ___fladd@aexp aexp `uc  1 a 1 79 ]
+"13
+[v ___fladd@signs signs `uc  1 a 1 78 ]
+"10
+[v ___fladd@b b `d  1 p 4 66 ]
+[v ___fladd@a a `d  1 p 4 70 ]
+"237
+} 0
+"499 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\R502A.c
+[v _F_TemplateNum F_TemplateNum `(v  1 e 1 0 ]
+{
+"500
+[v F_TemplateNum@f_template f_template `[12]uc  1 a 12 8 ]
+"499
+[v F_TemplateNum@F3690 F3690 `[12]uc  1 s 12 F3690 ]
+"505
+} 0
+"471
+[v _F_Store F_Store `(v  1 e 1 0 ]
+{
+[v F_Store@id id `uc  1 a 1 wreg ]
+"472
+[v F_Store@f_storeModel f_storeModel `[15]uc  1 a 15 8 ]
+"473
+[v F_Store@checksum checksum `us  1 a 2 24 ]
+"471
+[v F_Store@id id `uc  1 a 1 wreg ]
+[v F_Store@F3681 F3681 `[15]uc  1 s 15 F3681 ]
+[v F_Store@id id `uc  1 a 1 23 ]
+"482
+} 0
+"462
+[v _F_RegModel F_RegModel `(v  1 e 1 0 ]
+{
+"463
+[v F_RegModel@f_createModel f_createModel `[12]uc  1 a 12 8 ]
+"462
+[v F_RegModel@F3677 F3677 `[12]uc  1 s 12 F3677 ]
+"469
+} 0
+"439
+[v _F_Img2Tz_2 F_Img2Tz_2 `(v  1 e 1 0 ]
+{
+"440
+[v F_Img2Tz_2@f_imz2ch2 f_imz2ch2 `[13]uc  1 a 13 8 ]
+"439
+[v F_Img2Tz_2@F3670 F3670 `[13]uc  1 s 13 F3670 ]
+"446
+} 0
+"507
+[v _F_Empty F_Empty `(v  1 e 1 0 ]
+{
+"508
+[v F_Empty@f_deleteAll f_deleteAll `[12]uc  1 a 12 8 ]
+"507
+[v F_Empty@F3693 F3693 `[12]uc  1 s 12 F3693 ]
+"513
+} 0
+"484
+[v _F_DeletChar F_DeletChar `(v  1 e 1 0 ]
+{
+[v F_DeletChar@id id `uc  1 a 1 wreg ]
+"485
+[v F_DeletChar@f_delete f_delete `[16]uc  1 a 16 8 ]
+"486
+[v F_DeletChar@checksum checksum `us  1 a 2 25 ]
+"484
+[v F_DeletChar@id id `uc  1 a 1 wreg ]
+[v F_DeletChar@F3686 F3686 `[16]uc  1 s 16 F3686 ]
+[v F_DeletChar@id id `uc  1 a 1 24 ]
+"497
+} 0
+"39
+[v _sendPackComand sendPackComand `(v  1 e 1 0 ]
+{
+"40
+[v sendPackComand@i i `uc  1 a 1 6 ]
+"39
+[v sendPackComand@datos datos `*.39uc  1 p 2 3 ]
+[v sendPackComand@t t `uc  1 p 1 5 ]
+"41
+} 0
+"25 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\UART.c
+[v _UART_Write_Chr UART_Write_Chr `(v  1 e 1 0 ]
+{
+[v UART_Write_Chr@letra letra `uc  1 a 1 wreg ]
+[v UART_Write_Chr@letra letra `uc  1 a 1 wreg ]
+[v UART_Write_Chr@letra letra `uc  1 a 1 2 ]
+"28
+} 0
+"211 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\main.c
+[v _FILL_FINGERS FILL_FINGERS `(v  1 e 1 0 ]
+{
+[v FILL_FINGERS@cantHuellasPorRele cantHuellasPorRele `uc  1 a 1 wreg ]
+"212
+[v FILL_FINGERS@i i `uc  1 a 1 13 ]
+"211
+[v FILL_FINGERS@cantHuellasPorRele cantHuellasPorRele `uc  1 a 1 wreg ]
+[v FILL_FINGERS@cantHuellasPorRele cantHuellasPorRele `uc  1 a 1 12 ]
+"220
+} 0
+"23 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\EEPROM.c
+[v _eeprom_readx eeprom_readx `(uc  1 e 1 0 ]
+{
+[v eeprom_readx@address address `uc  1 a 1 wreg ]
+"24
+[v eeprom_readx@data data `uc  1 a 1 3 ]
+"23
+[v eeprom_readx@address address `uc  1 a 1 wreg ]
+"25
+[v eeprom_readx@address address `uc  1 a 1 2 ]
+"32
+} 0
+"133 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\LCD_I2C.c
+[v _LCD_I2C_CGRAM_WriteChar LCD_I2C_CGRAM_WriteChar `(v  1 e 1 0 ]
+{
+[v LCD_I2C_CGRAM_WriteChar@row row `uc  1 a 1 wreg ]
+[v LCD_I2C_CGRAM_WriteChar@row row `uc  1 a 1 wreg ]
+[v LCD_I2C_CGRAM_WriteChar@col col `uc  1 p 1 9 ]
+[v LCD_I2C_CGRAM_WriteChar@pos pos `uc  1 p 1 10 ]
+[v LCD_I2C_CGRAM_WriteChar@row row `uc  1 a 1 11 ]
+"149
+} 0
+"159 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\main.c
+[v _ControlButtonSelect ControlButtonSelect `(v  1 e 1 0 ]
+{
+"192
+} 0
+"195
+[v _ControlButtonRele ControlButtonRele `(v  1 e 1 0 ]
+{
+"209
+} 0
+"106 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\LCD_I2C.c
+[v _LCD_I2C_WriteText LCD_I2C_WriteText `(v  1 e 1 0 ]
+{
+[v LCD_I2C_WriteText@row row `uc  1 a 1 wreg ]
+[v LCD_I2C_WriteText@row row `uc  1 a 1 wreg ]
+[v LCD_I2C_WriteText@col col `uc  1 p 1 9 ]
+[v LCD_I2C_WriteText@string string `*.35uc  1 p 2 10 ]
+[v LCD_I2C_WriteText@row row `uc  1 a 1 12 ]
+"121
+} 0
+"38
+[v _LCD_I2C_WriteData LCD_I2C_WriteData `(v  1 e 1 0 ]
+{
+[v LCD_I2C_WriteData@data data `uc  1 a 1 wreg ]
+"40
+[v LCD_I2C_WriteData@lownibble lownibble `uc  1 a 1 8 ]
+"39
+[v LCD_I2C_WriteData@highnibble highnibble `uc  1 a 1 7 ]
+"38
+[v LCD_I2C_WriteData@data data `uc  1 a 1 wreg ]
+"42
+[v LCD_I2C_WriteData@data data `uc  1 a 1 6 ]
+"55
+} 0
+"19
+[v _LCD_I2C_WriteCommand LCD_I2C_WriteCommand `(v  1 e 1 0 ]
+{
+[v LCD_I2C_WriteCommand@command command `uc  1 a 1 wreg ]
+"21
+[v LCD_I2C_WriteCommand@lownibble lownibble `uc  1 a 1 8 ]
+"20
+[v LCD_I2C_WriteCommand@highnibble highnibble `uc  1 a 1 7 ]
+"19
+[v LCD_I2C_WriteCommand@command command `uc  1 a 1 wreg ]
+"23
+[v LCD_I2C_WriteCommand@command command `uc  1 a 1 6 ]
+"35
+} 0
+"7
+[v _PCF8574_Write PCF8574_Write `(v  1 e 1 0 ]
+{
+[v PCF8574_Write@byte byte `uc  1 a 1 wreg ]
+[v PCF8574_Write@byte byte `uc  1 a 1 wreg ]
+[v PCF8574_Write@byte byte `uc  1 a 1 4 ]
+"16
+} 0
+"30 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\I2C.c
+[v _I2C_Stop I2C_Stop `(v  1 e 1 0 ]
+{
+"33
+} 0
+"25
+[v _I2C_Start I2C_Start `(v  1 e 1 0 ]
+{
+"28
+} 0
+"40
+[v _I2C_Master_Write I2C_Master_Write `(v  1 e 1 0 ]
+{
+[v I2C_Master_Write@dato dato `uc  1 a 1 wreg ]
+[v I2C_Master_Write@dato dato `uc  1 a 1 wreg ]
+[v I2C_Master_Write@dato dato `uc  1 a 1 3 ]
+"43
+} 0
+"21
+[v _I2C_Master_Wait I2C_Master_Wait `(v  1 e 1 0 ]
+{
+"23
+} 0
+"132 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\main.c
+[v _BTN_PRESS BTN_PRESS `(us  1 e 2 0 ]
+{
+"133
+[v BTN_PRESS@adc_value_button adc_value_button `us  1 a 2 13 ]
+"134
+[v BTN_PRESS@adc_button adc_button `us  1 a 2 11 ]
+"156
+} 0
+"15 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\ADC.c
+[v _ADC_Read ADC_Read `(us  1 e 2 0 ]
+{
+[v ADC_Read@canal canal `uc  1 a 1 wreg ]
+"16
+[v ADC_Read@adc adc `us  1 a 2 6 ]
+"15
+[v ADC_Read@canal canal `uc  1 a 1 wreg ]
+"17
+[v ADC_Read@canal canal `uc  1 a 1 8 ]
+"24
+} 0
+"6
+[v _ADC_Init ADC_Init `(v  1 e 1 0 ]
+{
+[v ADC_Init@Tad Tad `uc  1 a 1 wreg ]
+[v ADC_Init@Tad Tad `uc  1 a 1 wreg ]
+[v ADC_Init@Fosc Fosc `uc  1 p 1 2 ]
+[v ADC_Init@ANALOG_PINS ANALOG_PINS `uc  1 p 1 3 ]
+[v ADC_Init@Tad Tad `uc  1 a 1 5 ]
+"13
+} 0
+"8 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\TIMERS_INTERRUPT.c
+[v _interrupcion interrupcion `IIH(v  1 e 1 0 ]
+{
+"15
+} 0
+"34 E:\GIOVANNY_TODO\SKETCHS\MPLAB\XC8\PIC18F4550\PROYECTOS FREELANCER LATINOAMERICA\R502A_12RELES.X\UART.c
+[v _UART_Read UART_Read `(uc  1 e 1 0 ]
+{
+"43
+} 0
+"21
+[v _UART_Available UART_Available `(uc  1 e 1 0 ]
+{
+"23
+} 0

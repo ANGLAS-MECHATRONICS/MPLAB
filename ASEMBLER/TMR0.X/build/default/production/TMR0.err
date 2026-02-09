@@ -1,0 +1,5 @@
+Warning[205] E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\TMR0.X\TMR0.ASM 13 : Found directive in column 1. (ORG)
+Warning[203] E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\TMR0.X\TMR0.ASM 14 : Found opcode in column 1. (GOTO)
+Warning[205] E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\TMR0.X\TMR0.ASM 15 : Found directive in column 1. (ORG)
+Message[302] E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\TMR0.X\TMR0.ASM 32 : Register in operand not in bank 0.  Ensure that bank bits are correct.
+Message[302] E:\GIOVANNY TODO\SKETCHS\MPLAB X IDE\ASEMBLER\TMR0.X\TMR0.ASM 34 : Register in operand not in bank 0.  Ensure that bank bits are correct.

@@ -1,0 +1,665 @@
+
+
+Microchip MPLAB XC8 Assembler V2.32 build 20210201212658 
+                                                                                               Sun Feb 20 20:37:13 2022
+
+Microchip MPLAB XC8 C Compiler v2.32 (Free license) build 20210201212658 Og1 
+     1                           	processor	18F4550
+     2                           	fnconf	rparam,??,?,0
+     3                           	pagewidth 120
+     4                           	opt	flic
+     5                           	psect	cinit,global,reloc=2,class=CODE,delta=1
+     6                           	psect	cstackCOMRAM,global,class=COMRAM,space=1,delta=1,lowdata,noexec
+     7                           	psect	text0,global,reloc=2,class=CODE,delta=1
+     8                           	psect	intcode,global,reloc=2,class=CODE,delta=1
+     9                           	psect	intcode_body,global,reloc=2,class=CODE,delta=1
+    10                           	psect	intsave_regs,global,class=BIGRAM,space=1,delta=1,noexec
+    11                           	psect	rparam,global,class=COMRAM,space=1,delta=1,noexec
+    12                           	psect	temp,global,ovrld,common,class=COMRAM,space=1,delta=1
+    13                           	psect	idloc,global,abs,ovrld,class=IDLOC,space=5,delta=1,noexec
+    14                           	psect	config,global,abs,ovrld,class=CONFIG,space=4,delta=1,noexec
+    15  0000                     
+    16                           ; Version 2.20
+    17                           ; Generated 12/02/2020 GMT
+    18                           ; 
+    19                           ; Copyright © 2020, Microchip Technology Inc. and its subsidiaries ("Microchip")
+    20                           ; All rights reserved.
+    21                           ; 
+    22                           ; This software is developed by Microchip Technology Inc. and its subsidiaries ("Microch
+      +                          ip").
+    23                           ; 
+    24                           ; Redistribution and use in source and binary forms, with or without modification, are
+    25                           ; permitted provided that the following conditions are met:
+    26                           ; 
+    27                           ;     1. Redistributions of source code must retain the above copyright notice, this lis
+      +                          t of
+    28                           ;        conditions and the following disclaimer.
+    29                           ; 
+    30                           ;     2. Redistributions in binary form must reproduce the above copyright notice, this 
+      +                          list
+    31                           ;        of conditions and the following disclaimer in the documentation and/or other
+    32                           ;        materials provided with the distribution.
+    33                           ; 
+    34                           ;     3. Microchip's name may not be used to endorse or promote products derived from th
+      +                          is
+    35                           ;        software without specific prior written permission.
+    36                           ; 
+    37                           ; THIS SOFTWARE IS PROVIDED BY MICROCHIP "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+    38                           ; INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS F
+      +                          OR
+    39                           ; PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL MICROCHIP BE LIABLE FOR ANY DIRECT, INDIREC
+      +                          T,
+    40                           ; INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING BUT NOT LIMITED TO
+    41                           ; PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS
+    42                           ; INTERRUPTION) HOWSOEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, ST
+      +                          RICT
+    43                           ; LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE U
+      +                          SE OF
+    44                           ; THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    45                           ; 
+    46                           ; 
+    47                           ; Code-generator required, PIC18F4550 Definitions
+    48                           ; 
+    49                           ; SFR Addresses
+    50  0000                     _PIE1bits	set	3997
+    51  0000                     _INTCONbits	set	4082
+    52  0000                     _PR2	set	4043
+    53  0000                     _T2CONbits	set	4042
+    54  0000                     _TRISBbits	set	3987
+    55  0000                     _LATBbits	set	3978
+    56  0000                     _TMR2IF	set	31985
+    57                           
+    58                           ; #config settings
+    59                           
+    60                           	psect	cinit
+    61  000068                     __pcinit:
+    62                           	callstack 0
+    63  000068                     start_initialization:
+    64                           	callstack 0
+    65  000068                     __initialization:
+    66                           	callstack 0
+    67  000068                     end_of_initialization:
+    68                           	callstack 0
+    69  000068                     __end_of__initialization:
+    70                           	callstack 0
+    71  000068  9002               	bcf	int$flags,0,c	;clear compiler interrupt flag (level 1)
+    72  00006A  9202               	bcf	int$flags,1,c	;clear compiler interrupt flag (level 2)
+    73  00006C  0100               	movlb	0
+    74  00006E  EF23  F000         	goto	_main	;jump to C main() function
+    75                           
+    76                           	psect	cstackCOMRAM
+    77  000001                     __pcstackCOMRAM:
+    78                           	callstack 0
+    79  000001                     ??_interrupcion:
+    80  000001                     
+    81                           ; 1 bytes @ 0x0
+    82  000001                     	ds	1
+    83  000002                     
+    84                           ; 1 bytes @ 0x1
+    85 ;;
+    86 ;;Main: autosize = 0, tempsize = 0, incstack = 0, save=0
+    87 ;;
+    88 ;; *************** function _main *****************
+    89 ;; Defined at:
+    90 ;;		line 79 in file "main.c"
+    91 ;; Parameters:    Size  Location     Type
+    92 ;;		None
+    93 ;; Auto vars:     Size  Location     Type
+    94 ;;		None
+    95 ;; Return value:  Size  Location     Type
+    96 ;;                  1    wreg      void 
+    97 ;; Registers used:
+    98 ;;		wreg, status,2
+    99 ;; Tracked objects:
+   100 ;;		On entry : 0/0
+   101 ;;		On exit  : 0/0
+   102 ;;		Unchanged: 0/0
+   103 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   104 ;;      Params:         0       0       0       0       0       0       0       0       0
+   105 ;;      Locals:         0       0       0       0       0       0       0       0       0
+   106 ;;      Temps:          0       0       0       0       0       0       0       0       0
+   107 ;;      Totals:         0       0       0       0       0       0       0       0       0
+   108 ;;Total ram usage:        0 bytes
+   109 ;; Hardware stack levels required when called: 1
+   110 ;; This function calls:
+   111 ;;		Nothing
+   112 ;; This function is called by:
+   113 ;;		Startup code after reset
+   114 ;; This function uses a non-reentrant model
+   115 ;;
+   116                           
+   117                           	psect	text0
+   118  000046                     __ptext0:
+   119                           	callstack 0
+   120  000046                     _main:
+   121                           	callstack 30
+   122  000046                     
+   123                           ;main.c: 81:     TRISBbits.RB0 = 0;
+   124  000046  9093               	bcf	147,0,c	;volatile
+   125                           
+   126                           ;main.c: 86:     T2CONbits.T2OUTPS3 = 1;
+   127  000048  8CCA               	bsf	202,6,c	;volatile
+   128                           
+   129                           ;main.c: 87:     T2CONbits.T2OUTPS2 = 1;
+   130  00004A  8ACA               	bsf	202,5,c	;volatile
+   131                           
+   132                           ;main.c: 88:     T2CONbits.T2OUTPS1 = 1;
+   133  00004C  88CA               	bsf	202,4,c	;volatile
+   134                           
+   135                           ;main.c: 89:     T2CONbits.T2OUTPS0 = 1;
+   136  00004E  86CA               	bsf	202,3,c	;volatile
+   137                           
+   138                           ;main.c: 91:     T2CONbits.TMR2ON = 1;
+   139  000050  84CA               	bsf	202,2,c	;volatile
+   140                           
+   141                           ;main.c: 94:     T2CONbits.T2CKPS1 = 0;
+   142  000052  92CA               	bcf	202,1,c	;volatile
+   143                           
+   144                           ;main.c: 95:     T2CONbits.T2CKPS0 = 0;
+   145  000054  90CA               	bcf	202,0,c	;volatile
+   146  000056                     
+   147                           ;main.c: 111:     PR2 = 42;
+   148  000056  0E2A               	movlw	42
+   149  000058  6ECB               	movwf	203,c	;volatile
+   150  00005A                     
+   151                           ;main.c: 113:     INTCONbits.GIE = 1;
+   152  00005A  8EF2               	bsf	242,7,c	;volatile
+   153  00005C                     
+   154                           ;main.c: 114:     INTCONbits.PEIE = 1;
+   155  00005C  8CF2               	bsf	242,6,c	;volatile
+   156  00005E                     
+   157                           ;main.c: 115:     PIE1bits.TMR2IE = 1;
+   158  00005E  829D               	bsf	157,1,c	;volatile
+   159  000060                     l25:
+   160  000060  EF30  F000         	goto	l25
+   161  000064  EF07  F000         	goto	start
+   162  000068                     __end_of_main:
+   163                           	callstack 0
+   164                           
+   165 ;; *************** function _interrupcion *****************
+   166 ;; Defined at:
+   167 ;;		line 72 in file "main.c"
+   168 ;; Parameters:    Size  Location     Type
+   169 ;;		None
+   170 ;; Auto vars:     Size  Location     Type
+   171 ;;		None
+   172 ;; Return value:  Size  Location     Type
+   173 ;;                  1    wreg      void 
+   174 ;; Registers used:
+   175 ;;		wreg, status,2, status,0
+   176 ;; Tracked objects:
+   177 ;;		On entry : 0/0
+   178 ;;		On exit  : 0/0
+   179 ;;		Unchanged: 0/0
+   180 ;; Data sizes:     COMRAM   BANK0   BANK1   BANK2   BANK3   BANK4   BANK5   BANK6   BANK7
+   181 ;;      Params:         0       0       0       0       0       0       0       0       0
+   182 ;;      Locals:         0       0       0       0       0       0       0       0       0
+   183 ;;      Temps:          1       0       0       0       0       0       0       0       0
+   184 ;;      Totals:         1       0       0       0       0       0       0       0       0
+   185 ;;Total ram usage:        1 bytes
+   186 ;; Hardware stack levels used: 1
+   187 ;; This function calls:
+   188 ;;		Nothing
+   189 ;; This function is called by:
+   190 ;;		Interrupt level 2
+   191 ;; This function uses a non-reentrant model
+   192 ;;
+   193                           
+   194                           	psect	intcode
+   195  000008                     __pintcode:
+   196                           	callstack 0
+   197  000008                     _interrupcion:
+   198                           	callstack 30
+   199                           
+   200                           ;incstack = 0
+   201  000008  8202               	bsf	int$flags,1,c	;set compiler interrupt flag (level 2)
+   202  00000A  ED09  F000         	call	int_func,f	;refresh shadow registers
+   203                           
+   204                           	psect	intcode_body
+   205  000012                     __pintcode_body:
+   206                           	callstack 30
+   207  000012                     int_func:
+   208                           	callstack 30
+   209  000012  0006               	pop		; remove dummy address from shadow register refresh
+   210  000014                     
+   211                           ;main.c: 73:     if(TMR2IF==1){
+   212  000014  A29E               	btfss	3998,1,c	;volatile
+   213  000016  EF0F  F000         	goto	i2u1_41
+   214  00001A  EF11  F000         	goto	i2u1_40
+   215  00001E                     i2u1_41:
+   216  00001E  EF21  F000         	goto	i2l20
+   217  000022                     i2u1_40:
+   218  000022                     
+   219                           ;main.c: 74:         TMR2IF=0;
+   220  000022  929E               	bcf	3998,1,c	;volatile
+   221  000024                     
+   222                           ;main.c: 75:         LATBbits.LATB0 = !LATBbits.LATB0;
+   223  000024  A08A               	btfss	138,0,c	;volatile
+   224  000026  EF17  F000         	goto	i2u2_41
+   225  00002A  EF1B  F000         	goto	i2u2_40
+   226  00002E                     i2u2_41:
+   227  00002E  6A01               	clrf	??_interrupcion^0,c
+   228  000030  2A01               	incf	??_interrupcion^0,f,c
+   229  000032  EF1C  F000         	goto	i2u3_48
+   230  000036                     i2u2_40:
+   231  000036  6A01               	clrf	??_interrupcion^0,c
+   232  000038                     i2u3_48:
+   233  000038  508A               	movf	138,w,c	;volatile
+   234  00003A  1801               	xorwf	??_interrupcion^0,w,c
+   235  00003C  0BFE               	andlw	-2
+   236  00003E  1801               	xorwf	??_interrupcion^0,w,c
+   237  000040  6E8A               	movwf	138,c	;volatile
+   238  000042                     i2l20:
+   239  000042  9202               	bcf	int$flags,1,c	;clear compiler interrupt flag (level 2)
+   240  000044  0011               	retfie		f
+   241  000046                     __end_of_interrupcion:
+   242                           	callstack 0
+   243  0000                     
+   244                           	psect	rparam
+   245  0000                     
+   246                           	psect	temp
+   247  000002                     btemp:
+   248                           	callstack 0
+   249  000002                     	ds	1
+   250  0000                     int$flags	set	btemp
+   251  0000                     wtemp8	set	btemp+1
+   252  0000                     ttemp5	set	btemp+1
+   253  0000                     ttemp6	set	btemp+4
+   254  0000                     ttemp7	set	btemp+8
+   255                           
+   256                           	psect	idloc
+   257                           
+   258                           ;Config register IDLOC0 @ 0x200000
+   259                           ;	unspecified, using default values
+   260  200000                     	org	2097152
+   261  200000  FF                 	db	255
+   262                           
+   263                           ;Config register IDLOC1 @ 0x200001
+   264                           ;	unspecified, using default values
+   265  200001                     	org	2097153
+   266  200001  FF                 	db	255
+   267                           
+   268                           ;Config register IDLOC2 @ 0x200002
+   269                           ;	unspecified, using default values
+   270  200002                     	org	2097154
+   271  200002  FF                 	db	255
+   272                           
+   273                           ;Config register IDLOC3 @ 0x200003
+   274                           ;	unspecified, using default values
+   275  200003                     	org	2097155
+   276  200003  FF                 	db	255
+   277                           
+   278                           ;Config register IDLOC4 @ 0x200004
+   279                           ;	unspecified, using default values
+   280  200004                     	org	2097156
+   281  200004  FF                 	db	255
+   282                           
+   283                           ;Config register IDLOC5 @ 0x200005
+   284                           ;	unspecified, using default values
+   285  200005                     	org	2097157
+   286  200005  FF                 	db	255
+   287                           
+   288                           ;Config register IDLOC6 @ 0x200006
+   289                           ;	unspecified, using default values
+   290  200006                     	org	2097158
+   291  200006  FF                 	db	255
+   292                           
+   293                           ;Config register IDLOC7 @ 0x200007
+   294                           ;	unspecified, using default values
+   295  200007                     	org	2097159
+   296  200007  FF                 	db	255
+   297                           
+   298                           	psect	config
+   299                           
+   300                           ;Config register CONFIG1L @ 0x300000
+   301                           ;	PLL Prescaler Selection bits
+   302                           ;	PLLDIV = 1, No prescale (4 MHz oscillator input drives PLL directly)
+   303                           ;	System Clock Postscaler Selection bits
+   304                           ;	CPUDIV = OSC1_PLL2, [Primary Oscillator Src: /1][96 MHz PLL Src: /2]
+   305                           ;	USB Clock Selection bit (used in Full-Speed USB mode only; UCFG:FSEN = 1)
+   306                           ;	USBDIV = 1, USB clock source comes directly from the primary oscillator block with no 
+      +                          postscale
+   307  300000                     	org	3145728
+   308  300000  00                 	db	0
+   309                           
+   310                           ;Config register CONFIG1H @ 0x300001
+   311                           ;	Oscillator Selection bits
+   312                           ;	FOSC = HS, HS oscillator (HS)
+   313                           ;	Fail-Safe Clock Monitor Enable bit
+   314                           ;	FCMEN = OFF, Fail-Safe Clock Monitor disabled
+   315                           ;	Internal/External Oscillator Switchover bit
+   316                           ;	IESO = OFF, Oscillator Switchover mode disabled
+   317  300001                     	org	3145729
+   318  300001  0C                 	db	12
+   319                           
+   320                           ;Config register CONFIG2L @ 0x300002
+   321                           ;	Power-up Timer Enable bit
+   322                           ;	PWRT = ON, PWRT enabled
+   323                           ;	Brown-out Reset Enable bits
+   324                           ;	BOR = ON, Brown-out Reset enabled in hardware only (SBOREN is disabled)
+   325                           ;	Brown-out Reset Voltage bits
+   326                           ;	BORV = 3, Minimum setting 2.05V
+   327                           ;	USB Voltage Regulator Enable bit
+   328                           ;	VREGEN = OFF, USB voltage regulator disabled
+   329  300002                     	org	3145730
+   330  300002  1E                 	db	30
+   331                           
+   332                           ;Config register CONFIG2H @ 0x300003
+   333                           ;	Watchdog Timer Enable bit
+   334                           ;	WDT = OFF, WDT disabled (control is placed on the SWDTEN bit)
+   335                           ;	Watchdog Timer Postscale Select bits
+   336                           ;	WDTPS = 32768, 1:32768
+   337  300003                     	org	3145731
+   338  300003  1E                 	db	30
+   339                           
+   340                           ; Padding undefined space
+   341  300004                     	org	3145732
+   342  300004  FF                 	db	255
+   343                           
+   344                           ;Config register CONFIG3H @ 0x300005
+   345                           ;	CCP2 MUX bit
+   346                           ;	CCP2MX = ON, CCP2 input/output is multiplexed with RC1
+   347                           ;	PORTB A/D Enable bit
+   348                           ;	PBADEN = ON, PORTB<4:0> pins are configured as analog input channels on Reset
+   349                           ;	Low-Power Timer 1 Oscillator Enable bit
+   350                           ;	LPT1OSC = OFF, Timer1 configured for higher power operation
+   351                           ;	MCLR Pin Enable bit
+   352                           ;	MCLRE = ON, MCLR pin enabled; RE3 input pin disabled
+   353  300005                     	org	3145733
+   354  300005  83                 	db	131
+   355                           
+   356                           ;Config register CONFIG4L @ 0x300006
+   357                           ;	Stack Full/Underflow Reset Enable bit
+   358                           ;	STVREN = ON, Stack full/underflow will cause Reset
+   359                           ;	Single-Supply ICSP Enable bit
+   360                           ;	LVP = OFF, Single-Supply ICSP disabled
+   361                           ;	Dedicated In-Circuit Debug/Programming Port (ICPORT) Enable bit
+   362                           ;	ICPRT = OFF, ICPORT disabled
+   363                           ;	Extended Instruction Set Enable bit
+   364                           ;	XINST = OFF, Instruction set extension and Indexed Addressing mode disabled (Legacy mo
+      +                          de)
+   365                           ;	Background Debugger Enable bit
+   366                           ;	DEBUG = 0x1, unprogrammed default
+   367  300006                     	org	3145734
+   368  300006  81                 	db	129
+   369                           
+   370                           ; Padding undefined space
+   371  300007                     	org	3145735
+   372  300007  FF                 	db	255
+   373                           
+   374                           ;Config register CONFIG5L @ 0x300008
+   375                           ;	Code Protection bit
+   376                           ;	CP0 = OFF, Block 0 (000800-001FFFh) is not code-protected
+   377                           ;	Code Protection bit
+   378                           ;	CP1 = OFF, Block 1 (002000-003FFFh) is not code-protected
+   379                           ;	Code Protection bit
+   380                           ;	CP2 = OFF, Block 2 (004000-005FFFh) is not code-protected
+   381                           ;	Code Protection bit
+   382                           ;	CP3 = OFF, Block 3 (006000-007FFFh) is not code-protected
+   383  300008                     	org	3145736
+   384  300008  0F                 	db	15
+   385                           
+   386                           ;Config register CONFIG5H @ 0x300009
+   387                           ;	Boot Block Code Protection bit
+   388                           ;	CPB = OFF, Boot block (000000-0007FFh) is not code-protected
+   389                           ;	Data EEPROM Code Protection bit
+   390                           ;	CPD = OFF, Data EEPROM is not code-protected
+   391  300009                     	org	3145737
+   392  300009  C0                 	db	192
+   393                           
+   394                           ;Config register CONFIG6L @ 0x30000A
+   395                           ;	Write Protection bit
+   396                           ;	WRT0 = OFF, Block 0 (000800-001FFFh) is not write-protected
+   397                           ;	Write Protection bit
+   398                           ;	WRT1 = OFF, Block 1 (002000-003FFFh) is not write-protected
+   399                           ;	Write Protection bit
+   400                           ;	WRT2 = OFF, Block 2 (004000-005FFFh) is not write-protected
+   401                           ;	Write Protection bit
+   402                           ;	WRT3 = OFF, Block 3 (006000-007FFFh) is not write-protected
+   403  30000A                     	org	3145738
+   404  30000A  0F                 	db	15
+   405                           
+   406                           ;Config register CONFIG6H @ 0x30000B
+   407                           ;	Configuration Register Write Protection bit
+   408                           ;	WRTC = OFF, Configuration registers (300000-3000FFh) are not write-protected
+   409                           ;	Boot Block Write Protection bit
+   410                           ;	WRTB = OFF, Boot block (000000-0007FFh) is not write-protected
+   411                           ;	Data EEPROM Write Protection bit
+   412                           ;	WRTD = OFF, Data EEPROM is not write-protected
+   413  30000B                     	org	3145739
+   414  30000B  E0                 	db	224
+   415                           
+   416                           ;Config register CONFIG7L @ 0x30000C
+   417                           ;	Table Read Protection bit
+   418                           ;	EBTR0 = OFF, Block 0 (000800-001FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+   419                           ;	Table Read Protection bit
+   420                           ;	EBTR1 = OFF, Block 1 (002000-003FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+   421                           ;	Table Read Protection bit
+   422                           ;	EBTR2 = OFF, Block 2 (004000-005FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+   423                           ;	Table Read Protection bit
+   424                           ;	EBTR3 = OFF, Block 3 (006000-007FFFh) is not protected from table reads executed in ot
+      +                          her blocks
+   425  30000C                     	org	3145740
+   426  30000C  0F                 	db	15
+   427                           
+   428                           ;Config register CONFIG7H @ 0x30000D
+   429                           ;	Boot Block Table Read Protection bit
+   430                           ;	EBTRB = OFF, Boot block (000000-0007FFh) is not protected from table reads executed in
+      +                           other blocks
+   431  30000D                     	org	3145741
+   432  30000D  40                 	db	64
+   433                           tosu	equ	0xFFF
+   434                           tosh	equ	0xFFE
+   435                           tosl	equ	0xFFD
+   436                           stkptr	equ	0xFFC
+   437                           pclatu	equ	0xFFB
+   438                           pclath	equ	0xFFA
+   439                           pcl	equ	0xFF9
+   440                           tblptru	equ	0xFF8
+   441                           tblptrh	equ	0xFF7
+   442                           tblptrl	equ	0xFF6
+   443                           tablat	equ	0xFF5
+   444                           prodh	equ	0xFF4
+   445                           prodl	equ	0xFF3
+   446                           indf0	equ	0xFEF
+   447                           postinc0	equ	0xFEE
+   448                           postdec0	equ	0xFED
+   449                           preinc0	equ	0xFEC
+   450                           plusw0	equ	0xFEB
+   451                           fsr0h	equ	0xFEA
+   452                           fsr0l	equ	0xFE9
+   453                           wreg	equ	0xFE8
+   454                           indf1	equ	0xFE7
+   455                           postinc1	equ	0xFE6
+   456                           postdec1	equ	0xFE5
+   457                           preinc1	equ	0xFE4
+   458                           plusw1	equ	0xFE3
+   459                           fsr1h	equ	0xFE2
+   460                           fsr1l	equ	0xFE1
+   461                           bsr	equ	0xFE0
+   462                           indf2	equ	0xFDF
+   463                           postinc2	equ	0xFDE
+   464                           postdec2	equ	0xFDD
+   465                           preinc2	equ	0xFDC
+   466                           plusw2	equ	0xFDB
+   467                           fsr2h	equ	0xFDA
+   468                           fsr2l	equ	0xFD9
+   469                           status	equ	0xFD8
+
+Data Sizes:
+    Strings     0
+    Constant    0
+    Data        0
+    BSS         0
+    Persistent  0
+    Stack       0
+
+Auto Spaces:
+    Space          Size  Autos    Used
+    COMRAM           94      1       1
+    BANK0           160      0       0
+    BANK1           256      0       0
+    BANK2           256      0       0
+    BANK3           256      0       0
+    BANK4           256      0       0
+    BANK5           256      0       0
+    BANK6           256      0       0
+    BANK7           256      0       0
+
+Pointer List with Targets:
+
+    None.
+
+Critical Paths under _main in COMRAM
+
+    None.
+
+Critical Paths under _interrupcion in COMRAM
+
+    None.
+
+Critical Paths under _main in BANK0
+
+    None.
+
+Critical Paths under _interrupcion in BANK0
+
+    None.
+
+Critical Paths under _main in BANK1
+
+    None.
+
+Critical Paths under _interrupcion in BANK1
+
+    None.
+
+Critical Paths under _main in BANK2
+
+    None.
+
+Critical Paths under _interrupcion in BANK2
+
+    None.
+
+Critical Paths under _main in BANK3
+
+    None.
+
+Critical Paths under _interrupcion in BANK3
+
+    None.
+
+Critical Paths under _main in BANK4
+
+    None.
+
+Critical Paths under _interrupcion in BANK4
+
+    None.
+
+Critical Paths under _main in BANK5
+
+    None.
+
+Critical Paths under _interrupcion in BANK5
+
+    None.
+
+Critical Paths under _main in BANK6
+
+    None.
+
+Critical Paths under _interrupcion in BANK6
+
+    None.
+
+Critical Paths under _main in BANK7
+
+    None.
+
+Critical Paths under _interrupcion in BANK7
+
+    None.
+
+Call Graph Tables:
+
+ ---------------------------------------------------------------------------------
+ (Depth) Function   	        Calls       Base Space   Used Autos Params    Refs
+ ---------------------------------------------------------------------------------
+ (0) _main                                                 0     0      0       0
+ ---------------------------------------------------------------------------------
+ Estimated maximum stack depth 0
+ ---------------------------------------------------------------------------------
+ (Depth) Function   	        Calls       Base Space   Used Autos Params    Refs
+ ---------------------------------------------------------------------------------
+ (1) _interrupcion                                         1     1      0       0
+                                              0 COMRAM     1     1      0
+ ---------------------------------------------------------------------------------
+ Estimated maximum stack depth 1
+ ---------------------------------------------------------------------------------
+
+ Call Graph Graphs:
+
+ _main (ROOT)
+
+ _interrupcion (ROOT)
+
+ Address spaces:
+Name               Size   Autos  Total    Cost      Usage
+BITCOMRAM           5E      0       0       0        0.0%
+EEDATA             100      0       0       0        0.0%
+NULL                 0      0       0       0        0.0%
+CODE                 0      0       0       0        0.0%
+COMRAM              5E      1       1       1        1.1%
+STACK                0      0       0       2        0.0%
+DATA                 0      0       0       3        0.0%
+BITBANK0            A0      0       0       4        0.0%
+BANK0               A0      0       0       5        0.0%
+BITBANK1           100      0       0       6        0.0%
+BANK1              100      0       0       7        0.0%
+BITBANK2           100      0       0       8        0.0%
+BANK2              100      0       0       9        0.0%
+BITBANK3           100      0       0      10        0.0%
+BANK3              100      0       0      11        0.0%
+BITBANK4           100      0       0      12        0.0%
+BANK4              100      0       0      13        0.0%
+BITBANK5           100      0       0      14        0.0%
+BANK5              100      0       0      15        0.0%
+BITBANK6           100      0       0      16        0.0%
+BANK6              100      0       0      17        0.0%
+BITBANK7           100      0       0      18        0.0%
+BANK7              100      0       0      19        0.0%
+ABS                  0      0       0      20        0.0%
+BIGRAM             7FF      0       0      21        0.0%
+BITSFR               0      0       0     200        0.0%
+SFR                  0      0       0     200        0.0%
+
+
+Microchip Technology PIC18 Macro Assembler V2.32 build 20210201212658 
+Symbol Table                                                                                   Sun Feb 20 20:37:13 2022
+
+                     l25 0060                       l26 0060                      l710 0046  
+                    l712 0056                      l714 005A                      l716 005C  
+                    l718 005E                      _PR2 000FCB                     i2l20 0042  
+                   _main 0046                     btemp 0002                     start 000E  
+           ___param_bank 000000                    ?_main 0001                    i2l704 0014  
+                  i2l706 0022                    i2l708 0024                    ttemp5 0003  
+                  ttemp6 0006                    ttemp7 000A                    wtemp8 0003  
+        __initialization 0068             __end_of_main 0068                   ??_main 0002  
+          __activetblptr 000000                   _TMR2IF 007CF1                   i2u1_40 0022  
+                 i2u1_41 001E                   i2u2_40 0036                   i2u2_41 002E  
+                 i2u3_48 0038                   isa$std 000001               __accesstop 0060  
+__end_of__initialization 0068            ___rparam_used 000001           __pcstackCOMRAM 0001  
+          ?_interrupcion 0001           ??_interrupcion 0001                  __Hparam 0000  
+                __Lparam 0000                  __pcinit 0068                  __ramtop 0800  
+                __ptext0 0046                _T2CONbits 000FCA           __pintcode_body 0012  
+   end_of_initialization 0068                  int_func 0012                _TRISBbits 000F93  
+   __end_of_interrupcion 0046      start_initialization 0068                __pintcode 0008  
+  __size_of_interrupcion 003E                 _LATBbits 000F8A                 _PIE1bits 000F9D  
+           _interrupcion 0008                 __Hrparam 0000                 __Lrparam 0000  
+          __size_of_main 0022                 isa$xinst 000000                 int$flags 0002  
+             _INTCONbits 000FF2                 intlevel2 0000  
